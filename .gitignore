@@ -53,6 +53,11 @@ temp/
 last_video_index.json
 *.log
 logs/
+*.db
+*.sqlite
+*.sqlite3
+platform-exports/
+multiplatform-exports/
 
 # Local development snapshots (the active provisioning CLI is tracked)
 tools/*.bak
