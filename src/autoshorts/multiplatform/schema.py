@@ -12,7 +12,7 @@ from uuid import NAMESPACE_URL, uuid4, uuid5
 from autoshorts.automation_config import AutomationConfig
 from autoshorts.state_store import StateStore
 
-VERSION = 1
+VERSION = 2
 
 
 def stable_id(kind: str, value: str) -> str:
@@ -226,8 +226,9 @@ def migrate(
             state.connection.rollback()
             raise
     version = state.connection.execute("SELECT version FROM mp_version").fetchone()[0]
-    if version != VERSION:
+    if version not in {1, VERSION}:
         raise ValueError("Unsupported multiplatform extension version.")
+    _install_email_tables(state)
     timestamp = now()
     with state.connection:
         for index, identity in enumerate(config.google_identities):
@@ -323,3 +324,42 @@ def migrate(
     if state.connection.execute("PRAGMA foreign_key_check").fetchone():
         raise RuntimeError("Referential integrity check failed; restore backup.")
     return {**report, "writes": True, "backup": str(backup), "integrity": "PASS"}
+
+
+def _install_email_tables(state: StateStore) -> None:
+    with state.connection:
+        state.connection.executescript("""BEGIN IMMEDIATE;
+        CREATE TABLE IF NOT EXISTS mp_email_config(
+          singleton INTEGER PRIMARY KEY CHECK(singleton=1),
+          domain TEXT NOT NULL, zone_id TEXT NOT NULL, account_id TEXT NOT NULL,
+          token_status TEXT NOT NULL DEFAULT 'NOT_TESTED',
+          destinations_json TEXT NOT NULL DEFAULT '[]', last_sync TEXT);
+        CREATE TABLE IF NOT EXISTS mp_email_groups(
+          group_id TEXT PRIMARY KEY REFERENCES mp_groups(id),
+          destination_id TEXT NOT NULL, destination TEXT NOT NULL);
+        CREATE TABLE IF NOT EXISTS mp_brand_emails(
+          brand_id TEXT PRIMARY KEY REFERENCES mp_brands(id),
+          email TEXT NOT NULL UNIQUE COLLATE NOCASE,
+          group_id TEXT REFERENCES mp_groups(id), destination TEXT,
+          rule_id TEXT, state TEXT NOT NULL DEFAULT 'PREPARED',
+          last_sync TEXT, error TEXT, post_started INTEGER NOT NULL DEFAULT 0);
+        UPDATE mp_version SET version=2;
+        COMMIT;""")
+
+
+def migrate_email(state: StateStore, *, confirm: bool = False) -> dict:
+    if not installed(state):
+        raise ValueError("Apply the existing multiplatform migration first.")
+    version = state.connection.execute("SELECT version FROM mp_version").fetchone()[0]
+    if version not in {1, 2}:
+        raise ValueError("Unsupported multiplatform extension version.")
+    if version == 2 or not confirm:
+        return {"version": version, "target": 2, "writes": False}
+    backup = state.path.with_name(
+        f"{state.path.name}.email-backup-{uuid4().hex}.sqlite"
+    )
+    with sqlite3.connect(backup) as target:
+        state.connection.backup(target)
+    os.chmod(backup, 0o600)
+    _install_email_tables(state)
+    return {"version": 2, "writes": True, "backup": str(backup)}

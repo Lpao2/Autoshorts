@@ -82,6 +82,17 @@ def start_onboarding(repo: Repository, brand_id: str, platform: str) -> dict:
             identifier,
             {"platform": platform, "brand_id": brand_id},
         )
+    if repo.db.execute(
+        "SELECT 1 FROM sqlite_master WHERE name='mp_brand_emails'"
+    ).fetchone():
+        from .cloudflare_email import EmailRouting
+
+        row = next(x for x in EmailRouting(repo).rows() if x["brand_id"] == brand_id)
+        data["email_routing"] = {
+            "email": row["email"],
+            "group": row["identity_ref"],
+            "status": row["state"],
+        }
     return {"id": identifier, "profile": data, "official_url": OFFICIAL_URLS[platform]}
 
 

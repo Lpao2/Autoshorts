@@ -42,6 +42,13 @@ def main(argv=None) -> int:
     sub = parser.add_subparsers(dest="command", required=True)
     migration = sub.add_parser("migrate")
     migration.add_argument("--apply", action="store_true")
+    email_migration = sub.add_parser("email-migrate")
+    email_migration.add_argument("--apply", action="store_true")
+    sub.add_parser("email-preview", help="Local preview only; no network or writes")
+    sub.add_parser(
+        "email-sync",
+        help="Read Cloudflare and reconcile local emails; no remote writes",
+    )
     for command in ("summary", "brands", "accounts", "jobs", "history", "capabilities"):
         sub.add_parser(command)
     group = sub.add_parser("rename-group")
@@ -141,6 +148,19 @@ def main(argv=None) -> int:
     with StateStore(args.state_db) as state:
         if args.command == "migrate":
             result = migrate(state, config, confirm=args.apply)
+        elif args.command == "email-migrate":
+            from .schema import migrate_email
+
+            result = migrate_email(state, confirm=args.apply)
+        elif args.command in {"email-preview", "email-sync"}:
+            from .cloudflare_email import EmailRouting
+
+            service = EmailRouting(Repository(state))
+            result = (
+                service.sync()
+                if args.command == "email-sync"
+                else {"brands": service.rows(), "mode": "LOCAL_PREVIEW_ONLY"}
+            )
         elif args.command == "capabilities":
             result = {p: asdict(c) for p, c in CAPABILITIES.items()}
         else:

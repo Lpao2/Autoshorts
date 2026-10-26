@@ -9,6 +9,32 @@ from pathlib import Path
 from autoshorts.credential_store import FilesystemCredentialStore
 
 
+def cloudflare_email_token() -> str:
+    """Read the existing libsecret item; never pass a secret as process arguments."""
+    import subprocess
+
+    try:
+        result = subprocess.run(
+            [
+                "secret-tool",
+                "lookup",
+                "application",
+                "autoshorts",
+                "service",
+                "cloudflare-email-routing",
+            ],
+            capture_output=True,
+            text=True,
+            timeout=10,
+            check=False,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        raise RuntimeError("CLOUDFLARE_SECRET_UNAVAILABLE") from None
+    if result.returncode or not result.stdout.strip():
+        raise RuntimeError("CLOUDFLARE_SECRET_UNAVAILABLE")
+    return result.stdout.strip()
+
+
 class AccountCredentials:
     def __init__(self, *, backend: str = "keyring", root: Path | None = None):
         if backend not in {"keyring", "file"}:

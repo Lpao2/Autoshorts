@@ -13,6 +13,7 @@ from tkinter.scrolledtext import ScrolledText
 
 from autoshorts.automation_store import AutomationStore
 from autoshorts.multiplatform.cli import build_manager
+from autoshorts.multiplatform.cloudflare_email_gui import EmailPanel
 from autoshorts.multiplatform.credentials import AccountCredentials
 from autoshorts.multiplatform.instagram import InstagramConnector
 from autoshorts.multiplatform.models import Platform
@@ -69,6 +70,9 @@ class ChannelManagement(ttk.Frame):
         book.add(groups, text="Grupos Google")
         book.add(jobs, text="Publicações e histórico")
         book.add(rollout, text="Rollout")
+        self.email_panel = EmailPanel(book, self)
+        book.add(self.email_panel, text="E-mails / Cloudflare")
+        self.account_book = book
         filters = ttk.Frame(brands)
         filters.pack(fill="x")
         ttk.Entry(filters, textvariable=self.search, width=20).pack(side="left")
@@ -248,6 +252,7 @@ class ChannelManagement(ttk.Frame):
                 groups = repo.rows("groups")
                 brands = repo.rows("brands")
                 accounts = repo.rows("accounts")
+                self.email_panel.refresh(repo)
                 names = {g["id"]: g["name"] for g in groups}
                 self.theme_filter["values"] = [
                     "Todos",
@@ -459,6 +464,19 @@ class ChannelManagement(ttk.Frame):
         text = ScrolledText(wizard, width=85, height=18, wrap="word")
         text.pack(fill="both", expand=True)
         text.insert("end", json.dumps(result["profile"], ensure_ascii=False, indent=2))
+        email = result["profile"].get("email_routing", {}).get("email")
+        if email:
+
+            def copy_email():
+                self.clipboard_clear()
+                self.clipboard_append(email)
+
+            ttk.Button(wizard, text="Copiar e-mail", command=copy_email).pack()
+        ttk.Button(
+            wizard,
+            text="Configurar encaminhamento Cloudflare",
+            command=lambda: self.account_book.select(self.email_panel),
+        ).pack()
         for label, step in [
             ("Perfil criado", "CREATED"),
             ("Branding aplicado", "BRANDED"),

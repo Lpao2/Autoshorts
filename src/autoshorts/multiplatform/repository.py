@@ -43,7 +43,10 @@ class Repository:
             )
         self.state = state
         self.db = state.connection
-        if self.db.execute("SELECT version FROM mp_version").fetchone()[0] != 1:
+        if self.db.execute("SELECT version FROM mp_version").fetchone()[0] not in {
+            1,
+            2,
+        }:
             raise ValueError("Unsupported multiplatform extension version.")
 
     def rows(self, table: str) -> list[dict]:
