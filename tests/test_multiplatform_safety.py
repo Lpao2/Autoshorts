@@ -82,6 +82,10 @@ def test_unknown_remote_state_cannot_be_revised_or_enqueued(repo, tmp_path):
         manager.revise_metadata(job, {"caption": "changed"}, confirm=True)
     with pytest.raises(ValueError):
         manager.enqueue(job, confirm=True)
+    from autoshorts.multiplatform.onboarding import export_publication
+
+    with pytest.raises(ValueError):
+        export_publication(repo, job, tmp_path / "exports")
 
 
 def test_non_youtube_runner_is_opt_in(monkeypatch):

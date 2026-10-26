@@ -160,6 +160,16 @@ def export_branding(
 
 def export_publication(repo: Repository, job_id: str, destination: Path) -> Path:
     job = repo.get("jobs", job_id)
+    if job["owner"] or job["state"] in {
+        "BLOCKED",
+        "UNKNOWN_REMOTE_STATE",
+        "PUBLISHED",
+        "PROCESSING",
+        "CANCELLED",
+    }:
+        raise ValueError(
+            "Resolve blocked, active or uncertain jobs before manual export."
+        )
     account = repo.get("accounts", job["account_id"])
     asset = repo.get("assets", job["asset_id"])
     brand = repo.get("brands", asset["brand_id"])
