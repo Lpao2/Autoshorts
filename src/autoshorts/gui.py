@@ -676,6 +676,12 @@ class AutoShortsWindow:
         self._build_catalog_tab(catalog)
         self._build_publication_tab(publication)
         self._build_provisioning_tab(provisioning)
+        from autoshorts.multiplatform.gui import ChannelManagement
+
+        self.channel_management = ChannelManagement(
+            notebook,self.state_db_path,default_automation_config_path()
+        )
+        notebook.add(self.channel_management,text="Gerenciamento de Canais")
         self.poll_id = self.root.after(75, self.poll)
 
     def _provisioning_service(self) -> YouTubeProvisioningService:
