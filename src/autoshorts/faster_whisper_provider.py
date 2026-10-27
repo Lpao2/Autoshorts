@@ -34,9 +34,7 @@ class FasterWhisperProvider:
         self.local_files_only = (
             local_files_only
             if local_files_only is not None
-            else os.getenv("AUTOSHORTS_WHISPER_LOCAL_FILES_ONLY", "")
-            .strip()
-            .casefold()
+            else os.getenv("AUTOSHORTS_WHISPER_LOCAL_FILES_ONLY", "").strip().casefold()
             in {"1", "true", "yes", "on"}
         )
         self._engine = None
@@ -78,6 +76,7 @@ class FasterWhisperProvider:
                     if duration > 0
                     else None
                 )
+        segments = _merge_overlapping_segments(segments)
         if duration <= 0 and segments:
             duration = segments[-1].end
         transcript = Transcript(
@@ -115,6 +114,22 @@ class FasterWhisperProvider:
 
 def _optional_float(value) -> float | None:
     return float(value) if value is not None else None
+
+
+def _merge_overlapping_segments(segments):
+    """Keep Whisper's words and timings; merge overlapping VAD boundaries."""
+    merged = []
+    for segment in sorted(segments, key=lambda item: item.start):
+        if merged and segment.start < merged[-1].end:
+            previous = merged.pop()
+            segment = TranscriptSegment(
+                previous.start,
+                max(previous.end, segment.end),
+                (previous.text + " " + segment.text).strip(),
+                tuple(sorted(previous.words + segment.words, key=lambda w: w.start)),
+            )
+        merged.append(segment)
+    return merged
 
 
 def _valid_word(word, segment) -> bool:

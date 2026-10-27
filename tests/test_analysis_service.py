@@ -74,6 +74,34 @@ def prepared_store(tmp_path):
     return store, transcript_path
 
 
+def test_quality_rejected_analysis_still_records_billed_usage(tmp_path, monkeypatch):
+    from autoshorts.transcript_analysis import CandidateQualityError
+
+    def reject(**kwargs):
+        raise CandidateQualityError("No quality candidate")
+
+    monkeypatch.setattr("autoshorts.analysis_service.make_resolved_analysis", reject)
+    store, _ = prepared_store(tmp_path)
+    with store, pytest.raises(CandidateQualityError):
+        analyze_transcript(
+            youtube_id="video",
+            transcript=transcript(),
+            artifact_path=tmp_path / "analysis.json",
+            provider=Provider(),
+            state_store=store,
+            title="title",
+            creator="creator",
+            theme="lol",
+            theme_prompt="humor",
+        )
+    with StateStore(tmp_path / "state.db") as state:
+        assert state.monthly_ai_cost("gemini") == pytest.approx(0.0013125)
+        assert (
+            state.connection.execute("SELECT operation FROM ai_usage").fetchone()[0]
+            == "analysis_rejected"
+        )
+
+
 def test_analysis_persists_usage_and_recovery_reuses_without_new_call(tmp_path):
     store, _ = prepared_store(tmp_path)
     provider = Provider()

@@ -213,6 +213,20 @@ def test_faster_whisper_adapter_filters_zero_duration_words():
 
     segment = SimpleNamespace(start=0.0, end=2.0)
     assert _valid_word(SimpleNamespace(start=0.1, end=0.8, word="olá"), segment)
-    assert not _valid_word(
-        SimpleNamespace(start=1.0, end=1.0, word="."), segment
-    )
+    assert not _valid_word(SimpleNamespace(start=1.0, end=1.0, word="."), segment)
+
+
+def test_whisper_overlaps_merge_without_losing_words_or_changing_timestamps():
+    from autoshorts.faster_whisper_provider import _merge_overlapping_segments
+    from autoshorts.transcription import Transcript, TranscriptSegment, TranscriptWord
+
+    first = TranscriptSegment(0, 2, "First", (TranscriptWord(0.2, 1.9, "First"),))
+    second = TranscriptSegment(1.8, 3, "Second", (TranscriptWord(1.8, 2.9, "Second"),))
+    third = TranscriptSegment(3, 4, "Third")
+    result = _merge_overlapping_segments([first, second, third])
+    assert len(result) == 2
+    assert (result[0].start, result[0].end) == (0, 3)
+    assert result[0].words == first.words + second.words
+    assert result[0].text == "First Second"
+    assert result[1] == third
+    Transcript("pt", 1.0, 4, "First Second Third", tuple(result), "test", "test")

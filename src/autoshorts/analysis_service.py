@@ -9,6 +9,7 @@ from autoshorts.analysis_cost import monthly_budget_usd
 from autoshorts.automation_events import AutomationEvent, check_automation_cancelled
 from autoshorts.state_store import StateStore, VideoStatus
 from autoshorts.transcript_analysis import (
+    CandidateQualityError,
     ResolvedAnalysis,
     TranscriptAnalysisProvider,
     analysis_policy_from_env,
@@ -68,15 +69,25 @@ def analyze_transcript(
                 usage=usage,
             )
         raise
-    resolved = make_resolved_analysis(
-        youtube_id=youtube_id,
-        theme=theme,
-        theme_prompt=theme_prompt,
-        transcript=transcript,
-        result=result,
-        policy=analysis_policy_from_env(),
-        prompt_hash_value=provider.prompt_hash(theme_prompt),
-    )
+    try:
+        resolved = make_resolved_analysis(
+            youtube_id=youtube_id,
+            theme=theme,
+            theme_prompt=theme_prompt,
+            transcript=transcript,
+            result=result,
+            policy=analysis_policy_from_env(),
+            prompt_hash_value=provider.prompt_hash(theme_prompt),
+        )
+    except CandidateQualityError:
+        state_store.record_ai_usage(
+            youtube_id,
+            provider=result.provider,
+            model=result.model,
+            usage=result.usage,
+            operation="analysis_rejected",
+        )
+        raise
     write_analysis_atomic(artifact_path, resolved)
     state_store.record_analysis(
         youtube_id,

@@ -52,6 +52,35 @@ class FakeProvider:
         )
 
 
+@pytest.mark.parametrize("failure", [False, True])
+def test_metadata_billed_usage_recorded_on_success_and_invalid_result(
+    tmp_path, failure
+):
+    from autoshorts.transcript_analysis import AnalysisUsage
+
+    store, config, channel = prepared(tmp_path)
+    provider = FakeProvider(error=RuntimeError("invalid result") if failure else None)
+    provider.last_usage = AnalysisUsage(100, 10, 0, 110, 0, 0.001)
+    with store:
+        kwargs = dict(
+            youtube_id="video-1",
+            publishing_channel_id=channel.channel_id,
+            config=config,
+            state=store,
+            provider=provider,
+        )
+        if failure:
+            with pytest.raises(RuntimeError):
+                generate_metadata_draft(**kwargs)
+        else:
+            generate_metadata_draft(**kwargs)
+            generate_metadata_draft(**kwargs)
+        rows = store.connection.execute("SELECT * FROM ai_usage").fetchall()
+        assert len(rows) == 1
+        assert rows[0]["operation"] == "metadata"
+        assert rows[0]["total_tokens"] == 110
+
+
 def prepared(tmp_path):
     channel = PublishingChannel("tiltado", "Tiltado", 1, google_identity_id="google-a")
     theme = ThemeProfile("LoL", "Momentos de LoL", (), "lol", channels=(channel,))

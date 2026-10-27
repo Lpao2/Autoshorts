@@ -10,6 +10,7 @@ from datetime import datetime
 from typing import Any, Protocol
 
 from autoshorts.automation_config import AutomationConfig
+from autoshorts.gemini_analysis_provider import _usage_from_response
 from autoshorts.gemini_calls import (
     GeminiPermanentError,
     call_gemini,
@@ -66,6 +67,7 @@ class GeminiMetadataProvider:
         self._client = client
 
     def generate(self, prompt: str) -> GeneratedMetadata:
+        self.last_usage = None
         response = call_gemini(
             operation="metadata",
             model=self.model,
@@ -85,6 +87,7 @@ class GeminiMetadataProvider:
                 },
             ),
         )
+        self.last_usage = _usage_from_response(response, self.model, 0.0)
         raw = response.parsed
         if not isinstance(raw, dict):
             raise ValueError("Gemini returned invalid metadata JSON.")
@@ -97,9 +100,7 @@ class GeminiMetadataProvider:
             selected,
             str(raw["description"]).strip(),
             tuple(str(item).strip() for item in raw["tags"] if str(item).strip()),
-            tuple(
-                str(item).strip() for item in raw["hashtags"] if str(item).strip()
-            ),
+            tuple(str(item).strip() for item in raw["hashtags"] if str(item).strip()),
             str(raw["selection_reason"]).strip(),
             self.provider_name,
             self.model,
@@ -208,6 +209,16 @@ def generate_metadata_draft(
             error=str(exc),
         )
         raise
+    finally:
+        usage = getattr(provider, "last_usage", None)
+        if usage is not None:
+            state.record_ai_usage(
+                youtube_id,
+                provider=provider.provider_name,
+                model=provider.model,
+                usage=usage,
+                operation="metadata",
+            )
     return state.save_metadata_draft(
         **base,
         status=MetadataDraftStatus.REVIEW_REQUIRED,
@@ -264,8 +275,16 @@ def approve_and_enqueue_metadata(
 
 
 def _draft_values(
-    youtube_id, checksum, channel, brand_plan_id, fingerprint, policy,
-    category_id, category_name, provider, prompt_hash
+    youtube_id,
+    checksum,
+    channel,
+    brand_plan_id,
+    fingerprint,
+    policy,
+    category_id,
+    category_name,
+    provider,
+    prompt_hash,
 ):
     return {
         "youtube_id": youtube_id,
@@ -324,12 +343,18 @@ _RESPONSE_SCHEMA = {
     "type": "object",
     "additionalProperties": False,
     "required": [
-        "title_candidates", "selected_title", "description", "tags",
-        "hashtags", "selection_reason",
+        "title_candidates",
+        "selected_title",
+        "description",
+        "tags",
+        "hashtags",
+        "selection_reason",
     ],
     "properties": {
         "title_candidates": {
-            "type": "array", "minItems": 3, "maxItems": 3,
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
             "items": {"type": "string"},
         },
         "selected_title": {"type": "string"},
