@@ -281,6 +281,7 @@ def test_pipeline_resumes_assigned_analysis_before_discovery(tmp_path):
 def test_quality_rejection_preserves_source_but_selects_another_next_cycle(
     tmp_path, monkeypatch
 ):
+    monkeypatch.setattr(orchestrator_module, "GeminiAnalysisProvider", lambda: object())
     channel = PublishingChannel("channel-1", "Channel", 1)
     theme = ThemeProfile("Theme", "Prompt", (), "theme", channels=(channel,))
     state = StateStore(tmp_path / "state.db")
@@ -467,6 +468,8 @@ def test_inventory_policy_is_configurable_per_channel(tmp_path):
 def test_pipeline_producer_respects_review_policy(
     tmp_path, monkeypatch, policy, expected, approvals
 ):
+    monkeypatch.setattr(orchestrator_module, "GeminiAnalysisProvider", lambda: object())
+    monkeypatch.setattr(orchestrator_module, "GeminiMetadataProvider", lambda: object())
     channel = PublishingChannel("channel-1", "Channel", 1)
     theme = ThemeProfile("Theme", "Prompt", (), "theme", channels=(channel,))
     config = AutomationConfig((theme,))
