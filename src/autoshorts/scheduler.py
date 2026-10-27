@@ -203,12 +203,11 @@ class SchedulerService:
         publication = self.state.publication(publication_id)
         if publication is None:
             raise KeyError(f"Unknown publication: {publication_id}")
-        if publication.privacy_status != "private":
-            raise ValueError("Pilot scheduler accepts private publications only.")
+        if publication.privacy_status not in {"private", "public", "unlisted"}:
+            raise ValueError("Unsupported publication privacy.")
         if publication.publish_at is not None:
             raise ValueError(
-                "Pilot scheduler does not accept YouTube publish_at; uploads must "
-                "remain private."
+                "Scheduler controls upload timing; YouTube publish_at is unsupported."
             )
         if (
             publication.status is PublicationStatus.PUBLISHED
@@ -311,11 +310,11 @@ class SchedulerService:
         if publication is None:
             return self._permanent(job, "Publication no longer exists.")
         if (
-            publication.privacy_status != "private"
+            publication.privacy_status not in {"private", "public", "unlisted"}
             or publication.publish_at is not None
         ):
             return self._permanent(
-                job, "Pilot scheduler requires a permanently private Publication."
+                job, "Unsupported privacy or conflicting YouTube publish_at."
             )
         if (
             publication.remote_video_id

@@ -36,6 +36,7 @@ from autoshorts.state_store import (
     StateStore,
     VideoStatus,
 )
+from autoshorts.transcript_analysis import CandidateQualityError
 from autoshorts.youtube_publishing import YouTubePublicationService
 
 LOGGER = logging.getLogger(__name__)
@@ -214,15 +215,27 @@ class PipelineChannelProducer:
                 source_id,
                 context.channel.name,
             )
-        produce_source_video(
-            youtube_id=source_id,
-            state=self.state,
-            theme=context.theme,
-            settings=self.settings,
-            transcription_provider=FasterWhisperProvider(language="pt"),
-            analysis_provider=GeminiAnalysisProvider(),
-            workspace=self.workspace,
-        )
+        try:
+            produce_source_video(
+                youtube_id=source_id,
+                state=self.state,
+                theme=context.theme,
+                settings=self.settings,
+                transcription_provider=FasterWhisperProvider(language="pt"),
+                analysis_provider=GeminiAnalysisProvider(),
+                workspace=self.workspace,
+            )
+        except CandidateQualityError as exc:
+            # Preserve files/transcript and assignment history, but don't pay for
+            # the same rejected source on every cycle. Discovery selects another.
+            self.state.record_source_failure(
+                profile.profile_id,
+                source_id,
+                category="CONTENT_QUALITY",
+                detail=str(exc),
+            )
+            self.state.fail_video(source_id, str(exc))
+            raise
         draft = generate_metadata_draft(
             youtube_id=source_id,
             publishing_channel_id=context.channel.channel_id,

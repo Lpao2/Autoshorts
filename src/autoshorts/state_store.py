@@ -5032,7 +5032,7 @@ def _now() -> str:
 def _source_retry_after(
     youtube_id: str, category: str, attempt: int, now: datetime
 ) -> str | None:
-    if category == "VIDEO_UNAVAILABLE":
+    if category in {"VIDEO_UNAVAILABLE", "CONTENT_QUALITY"}:
         return None
     if category in {"RATE_LIMITED", "ANTI_BOT_CHALLENGE"}:
         base = (1800, 3600, 14400)[min(attempt - 1, 2)]

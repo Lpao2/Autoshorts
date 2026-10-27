@@ -137,9 +137,29 @@ def test_scheduled_publication_counts_once_and_published_does_not(tmp_path):
     state.connection.commit()
     state.connection.execute("PRAGMA foreign_keys=OFF")
     values = (
-        "key-1", "plan", "channel-1", "google", "UC", str(media), "sha",
-        "title", "description", "[]", "private", 0, 0, 0, "20", "Gaming",
-        "pt-BR", "youtube", 1, 1, "APPROVED_FOR_PUBLISH", "now", "now",
+        "key-1",
+        "plan",
+        "channel-1",
+        "google",
+        "UC",
+        str(media),
+        "sha",
+        "title",
+        "description",
+        "[]",
+        "private",
+        0,
+        0,
+        0,
+        "20",
+        "Gaming",
+        "pt-BR",
+        "youtube",
+        1,
+        1,
+        "APPROVED_FOR_PUBLISH",
+        "now",
+        "now",
     )
     state.connection.execute(
         """INSERT INTO publications
@@ -193,9 +213,7 @@ def test_disabled_and_paused_channels_are_respected(tmp_path):
 
 def test_failure_does_not_stop_next_channel_and_max_is_respected(tmp_path):
     worker = FakeProducer(("channel-1",))
-    state, orchestrator, _ = setup_orchestrator(
-        tmp_path, channels=2, producer=worker
-    )
+    state, orchestrator, _ = setup_orchestrator(tmp_path, channels=2, producer=worker)
     result = orchestrator.run_cycle(max_productions=2)
     assert result.productions_started == 2
     assert len(result.errors) == 1
@@ -260,6 +278,75 @@ def test_pipeline_resumes_assigned_analysis_before_discovery(tmp_path):
     state.close()
 
 
+def test_quality_rejection_preserves_source_but_selects_another_next_cycle(
+    tmp_path, monkeypatch
+):
+    channel = PublishingChannel("channel-1", "Channel", 1)
+    theme = ThemeProfile("Theme", "Prompt", (), "theme", channels=(channel,))
+    state = StateStore(tmp_path / "state.db")
+    state.register_video(
+        youtube_id="bad-quality",
+        source_url="https://youtube.test/bad-quality",
+        creator_name="Creator",
+        theme_name="theme",
+        title="Insufficient content",
+    )
+    with state.connection:
+        state.connection.execute(
+            "UPDATE videos SET status='ANALYZING' WHERE youtube_id='bad-quality'"
+        )
+    state.assign_source_to_channel("bad-quality", "channel-1")
+    profile = state.save_theme_market_profile(
+        theme_key="lol",
+        platform="youtube",
+        region_code="BR",
+        language_code="pt-BR",
+        youtube_category_id="20",
+        youtube_category_name="Gaming",
+        is_default_for_theme=True,
+    )
+    monkeypatch.setattr(
+        state,
+        "theme_market_profiles",
+        lambda: (
+            SimpleNamespace(
+                theme_key="theme",
+                platform="youtube",
+                enabled=True,
+                is_default_for_theme=True,
+                profile_id=profile.profile_id,
+            ),
+        ),
+    )
+
+    def reject(**kwargs):
+        raise CandidateQualityError("No valid winner above 0.75")
+
+    monkeypatch.setattr(orchestrator_module, "produce_source_video", reject)
+    producer = PipelineChannelProducer(
+        AutomationConfig((theme,)),
+        state,
+        SimpleNamespace(ffprobe_path="ffprobe", ffmpeg_path="ffmpeg"),
+        tmp_path,
+    )
+    with pytest.raises(CandidateQualityError):
+        producer.produce(ChannelContext(theme, channel))
+    assert producer._resumable_source("channel-1") is None
+    assert state.get_video("bad-quality") is not None
+    assert (
+        state.source_failure(profile.profile_id, "bad-quality")["category"]
+        == "CONTENT_QUALITY"
+    )
+    assert not state.source_candidate_available(profile.profile_id, "bad-quality")
+    assert (
+        state.connection.execute(
+            "SELECT count(*) FROM orchestrator_artifact_assignments"
+        ).fetchone()[0]
+        == 1
+    )
+    state.close()
+
+
 @pytest.mark.parametrize("status", ("DOWNLOADED", "TRANSCRIBING"))
 def test_pipeline_finds_interrupted_transcription_for_resume(tmp_path, status):
     state = StateStore(tmp_path / "state.db")
@@ -289,9 +376,12 @@ def test_dry_run_has_no_side_effects_and_limit_is_zero(tmp_path):
     assert result.productions_started == 0
     assert worker.calls == []
     assert state.connection.total_changes == before
-    assert state.connection.execute(
-        "SELECT count(*) FROM orchestrator_cycles"
-    ).fetchone()[0] == 0
+    assert (
+        state.connection.execute("SELECT count(*) FROM orchestrator_cycles").fetchone()[
+            0
+        ]
+        == 0
+    )
     state.close()
 
 

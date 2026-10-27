@@ -303,14 +303,32 @@ def test_published_publication_is_never_uploaded_again(tmp_path):
     assert executor.calls == 0
 
 
-def test_pilot_refuses_public_or_scheduled_publication(tmp_path):
+@pytest.mark.parametrize("privacy", ["private", "public", "unlisted"])
+def test_scheduler_preserves_approved_privacy_and_idempotency(tmp_path, privacy):
+    now = datetime(2026, 10, 20, 15, 0, tzinfo=UTC)
+    scheduler, store, _channel, publication, executor = setup_scheduler(tmp_path)
+    store.connection.execute(
+        "UPDATE publications SET privacy_status=? WHERE id=?",
+        (privacy, publication.publication_id),
+    )
+    job = due_job(scheduler, store, publication, now)
+    assert scheduler.enqueue(publication.publication_id, now).job_id == job.job_id
+    assert scheduler.run_once(now)[0].state is SchedulerJobState.COMPLETED
+    assert executor.calls == 1
+    assert store.publication(publication.publication_id).privacy_status == privacy
+    assert scheduler.run_once(now) == ()
+
+
+def test_scheduler_rejects_conflicting_youtube_publish_at(tmp_path):
     now = datetime(2026, 10, 20, 15, 0, tzinfo=UTC)
     scheduler, store, _channel, publication, executor = setup_scheduler(tmp_path)
     due_job(scheduler, store, publication, now)
     store.connection.execute(
-        "UPDATE publications SET privacy_status='public' WHERE id=?",
-        (publication.publication_id,),
+        "UPDATE publications SET publish_at=? WHERE id=?",
+        ("2026-10-30T12:00:00+00:00", publication.publication_id),
     )
+    with pytest.raises(ValueError, match="publish_at"):
+        scheduler.enqueue(publication.publication_id, now)
     assert scheduler.run_once(now)[0].state is SchedulerJobState.FAILED_PERMANENT
     assert executor.calls == 0
 
