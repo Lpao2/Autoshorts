@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""inspecionar-privacy — abre o composer logado, mapeia seletores, salva HTML+screenshot em /tmp.
+Nao publica nada. Nao escreve na config: só propõe candidatos."""
+import json, os, re, shutil, subprocess, sys, time, random
+from datetime import datetime
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright
+
+CFG = Path.home()/".config/autoshorts"
+PERFIL, SESSAO = CFG/"perfil-privacy", CFG/"sessao.json"
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/141.0.0.0 Safari/537.36")
+TS = datetime.now().strftime("%Y%m%d-%H%M%S")
+OUT = Path(f"/tmp/autoshorts-inspecao-{TS}")
+OUT.mkdir(parents=True, exist_ok=True)
+
+def h(a=2.0, b=6.0): time.sleep(random.uniform(a, b))
+
+def seletor(el):
+    for attr in ("data-testid", "id", "name", "aria-label", "placeholder"):
+        v = el.get_attribute(attr)
+        if v:
+            tag = el.evaluate("e=>e.tagName.toLowerCase()")
+            return f'{tag}[{attr}="{v}"]' if attr != "id" else f"#{v}"
+    return el.evaluate("""e=>{let p=[],n=e;
+        while(n&&n.nodeType===1&&p.length<5){let s=n.tagName.toLowerCase();
+        if(n.id){p.unshift(s+'#'+n.id);break}
+        let i=1,x=n; while((x=x.previousElementSibling)) if(x.tagName===n.tagName) i++;
+        p.unshift(s+':nth-of-type('+i+')'); n=n.parentElement} return p.join(' > ')}""")
+
+def coletar(page, nome, js):
+    itens = []
+    for el in page.query_selector_all(js):
+        try:
+            itens.append({"seletor": seletor(el), "tag": el.evaluate("e=>e.tagName.toLowerCase()"),
+                          "tipo": el.get_attribute("type"), "texto": (el.inner_text() or "")[:120].strip(),
+                          "aria": el.get_attribute("aria-label"), "testid": el.get_attribute("data-testid"),
+                          "visivel": el.is_visible()})
+        except Exception: pass
+    print(f"\n### {nome} ({len(itens)})")
+    for i in itens: print(f"  {'VIS' if i['visivel'] else 'oculto'} {i['seletor']} | tipo={i['tipo']} | txt={i['texto']!r}")
+
+def main():
+    for p in (PERFIL, SESSAO):
+        if not p.exists(): sys.exit(f"faltando {p} — rode abrir-privacy primeiro")
+    rel = {}
+    with sync_playwright() as pw:
+        ctx = pw.chromium.launch_persistent_context(
+            user_data_dir=str(PERFIL), headless=False, viewport={"width":1280,"height":900},
+            user_agent=UA, locale="pt-BR", timezone_id="America/Sao_Paulo",
+            storage_state=str(SESSAO) if SESSAO.exists() else None,
+            args=["--disable-blink-features=AutomationControlled"])
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page.goto("https://privacy.com.br/", wait_until="domcontentloaded")
+        h()
+        rel["url_inicial"], rel["titulo"] = page.url, page.title()
+
+        html = page.content()
+        cf = {"titulo_desafio": bool(re.search(r"just a moment|um momento", html, re.I)),
+              "iframe_cf": bool(page.query_selector("iframe[src*='challenges.cloudflare.com']")),
+              "script_cf": bool(re.search(r"challenge-platform|__cf_chl", html))}
+        rel["cloudflare"] = cf
+        print(f"URL: {page.url}\nTitulo: {page.title()}\nCloudflare: {cf}")
+        if "/auth" in page.url or "sign-in" in page.url:
+            print("\n!! caiu no login — sessao invalida, rode abrir-privacy")
+        page.screenshot(path=str(OUT/"01-home.png"), full_page=True)
+
+        # botao/atalho de novo post
+        coletar(page, "gatilhos de novo post",
+                "button, a, [role=button], [contenteditable=true], textarea, input[placeholder]")
+        rel["gatilhos"] = [e for e in page.query_selector_all("button, a, [role=button]")
+                           if re.search(r"postar|publicar|novo post|criar", (e.inner_text() or ""), re.I)]
+
+        # tenta entrar no composer pelo texto do gatilho
+        for txt in ("Postar", "Novo post", "Criar"):
+            btn = page.get_by_role("button", name=re.compile(txt, re.I)).first
+            try:
+                if btn.is_visible(): btn.click(); h(); break
+            except Exception: pass
+        rel["url_composer"] = page.url
+        print(f"\nURL apos gatilho: {page.url}")
+        page.wait_for_timeout(3000)
+        page.screenshot(path=str(OUT/"02-composer.png"), full_page=True)
+        (OUT/"composer.html").write_text(page.content(), encoding="utf-8")
+
+        coletar(page, "input[type=file]", "input[type=file]")
+        coletar(page, "campos de texto", "textarea, [contenteditable=true], input[type=text], input:not([type])")
+        coletar(page, "botoes", "button, [role=button]")
+        coletar(page, "opcoes de tipo/visibilidade",
+                "[data-testid], label, [role=switch], [role=checkbox], input[type=checkbox], input[type=radio]")
+        coletar(page, "preco/pago", "input[inputmode=numeric], input[type=number]")
+        rel["candidatos"] = {
+            "url_composer": page.url,
+            "sel_arquivo": [s.get_attribute("data-testid") or s.evaluate("e=>e.outerHTML.slice(0,200)")
+                            for s in page.query_selector_all("input[type=file]")],
+            "botoes": [{"seletor": seletor(b), "texto": (b.inner_text() or "").strip()}
+                       for b in page.query_selector_all("button, [role=button]")],
+        }
+        (OUT/"relatorio.json").write_text(json.dumps(rel, ensure_ascii=False, indent=2, default=str), encoding="utf-8")
+        (OUT/"autoshorts-seletores-candidatos.json").write_text(
+            json.dumps(rel["candidatos"], ensure_ascii=False, indent=2), encoding="utf-8")
+
+        # contexto local util
+        (OUT/"ambiente.txt").write_text(
+            f"legenda: {shutil.which('legenda')}\npublicado: {shutil.which('publicado')}\n"
+            f"abrir-privacy: {shutil.which('abrir-privacy')}\nplaywright: "
+            + subprocess.run([sys.executable,"-c","import playwright;print(playwright.__version__)"],
+                             capture_output=True, text=True).stdout.strip(), encoding="utf-8")
+        try:
+            hp = subprocess.run(["legenda","--help"], capture_output=True, text=True, timeout=15)
+            (OUT/"legenda-help.txt").write_text(hp.stdout + hp.stderr, encoding="utf-8")
+        except Exception as e: (OUT/"legenda-help.txt").write_text(str(e), encoding="utf-8")
+
+        ctx.storage_state(path=str(SESSAO))
+        print(f"\n-> {OUT}\n   abra 02-composer.png e composer.html; NAO feche a janela ainda (Enter)")
+        try: input()
+        except EOFError: pass
+        ctx.close()
+
+main()

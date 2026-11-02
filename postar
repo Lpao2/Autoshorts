@@ -1,0 +1,314 @@
+#!/home/lpao/Documents/ChatGPT/Autoshorts/.venv/bin/python
+"""postar — publica o proximo item da fila de um modelo no privacy.com.br.
+Uso: postar <slug> [--ensaio]"""
+import argparse, fcntl, json, os, random, re, shlex, subprocess, sys, time
+from datetime import datetime
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+BASE = Path.home()
+FILA, POSTADOS = BASE/"autoshorts-fila", BASE/"autoshorts-postados"
+CFG = BASE/".config/autoshorts"
+PERFIL, SESSAO = CFG/"perfil-privacy", CFG/"sessao.json"
+SELETORES, LOCK = CFG/"privacy-seletores.json", CFG/"postar.lock"
+UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/141.0.0.0 Safari/537.36")
+EXTS = {".jpg", ".jpeg", ".png", ".mp4", ".mov", ".webm"}
+TS = datetime.now().strftime("%Y%m%d-%H%M%S")
+
+E_OK, E_CONFIG, E_LOCK, E_SESSAO, E_CLIQUE, E_GERAL, E_PUBLICADO = 0, 2, 3, 4, 5, 6, 7
+
+def humano(a=2.0, b=6.0):
+    time.sleep(random.uniform(a, b))
+
+def morrer(codigo, msg):
+    print(f"!! {msg}")
+    sys.exit(codigo)
+
+def logar(slug, arquivo, legenda, resultado):
+    d = POSTADOS/slug
+    d.mkdir(parents=True, exist_ok=True)
+    linha = (f"{datetime.now().isoformat(timespec='seconds')}\t{arquivo}\t"
+             f"{legenda.replace(chr(10), ' ').replace(chr(9), ' ')[:400]}\t{resultado}\n")
+    with (d/"publicacao.log").open("a", encoding="utf-8") as f:
+        f.write(linha)
+
+def pegar_item(slug, aleatorio=False, novo=False):
+    d = FILA/slug
+    if not d.is_dir():
+        return None
+    mids = [p for p in d.iterdir() if p.suffix.lower() in EXTS and p.is_file()]
+    if not mids:
+        return None
+    if aleatorio:
+        mid = random.choice(mids)
+    elif novo:
+        mid = max(mids, key=lambda p: p.stat().st_mtime)
+    else:
+        mid = min(mids, key=lambda p: p.stat().st_mtime)
+    txt = mid.with_suffix(".txt")
+    return mid, (txt if txt.exists() else None)
+
+def contar(slug):
+    d = FILA/slug
+    return len([p for p in d.iterdir() if p.suffix.lower() in EXTS]) if d.is_dir() else 0
+
+def gerar(slug):
+    print(f"fila vazia — rodando ciclo {slug} (gera 1 item)")
+    r = subprocess.run(["ciclo", slug], capture_output=True, text=True, timeout=3600)
+    if r.returncode != 0:
+        morrer(E_GERAL, f"ciclo falhou rc={r.returncode}: {(r.stderr or r.stdout).strip()[:300]}")
+    print("ciclo ok")
+
+def legendar(slug, mid, txt):
+    cmd = os.environ.get("AUTOSHORTS_LEGENDA_CMD")
+    tentativas = [shlex.split(cmd)] if cmd else ([["legenda", str(txt)]] if txt else [])
+    for c in tentativas:
+        try:
+            r = subprocess.run(c, capture_output=True, text=True, timeout=180)
+        except Exception:
+            continue
+        if r.returncode == 0 and r.stdout.strip():
+            return r.stdout.strip(), " ".join(c)
+    if txt:
+        bruto = txt.read_text(encoding="utf-8")
+        m = re.search(r'qc=[a-z-]+\s*"([^"]+)"', bruto)
+        if m:
+            return m.group(1).strip(), f"fallback-brief:{txt.name}"
+        return bruto.strip()[:280], f"fallback-bruto:{txt.name}"
+    morrer(E_GERAL, "legenda falhou e nao ha .txt de contexto")
+
+def por_texto(page, spec):
+    loc = page.locator(spec["seletor"])
+    if spec.get("texto"):
+        loc = loc.filter(has_text=re.compile(spec["texto"]))
+    return loc.first
+
+def dispensar(page, cfg):
+    spec = cfg.get("dispensar")
+    if not spec:
+        return
+    try:
+        alvo = por_texto(page, spec)
+        if alvo.is_visible(timeout=2000):
+            alvo.click(); humano(1, 2)
+    except Exception:
+        pass
+
+def digitar(page, loc, texto):
+    loc.click(); humano(0.5, 1.5)
+    for i in range(0, len(texto), 18):
+        loc.press_sequentially(texto[i:i+18], delay=random.randint(55, 135))
+        if i and i % 90 == 0:
+            humano(0.6, 1.8)
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug")
+    ap.add_argument("--ensaio", action="store_true")
+    ap.add_argument("--pendente", action="store_true",
+                    help="publica o pendente mais antigo sem gerar")
+    ap.add_argument("--reconciliar", metavar="ARQUIVO",
+                    help="move item ja publicado sem gerar nem publicar")
+    a = ap.parse_args()
+    slug = a.slug
+
+    if not SELETORES.exists():
+        morrer(E_CONFIG, f"sem mapa de seletores em {SELETORES}")
+    cfg = json.loads(SELETORES.read_text(encoding="utf-8"))
+    for k in ("url_composer", "sel_arquivo", "sel_legenda", "publicar"):
+        if k not in cfg:
+            morrer(E_CONFIG, f"chave obrigatoria ausente no mapa: {k}")
+    if not PERFIL.is_dir():
+        morrer(E_CONFIG, f"perfil ausente em {PERFIL} — rode ./abrir-privacy")
+
+    CFG.mkdir(parents=True, exist_ok=True)
+    trava = LOCK.open("w")
+    try:
+        fcntl.flock(trava, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        morrer(E_LOCK, "outra execucao ja esta com o perfil — espere ou feche")
+
+    if a.reconciliar:
+        arq = Path(a.reconciliar)
+        if not arq.is_absolute() and not arq.exists():
+            arq = FILA/slug/arq.name
+        if not arq.exists():
+            morrer(E_GERAL, f"arquivo nao encontrado: {a.reconciliar}")
+        r = subprocess.run(["publicado", slug, arq.name], capture_output=True, text=True)
+        logar(slug, arq.name, "(reconciliado)", f"RECONCILIADO rc={r.returncode}")
+        if r.returncode != 0:
+            morrer(E_PUBLICADO, f"publicado falhou: {r.stderr.strip()[:200]}")
+        print(f"reconciliado: {arq.name}")
+        sys.exit(E_OK)
+
+    if a.pendente:
+        item = pegar_item(slug)
+        if not item:
+            print(f"nada pendente em {FILA/slug}")
+            sys.exit(E_OK)
+        print("modo pendente — sem geracao")
+    else:
+        pendentes = contar(slug)
+        if pendentes:
+            print(f"{pendentes} pendente(s) na fila — gerando um novo mesmo assim")
+        gerar(slug)
+        item = pegar_item(slug, novo=True)
+    if not item:
+        morrer(E_GERAL, "nenhum item disponivel")
+    mid, txt = item
+    if (POSTADOS/slug/mid.name).exists():
+        print(f"aviso: {mid.name} ja consta em postados")
+
+    eh_video = mid.suffix.lower() in {".mp4", ".mov", ".webm"}
+    legenda, origem = legendar(slug, mid, txt)
+    print(f"item: {mid.name}\nlegenda ({origem}): {legenda[:120]}{'...' if len(legenda) > 120 else ''}")
+
+    artefatos = Path(f"/tmp/postar-{TS}")
+    artefatos.mkdir(parents=True, exist_ok=True)
+    resultado = "FALHA:nao iniciou"
+
+    with sync_playwright() as pw:
+        ctx = pw.chromium.launch_persistent_context(
+            user_data_dir=str(PERFIL), headless=False,
+            viewport={"width": 1280, "height": 900}, user_agent=UA,
+            locale="pt-BR", timezone_id="America/Sao_Paulo",
+            args=["--no-sandbox", "--disable-blink-features=AutomationControlled",
+                  "--remote-debugging-port=9222"])
+        dados = {}
+        if SESSAO.exists():
+            try:
+                dados = json.loads(SESSAO.read_text(encoding="utf-8"))
+                cookies = dados.get("cookies", [])
+                if cookies:
+                    ctx.add_cookies(cookies)
+                    print(f"sessao restaurada: {len(cookies)} cookies")
+            except Exception as e:
+                print(f"aviso: sessao ilegivel ({type(e).__name__})")
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        for orig in dados.get("origins", []):
+            try:
+                page.goto(orig["origin"], wait_until="domcontentloaded")
+                for it in orig.get("localStorage", []):
+                    page.evaluate(
+                        "([k, v]) => localStorage.setItem(k, v)",
+                        [it["name"], it["value"]],
+                    )
+                print(f"localStorage restaurado: {orig['origin']}")
+            except Exception as e:
+                print(f"aviso: localStorage {orig.get('origin')} ({type(e).__name__})")
+        try:
+            page.goto(cfg["url_composer"], wait_until="domcontentloaded")
+            humano(3, 6)
+
+            if "/auth" in page.url or page.locator(cfg["sel_login"]).count() > 0:
+                page.screenshot(path=str(artefatos/"login.png"))
+                logar(slug, mid.name, legenda, "ABORTADO:sessao")
+                morrer(E_SESSAO, f"sessao caiu no login ({page.url}) — rode ./abrir-privacy")
+
+            dispensar(page, cfg)
+
+            arquivo = page.locator(cfg["sel_arquivo"]).first
+            if arquivo.count() == 0:
+                (artefatos/"sem-input.html").write_text(page.content(), encoding="utf-8")
+                morrer(E_CLIQUE, f"input de arquivo nao encontrado — ver {artefatos}")
+            arquivo.set_input_files(str(mid))
+            humano(3, 6)
+
+            botao = por_texto(page, cfg["publicar"])
+            if botao.count() == 0:
+                (artefatos/"sem-botao.html").write_text(page.content(), encoding="utf-8")
+                morrer(E_CLIQUE, f"botao de publicar nao encontrado — ver {artefatos}")
+
+            inicio = time.time()
+            limite = 300 if eh_video else 120
+            fim = inicio + limite
+            pronto = False
+            while time.time() < fim:
+                try:
+                    if botao.is_enabled():
+                        pronto = True; break
+                except Exception:
+                    pass
+                if time.time() - inicio > 20 and page.locator(cfg["upload_ok"]).count() > 0:
+                    pronto = True; break
+                page.wait_for_timeout(1000)
+            if not pronto:
+                page.screenshot(path=str(artefatos/"upload-timeout.png"), full_page=True)
+                (artefatos/"upload-timeout.html").write_text(page.content(), encoding="utf-8")
+                morrer(E_CLIQUE, f"upload nao confirmou em {limite}s — ver {artefatos}")
+
+            humano()
+            leg = page.locator(cfg["sel_legenda"]).first
+            digitar(page, leg, legenda)
+            humano()
+
+            if a.ensaio:
+                page.screenshot(path=str(artefatos/"ensaio.png"), full_page=True)
+                (artefatos/"ensaio.html").write_text(page.content(), encoding="utf-8")
+                ctx.storage_state(path=str(SESSAO))
+                print(f"\nENSAIO — nada publicado. conferir {artefatos/'ensaio.png'}")
+                print("composer segue aberto; Enter fecha (rode ./dumper agora se quiser)")
+                logar(slug, mid.name, legenda, "ENSAIO")
+                try: input()
+                except EOFError: pass
+                ctx.close()
+                sys.exit(E_OK)
+
+            botao.scroll_into_view_if_needed()
+            botao.wait_for(state="visible", timeout=15000)
+            if not botao.is_enabled():
+                morrer(E_CLIQUE, "botao de publicar visivel mas desabilitado")
+            print("clicando em publicar")
+            botao.click()
+            fim = time.time() + (180 if eh_video else 90)
+            ok = False
+            while time.time() < fim:
+                if "/publisher" not in page.url:
+                    ok = True; break
+                if page.locator(cfg["sucesso"]).count() > 0:
+                    ok = True; break
+                page.wait_for_timeout(1000)
+            humano(2, 4)
+            page.screenshot(path=str(artefatos/"resultado.png"), full_page=True)
+            (artefatos/"resultado.html").write_text(page.content(), encoding="utf-8")
+
+            if not ok:
+                resultado = "INCERTO:sem-confirmacao"
+                (POSTADOS/slug).mkdir(parents=True, exist_ok=True)
+                (POSTADOS/slug/"pendente-revisao.json").write_text(json.dumps({
+                    "quando": datetime.now().isoformat(timespec="seconds"),
+                    "arquivo": str(mid), "legenda": legenda,
+                    "motivo": "clique sem confirmacao", "artefatos": str(artefatos),
+                }, ensure_ascii=False, indent=2), encoding="utf-8")
+                logar(slug, mid.name, legenda, resultado)
+                ctx.storage_state(path=str(SESSAO))
+                ctx.close()
+                morrer(E_CLIQUE, f"resultado incerto (limite {"180" if eh_video else "90"}s): conferir o perfil antes de repetir; revisao em {POSTADOS/slug/'pendente-revisao.json'}")
+
+            ctx.storage_state(path=str(SESSAO))
+            (POSTADOS/slug/"pendente-revisao.json").unlink(missing_ok=True)
+            resultado = "PUBLICADO"
+            logar(slug, mid.name, legenda, resultado)
+            print(f"publicado: {mid.name}")
+            ctx.close()
+        except SystemExit:
+            raise
+        except Exception as e:
+            try:
+                page.screenshot(path=str(artefatos/"erro.png"), full_page=True)
+                (artefatos/"erro.html").write_text(page.content(), encoding="utf-8")
+            except Exception:
+                pass
+            logar(slug, mid.name, legenda, f"FALHA:{type(e).__name__}")
+            ctx.close()
+            morrer(E_GERAL, f"{type(e).__name__}: {e} — ver {artefatos}")
+
+    r = subprocess.run(["publicado", slug, mid.name], capture_output=True, text=True)
+    if r.returncode != 0:
+        logar(slug, mid.name, legenda, f"FALHA:publicado rc={r.returncode}")
+        morrer(E_PUBLICADO, f"publicou mas `publicado` falhou: {r.stderr.strip()[:200]}")
+    print(f"movido para {POSTADOS/slug}")
+    sys.exit(E_OK)
+
+main()

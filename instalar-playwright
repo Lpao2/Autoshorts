@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+PY="${AUTOSHORTS_PY:-}"
+if [ -z "$PY" ]; then
+  if [ -x .venv/bin/python ]; then PY=.venv/bin/python
+  else python3 -m venv .venv && PY=.venv/bin/python; fi
+fi
+"$PY" -m pip install --upgrade pip >/dev/null
+"$PY" -m pip install playwright
+"$PY" -m playwright install chromium
+"$PY" -m playwright install-deps chromium 2>/dev/null \
+  || echo "!! install-deps precisa de sudo: sudo $PWD/$PY -m playwright install-deps chromium"
+echo "ok -> $PY"

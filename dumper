@@ -1,0 +1,121 @@
+#!/home/lpao/Documents/ChatGPT/Autoshorts/.venv/bin/python
+"""dumper — anexa ao Chromium via CDP e despeja DOM/seletores. Sobrescreve ~/Desktop/saida_chatgpt.txt."""
+import json, sys
+from datetime import datetime
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+SAIDA = Path.home()/"Desktop/saida_chatgpt.txt"
+OUT = Path("/tmp/autoshorts-dump-" + datetime.now().strftime("%Y%m%d-%H%M%S"))
+LIMITE = 60_000
+REL = []
+
+def emit(s=""):
+    print(s); REL.append(str(s))
+
+JS_ROOT = """() => {
+  const f = document.querySelector('input[type=file]');
+  const ce = [...document.querySelectorAll('[contenteditable=true]')].pop();
+  let n = f || ce;
+  if (!n) return document.body;
+  for (let i = 0; i < 3 && n.parentElement && n.parentElement !== document.body; i++) n = n.parentElement;
+  return n;
+}"""
+
+JS_SKEL = """(root) => {
+  const out = [], skip = ['script','style','svg','path','link','meta','noscript','iframe'];
+  const walk = (el, d) => {
+    if (d > 14) return;
+    const tag = el.tagName.toLowerCase();
+    if (skip.includes(tag)) { out.push({d, tag, attrs: {}, txt: ''}); return; }
+    const attrs = {};
+    for (const a of el.attributes) {
+      if (a.name.startsWith('on')) continue;
+      let v = a.value; if (v.length > 120) v = v.slice(0, 120) + '…';
+      attrs[a.name] = v;
+    }
+    const txt = el.children.length === 0 ? (el.textContent || '').trim().slice(0, 80) : '';
+    out.push({d, tag, attrs, txt});
+    for (const c of el.children) walk(c, d + 1);
+  };
+  walk(root, 0); return out;
+}"""
+
+JS_SEL = """(el) => {
+  for (const a of ['data-testid','id','name','aria-label','placeholder']) {
+    const v = el.getAttribute(a);
+    if (v) return a === 'id' ? '#' + v : el.tagName.toLowerCase() + '[' + a + '="' + v + '"]';
+  }
+  const p = []; let n = el;
+  while (n && n.nodeType === 1 && p.length < 5) {
+    let s = n.tagName.toLowerCase();
+    if (n.id) { p.unshift(s + '#' + n.id); break; }
+    let i = 1, x = n;
+    while ((x = x.previousElementSibling)) if (x.tagName === n.tagName) i++;
+    p.unshift(s + ':nth-of-type(' + i + ')'); n = n.parentElement;
+  }
+  return p.join(' > ');
+}"""
+
+def dump():
+    with sync_playwright() as pw:
+        try:
+            br = pw.chromium.connect_over_cdp("http://127.0.0.1:9222")
+        except Exception as e:
+            emit(f"ERRO: CDP fora do ar ({type(e).__name__}) — rode ./abrir-debug")
+            return 1
+        paginas = [p for c in br.contexts for p in c.pages if "privacy.com.br" in p.url]
+        if not paginas:
+            emit("ERRO: nenhuma aba em privacy.com.br. Abra o site na janela e rode de novo.")
+            emit("abas abertas: " + " | ".join(p.url for c in br.contexts for p in c.pages))
+            return 1
+        page = paginas[-1]
+        OUT.mkdir(parents=True, exist_ok=True)
+
+        emit(f"url: {page.url}")
+        emit(f"titulo: {page.title()}")
+        emit(f"cloudflare_iframe: {bool(page.query_selector('iframe[src*="challenges.cloudflare.com"]'))}")
+        page.screenshot(path=str(OUT/"tela.png"), full_page=True)
+
+        root = page.evaluate_handle(JS_ROOT).as_element()
+        linhas = []
+        for e in page.evaluate(JS_SKEL, root):
+            attrs = " ".join(f'{k}="{v}"' for k, v in e["attrs"].items())
+            linhas.append(f'{"  " * e["d"]}<{e["tag"]}{" " + attrs if attrs else ""}>'
+                          + (f'  · {e["txt"]!r}' if e["txt"] else ""))
+        (OUT/"estrutura.txt").write_text("\n".join(linhas), encoding="utf-8")
+
+        html = root.evaluate("e => e.outerHTML")
+        (OUT/"subtree.html").write_text(html[:LIMITE], encoding="utf-8")
+
+        emit("\n===== ESTRUTURA =====")
+        emit("\n".join(linhas))
+        emit("\n===== HTML =====")
+        emit(html[:LIMITE])
+
+        alvos = {"arquivo": "input[type=file]",
+                 "texto": "[contenteditable=true], textarea, input[type=text]",
+                 "botoes": "button, [role=button]",
+                 "opcoes": "[role=switch], [role=checkbox], input[type=checkbox], label"}
+        emit("\n===== CANDIDATOS =====")
+        for k, v in alvos.items():
+            els = root.query_selector_all(v)
+            emit(f"\n## {k} ({len(els)})")
+            for e in els:
+                try:
+                    emit(f"  {'VIS' if e.is_visible() else 'oculto'} {page.evaluate(JS_SEL, e)} | {(e.inner_text() or '').strip()[:80]!r}")
+                except Exception:
+                    pass
+        emit(f"\n(artefatos: {OUT})")
+        return 0
+
+codigo = 1
+try:
+    codigo = dump()
+except Exception as e:
+    emit(f"ERRO inesperado: {type(e).__name__}: {e}")
+finally:
+    SAIDA.parent.mkdir(parents=True, exist_ok=True)
+    SAIDA.write_text("\n".join(REL), encoding="utf-8")
+    print(f"\n-> {SAIDA}")
+sys.exit(codigo)

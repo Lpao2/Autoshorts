@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+PY="${AUTOSHORTS_PY:-}"
+if [ -z "$PY" ]; then
+  for c in .venv/bin/python venv/bin/python; do
+    [ -x "$c" ] && "$c" -c 'import playwright' 2>/dev/null && { PY="$c"; break; }
+  done
+fi
+[ -z "$PY" ] && { echo "nenhum python com playwright — rode ./instalar-playwright"; exit 1; }
+PERFIL="$HOME/.config/autoshorts/perfil-privacy"
+if pgrep -f "user-data-dir=$PERFIL" >/dev/null; then
+  echo "perfil já em uso por outro chromium — feche antes"; exit 1
+fi
+CHROME=$("$PY" -c 'from playwright.sync_api import sync_playwright
+with sync_playwright() as p: print(p.chromium.executable_path)')
+echo "python:   $PY"
+echo "chromium: $CHROME"
+mkdir -p "$PERFIL"
+exec "$CHROME" --user-data-dir="$PERFIL" --remote-debugging-port=9222 \
+  --no-sandbox --no-first-run --no-default-browser-check https://privacy.com.br/
