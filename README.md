@@ -192,3 +192,20 @@ the project commercially without explicit authorization is not permitted.
 <div align="center">
   <sub>AutoShorts — automated production with editorial control.</sub>
 </div>
+
+### Painel no desktop
+
+O atalho **AutoShorts** abre o painel de monitoramento do servidor `servidor`
+(SSH já configurado): últimos 30 vídeos públicos, visualizações, curtidas,
+comentários e calendário das próximas 48 horas, incluindo jobs atrasados.
+Os horários são exibidos em Brasília. A consulta atualiza ao abrir, pelo botão
+**Atualizar agora** e a cada cinco minutos enquanto a janela estiver aberta.
+Métricas indisponíveis aparecem como `—`, sem serem confundidas com zero.
+Falhas de conexão mantêm os dados anteriores e mostram um aviso.
+
+Instale/atualize o atalho com `autoshorts-install-desktop`; execução direta:
+`python -m autoshorts.monitor`. O botão **Abrir ferramenta completa** preserva
+acesso à GUI de produção. O painel consulta o SQLite em modo somente leitura
+via SSH e a YouTube Data API, sem copiar credenciais para o desktop, alterar
+jobs ou executar uploads. Retenção e outras métricas do YouTube Analytics não
+estão incluídas. É necessário autorizar novamente o Tailscale quando solicitado.

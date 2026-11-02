@@ -294,7 +294,8 @@ def write_ass(
 ) -> Path:
     style = (
         f"Style: Default,{font.family},{preset.font_size},{preset.primary_color},"
-        "&H00FFFFFF," f"{preset.outline_color},&H64000000,-1,0,0,0,100,100,0,0,"
+        "&H00FFFFFF,"
+        f"{preset.outline_color},&H64000000,-1,0,0,0,100,100,0,0,"
         f"1,{preset.outline},{preset.shadow},2,{preset.safe_area.margin_left},"
         f"{preset.safe_area.margin_right},{preset.safe_area.margin_bottom},1"
     )
@@ -302,9 +303,7 @@ def write_ass(
     for block in blocks:
         escaped = r"\N".join(_escape_ass(line) for line in block.lines)
         override = (
-            f"{{\\fs{block.font_size}}}"
-            if block.font_size != preset.font_size
-            else ""
+            f"{{\\fs{block.font_size}}}" if block.font_size != preset.font_size else ""
         )
         events.append(
             "Dialogue: 0,"
@@ -387,50 +386,75 @@ def render_captioned_short(
                 True,
             )
 
+    previous_ass = subtitle_path.read_bytes() if subtitle_path.is_file() else None
     write_ass(subtitle_path, blocks, font, preset)
-    temporary = video_path.with_suffix(".part.mp4")
-    temporary.unlink(missing_ok=True)
-    filter_value = (
-        f"ass=filename='{_escape_filter_path(subtitle_path)}':"
-        f"fontsdir='{_escape_filter_path(font.path.parent)}'"
-    )
-    try:
-        _run(
-            [
-                ffmpeg_path,
-                "-hide_banner",
-                "-nostdin",
-                "-loglevel",
-                "error",
-                "-y",
-                "-i",
-                str(base_video),
-                "-vf",
-                filter_value,
-                "-c:v",
-                "libx264",
-                "-preset",
-                "medium",
-                "-crf",
-                "20",
-                "-c:a",
-                "copy",
-                "-movflags",
-                "+faststart",
-                str(temporary),
-            ]
+    reuse_render = False
+    if video_path.is_file() and previous_ass == subtitle_path.read_bytes():
+        # A previous attempt may have completed the MP4 but failed on previews.
+        # Recover only the fingerprinted output with matching subtitle contents,
+        # valid full decode, dimensions, duration and codecs.
+        trusted = not manifest_path.is_file() or (
+            raw.get("fingerprint") == fingerprint
+            and raw.get("checksum_sha256") == _sha256(video_path)
         )
-        _decode_fully(temporary, ffmpeg_path)
-        media = probe_media(temporary, ffprobe_path)
-        base_media = probe_media(base_video, ffprobe_path)
-        _validate_media(media, base_media)
-        video_codec, audio_codec = _validate_codecs(temporary, ffprobe_path)
-        temporary.replace(video_path)
-    finally:
+        if trusted:
+            try:
+                _decode_fully(video_path, ffmpeg_path)
+                media = probe_media(video_path, ffprobe_path)
+                _validate_media(media, probe_media(base_video, ffprobe_path))
+                video_codec, audio_codec = _validate_codecs(video_path, ffprobe_path)
+            except (RuntimeError, OSError, ValueError):
+                pass
+            else:
+                reuse_render = True
+    if not reuse_render:
+        temporary = video_path.with_suffix(".part.mp4")
         temporary.unlink(missing_ok=True)
+        filter_value = (
+            f"ass=filename='{_escape_filter_path(subtitle_path)}':"
+            f"fontsdir='{_escape_filter_path(font.path.parent)}'"
+        )
+        try:
+            _run(
+                [
+                    ffmpeg_path,
+                    "-hide_banner",
+                    "-nostdin",
+                    "-loglevel",
+                    "error",
+                    "-y",
+                    "-i",
+                    str(base_video),
+                    "-vf",
+                    filter_value,
+                    "-c:v",
+                    "libx264",
+                    "-preset",
+                    "medium",
+                    "-crf",
+                    "20",
+                    "-c:a",
+                    "copy",
+                    "-movflags",
+                    "+faststart",
+                    str(temporary),
+                ]
+            )
+            _decode_fully(temporary, ffmpeg_path)
+            media = probe_media(temporary, ffprobe_path)
+            base_media = probe_media(base_video, ffprobe_path)
+            _validate_media(media, base_media)
+            video_codec, audio_codec = _validate_codecs(temporary, ffprobe_path)
+            temporary.replace(video_path)
+        finally:
+            temporary.unlink(missing_ok=True)
     checksum = _sha256(video_path)
     samples = _extract_samples(
-        video_path, blocks, samples_dir, ffmpeg_path=ffmpeg_path
+        video_path,
+        blocks,
+        samples_dir,
+        ffmpeg_path=ffmpeg_path,
+        ffprobe_path=ffprobe_path,
     )
     payload = {
         "schema_version": 1,
@@ -590,10 +614,7 @@ def _escape_ass(text: str) -> str:
 
 def _escape_filter_path(path: Path) -> str:
     return (
-        str(path.resolve())
-        .replace("\\", r"\\")
-        .replace(":", r"\:")
-        .replace("'", r"\'")
+        str(path.resolve()).replace("\\", r"\\").replace(":", r"\:").replace("'", r"\'")
     )
 
 
@@ -669,14 +690,10 @@ def _validate_codecs(path: Path, ffprobe_path: str) -> tuple[str, str]:
         )
         streams = json.loads(result.stdout).get("streams", [])
         video = next(
-            item["codec_name"]
-            for item in streams
-            if item["codec_type"] == "video"
+            item["codec_name"] for item in streams if item["codec_type"] == "video"
         )
         audio = next(
-            item["codec_name"]
-            for item in streams
-            if item["codec_type"] == "audio"
+            item["codec_name"] for item in streams if item["codec_type"] == "audio"
         )
     except (
         FileNotFoundError,
@@ -699,34 +716,55 @@ def _extract_samples(
     samples_dir: Path,
     *,
     ffmpeg_path: str,
+    ffprobe_path: str = "ffprobe",
 ) -> tuple[Path, ...]:
+    media = probe_media(video, ffprobe_path)
+    if not blocks or media.duration_seconds <= 0:
+        raise RuntimeError("Cannot extract caption previews without video/blocks.")
+    # FFmpeg can succeed without writing a frame when seeking beyond the last
+    # decodable video frame. Keep at least two frame intervals before EOF.
+    frame_interval = 1 / media.frame_rate if media.frame_rate else 0.05
+    last_safe_time = max(0.0, media.duration_seconds - max(0.1, 2 * frame_interval))
     samples_dir.mkdir(parents=True, exist_ok=True)
     indices = (0, len(blocks) // 2, len(blocks) - 1)
     paths = []
     for number, index in enumerate(indices, 1):
         block = blocks[index]
-        timestamp = (block.start + block.end) / 2
+        timestamp = max(0.0, min((block.start + block.end) / 2, last_safe_time))
         destination = samples_dir / f"sample-{number}.png"
-        temporary = destination.with_suffix(".part.png")
-        temporary.unlink(missing_ok=True)
-        _run(
-            [
-                ffmpeg_path,
-                "-hide_banner",
-                "-loglevel",
-                "error",
-                "-y",
-                "-ss",
-                f"{timestamp:.3f}",
-                "-i",
-                str(video),
-                "-frames:v",
-                "1",
-                str(temporary),
-            ]
-        )
-        temporary.replace(destination)
-        paths.append(destination)
+        temporary = destination.with_name(f".{destination.stem}.{uuid4().hex}.part.png")
+        try:
+            # One bounded fallback for streams with sparse/irregular timestamps.
+            for seek in (timestamp, max(0.0, timestamp - max(0.5, 2 * frame_interval))):
+                temporary.unlink(missing_ok=True)
+                _run(
+                    [
+                        ffmpeg_path,
+                        "-hide_banner",
+                        "-nostdin",
+                        "-loglevel",
+                        "error",
+                        "-y",
+                        "-ss",
+                        f"{seek:.3f}",
+                        "-i",
+                        str(video),
+                        "-frames:v",
+                        "1",
+                        str(temporary),
+                    ]
+                )
+                if temporary.is_file() and temporary.stat().st_size:
+                    temporary.replace(destination)
+                    paths.append(destination)
+                    break
+            else:
+                raise RuntimeError(
+                    f"FFmpeg produced no frame for caption preview {number} "
+                    f"at {timestamp:.3f}s (video {media.duration_seconds:.3f}s)."
+                )
+        finally:
+            temporary.unlink(missing_ok=True)
     return tuple(paths)
 
 
@@ -752,6 +790,4 @@ def _write_text_atomic(path: Path, content: str) -> None:
 
 
 def _write_json_atomic(path: Path, payload: object) -> None:
-    _write_text_atomic(
-        path, json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-    )
+    _write_text_atomic(path, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")

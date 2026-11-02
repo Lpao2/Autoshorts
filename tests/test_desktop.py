@@ -9,7 +9,8 @@ def test_shortcut_uses_active_interpreter_and_xdg_directory(tmp_path, monkeypatc
     assert main() == 0
     content = (tmp_path / "app data/applications/autoshorts.desktop").read_text()
     assert (
-        'Exec="/home/user/My Project/.venv/bin/python" -m autoshorts.gui\n' in content
+        'Exec="/home/user/My Project/.venv/bin/python" -m autoshorts.monitor\n'
+        in content
     )
     assert "Terminal=false" in content
 

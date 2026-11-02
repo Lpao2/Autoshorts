@@ -74,3 +74,6 @@ desktop.ini
 .DS_Store
 # Local implementation report (never version credentials or operational reports).
 saida_chatgpt.txt
+
+# Private creative briefs
+config/creative.local*.json

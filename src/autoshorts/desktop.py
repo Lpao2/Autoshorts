@@ -20,8 +20,8 @@ def main() -> int:
     target = directory / "applications/autoshorts.desktop"
     content = (
         "[Desktop Entry]\nType=Application\nName=AutoShorts\n"
-        "Comment=Produção local de vídeos curtos\n"
-        f"Exec={desktop_quote(sys.executable)} -m autoshorts.gui\n"
+        "Comment=Métricas dos vídeos e calendário de publicações\n"
+        f"Exec={desktop_quote(sys.executable)} -m autoshorts.monitor\n"
         "Icon=video-x-generic\nTerminal=false\nCategories=AudioVideo;Video;\n"
         "StartupNotify=true\n"
     )

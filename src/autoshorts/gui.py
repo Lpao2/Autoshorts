@@ -526,6 +526,9 @@ class AutoShortsWindow:
         notebook.add(catalog, text="Biblioteca de temas")
         notebook.add(publication, text="Publicação YouTube")
         notebook.add(provisioning, text="Provisionamento YouTube")
+        from autoshorts.command_schedule_gui import CommandScheduleTab
+
+        self.command_schedule_tab = CommandScheduleTab(notebook)
         frame.columnconfigure(1, weight=1)
         frame.rowconfigure(9, weight=1)
         frame.rowconfigure(10, weight=1)

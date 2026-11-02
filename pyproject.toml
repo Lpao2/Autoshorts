@@ -17,6 +17,7 @@ automation = [
   "yt-dlp-ejs>=0.8,<1",
   "playwright>=1.56,<2",
 ]
+creative = ["requests>=2.32,<3"]
 transcription = ["faster-whisper>=1.2,<2", "av>=11,<19"]
 analysis = ["google-genai>=2.31,<3"]
 multiplatform = ["keyring>=25,<26"]
@@ -26,6 +27,7 @@ youtube-oauth = [
 ]
 
 [project.scripts]
+autoshorts-sortear = "autoshorts.creative.library:main"
 autoshorts = "autoshorts.main:main"
 autoshorts-gui = "autoshorts.gui:main"
 autoshorts-install-desktop = "autoshorts.desktop:main"

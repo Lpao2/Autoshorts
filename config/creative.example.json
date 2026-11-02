@@ -1,0 +1,12 @@
+{
+  "prompt_inicial": "Um pequeno barco de madeira atravessa um lago ao amanhecer, com montanhas ao fundo.",
+  "diretrizes": "Estilo cinematográfico realista, luz dourada suave, composição limpa, sem textos e sem logotipos.",
+  "movimento": "A câmera acompanha lentamente o barco; pequenas ondas e névoa em movimento. Não incluir narração.",
+  "text_model": "mistral-small-3-2-24b-instruct",
+  "image_model": "chroma",
+  "video_model": "minimax-h3-max-image-to-video",
+  "aspect_ratio": "3:4",
+  "duration": "5s",
+  "resolution": "768P",
+  "audio": true
+}
