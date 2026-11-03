@@ -6,7 +6,7 @@ from autoshorts.execution import is_server
 from playwright.sync_api import sync_playwright
 
 CONF = Path.home() / ".config/autoshorts"
-PERFIL, SEL = CONF / "perfil-privacy", CONF / "privacy-seletores.json"
+PERFIL, SEL = CONF / "perfil-01-morena-olho-azul", CONF / "privacy-seletores.json"
 FILA, HIST = Path.home() / "autoshorts-fila", Path.home() / "autoshorts-postados"
 PEND = CONF / "pendente-revisao.json"
 SESS = CONF / "sessao-privacy.json"
@@ -197,7 +197,7 @@ def main():
         page.goto(sel["url_composer"], wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(4000)
         if page.query_selector(sel["sel_login"]):
-            print("sessão expirada; rode abrir-privacy")
+            print("sessão expirada; rode abrir-navegador")
             reg(a.slug, "-", "SESSAO_EXPIRADA")
             return 3
         page.wait_for_selector(sel["sel_arquivo"], state="attached", timeout=30000)

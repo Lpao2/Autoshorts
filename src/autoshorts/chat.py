@@ -6,7 +6,6 @@ import fcntl
 import hashlib
 import json
 import re
-import shlex
 import subprocess
 import sys
 import time
@@ -15,14 +14,14 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
+from autoshorts.execution import is_server, python_argv
+
 CONF = Path.home() / ".config/autoshorts"
-PERFIL = CONF / "perfil-privacy"
+PERFIL = CONF / "perfil-01-morena-olho-azul"
 SESS = CONF / "sessao-privacy.json"
 LOCK = CONF / "postar.lock"
 HIST = Path.home() / "autoshorts-chat"
 URL = "https://privacy.com.br/chat"
-SERVIDOR = "servidor"
-REPO = "/srv/projects/autoshorts"
 
 LIMITE_CONVERSA = 3
 LIMITE_CICLO = 20
@@ -73,7 +72,7 @@ for _ in range(2):
         break
 '''
     r = subprocess.run(
-        ["ssh", SERVIDOR, f"cd {REPO} && .venv/bin/python -c {shlex.quote(script)}"],
+        python_argv(script),
         input=payload, capture_output=True, text=True, timeout=180,
     )
     return (r.stdout or "").strip()
@@ -150,7 +149,9 @@ def main(argv):
     ap.add_argument("--modelo", default="01-morena-olho-azul")
     ap.add_argument("--listar", action="store_true")
     ap.add_argument("--ensaio", action="store_true")
+    ap.add_argument("--headless", action="store_true")
     a = ap.parse_args(argv)
+    a.headless = a.headless or is_server()
 
     trava = LOCK.open("w")
     try:
@@ -167,7 +168,7 @@ def main(argv):
 
     with sync_playwright() as p:
         ctx = p.chromium.launch_persistent_context(
-            user_data_dir=str(PERFIL), headless=False,
+            user_data_dir=str(PERFIL), headless=a.headless,
             viewport={"width": 1400, "height": 900},
             args=["--no-sandbox", "--disable-blink-features=AutomationControlled"],
         )
@@ -176,7 +177,7 @@ def main(argv):
         page.goto(URL, wait_until="domcontentloaded", timeout=90000)
         page.wait_for_selector(".vac-room-item", timeout=60000)
         if page.locator("input[type=password]").count():
-            print("sessao expirada; rode abrir-privacy")
+            print("sessao expirada; rode abrir-navegador")
             ctx.close()
             return 3
 

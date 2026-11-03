@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 BASE = Path.home()
 FILA, POSTADOS = BASE/"autoshorts-fila", BASE/"autoshorts-postados"
 CFG = BASE/".config/autoshorts"
-PERFIL, SESSAO = CFG/"perfil-privacy", CFG/"sessao.json"
+PERFIL, SESSAO = CFG/"perfil-01-morena-olho-azul", CFG/"sessao.json"
 SELETORES, LOCK = CFG/"privacy-seletores.json", CFG/"postar.lock"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/141.0.0.0 Safari/537.36")
@@ -120,7 +120,7 @@ def main():
         if k not in cfg:
             morrer(E_CONFIG, f"chave obrigatoria ausente no mapa: {k}")
     if not PERFIL.is_dir():
-        morrer(E_CONFIG, f"perfil ausente em {PERFIL} — rode ./abrir-privacy")
+        morrer(E_CONFIG, f"perfil ausente em {PERFIL} — rode ./abrir-navegador")
 
     CFG.mkdir(parents=True, exist_ok=True)
     trava = LOCK.open("w")
@@ -204,7 +204,7 @@ def main():
             if "/auth" in page.url or page.locator(cfg["sel_login"]).count() > 0:
                 page.screenshot(path=str(artefatos/"login.png"))
                 logar(slug, mid.name, legenda, "ABORTADO:sessao")
-                morrer(E_SESSAO, f"sessao caiu no login ({page.url}) — rode ./abrir-privacy")
+                morrer(E_SESSAO, f"sessao caiu no login ({page.url}) — rode ./abrir-navegador")
 
             dispensar(page, cfg)
 

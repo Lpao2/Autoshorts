@@ -1,11 +1,12 @@
 [Unit]
+ConditionHost=autotech
 Description=AutoShorts daily command agenda
 Wants=network-online.target
 After=network-online.target
 
 [Service]
 Type=oneshot
-WorkingDirectory=%h/Documents/ChatGPT/Autoshorts
+WorkingDirectory=/srv/projects/autoshorts
 EnvironmentFile=%h/.config/autoshorts/agenda.env
 Environment=PYTHONUNBUFFERED=1
 ExecStart=%h/.local/bin/agenda --modelo ${AUTOSHORTS_MODELO} --atras 0

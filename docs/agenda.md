@@ -1,12 +1,14 @@
-# Agenda diária no PC
+# Agenda diária — servidor, com alternativa no PC
 
-A agenda roda **no PC**, porque a publicação usa o perfil de navegador local. O comando
-externo de geração acessa o servidor por SSH. Nenhum desses comandos é aberto,
-inspecionado ou modificado pelo agendador.
+A execução foi preparada no servidor **autotech**, com perfil de navegador e sessão
+copiados para lá. No servidor, geração, legenda e chat executam localmente; no PC,
+os wrappers continuam usando SSH para geração/texto. A ativação permanece pendente
+dos testes de mídia. Consulte [server-migration.md](server-migration.md).
 
 ## Instalação para sobreviver ao logout
 
-Na raiz do repo, execute como seu usuário normal do PC, **sem sudo**:
+No servidor, em `/srv/projects/autoshorts`, execute como `lpao`, **sem sudo**, depois
+de preparar o recibo recente do PC descrito em [server-migration.md](server-migration.md):
 
 ```bash
 ./deploy/install.sh --modelo 01-seu-modelo
@@ -32,8 +34,8 @@ agenda --modelo 01-seu-modelo --sim
 ```
 
 Linger mantém o gerenciador de usuário ativo após logout e permite iniciá-lo na subida.
-**Desligar ou suspender o PC impede o disparo durante esse período.** Linger não liga nem
-acorda o PC. `Persistent=true` recupera o acionamento do timer na próxima subida/retomada
+**Desligar ou suspender o servidor impede o disparo durante esse período.** O PC pode
+ficar desligado depois da ativação no servidor. Linger não liga nem acorda uma máquina. `Persistent=true` recupera o acionamento do timer na próxima subida/retomada
 quando aplicável, mas a agenda usa o relógio atual e processa **somente hoje** por padrão.
 Não reconstrói automaticamente a produção dos dias em que o PC ficou desligado.
 
@@ -133,5 +135,5 @@ etapa que decidiu repetir. Não apague o estado inteiro. Repetir geração pode 
 ## Validação desta entrega
 
 Os testes usam HOME temporário e executores simulados, inclusive systemctl/loginctl.
-Não houve geração, publicação, habilitação de linger ou ativação real do timer durante
-a implementação. Os quatro módulos YouTube protegidos permaneceram intactos.
+Nesta migração, linger foi habilitado e as unidades foram instaladas no servidor em
+modo preparado, sem ativação do timer. Não houve geração nem publicação de validação. Os quatro módulos YouTube protegidos permaneceram intactos.

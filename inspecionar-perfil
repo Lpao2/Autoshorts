@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""inspecionar-privacy — abre o composer logado, mapeia seletores, salva HTML+screenshot em /tmp.
+"""inspecionar-perfil — abre o composer logado, mapeia seletores, salva HTML+screenshot em /tmp.
 Nao publica nada. Nao escreve na config: só propõe candidatos."""
 import json, os, re, shutil, subprocess, sys, time, random
 from datetime import datetime
@@ -8,7 +8,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 CFG = Path.home()/".config/autoshorts"
-PERFIL, SESSAO = CFG/"perfil-privacy", CFG/"sessao.json"
+PERFIL, SESSAO = CFG/"perfil-01-morena-olho-azul", CFG/"sessao.json"
 UA = ("Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/141.0.0.0 Safari/537.36")
 TS = datetime.now().strftime("%Y%m%d-%H%M%S")
@@ -43,7 +43,7 @@ def coletar(page, nome, js):
 
 def main():
     for p in (PERFIL, SESSAO):
-        if not p.exists(): sys.exit(f"faltando {p} — rode abrir-privacy primeiro")
+        if not p.exists(): sys.exit(f"faltando {p} — rode abrir-navegador primeiro")
     rel = {}
     with sync_playwright() as pw:
         ctx = pw.chromium.launch_persistent_context(
@@ -63,7 +63,7 @@ def main():
         rel["cloudflare"] = cf
         print(f"URL: {page.url}\nTitulo: {page.title()}\nCloudflare: {cf}")
         if "/auth" in page.url or "sign-in" in page.url:
-            print("\n!! caiu no login — sessao invalida, rode abrir-privacy")
+            print("\n!! caiu no login — sessao invalida, rode abrir-navegador")
         page.screenshot(path=str(OUT/"01-home.png"), full_page=True)
 
         # botao/atalho de novo post
@@ -104,7 +104,7 @@ def main():
         # contexto local util
         (OUT/"ambiente.txt").write_text(
             f"legenda: {shutil.which('legenda')}\npublicado: {shutil.which('publicado')}\n"
-            f"abrir-privacy: {shutil.which('abrir-privacy')}\nplaywright: "
+            f"abrir-navegador: {shutil.which('abrir-navegador')}\nplaywright: "
             + subprocess.run([sys.executable,"-c","import playwright;print(playwright.__version__)"],
                              capture_output=True, text=True).stdout.strip(), encoding="utf-8")
         try:

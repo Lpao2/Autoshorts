@@ -67,6 +67,7 @@ def collect(connection, youtube, now):
         "jobs": jobs,
         "counts": counts,
         "accounts": collect_accounts(connection),
+        "health": collect_pipeline_health(connection, now),
     }
 
 
@@ -94,6 +95,88 @@ def collect_accounts(connection):
             }
         )
     return accounts
+
+
+def collect_pipeline_health(connection, now):
+    """Persisted operational blockers only; never mutates data or prints raw errors."""
+    connection.row_factory = sqlite3.Row
+    columns = {r[1] for r in connection.execute("PRAGMA table_info(publications)")}
+    required = {"id", "status", "created_at", "updated_at", "publishing_channel_id"}
+    if not required <= columns:
+        return []  # Older snapshots may not provide pipeline health.
+    issues = []
+    for row in connection.execute(
+        "SELECT p.id,p.status,p.updated_at,b.youtube_channel_title channel "
+        "FROM publications p JOIN channel_bindings b USING(publishing_channel_id) "
+        "WHERE p.status IN ('READY_FOR_REVIEW','APPROVED_FOR_PUBLISH') "
+        "AND p.remote_video_id IS NULL "
+        "AND julianday(coalesce(p.updated_at,p.created_at))<=julianday(?) "
+        "AND NOT EXISTS (SELECT 1 FROM publication_jobs j WHERE j.publication_id=p.id)",
+        ((now - timedelta(minutes=30)).isoformat(),),
+    ):
+        issues.append(
+            {
+                "channel": row["channel"],
+                "kind": "UNSCHEDULED_PUBLICATION",
+                "detail": f"Publication {row['id']}: {row['status']}, sem job. "
+                "Pode estar impedindo a reposição de estoque.",
+                "action": "Validar OAuth/mídia, aprovar e agendar "
+                "a Publication existente.",
+                "observed": row["updated_at"],
+            }
+        )
+    tables = {
+        r[0]
+        for r in connection.execute("SELECT name FROM sqlite_master WHERE type='table'")
+    }
+    if "orchestrator_decisions" not in tables:
+        return issues
+    progress_filter = ""
+    if {"videos", "orchestrator_artifact_assignments"} <= tables:
+        progress_filter = (
+            " AND NOT EXISTS (SELECT 1 FROM orchestrator_artifact_assignments a "
+            "JOIN videos v ON v.youtube_id=a.youtube_id "
+            "WHERE a.publishing_channel_id=d.publishing_channel_id "
+            "AND v.status NOT IN ('FAILED','DISCOVERED','DOWNLOADING') "
+            "AND julianday(v.updated_at)>julianday(d.finished_at))"
+        )
+    for row in connection.execute(
+        "SELECT b.youtube_channel_title channel,d.error,d.finished_at "
+        "FROM orchestrator_decisions d JOIN channel_bindings b "
+        "USING(publishing_channel_id) "
+        "WHERE d.id=(SELECT max(latest.id) FROM orchestrator_decisions latest "
+        "WHERE latest.publishing_channel_id=d.publishing_channel_id "
+        "AND latest.result NOT IN ('NONE','LIMITED','BACKOFF','LOCKED','PAUSED')) "
+        "AND d.result LIKE 'FAILED%' "
+        "AND NOT EXISTS (SELECT 1 FROM publications p "
+        "WHERE p.publishing_channel_id=d.publishing_channel_id "
+        "AND (julianday(p.created_at)>julianday(d.finished_at) "
+        "OR julianday(p.published_at)>julianday(d.finished_at)))" + progress_filter
+    ):
+        error = (row["error"] or "").lower()
+        if any(
+            token in error
+            for token in (
+                "not a bot",
+                "anti_bot",
+                "sign in",
+                "cookies",
+                "confirm your age",
+            )
+        ):
+            issues.append(
+                {
+                    "channel": row["channel"],
+                    "kind": "SOURCE_ACCESS_BLOCKED",
+                    "detail": "A última tentativa de produção falhou "
+                    "por verificação de acesso à fonte.",
+                    "action": "Validar acesso às fontes; renovar sessão de coleta "
+                    "ou selecionar fonte pública autorizada. "
+                    "OAuth de upload é separado.",
+                    "observed": row["finished_at"],
+                }
+            )
+    return issues
 
 
 def main():

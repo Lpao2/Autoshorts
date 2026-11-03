@@ -3,15 +3,27 @@
 set -euo pipefail
 trap 'echo "ERRO: instalação interrompida na linha $LINENO. Confira as mensagens acima." >&2' ERR
 fail() { echo "ERRO: $*" >&2; exit 1; }
-if [[ $# != 2 || $1 != --modelo ]]; then
-  echo "Uso: $0 --modelo SLUG" >&2
-  exit 2
-fi
-slug=$2
+prepare_only=0
+slug=
+while [[ $# -gt 0 ]]; do
+  case "$1" in
+    --modelo) [[ $# -ge 2 ]] || fail "Informe o slug."; slug=$2; shift 2 ;;
+    --preparar) prepare_only=1; shift ;;
+    *) fail "Uso: $0 --modelo SLUG [--preparar]" ;;
+  esac
+done
 [[ $slug =~ ^[a-z0-9]+(-[a-z0-9]+)*$ ]] || fail "Slug inválido."
-[[ ${EUID:-$(id -u)} != 0 ]] || fail "Execute como seu usuário do PC, sem sudo."
+[[ ${EUID:-$(id -u)} != 0 ]] || fail "Execute como seu usuário do servidor, sem sudo."
 repo=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)
 [[ -x $repo/.venv/bin/python && -f $repo/src/autoshorts/agenda.py ]] || fail "Repo/venv não encontrados."
+export PYTHONPATH="$repo/src${PYTHONPATH:+:$PYTHONPATH}"
+if [[ $(hostname -s) != autotech || $repo != /srv/projects/autoshorts ]]; then
+  "$repo/.venv/bin/python" -m autoshorts.deployment --prepare-pc || true
+  fail "Host incorreto: instale somente no servidor autotech em /srv/projects/autoshorts. O timer do PC deve ficar desativado."
+fi
+"$repo/.venv/bin/python" -m autoshorts.deployment --check-server \
+  --pc-proof "$HOME/.config/autoshorts/agenda-pc-disabled.json" || fail "Preflight recusou a ativação; timer não ativado."
+
 for tool in systemctl loginctl install mktemp; do
   command -v "$tool" >/dev/null || fail "Comando necessário ausente: $tool"
 done
@@ -50,14 +62,18 @@ install -d -m 700 "$units/agenda.service.d"
 "$repo/.venv/bin/python" - "$repo" "$units/agenda.service.d/location.conf" <<'PY'
 import sys
 from pathlib import Path
-repo=sys.argv[1].replace('\\','\\\\').replace('"','\\"').replace('%','%%')
-Path(sys.argv[2]).write_text('[Service]\nWorkingDirectory="'+repo+'"\n')
+repo=sys.argv[1].replace('%','%%')
+if ' ' in repo:
+    raise SystemExit('Caminho com espaço não suportado em WorkingDirectory.')
+Path(sys.argv[2]).write_text('[Service]\nWorkingDirectory='+repo+'\n')
 PY
 wrapper=$(mktemp "$HOME/.local/bin/.agenda-XXXXXX")
 printf '#!/usr/bin/env bash\nset -euo pipefail\ncd -- %q\n' "$repo" > "$wrapper"
 cat >> "$wrapper" <<'WRAPPER'
 export PATH="$HOME/.local/bin:$PATH"
 export PYTHONPATH="$PWD/src${PYTHONPATH:+:$PYTHONPATH}"
+export AUTOSHORTS_REPO="$PWD"
+export AUTOSHORTS_PY="$PWD/.venv/bin/python"
 exec .venv/bin/python -m autoshorts.agenda "$@"
 WRAPPER
 chmod 755 "$wrapper"
@@ -82,12 +98,16 @@ for variable in DISPLAY WAYLAND_DISPLAY DBUS_SESSION_BUS_ADDRESS XDG_RUNTIME_DIR
   fi
 done
 systemctl --user daemon-reload
-echo "Ativando agenda para $slug (somente hoje, UTC-3)."
+echo "Unidades prontas para $slug (somente hoje, UTC-3)."
 echo "Se os horários de hoje já venceram, o próximo tick poderá gerar/publicar."
+if [[ $prepare_only == 1 ]]; then
+  echo "PREPARADO: unidades instaladas, linger=yes, timer NÃO ativado."
+  exit 0
+fi
 systemctl --user enable --now agenda.timer
 systemctl --user is-enabled --quiet agenda.timer || fail "Timer não habilitado."
 systemctl --user is-active --quiet agenda.timer || fail "Timer não está ativo."
 echo "OK: linger=yes; agenda.timer habilitado e ativo, a cada 5 minutos."
-echo "O PC precisa permanecer ligado. Linger não liga o PC."
+echo "Execução no servidor 24/7. O PC foi desativado conforme recibo validado."
 echo "Status: systemctl --user status agenda.timer"
 echo "Logs: journalctl --user -u agenda.service -n 50"

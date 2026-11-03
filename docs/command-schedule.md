@@ -37,7 +37,7 @@ Não abra manualmente outro navegador com o mesmo perfil durante uma publicaçã
 - Worker encerrado com slot RUNNING: revisão manual ao reabrir, sem replay.
 - `pendente-revisao.json` presente: bloqueia antes de executar qualquer comando.
 
-Para recuperar login, use `./abrir-privacy` no terminal quando não houver publicação
+Para recuperar login, use `./abrir-navegador` no terminal quando não houver publicação
 em andamento. Para resultado incerto, confira o perfil e use o mecanismo de reconciliação
 já existente no executor, quando aplicável. Só depois use **Liberar após revisão**.
 Esse botão encerra o slot como RESOLVED, sem reexecutá-lo; ele não confirma remotamente

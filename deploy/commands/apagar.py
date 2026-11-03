@@ -19,7 +19,7 @@ from playwright.sync_api import sync_playwright
 
 CONF = Path.home() / ".config/autoshorts"
 HANDLE_PADRAO = "helenaolhosazuis"
-PERFIL = CONF / "perfil-privacy"
+PERFIL = CONF / "perfil-01-morena-olho-azul"
 LOCK = CONF / "postar.lock"
 HIST = Path.home() / "autoshorts-postados"
 

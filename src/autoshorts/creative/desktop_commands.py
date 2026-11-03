@@ -14,10 +14,11 @@ from pathlib import Path
 
 from autoshorts.creative.durations import duration_plan, normalize_duration, duracao_efetiva
 from autoshorts.creative.identities import check_slug
+from autoshorts.execution import prefix, shell_argv, transfer_argv
 from autoshorts.creative.remote.common import atomic_write
 
 CONFIG = "/srv/autoshorts/config/creative.test.json"
-SSH = ["ssh", "-o", "ConnectTimeout=15", "servidor"]
+SSH = prefix()
 
 # User text travels only through stdin, never interpolated into shell code.
 UPDATE = """
@@ -87,7 +88,7 @@ def prompt(argv):
         parser.error("Use texto ou --colar, não os dois.")
     if not args.text and not args.colar:
         return subprocess.run(
-            SSH[:-1] + ["-t", SSH[-1], "nano " + shlex.quote(CONFIG)],
+            shell_argv("nano " + shlex.quote(CONFIG), interactive=True),
         ).returncode
     if args.colar:
         print("Cole o texto; termine com Ctrl+D. Nada será gerado.", file=sys.stderr)
@@ -343,13 +344,7 @@ def download_and_open(folder, abrir=True):
         print("Baixando o vídeo para o PC principal…", flush=True)
         try:
             result = subprocess.run(
-                [
-                    "scp",
-                    "-o",
-                    "ConnectTimeout=15",
-                    "servidor:" + folder + "/" + name,
-                    str(temporary),
-                ],
+                transfer_argv(folder + "/" + name, temporary),
                 capture_output=True,
                 text=True,
             )

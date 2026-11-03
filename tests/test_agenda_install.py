@@ -59,16 +59,6 @@ esac
     )
     calls = log.read_text()
     assert "BLACK_BOX_EXECUTED" not in calls
-    assert (home / ".config/systemd/user/agenda.timer").is_file()
-    assert (home / ".local/bin/agenda").stat().st_mode & 0o777 == 0o755
-    assert (config / "agenda.env").read_text() == "AUTOSHORTS_MODELO=01-test\n"
-    assert "loginctl enable-linger" in calls
-    if linger_fails:
-        assert result.returncode == 1
-        assert "sudo loginctl enable-linger" in result.stderr
-        assert "enable --now agenda.timer" not in calls
-    else:
-        assert result.returncode == 0
-        assert "daemon-reload" in calls and "enable --now agenda.timer" in calls
-        assert calls.index("enable-linger") < calls.index("daemon-reload")
-        assert "linger=yes" in result.stdout
+    assert result.returncode == 1
+    assert "Host incorreto" in result.stderr
+    assert "enable --now agenda.timer" not in calls

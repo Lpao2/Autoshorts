@@ -260,6 +260,16 @@ class Monitor:
         )
         self.accounts.column("Ação necessária", width=460)
         self.accounts.tag_configure("alert", background="#42232b", foreground="#fecaca")
+        self.pipeline_health = self.table(
+            tabs,
+            "Saúde do pipeline",
+            ("Canal", "Problema", "Detalhe", "Ação necessária", "Detectado"),
+        )
+        self.pipeline_health.column("Detalhe", width=420)
+        self.pipeline_health.column("Ação necessária", width=480)
+        self.pipeline_health.tag_configure(
+            "alert", background="#42232b", foreground="#fecaca"
+        )
         self.videos.bind("<Double-1>", self.open_video)
         ttk.Label(
             root,
@@ -329,24 +339,44 @@ class Monitor:
         self.root.after(200, self.poll)
 
     def display(self, data):
-        for tree in (self.videos, self.jobs, self.accounts):
+        for tree in (self.videos, self.jobs, self.accounts, self.pipeline_health):
             tree.delete(*tree.get_children())
         accounts = data.get("accounts", [])
         problems = [a for a in accounts if a["needs_attention"]]
-        if problems:
+        health = data.get("health", [])
+        affected = sorted(
+            {a["channel"] for a in problems} | {h["channel"] for h in health}
+        )
+        if affected:
             self.account_health.set(
-                f"ATENÇÃO · {len(problems)} conta(s) precisam de intervenção: "
-                + ", ".join(a["channel"] for a in problems)
-                + ". Veja a aba Saúde das contas."
+                f"ATENÇÃO · {len(affected)} canal(is) com pendências: "
+                + ", ".join(affected)
+                + ". Veja Saúde das contas / Saúde do pipeline."
             )
             self.account_banner.configure(bg="#42232b", fg="#fecaca")
         else:
             self.account_health.set(
-                "Contas sem pendências de autorização registradas."
+                "Sem bloqueios de autorização ou produção registrados."
                 if accounts
                 else "Saúde das contas indisponível nesta consulta."
             )
             self.account_banner.configure(bg=PANEL, fg="#86efac" if accounts else MUTED)
+        for item in health:
+            self.pipeline_health.insert(
+                "",
+                "end",
+                values=(
+                    item["channel"],
+                    {
+                        "UNSCHEDULED_PUBLICATION": "Vídeo sem agendamento",
+                        "SOURCE_ACCESS_BLOCKED": "Fonte bloqueada",
+                    }.get(item["kind"], item["kind"]),
+                    item["detail"],
+                    item["action"],
+                    local_time(item["observed"]),
+                ),
+                tags=("alert",),
+            )
         for a in accounts:
             self.accounts.insert(
                 "",

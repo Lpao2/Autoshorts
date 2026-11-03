@@ -117,7 +117,7 @@ def command(stage, model, day):
             "--estrito",
         ]
     if stage.startswith("chat"):
-        return ["chat", "--modelo", model]
+        return ["chat", "--modelo", model, "--headless"]
     return ["postar", model, "--headless", "--nao-gerar"]
 
 

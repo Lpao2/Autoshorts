@@ -97,3 +97,96 @@ def test_account_health_flags_revoked_invalid_and_unknown_without_secrets():
     assert "Reautorizar" in revoked["action"]
     c.execute("update channel_bindings set status='CONNECTED'")
     assert not any(r["needs_attention"] for r in collect_accounts(c))
+
+
+def health_db():
+    c = sqlite3.connect(":memory:")
+    c.executescript("""
+      CREATE TABLE channel_bindings(
+        publishing_channel_id TEXT,youtube_channel_title TEXT);
+      CREATE TABLE publications(id INTEGER,publishing_channel_id TEXT,status TEXT,
+        remote_video_id TEXT,created_at TEXT,updated_at TEXT,published_at TEXT);
+      CREATE TABLE publication_jobs(publication_id INTEGER,state TEXT);
+      CREATE TABLE orchestrator_decisions(id INTEGER,publishing_channel_id TEXT,
+        result TEXT,error TEXT,finished_at TEXT);
+      CREATE TABLE videos(youtube_id TEXT,status TEXT,updated_at TEXT);
+      CREATE TABLE orchestrator_artifact_assignments(
+        youtube_id TEXT,publishing_channel_id TEXT);
+      INSERT INTO channel_bindings VALUES('a','Ponto Cego');
+    """)
+    return c
+
+
+def test_health_orphan_review_and_approved_without_job_then_clear():
+    from autoshorts.monitor_remote import collect_pipeline_health
+
+    c = health_db()
+    now = datetime(2026, 11, 3, 12, tzinfo=UTC)
+    for status in ("READY_FOR_REVIEW", "APPROVED_FOR_PUBLISH"):
+        c.execute("DELETE FROM publications")
+        c.execute(
+            "INSERT INTO publications VALUES(1,'a',?,NULL,?,?,NULL)",
+            (status, "2026-11-01T12:00:00Z", "2026-11-01T12:00:00Z"),
+        )
+        issues = collect_pipeline_health(c, now)
+        assert len(issues) == 1 and issues[0]["kind"] == "UNSCHEDULED_PUBLICATION"
+        assert "Publication 1" in issues[0]["detail"]
+    c.execute("INSERT INTO publication_jobs VALUES(1,'SCHEDULED')")
+    assert not collect_pipeline_health(c, now)
+
+
+def test_health_grace_period_avoids_transient_pipeline_alert():
+    from autoshorts.monitor_remote import collect_pipeline_health
+
+    c = health_db()
+    c.execute(
+        "INSERT INTO publications VALUES(1,'a','READY_FOR_REVIEW',NULL,?,?,NULL)",
+        ("2026-11-03T11:50:00Z", "2026-11-03T11:50:00Z"),
+    )
+    assert not collect_pipeline_health(c, datetime(2026, 11, 3, 12, tzinfo=UTC))
+
+
+def test_source_failure_remains_visible_during_backoff_but_clears_on_progress():
+    from autoshorts.monitor_remote import collect_pipeline_health
+
+    c = health_db()
+    now = datetime(2026, 11, 3, 12, tzinfo=UTC)
+    c.execute(
+        "INSERT INTO orchestrator_decisions VALUES(1,'a','FAILED_RECOVERABLE',?,?)",
+        (
+            "Sign in to confirm you are not a bot; secret-traceback",
+            "2026-11-03T10:00:00Z",
+        ),
+    )
+    c.execute(
+        "INSERT INTO orchestrator_decisions VALUES(2,'a','BACKOFF',NULL,?)",
+        ("2026-11-03T11:00:00Z",),
+    )
+    issues = collect_pipeline_health(c, now)
+    assert issues[0]["kind"] == "SOURCE_ACCESS_BLOCKED"
+    assert "secret-traceback" not in str(issues)
+    c.execute("INSERT INTO videos VALUES('v','DOWNLOADED','2026-11-03T11:30:00Z')")
+    c.execute("INSERT INTO orchestrator_artifact_assignments VALUES('v','a')")
+    assert not collect_pipeline_health(c, now)
+
+
+def test_source_alert_clears_after_success_or_new_publication():
+    from autoshorts.monitor_remote import collect_pipeline_health
+
+    c = health_db()
+    now = datetime(2026, 11, 3, 12, tzinfo=UTC)
+    c.execute(
+        "INSERT INTO orchestrator_decisions VALUES(1,'a','FAILED_RECOVERABLE',?,?)",
+        ("Sign in to confirm you are not a bot", "2026-11-03T10:00:00Z"),
+    )
+    c.execute(
+        "INSERT INTO orchestrator_decisions VALUES(2,'a','PRODUCED',NULL,?)",
+        ("2026-11-03T11:00:00Z",),
+    )
+    assert not collect_pipeline_health(c, now)
+    c.execute("DELETE FROM orchestrator_decisions WHERE id=2")
+    c.execute(
+        "INSERT INTO publications VALUES(1,'a','PUBLISHED','remote',?,?,?)",
+        ("2026-11-03T11:00:00Z",) * 3,
+    )
+    assert not collect_pipeline_health(c, now)
