@@ -8,6 +8,7 @@ from decimal import Decimal
 from pathlib import Path
 
 from autoshorts.creative.durations import duration_plan, normalize_duration
+
 from autoshorts.creative.identities import ModelLibrary, prepare_config
 from autoshorts.creative.pipeline import STEPS, CreativePipeline, ReviewRequired
 from autoshorts.creative.venice import (
@@ -35,11 +36,13 @@ def main():
         help="Teto autorizado em USD",
     )
     parser.add_argument("--check-auth", action="store_true")
-    parser.add_argument("--only-images", action="store_true")
+    parser.add_argument(
+        "--only-images", action="store_true", help="Parar apos a imagem"
+    )
     parser.add_argument(
         "--duration",
         type=normalize_duration,
-        help="Duração só deste job, de 5s a 70s; não altera o config",
+        help="Duração só deste job: v10/v15/v20/v30; não altera o config",
     )
     args = parser.parse_args()
     try:

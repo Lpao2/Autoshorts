@@ -13,7 +13,7 @@ from autoshorts.creative.pipeline import CreativePipeline
 from autoshorts.creative.venice import VeniceAdapters
 
 
-def filled(library, slug="01-ruiva"):
+def filled(library, slug="02-ruiva"):
     library.create(slug)
     card = library.read(slug)
     card.update(
@@ -33,7 +33,7 @@ def test_thirteen_empty_cards_no_overwrites(tmp_path):
     library = ModelLibrary(tmp_path / "models")
     for slug in INITIAL:
         library.create(slug)
-    assert len(list(library.root.glob("*.json"))) == 13
+    assert len(list(library.root.glob("*.json"))) == len(INITIAL)
     with pytest.raises(ValueError):
         library.create(INITIAL[0])
     library.select(INITIAL[0])
@@ -47,8 +47,8 @@ def test_no_selected_or_empty_identity_cannot_create_job(tmp_path):
     with pytest.raises(ValueError, match="Nenhuma modelo"):
         prepare_config({"prompt_inicial": "scene"}, library)
     assert not output.exists()
-    library.create("01-ruiva")
-    library.select("01-ruiva")
+    library.create("02-ruiva")
+    library.select("02-ruiva")
     with pytest.raises(ValueError):
         config = prepare_config({"prompt_inicial": "scene"}, library)
         CreativePipeline(output).create("scene", "quality", config=config)
@@ -63,24 +63,24 @@ def test_identity_snapshot_paths_hashes_and_model_switch(tmp_path):
     )
     pipeline = CreativePipeline(tmp_path / "output")
     first = pipeline.create("scene", "quality", config=config)
-    assert first.parent.name == "01-ruiva"
+    assert first.parent.name == "02-ruiva"
     assert pipeline.create("scene", "quality", config=config) == first
-    filled(library, "02-gotica")
+    filled(library, "04-latina")
     second_config = prepare_config(
         {"prompt_inicial": "scene", "diretrizes": "quality"}, library
     )
     assert second_config["prompt_inicial"] == config["prompt_inicial"]
     second = pipeline.create("scene", "quality", config=second_config)
-    assert second != first and second.parent.name == "02-gotica"
+    assert second != first and second.parent.name == "04-latina"
     card["identidade"] += ", green eyes"
-    atomic_json(library.root / "01-ruiva.json", card)
-    library.select("01-ruiva")
+    atomic_json(library.root / "02-ruiva.json", card)
+    library.select("02-ruiva")
     changed = prepare_config(
         {"prompt_inicial": "scene", "diretrizes": "quality"}, library
     )
     assert pipeline.create("scene", "quality", config=changed) != first
     snapshot = json.loads((first / "manifest.json").read_text())
-    assert snapshot["slug"] == "01-ruiva"
+    assert snapshot["slug"] == "02-ruiva"
     assert (
         snapshot["config"]["persona"]["identidade"] == config["persona"]["identidade"]
     )
@@ -166,3 +166,53 @@ def test_tampered_prompt_never_reaches_image_api(tmp_path):
     }
     with pytest.raises(ValueError):
         VeniceAdapters(Client(), config, None).image(data, tmp_path)
+
+
+def test_prepare_config_materializes_shared_duration_default(tmp_path):
+    from autoshorts.creative.durations import duration_plan
+    from autoshorts.creative.venice import text_messages
+
+    library = ModelLibrary(tmp_path / "models")
+    filled(library)
+    raw = {"prompt_inicial": "A quiet lake", "diretrizes": "Natural light"}
+    prepared = prepare_config(raw, library)
+    assert prepared["duration"] == duration_plan(raw)[0] == "15s"
+    assert "duration" not in raw
+    assert json.loads(text_messages(prepared)[1]["content"])["duration"] == "15s"
+
+
+@pytest.mark.parametrize("value", ["", None])
+def test_prepare_config_rejects_explicit_invalid_duration(tmp_path, value):
+    library = ModelLibrary(tmp_path / "models")
+    filled(library)
+    with pytest.raises(ValueError):
+        prepare_config({"duration": value}, library)
+
+
+@pytest.mark.parametrize(
+    "value,expected", [("v20", "20s"), ("V15", "15s"), ("11s", "15s")]
+)
+def test_prepare_config_respects_explicit_duration(tmp_path, value, expected):
+    library = ModelLibrary(tmp_path / "models")
+    filled(library)
+    assert prepare_config({"duration": value}, library)["duration"] == expected
+
+
+@pytest.mark.parametrize("locks", ["absent", None, []])
+def test_prompt_absent_or_null_locks_matches_empty_card_locks(tmp_path, locks):
+    library = ModelLibrary(tmp_path / "models")
+    filled(library)
+    config = prepare_config({}, library)
+    config["persona"]["travas"] = []
+    identity = config["persona"]["identidade"]
+    prompts = {
+        "identidade": identity,
+        "image_prompt": identity + ". A quiet lake.",
+        "motion_prompt": identity + ". A gentle movement.",
+    }
+    if locks != "absent":
+        prompts["travas"] = locks
+    validate_prompts(config, prompts)
+    prompts["travas"] = ["unexpected lock"]
+    with pytest.raises(ValueError, match="Travas"):
+        validate_prompts(config, prompts)

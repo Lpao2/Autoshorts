@@ -55,7 +55,7 @@ class CreativePipeline:
                 pass
         return folder
 
-    def run(self, folder: Path, adapters: dict):
+    def run(self, folder: Path, adapters: dict, steps=STEPS):
         folder = folder.resolve()
         root = self.root.resolve()
         if folder.parent != root and folder.parent.parent != root:
@@ -71,7 +71,7 @@ class CreativePipeline:
         try:
             path = folder / "manifest.json"
             data = json.loads(path.read_text())
-            for step in STEPS:
+            for step in steps:
                 previous = data["steps"].get(step, {})
                 if previous.get("state") == "DONE":
                     for item in previous.get("files", []):
@@ -86,6 +86,7 @@ class CreativePipeline:
                     previous.get("remote")
                     or previous.get("clips")
                     or previous.get("assembled")
+                    or previous.get("plan")
                 )
                 if (
                     previous.get("state") in ("RUNNING", "UNCERTAIN")
@@ -96,7 +97,12 @@ class CreativePipeline:
                     data["status"] = "NEEDS_CONFIGURATION"
                     self.save(path, data)
                     return data
-                data["steps"][step] = {**previous, "state": "RUNNING"}
+                data["steps"][step] = {
+                    **previous,
+                    "state": previous.get("state", "PENDING")
+                    if step == "venice_video"
+                    else "RUNNING",
+                }
                 data["status"] = step
                 self.save(path, data)
                 try:
@@ -130,14 +136,16 @@ class CreativePipeline:
                         "files": files,
                     }
                     self.save(path, data)
-                except Exception:
-                    data["steps"][step]["state"] = "UNCERTAIN"
+                except Exception as exc:
+                    if data["steps"][step].get("state") != "REJECTED":
+                        data["steps"][step]["state"] = "UNCERTAIN"
+                    data["steps"][step]["error"] = str(exc)[:300]
                     data["status"] = "NEEDS_HUMAN"
                     self.save(path, data)
                     raise ReviewRequired(
-                        "Etapa interrompida; revisar antes de repetir."
-                    ) from None
-            data["status"] = "VIDEO_READY"
+                        f"Etapa interrompida: {exc}"
+                    ) from exc
+            data["status"] = "VIDEO_READY" if "venice_video" in steps else "IMAGE_READY"
             self.save(path, data)
             return data
         finally:

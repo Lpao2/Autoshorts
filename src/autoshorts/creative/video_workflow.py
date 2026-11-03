@@ -1,4 +1,4 @@
-"""Resumable single-clip and two-clip video delivery; never retries queue POSTs."""
+"""Resumable single-clip video delivery; never retries queue POSTs."""
 
 import base64
 import hashlib
@@ -9,12 +9,13 @@ import time
 import requests
 
 from autoshorts.creative.durations import (
+    PROVIDER_DURATIONS,
     duration_bounds,
     duration_plan,
 )
 
-# Kept for existing callers/tests; covers every accepted integer, not just presets.
-RANGES = {f"{seconds}s": (seconds - 1, seconds + 1) for seconds in range(5, 71)}
+# Compatibility for preset callers; aliases are normalized by duration_bounds.
+RANGES = {f"{seconds}s": duration_bounds(seconds) for seconds in PROVIDER_DURATIONS}
 
 
 def sha(path):
@@ -55,6 +56,12 @@ def media_command(arguments):
         capture_output=True,
         timeout=120,
     )
+
+
+AUDIO_DIRECTION = (
+    ". Audio: only quiet diegetic ambience of the place, natural room tone at low "
+    "volume, no music, no voice-over, no narration."
+)
 
 
 class VideoWorkflow:
@@ -99,39 +106,60 @@ class VideoWorkflow:
                 time.sleep(self.adapter.poll_seconds)
         raise TimeoutError("Vídeo pendente; retome somente a consulta.")
 
-    def clip(self, label, duration, frame, prompt):
+    def migrate(self):
+        """Fold a legacy single-clip job into the flat stage shape."""
+        from autoshorts.creative.venice import write_private
+
+        stage = self.stage
+        clips = stage.get("clips")
+        if clips:
+            if len(clips) != 1:
+                raise ValueError("Job antigo com vários clipes; refaça com um preset.")
+            (clip,) = clips.values()
+            stage.pop("clips")
+            stage["state"] = clip.get("state")
+            stage["remote"] = clip.get("remote")
+            stage["streams"] = clip.get("streams")
+            artifact = clip.get("artifact")
+            if artifact and artifact["name"] != "video-original.mp4":
+                source = self.folder / artifact["name"]
+                if source.is_file():
+                    target = self.folder / "video-original.mp4"
+                    write_private(target, source.read_bytes())
+                    artifact = {"name": target.name, "sha256": sha(target)}
+            if artifact:
+                stage["artifact"] = artifact
+        stage.pop("frames", None)
+        stage.pop("frame", None)
+        plan = stage.setdefault("plan", self.parts)
+        if plan != self.parts:
+            raise ValueError("Plano persistido difere da duração solicitada.")
+
+    def deliver(self):
         from autoshorts.creative.venice import VIDEO_MODEL, write_private
 
-        clips = self.stage.setdefault("clips", {})
-        clip = clips.setdefault(label, {"state": "PLANNED", "duration": duration})
-        if clip.get("duration") != duration:
-            raise ValueError("O plano do clipe mudou; não reenviar geração.")
-        if clip["state"] == "DONE":
-            return self.valid(clip["artifact"])
-        if not clip.get("remote"):
-            if clip["state"] in ("RUNNING", "UNCERTAIN"):
-                raise ValueError(
-                    f"Clipe {label} incerto sem queue_id; revisão necessária."
-                )
-            clip["state"] = "RUNNING"
+        state = self.stage
+        if state.get("state") == "DONE":
+            return self.valid(state["artifact"])
+        if not state.get("remote"):
+            # Intent persisted without queue identity: resubmitting is the only way out.
+            state["state"] = "RUNNING"
             self.save()  # Persist intent BEFORE submission, including process crashes.
-            mime = "image/jpeg" if frame.suffix == ".jpg" else "image/png"
             payload = {
                 "model": VIDEO_MODEL,
-                "duration": duration,
-                "resolution": "768P",
-                "prompt": prompt,
-                "image_url": "data:"
-                + mime
-                + ";base64,"
-                + base64.b64encode(frame.read_bytes()).decode(),
+                "duration": self.duration,
+                "resolution": self.adapter.config.get("resolution", "768P"),
+                "prompt": self.adapter.prompts(self.data)["motion_prompt"]
+                + (AUDIO_DIRECTION if self.adapter.config.get("audio", True) else ""),
+                "image_url": "data:image/png;base64,"
+                + base64.b64encode((self.folder / "image.png").read_bytes()).decode(),
             }
             try:
                 response = self.adapter.client.json("/video/queue", payload)
                 if not response.get("queue_id") or response.get("model") != VIDEO_MODEL:
                     raise ValueError("Resposta da fila inválida.")
-                clip["remote"] = response
-                clip["state"] = "QUEUED"
+                state["remote"] = response
+                state["state"] = "QUEUED"
                 self.save()  # Queue identity survives polling/download failures.
             except Exception as exc:
                 # Definitive admission rejection may be retried manually on next run.
@@ -145,17 +173,17 @@ class VideoWorkflow:
                     422,
                     429,
                 )
-                clip["state"] = "REJECTED" if rejected else "UNCERTAIN"
+                state["state"] = "REJECTED" if rejected else "UNCERTAIN"
                 self.save()
                 raise
-        raw = self.poll(clip["remote"])
+        raw = self.poll(state["remote"])
         if len(raw) < 12 or raw[4:8] != b"ftyp":
             raise ValueError("O download não contém MP4 válido.")
-        target = self.folder / ("clip-" + label + ".mp4")
+        target = self.folder / "video-original.mp4"
         write_private(target, raw)
-        probe = probe_video(target, duration)
-        clip["artifact"] = {"name": target.name, "sha256": sha(target)}
-        clip["streams"] = [
+        probe = probe_video(target, self.duration)
+        state["artifact"] = {"name": target.name, "sha256": sha(target)}
+        state["streams"] = [
             {
                 key: stream.get(key)
                 for key in (
@@ -170,121 +198,20 @@ class VideoWorkflow:
             }
             for stream in probe["streams"]
         ]
-        clip["state"] = "DONE"
+        state["state"] = "DONE"
         self.save()
         return target
 
     def run(self):
-        from autoshorts.creative.venice import write_private
-
         assembled = self.stage.get("assembled")
         if assembled:
             for item in assembled["artifacts"]:
                 self.valid(item)
             self.cleanup()
             return self.result(assembled["files"])
-        # Existing one-clip jobs with persisted remote queue remain resumable.
-        if self.stage.get("remote") and not self.stage.get("clips"):
-            if len(self.parts) != 1:
-                raise ValueError("Fila antiga não corresponde ao plano atual.")
-            self.stage["clips"] = {
-                "A": {
-                    "state": "QUEUED",
-                    "duration": self.parts[0],
-                    "remote": self.stage["remote"],
-                }
-            }
-            self.save()
-        plan = self.stage.setdefault("plan", self.parts)
-        if plan != self.parts:
-            raise ValueError("Plano persistido difere da duração solicitada.")
+        self.migrate()
         self.save()
-        prompt = self.adapter.prompts(self.data)["motion_prompt"]
-        paths = []
-        frames = self.stage.setdefault("frames", {})
-        if self.stage.get("frame") and "A" not in frames:
-            frames["A"] = self.stage["frame"]  # Legacy A→B checkpoints.
-        for index, part in enumerate(self.parts):
-            label = chr(ord("A") + index)
-            frame = self.folder / "image.png"
-            if index:
-                previous_label = chr(ord("A") + index - 1)
-                frame = self.folder / (
-                    "frame.jpg" if index == 1 else f"frame-{previous_label}.jpg"
-                )
-                if frames.get(previous_label):
-                    frame = self.valid(frames[previous_label])
-                else:
-                    media_command(
-                        [
-                            "-sseof",
-                            "-0.1",
-                            "-i",
-                            str(paths[-1]),
-                            "-frames:v",
-                            "1",
-                            "-q:v",
-                            "2",
-                            str(frame),
-                        ]
-                    )
-                    if not frame.is_file():
-                        media_command(
-                            [
-                                "-sseof",
-                                "-1",
-                                "-i",
-                                str(paths[-1]),
-                                "-update",
-                                "1",
-                                "-q:v",
-                                "2",
-                                str(frame),
-                            ]
-                        )
-                    frame.chmod(0o600)
-                    frames[previous_label] = {"name": frame.name, "sha256": sha(frame)}
-                    self.save()
-            motion = (
-                prompt
-                if not index
-                else prompt
-                + (
-                    ". Continue seamlessly from the supplied last frame. Preserve "
-                    "the same subject, scene, lighting and ongoing camera movement. "
-                    "Do not introduce a cut, new shot or transition."
-                )
-            )
-            paths.append(self.clip(label, part, frame, motion))
-            if index and (
-                self.stage["clips"]["A"]["streams"]
-                != self.stage["clips"][label]["streams"]
-            ):
-                raise ValueError("Clipes incompatíveis com concatenação sem reencode.")
-        temporary = self.folder / "video-assembled.part.mp4"
-        if len(paths) > 1:
-            listing = self.folder / "concat.txt"
-            content = "".join(f"file '{path.name}'\n" for path in paths)
-            write_private(listing, content.encode())
-            media_command(
-                [
-                    "-f",
-                    "concat",
-                    "-safe",
-                    "1",
-                    "-i",
-                    str(listing),
-                    "-c",
-                    "copy",
-                    str(temporary),
-                ]
-            )
-            probe_video(temporary, self.duration)
-        else:
-            write_private(temporary, paths[0].read_bytes())
-        temporary.chmod(0o600)
-        original = self.folder / "video-original.mp4"
-        temporary.replace(original)
+        original = self.deliver()
         files = [original.name]
         if not self.adapter.config.get("audio", True):
             silent = self.folder / "video-silent.part.mp4"
@@ -313,14 +240,12 @@ class VideoWorkflow:
                 "model": VIDEO_MODEL,
                 "duration": self.duration,
                 "measured_seconds": self.stage.get("measured_seconds"),
-                "queue_ids": {
-                    label: clip["remote"]["queue_id"]
-                    for label, clip in self.stage["clips"].items()
-                },
+                "queue_ids": {"A": self.stage["remote"]["queue_id"]},
             },
         }
 
     def cleanup(self):
+        # Delete historical multi-clip leftovers only; no stitching is executed.
         # Retain image.png, prompts, manifest and final outputs only.
         names = {
             "frame.jpg",

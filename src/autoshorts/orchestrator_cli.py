@@ -36,12 +36,19 @@ def build_parser() -> argparse.ArgumentParser:
     replenish.add_argument("--count", type=int, default=1)
     replenish.add_argument("--dry-run", action="store_true")
     commands.add_parser("status")
+    from autoshorts.creative.editorial import add_parser
+
+    add_parser(commands, worker=True)
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
+        if args.command == "editorial":
+            from autoshorts.creative.editorial import dispatch
+
+            return dispatch(args, worker=True)
         config = load_automation_config(args.config)
         with StateStore(args.state_db) as state:
             environmental = YouTubeAccess.from_environment()

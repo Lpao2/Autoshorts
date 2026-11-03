@@ -1,9 +1,9 @@
 """Small local commands controlling the creative pipeline over SSH."""
 
 import argparse
+from datetime import date
 import hashlib
 import json
-import random
 import re
 import shlex
 import subprocess
@@ -12,7 +12,7 @@ import tempfile
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
-from autoshorts.creative.durations import normalize_duration
+from autoshorts.creative.durations import duration_plan, normalize_duration, duracao_efetiva
 from autoshorts.creative.identities import check_slug
 from autoshorts.creative.remote.common import atomic_write
 
@@ -30,12 +30,8 @@ if request['field'] not in fields:
     raise ValueError('Campo inválido')
 text=request['text']
 if request['field']=='duration':
-    if not isinstance(text,str) or not re.fullmatch(r'[0-9]+s?',text):
-        raise ValueError('duration: use um inteiro de 5 a 70 segundos.')
-    seconds=int(text.removesuffix('s'))
-    if not 5<=seconds<=70:
-        raise ValueError('duration: use um inteiro de 5 a 70 segundos.')
-    text=str(seconds)+'s'
+    from autoshorts.creative.durations import normalize_duration
+    text=normalize_duration(text)
 if request['field']=='aspecto' and text not in ('3:4','9:16'):
     raise ValueError('Aspecto inválido')
 if not isinstance(text,str) or not text.strip():
@@ -435,33 +431,6 @@ def duracao_valor(value):
         raise argparse.ArgumentTypeError(str(exc)) from None
 
 
-def sortear_duracao(base):
-    seconds = int(normalize_duration(base)[:-1])
-    if seconds not in (10, 15, 30, 60):
-        raise ValueError("Bases: 10s, 15s, 30s ou 60s.")
-    spread = 10 if seconds == 60 else 4
-    return f"{max(5, min(70, seconds + random.randint(-spread, spread)))}s"
-
-
-def mapa_pano():
-    """Clausula de tecido por roupa e se o enquadramento mostra pano."""
-    leitura = subprocess.run(
-        SSH
-        + [
-            "cd /srv/autoshorts/config/library && python3 -c "
-            + shlex.quote(
-                "import json;print(json.dumps({'r':{x['id']:x.get('pano','') for x in json.load(open('roupa.json'))},"
-                "'e':{x['id']:x.get('pano',0) for x in json.load(open('enquadramentos.json'))}}))"
-            )
-        ],
-        capture_output=True,
-        text=True,
-    )
-    if leitura.returncode:
-        raise RuntimeError("mapa de pano falhou: " + leitura.stderr.strip()[:300])
-    return json.loads(leitura.stdout)
-
-
 def lote(argv):
     parser = argparse.ArgumentParser(
         description="Sortear e gerar imagens ou vídeos em lote"
@@ -472,9 +441,15 @@ def lote(argv):
     parser.add_argument("--video", action="store_true")
     parser.add_argument(
         "--duracao",
+        type=duracao_valor,
+        choices=["10s", "15s", "20s", "30s"],
+        help="Preset v10/v15/v20/v30 (também aceita segundos).",
         default="10s",
-        choices=("5s", "10s", "15s", "20s", "25s", "30s"),
     )
+    parser.add_argument("--intensidades")
+    parser.add_argument("--situacao-unica", action="store_true")
+    parser.add_argument("--cena", help="Cenário temático do dia, aplicado ao prompt.")
+    parser.add_argument("--trava-data", help="Data AAAA-MM-DD da trava.")
     args = parser.parse_args(argv)
     if not 1 <= args.qtd <= 20:
         parser.error("qtd: use de 1 a 20.")
@@ -499,7 +474,8 @@ def lote(argv):
                     str(args.qtd),
                     "--json",
                     "--fila",
-                ]
+                ] + (["--intensidades", args.intensidades] if args.intensidades else []) + (["--situacao-unica"] if args.situacao_unica else [])
+                + (["--trava-data", args.trava_data] if args.trava_data else [])
             )
         ],
         capture_output=True,
@@ -543,23 +519,12 @@ def lote(argv):
         if isinstance(item, dict)
         for key in ("brief", "movimento")
     ]
-    duracoes = [args.duracao if args.video else None for _ in briefs]
+    duracoes = [duracao_efetiva(args.duracao) if args.video else None for _ in briefs]
     if args.video:
-        estimate = sum(int(duration[:-1]) * 0.13 + 0.01 for duration in duracoes)
-        print(f"Estimativa pelos segundos sorteados: US$ {estimate:.2f}", flush=True)
+        segundos = sum(int(duration[:-1]) for duration in duracoes)
+        print(f"Estimativa: {len(duracoes) + segundos * 13} créditos ({segundos}s de vídeo)", flush=True)
     destino = Path.home() / "autoshorts-review" / args.modelo
     destino.mkdir(parents=True, exist_ok=True, mode=0o700)
-    pano = mapa_pano()
-    for brief in briefs:
-        eixos = brief.get("axes") or {}
-        clausula = pano["r"].get(eixos.get("roupa"), "")
-        if not clausula or not pano["e"].get(eixos.get("enquadramentos"), 0):
-            brief["movimento"] = (
-                brief["movimento"].replace(", {pano}", "").replace("{pano}", "").rstrip(", ")
-            )
-        else:
-            brief["movimento"] = brief["movimento"].replace("{pano}", clausula)
-
     linhas, bons, ruins = [], [], []
     qc_rejected = False
     for ordem, (indice, brief) in enumerate(zip(indices, briefs, strict=True), 1):
@@ -579,7 +544,8 @@ def lote(argv):
                 "--config",
                 CONFIG,
                 payload={
-                    "prompt_inicial": brief["brief"],
+                    "prompt_inicial": (args.cena + ". " if args.cena else "")
+                    + brief["brief"],
                     "movimento": brief["movimento"],
                 },
             )
@@ -598,7 +564,7 @@ def lote(argv):
             marker = "VIDEO_READY" if args.video else "IMAGE_READY"
             if args.video:
                 remote += " --duration " + shlex.quote(duration)
-                print(f"Duração: {duration}", flush=True)
+                print(f"Duração efetiva: {duration}", flush=True)
             else:
                 remote += " --only-images"
             codigo, pasta = run_video_job(remote, marker, private_values=private_values)
@@ -659,7 +625,8 @@ def lote(argv):
                 try:
                     metrics = qc.medir(str(arquivo))
                     measured = metrics.get("duracao")
-                    verdict = qc.veredito(metrics, dur_esperada=int(duration[:-1]))
+                    esperada = int(duration_plan({"duration": duration})[0][:-1])
+                    verdict = qc.veredito(metrics, dur_esperada=esperada)
                 except (OSError, ValueError, KeyError, subprocess.SubprocessError):
                     verdict = "qc-error"
                 if verdict != "ok":
@@ -674,7 +641,7 @@ def lote(argv):
                         ident,
                         f"arquivo={arquivo}",
                         f"duracao_base={args.duracao if args.video else '-'}",
-                        f"duracao_sorteada={duration or '-'}",
+                        f"duracao_efetiva={duration or '-'}",
                         f"duracao_medida={measured if measured is not None else '-'}",
                         f"qc={verdict}",
                         json.dumps(brief["brief"], ensure_ascii=False),
@@ -682,7 +649,10 @@ def lote(argv):
                     )
                 )
             )
-            bons.append((indice, ident))
+            if args.video and verdict != "ok":
+                ruins.append((indice, ident))
+            else:
+                bons.append((indice, ident))
             if not args.manter:
                 subprocess.run(["xdg-open", str(arquivo)])
         except (OSError, ValueError, subprocess.SubprocessError) as exc:
@@ -742,6 +712,138 @@ def lote(argv):
     )
 
 
+def arquivar(pasta: Path) -> None:
+    """Tira a midia do dia anterior do caminho, sem apagar."""
+    from datetime import datetime
+
+    if not pasta.is_dir() or not any(pasta.iterdir()):
+        return
+    alvo = pasta.parent / "_antigos" / datetime.now().strftime("%Y%m%d-%H%M%S")
+    alvo.mkdir(parents=True, exist_ok=True)
+    for item in pasta.iterdir():
+        item.replace(alvo / item.name)
+
+
+def produzir(argv: list[str]) -> int:
+    return subprocess.run(["produzir", *argv], check=False).returncode
+
+
+def dia(argv):
+    parser = argparse.ArgumentParser(prog="desktop_commands dia")
+    parser.add_argument("--modelo", required=True)
+    parser.add_argument("--data")
+    parser.add_argument("--sim", action="store_true")
+    parser.add_argument("--estrito", action="store_true")
+    args = parser.parse_args(argv)
+
+    conf = Path.home() / ".config" / "autoshorts"
+
+    def carrega(nome):
+        alvo = conf / nome
+        if not alvo.exists():
+            raise SystemExit(f"config ausente: {alvo}")
+        return json.loads(alvo.read_text(encoding="utf-8"))
+
+    calendario = carrega("calendario.json")
+    pacotes = carrega("pacotes.json")
+    festas = carrega("festividades.json")["datas"]
+    orc = carrega("orcamento.json")
+
+    hoje = date.fromisoformat(args.data) if args.data else date.today()
+    mes = hoje.strftime("%Y-%m")
+    if orc.get("mes") != mes:
+        orc = {"mes": mes, "creditos": orc.get("creditos", 7500), "gasto": 0}
+
+    dias = calendario["dias"]
+    escolhido = str(hoje.day)
+    tema = festas.get(hoje.strftime("%m-%d"))
+    lista = list(dias.get(escolhido, {}).get("pacotes") or [])
+    if tema and not lista:
+        lista = ["P3", "V10"]
+        print(f"feriado {tema['tema']}: pacote temático P3 + V10 no dia {hoje.day}", flush=True)
+    elif tema and not any(i["tipo"] == "video" for n in lista for i in pacotes[n]):
+        lista.append("V10")
+        print(f"feriado {tema['tema']}: vídeo de 10s acrescentado ao dia {hoje.day}", flush=True)
+    if not lista:
+        print(f"dia {hoje.day}: sem postagem", flush=True)
+        return 0
+
+    custo = 0
+    plano = []
+    for nome in lista:
+        itens = pacotes[nome]
+        niveis = [i["nivel"] for i in itens if i["tipo"] == "imagem"]
+        segs = [i["segundos"] for i in itens if i["tipo"] == "video"]
+        custo += len(niveis) + sum(segs) * 13
+        plano.append((nome, niveis, segs))
+
+    saldo = orc["creditos"] - orc["gasto"]
+    print(f"dia {hoje.day} modelo {args.modelo}: " + ", ".join(n for n, _, _ in plano), flush=True)
+    if tema:
+        print(f"tema: {tema['tema']} — {tema['cenario']}", flush=True)
+    pago = bool(dias.get(escolhido, {}).get("pago"))
+    preco = int(dias.get(escolhido, {}).get("preco") or 0)
+    print(f"publicação: {"paga R$" + str(preco) if pago else "grátis"}", flush=True)
+    print(f"custo: {custo} créditos | saldo {mes}: {saldo}", flush=True)
+    if custo > saldo:
+        print(f"ABORTADO: faltam {custo - saldo} créditos no mês", flush=True)
+        return 3
+    if args.sim:
+        return 0
+
+    plano_path = conf / f"plano-{args.modelo}.json"
+    contagem = {"imagem": 0, "v10": 0, "v20": 0, "v30": 0}
+    for _, niveis, segs in plano:
+        contagem["imagem"] += len(niveis)
+        for seg in segs:
+            contagem[f"v{seg}"] = contagem.get(f"v{seg}", 0) + 1
+    plano_path.write_text(json.dumps(contagem), encoding="utf-8")
+    (conf / f"pago-{args.modelo}.json").write_text(
+        json.dumps({"data": str(hoje), "pago": pago, "preco": preco}), encoding="utf-8"
+    )
+
+    arquivar(Path.home() / "autoshorts-fila" / args.modelo)
+
+    extra = ["--cena", tema["cenario"]] if tema else []
+    if args.data:
+        extra += ["--trava-data", args.data]
+    erros: list[str] = []
+    gasto_real = 0
+    for nome, niveis, _ in plano:
+        for nivel in niveis:
+            if produzir([args.modelo, "--intensidades", nivel, "--situacao-unica"] + extra):
+                erros.append(f"{nome}/{nivel}")
+                if args.estrito:
+                    break
+            else:
+                gasto_real += 1
+    maior = max((n for _, niveis, _ in plano for n in niveis), default=None)
+    for nome, _, segs in plano:
+        for seg in segs:
+            if produzir(
+                [args.modelo, "--video", "--duracao", f"{seg}s", "--situacao-unica"]
+                + (["--intensidades", maior] if maior else [])
+                + extra
+            ):
+                erros.append(f"{nome}/video{seg}s")
+                if args.estrito:
+                    break
+            else:
+                gasto_real += seg * 13
+
+    if not gasto_real:
+        print("nada gerado; orcamento nao cobrado", flush=True)
+        return 1
+    orc["gasto"] += gasto_real
+    (conf / "orcamento.json").write_text(
+        json.dumps(orc, ensure_ascii=False), encoding="utf-8"
+    )
+    for e in erros:
+        print(f"falha: {e}", flush=True)
+    print(f"gasto do mes: {orc['gasto']}/{orc['creditos']}", flush=True)
+    return 1 if erros else 0
+
+
 def main():
     if len(sys.argv) < 2 or sys.argv[1] not in (
         "prompt",
@@ -750,9 +852,10 @@ def main():
         "modelo",
         "sortear",
         "lote",
+        "dia",
     ):
         print(
-            "Uso: desktop_commands {prompt|video|imagem|modelo|sortear|lote} ...",
+            "Uso: desktop_commands {prompt|video|imagem|modelo|sortear|lote|dia} ...",
             file=sys.stderr,
         )
         return 2
@@ -764,6 +867,7 @@ def main():
             "modelo": modelo,
             "sortear": sortear,
             "lote": lote,
+            "dia": dia,
         }[sys.argv[1]](sys.argv[2:])
     except KeyboardInterrupt:
         print(

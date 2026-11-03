@@ -28,7 +28,7 @@ def fixture(tmp_path, *, count=9):
             rows.append(row)
         (root / (axis + ".json")).write_text(json.dumps(rows))
     model = {
-        "slug": "01-ruiva",
+        "slug": "02-ruiva",
         "identidade": "PROTECTED UNIQUE IDENTITY",
         "cenarios_assinatura": ["cenarios-0"],
         "poses_assinatura": ["poses-0"],
@@ -67,9 +67,9 @@ def test_two_runs_do_not_repeat_scene_or_pose_and_enqueue(tmp_path):
     ][0]
     for axis in ("cenarios", "poses", "intensidade"):
         assert first["axes"][axis] != second["axes"][axis]
-    records = json.loads((root / "historico/01-ruiva.json").read_text())["records"]
+    records = json.loads((root / "historico/02-ruiva.json").read_text())["records"]
     assert len(records) == 2
-    queued = json.loads((root / "fila/01-ruiva.json").read_text())
+    queued = json.loads((root / "fila/02-ruiva.json").read_text())
     assert queued[0]["id"] == second["id"] and queued[0]["state"] == "PENDING"
 
 
@@ -108,7 +108,7 @@ def test_incompatible_pose_never_changes_scene_and_stops_at_40(tmp_path):
     assert calls.count("cenarios") == 1
     assert calls.count("poses") == MAX_ATTEMPTS
     assert not library.history_path.exists()
-    assert (root / "registros/01-ruiva.json").is_file()
+    assert (root / "registros/02-ruiva.json").is_file()
 
 
 def test_any_surface_and_locality_do_not_falsely_match():

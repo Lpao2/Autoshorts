@@ -261,9 +261,6 @@ class Monitor:
         self.accounts.column("Ação necessária", width=460)
         self.accounts.tag_configure("alert", background="#42232b", foreground="#fecaca")
         self.videos.bind("<Double-1>", self.open_video)
-        from autoshorts.command_schedule_gui import CommandScheduleTab
-
-        self.command_schedule_tab = CommandScheduleTab(tabs)
         ttk.Label(
             root,
             text="Consulta somente leitura • Atualização automática a cada "

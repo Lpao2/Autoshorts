@@ -31,9 +31,9 @@ def test_valid_durations(duration):
     assert validate_config(config(duration))["duration"] == duration
 
 
-@pytest.mark.parametrize("duration", ["4s", "0s", "71s", "5.5s"])
+@pytest.mark.parametrize("duration", ["5.5s", "abc", "", None, True])
 def test_invalid_durations_rejected_before_api(duration):
-    with pytest.raises(ValueError, match="5 a 70"):
+    with pytest.raises(ValueError, match="v10, v15, v20 ou v30"):
         validate_config(config(duration))
 
 
@@ -46,30 +46,43 @@ def test_prompt_duration_validates_before_ssh(monkeypatch):
     assert prompt(["--campo", "duration", "30s"]) == 0
     assert json.loads(calls[0]["input"]) == {"field": "duration", "text": "30s"}
     with pytest.raises(SystemExit):
-        prompt(["--campo", "duration", "71s"])
+        prompt(["--campo", "duration", "5.5s"])
     assert len(calls) == 1
+    assert prompt(["--campo", "duration", "71s"]) == 0
+    assert json.loads(calls[-1]["input"])["text"] == "30s"
 
 
 @pytest.mark.parametrize(
-    "duration,parts",
-    [("5s", ["5s"]), ("10s", ["10s"]), ("15s", ["15s"]), ("30s", ["15s", "15s"])],
+    "requested,expected", [("0s", "10s"), ("4s", "10s"), ("71s", "30s")]
 )
-def test_quote_sums_all_clips(duration, parts):
+def test_numeric_durations_are_snapped_before_api(requested, expected):
+    from autoshorts.creative.durations import duration_plan
+
+    assert validate_config(config(requested))
+    assert duration_plan(config(requested)) == (expected, [expected])
+
+
+QUOTES = {"15s": 0.93, "10s": 0.62, "20s": 1.24, "30s": 1.86}
+
+
+@pytest.mark.parametrize(
+    "requested,quoted",
+    [("5s", "10s"), ("10s", "10s"), ("15s", "15s"), ("20s", "20s"), ("30s", "30s")],
+)
+def test_quote_covers_the_single_planned_clip(requested, quoted):
     calls = []
 
     class Client:
         def json(self, endpoint, payload=None, **kw):
             if endpoint == "/video/quote":
                 calls.append(payload["duration"])
-                return {
-                    "quote": {"5s": 0.31, "10s": 0.62, "15s": 0.93}[payload["duration"]]
-                }
+                return {"quote": {quoted: QUOTES[quoted]}}
             text = {"pricing": {"input": {"usd": 0.1}, "output": {"usd": 0.3}}}
             image = {"pricing": {"generation": {"usd": 0.01}}}
             video = {
                 "constraints": {
-                    "durations": ["5s", "10s", "15s"],
-                    "resolutions": ["768P"],
+                    "durations": ["10s", "15s", "20s", "30s"],
+                    "resolutions": ["720p"],
                 }
             }
             kind = endpoint.split("=")[1]
@@ -88,12 +101,10 @@ def test_quote_sums_all_clips(duration, parts):
                 ]
             }
 
-    quote = preflight(Client(), config(duration))
-    assert calls == parts
-    expected = {"5s": 0.31, "10s": 0.62, "15s": 0.93, "30s": 1.86}[duration]
-    assert quote["video_usd"] == pytest.approx(expected)
-    assert quote["estimated_total_usd"] > expected + 0.01
-    assert quote["duration"] == duration
+    quote = preflight(Client(), config(requested))
+    assert calls == [quoted]
+    assert quote["video_usd"] == pytest.approx(QUOTES[quoted])
+    assert quote["estimated_total_usd"] > QUOTES[quoted] + 0.01
 
 
 def job(tmp_path, duration="30s"):
@@ -120,8 +131,6 @@ def fake_probe_and_ffmpeg(monkeypatch):
         if command[0] == "ffmpeg":
             Path(command[-1]).write_bytes(b"\x00\x00\x00\x18ftyp" + b"fixture")
             return SimpleNamespace(returncode=0)
-        name = Path(command[-1]).name
-        duration = "30" if name.startswith("video-") else "15"
         return SimpleNamespace(
             stdout=json.dumps(
                 {
@@ -133,7 +142,7 @@ def fake_probe_and_ffmpeg(monkeypatch):
                             "height": 1024,
                         }
                     ],
-                    "format": {"duration": duration},
+                    "format": {"duration": "30"},
                 }
             )
         )
@@ -142,29 +151,25 @@ def fake_probe_and_ffmpeg(monkeypatch):
 
 
 class FakeClient:
-    def __init__(self, reject_b=False, ambiguous_b=False, pending_b=False):
+    def __init__(self, reject=False, ambiguous=False, pending=False):
         self.queues = []
-        self.reject_b, self.ambiguous_b, self.pending_b = (
-            reject_b,
-            ambiguous_b,
-            pending_b,
-        )
+        self.reject, self.ambiguous, self.pending = reject, ambiguous, pending
 
     def json(self, endpoint, payload):
         assert endpoint == "/video/queue"
-        assert payload["duration"] == "15s"  # Never submit 30s upstream.
+        assert payload["duration"] in ("10s", "20s", "30s")
         self.queues.append(payload)
-        label = "A" if payload["image_url"].startswith("data:image/png") else "B"
-        if label == "B" and self.reject_b:
-            self.reject_b = False
+        if self.reject:
+            self.reject = False
             raise VeniceHTTPError(402)
-        if label == "B" and self.ambiguous_b:
+        if self.ambiguous:
+            self.ambiguous = False
             raise TimeoutError()
-        return {"model": VIDEO_MODEL, "queue_id": label}
+        return {"model": VIDEO_MODEL, "queue_id": "A"}
 
     def request(self, endpoint, payload):
-        if payload["queue_id"] == "B" and self.pending_b:
-            self.pending_b = False
+        if self.pending:
+            self.pending = False
             raise TimeoutError()
         return SimpleNamespace(
             headers={"Content-Type": "video/mp4"},
@@ -172,8 +177,10 @@ class FakeClient:
         )
 
 
-@pytest.mark.parametrize("failure", ["reject_b", "pending_b"])
-def test_resume_b_preserves_a_and_cleans_intermediates(tmp_path, monkeypatch, failure):
+@pytest.mark.parametrize("failure", ["reject", "pending"])
+def test_resume_preserves_queue_and_cleans_intermediates(
+    tmp_path, monkeypatch, failure
+):
     fake_probe_and_ffmpeg(monkeypatch)
     pipeline, folder = job(tmp_path)
     client = FakeClient(**{failure: True})
@@ -181,14 +188,12 @@ def test_resume_b_preserves_a_and_cleans_intermediates(tmp_path, monkeypatch, fa
     with pytest.raises(ReviewRequired):
         pipeline.run(folder, adapters)
     state = json.loads((folder / "manifest.json").read_text())
-    assert state["steps"]["venice_video"]["clips"]["A"]["state"] == "DONE"
-    assert (folder / "clip-A.mp4").exists()  # Kept for safe resume, not deleted early.
+    assert state["steps"]["venice_video"]["state"] in ("REJECTED", "UNCERTAIN")
     assert pipeline.run(folder, adapters)["status"] == "VIDEO_READY"
     state = json.loads((folder / "manifest.json").read_text())
     assert state["duration"] == "30s"
-    assert state["steps"]["venice_video"]["usage"]["queue_ids"] == {"A": "A", "B": "B"}
-    assert sum(p["image_url"].startswith("data:image/png") for p in client.queues) == 1
-    assert len(client.queues) == (3 if failure == "reject_b" else 2)
+    assert state["steps"]["venice_video"]["usage"]["queue_ids"] == {"A": "A"}
+    assert len(client.queues) == (2 if failure == "reject" else 1)
     assert set(p.name for p in folder.iterdir()) == {
         "manifest.json",
         "image.png",
@@ -197,14 +202,15 @@ def test_resume_b_preserves_a_and_cleans_intermediates(tmp_path, monkeypatch, fa
     assert pipeline.run(folder, adapters)["status"] == "VIDEO_READY"
 
 
-def test_ambiguous_b_is_never_requeued(tmp_path, monkeypatch):
+def test_lost_queue_response_is_resubmitted_once(tmp_path, monkeypatch):
     fake_probe_and_ffmpeg(monkeypatch)
     pipeline, folder = job(tmp_path)
-    client = FakeClient(ambiguous_b=True)
+    client = FakeClient(ambiguous=True)
     adapters = VeniceAdapters(client, config("30s"), pipeline.save).mapping()
-    for _ in range(2):
-        with pytest.raises(ReviewRequired):
-            pipeline.run(folder, adapters)
+    with pytest.raises(ReviewRequired):
+        pipeline.run(folder, adapters)
+    assert len(client.queues) == 1
+    assert pipeline.run(folder, adapters)["status"] == "VIDEO_READY"
     assert len(client.queues) == 2
 
 
@@ -214,12 +220,9 @@ def test_ambiguous_b_is_never_requeued(tmp_path, monkeypatch):
         ("10s", 9, True),
         ("10s", 11, True),
         ("10s", 12, False),
-        ("5s", 4, True),
-        ("5s", 6, True),
-        ("5s", 7, False),
-        ("15s", 14, True),
-        ("15s", 16, True),
-        ("15s", 13, False),
+        ("15s", 15, True),
+        ("20s", 21, True),
+        ("20s", 22, False),
         ("30s", 29, True),
         ("30s", 31, True),
         ("30s", 32, False),
@@ -245,7 +248,7 @@ def test_probe_duration_ranges(monkeypatch, requested, actual, valid):
 
 
 @pytest.mark.skipif(not shutil.which("ffmpeg"), reason="ffmpeg not available")
-def test_real_ffmpeg_two_clips_concat_and_cleanup(tmp_path):
+def test_real_ffmpeg_single_clip_and_cleanup(tmp_path):
     # Synthetic, non-user media; no provider calls or private content involved.
 
     clip = tmp_path / "fixture.mp4"
@@ -260,7 +263,7 @@ def test_real_ffmpeg_two_clips_concat_and_cleanup(tmp_path):
             "-i",
             "color=c=blue:s=64x96:r=5",
             "-t",
-            "15",
+            "30",
             "-c:v",
             "libx264",
             "-pix_fmt",
@@ -268,7 +271,7 @@ def test_real_ffmpeg_two_clips_concat_and_cleanup(tmp_path):
             str(clip),
         ],
         check=True,
-        timeout=30,
+        timeout=60,
     )
     raw = clip.read_bytes()
     pipeline, folder = job(tmp_path / "jobs")
@@ -280,9 +283,10 @@ def test_real_ffmpeg_two_clips_concat_and_cleanup(tmp_path):
     client = Client()
     adapters = VeniceAdapters(client, config("30s"), pipeline.save).mapping()
     assert pipeline.run(folder, adapters)["status"] == "VIDEO_READY"
+    assert len(client.queues) == 1
     assert probe_video(folder / "video-original.mp4", "30s")
     assert not (folder / "clip-A.mp4").exists()
-    assert not (folder / "clip-B.mp4").exists()
+    assert not (folder / "concat.txt").exists()
     assert not (folder / "frame.jpg").exists()
 
 
@@ -360,3 +364,24 @@ def test_ten_seconds_uses_one_queue_and_validates_final(tmp_path, monkeypatch):
     assert len(client.queues) == 1
     assert (folder / "video-original.mp4").exists()
     assert not (folder / "clip-A.mp4").exists()
+
+
+def test_missing_duration_defaults_to_v15_for_validation_and_text():
+    from autoshorts.creative.durations import duration_plan
+    from autoshorts.creative.venice import text_messages
+
+    cfg = {"prompt_inicial": "A fictional landscape", "diretrizes": "Realistic"}
+    assert "duration" not in cfg
+    assert duration_plan(cfg) == ("15s", ["15s"])
+    assert validate_config(cfg) is cfg
+    payload = json.loads(text_messages(cfg)[1]["content"])
+    assert payload["duration"] == payload["clip_duration"] == "15s"
+    assert "duration" not in cfg  # Planning does not silently mutate the caller.
+
+
+@pytest.mark.parametrize("invalid", ["", None])
+def test_explicit_empty_duration_never_uses_default(invalid):
+    from autoshorts.creative.durations import duration_plan
+
+    with pytest.raises(ValueError):
+        duration_plan({"duration": invalid})

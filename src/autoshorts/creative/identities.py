@@ -8,21 +8,14 @@ import sys
 import tempfile
 from pathlib import Path
 
+from autoshorts.creative.durations import duration_plan
+
 SLUG = re.compile(r"[0-9]{2}-[a-z0-9]+(?:-[a-z0-9]+)*")
 INITIAL = (
-    "01-ruiva",
-    "02-gotica",
+    "01-morena-olho-azul",
+    "02-ruiva",
     "03-loirinha-academia",
-    "04-morena-olho-azul",
-    "05-milf-madura",
-    "06-asiatica",
-    "07-negra",
-    "08-latina",
-    "09-cabelo-curto-tomboy",
-    "10-fitness-muscular",
-    "11-natural-sem-make",
-    "12-plus-size-sensual",
-    "13-elegante-classica",
+    "04-latina",
 )
 
 
@@ -125,6 +118,8 @@ class ModelLibrary:
 def prepare_config(config, library):
     card = library.active()
     config = dict(config)
+    # Materialize the shared duration contract without duplicating default logic.
+    config["duration"] = duration_plan(config)[0]
     config["persona"] = card
     # Explicit scene override wins; otherwise use identity preset.
     config["aspect_ratio"] = config.get("aspecto") or card["aspect_ratio"]
@@ -142,7 +137,7 @@ def validate_prompts(config, prompts):
         raise ValueError("Identidade protegida foi alterada ou não está no início.")
     if identity not in prompts.get("motion_prompt", ""):
         raise ValueError("Identidade ausente do prompt de movimento.")
-    if prompts.get("travas") != card["travas"]:
+    if (prompts.get("travas") or []) != (card.get("travas") or []):
         raise ValueError("Travas de identidade foram alteradas.")
 
 

@@ -35,7 +35,7 @@ keys.txt
 secrets.*
 
 # Generated media
-data/
+/data/
 downloads/
 output/
 outputs/
@@ -77,3 +77,6 @@ saida_chatgpt.txt
 
 # Private creative briefs
 config/creative.local*.json
+
+# Local source/test backups (all variants; never versioned)
+*.bak*

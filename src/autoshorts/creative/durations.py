@@ -1,34 +1,52 @@
-"""Duration parsing and provider-sized segmentation; no media or text rewriting."""
+"""Durações fixas aceitas pelo provedor de vídeo."""
 
 import re
 
-MIN_SECONDS = 5
-MAX_SECONDS = 70
-PROVIDER_MAX_SECONDS = 15
-DURATION_OPTIONS = "duration: use um inteiro de 5 a 70 segundos (ex.: 8s)."
+MIN_SECONDS = 10
+MAX_SECONDS = 30
+PROVIDER_MAX_SECONDS = 30
+PROVIDER_DURATIONS = (10, 15, 20, 30)
+DURATION_PRESETS = {"v10": 10, "v15": 15, "v20": 20, "v30": 30}
+DURATION_OPTIONS = "duration: use v10, v15, v20 ou v30."
+
+_PATTERN = re.compile(r"^v?(\d+)s?$", re.IGNORECASE)
+
+
+def parse_seconds(value):
+    if isinstance(value, bool):
+        raise ValueError("duração inválida: use v10, v15, v20 ou v30.")
+    if isinstance(value, int):
+        return value
+    if not isinstance(value, str):
+        raise ValueError("duração inválida: use v10, v15, v20 ou v30.")
+    match = _PATTERN.match(value.strip())
+    if not match:
+        raise ValueError("duração inválida: use v10, v15, v20 ou v30.")
+    return int(match.group(1))
+
+
+def snap_seconds(seconds):
+    for allowed in PROVIDER_DURATIONS:
+        if allowed >= seconds:
+            return allowed
+    return PROVIDER_MAX_SECONDS
 
 
 def normalize_duration(value):
-    if type(value) is int:
-        seconds = value
-    elif isinstance(value, str) and re.fullmatch(r"[0-9]+s?", value):
-        seconds = int(value.removesuffix("s"))
-    else:
-        raise ValueError(DURATION_OPTIONS)
-    if not MIN_SECONDS <= seconds <= MAX_SECONDS:
-        raise ValueError(DURATION_OPTIONS)
-    return f"{seconds}s"
+    seconds = max(MIN_SECONDS, min(MAX_SECONDS, parse_seconds(value)))
+    return f"{snap_seconds(seconds)}s"
 
 
 def duration_plan(config):
-    duration = normalize_duration(config.get("duration", "15s"))
-    seconds = int(duration[:-1])
-    count = (seconds + PROVIDER_MAX_SECONDS - 1) // PROVIDER_MAX_SECONDS
-    base, extra = divmod(seconds, count)
-    parts = [f"{base + (index < extra)}s" for index in range(count)]
-    return duration, parts
+    """Default only a missing key; explicit empty/null values remain invalid."""
+    duration = normalize_duration(config["duration"] if "duration" in config else "v15")
+    return duration, [duration]
 
 
 def duration_bounds(duration):
     seconds = int(normalize_duration(duration)[:-1])
     return seconds - 1, seconds + 1
+
+
+def duracao_efetiva(base):
+    return normalize_duration(base)

@@ -14,6 +14,7 @@ from pathlib import Path
 from autoshorts.creative.identities import ModelLibrary, atomic_json, check_slug
 
 AXES = ("cenarios", "poses", "enquadramentos", "roupa", "intensidade", "luz")
+GENITAL = {"R01", "R02", "R06", "R09", "R12"}
 SURFACES = {"cama", "chao", "assento", "agua", "parede", "qualquer"}
 SIGNATURES = {"cenarios": "cenarios_assinatura", "poses": "poses_assinatura"}
 MAX_ATTEMPTS = 40
@@ -44,6 +45,8 @@ def framing_compatible(scene, framing, pose=None):
 def compatible(scene, pose):
     posture = " ".join([pose.get("en", ""), pose.get("label", ""), *pose["classes"]])
     if SUPPORTED_POSE.search(posture) and not set(scene["classes"]) & SUPPORT:
+        return False
+    if scene.get("so_apoio") and pose.get("postura") == "em_pe":
         return False
     scene_classes = set(scene["classes"]) & SURFACES
     pose_classes = set(pose["classes"]) & SURFACES
@@ -142,30 +145,54 @@ class BriefLibrary:
     def combination(axes):
         return tuple(axes[axis] for axis in AXES)
 
-    def draw(self, records):
+    def draw(self, records, intensidade=None, trava=None, situacao_unica=False):
         available = {}
         for axis, rows in self.axes.items():
-            window = 5 if len(rows) >= 6 else 1
-            recent = {record["axes"][axis] for record in records[-window:]}
+            window = 0 if situacao_unica else (5 if len(rows) >= 6 else 1)
+            recent = (
+                {record["axes"][axis] for record in records[-window:]}
+                if window
+                else set()
+            )
             available[axis] = [
                 row for identifier, row in rows.items() if identifier not in recent
             ]
-            if not available[axis]:
+            if not available[axis] and not (axis == "intensidade" and intensidade is not None):
                 return None, {
                     "reason": "VARIETY_EXHAUSTED",
                     "axis": axis,
                     "attempts": 0,
                 }
+        alvo_nivel = None
+        if intensidade is not None:
+            alvo_nivel = INTENSITIES.get(intensidade.upper(), intensidade).lower()
+            pool = [r for r in available["roupa"] if alvo_nivel in r.get("niveis", [])]
+            if pool:
+                available["roupa"] = pool
+        locked = getattr(self, "_travados", None) or {}
+        if getattr(self, "_trava_path", None) is None:
+            self._trava_path = self.root / "trava" / f"{self.slug}.json"
+        for axis, row in locked.items():
+            if axis != "roupa":
+                available[axis] = [row]
         # Choose scene ONCE. An incompatible pose may never replace the scene.
         scene = self.pick("cenarios", available["cenarios"])
+        roupa = self.pick("roupa", available["roupa"])
+        exige_genital = roupa["id"] in GENITAL
         framings = [
-            row for row in available["enquadramentos"] if framing_compatible(scene, row)
+            row
+            for row in available["enquadramentos"]
+            if framing_compatible(scene, row)
+            and (not exige_genital or row.get("genitais"))
         ]
         framing = self.pick("enquadramentos", framings) if framings else None
         exact = {self.combination(record["axes"]) for record in records}
         reason = "NO_COMPATIBLE_POSE"
+        anterior = records[-1].get("postura") if records else None
         for _attempt in range(1, MAX_ATTEMPTS + 1):
             pose = self.pick("poses", available["poses"])
+            if _attempt <= 12 and anterior and pose.get("postura") == anterior:
+                continue
             if not compatible(scene, pose):
                 continue
             if not framings:
@@ -178,9 +205,51 @@ class BriefLibrary:
                 "cenarios": scene,
                 "poses": pose,
                 "enquadramentos": framing,
+                "roupa": roupa,
             }
-            for axis in ("roupa", "intensidade", "luz"):
+            for axis in ("intensidade", "luz"):
                 chosen[axis] = self.pick(axis, available[axis])
+            if trava:
+                for eixo, valor in trava.items():
+                    alvo = [row for row in self.axes[eixo].values() if row["id"] == valor]
+                    if alvo:
+                        chosen[eixo] = alvo[0]
+            permitido = {
+                axis: row
+                for axis, row in locked.items()
+                if axis != "roupa"
+                or situacao_unica
+                or (alvo_nivel is not None and alvo_nivel in row.get("niveis", []))
+            }
+            if permitido:
+                chosen.update(permitido)
+            elif situacao_unica:
+                self._travados = {
+                    axis: chosen[axis] for axis in ("cenarios", "roupa", "luz")
+                }
+                try:
+                    self._trava_path.parent.mkdir(parents=True, exist_ok=True)
+                    self._trava_path.write_text(
+                        json.dumps(
+                            {
+                                "data": getattr(self, "_trava_data", None)
+                                or __import__("datetime").date.today().isoformat(),
+                                "axes": {
+                                    axis: row["id"]
+                                    for axis, row in self._travados.items()
+                                },
+                            }
+                        )
+                    )
+                    os.chmod(self._trava_path, 0o600)
+                except OSError:
+                    pass
+            if intensidade is not None:
+                nivel = INTENSITIES.get(intensidade.upper(), intensidade).lower()
+                forçado = [row for row in self.axes["intensidade"].values() if row["id"] == intensidade or intensity_level(row) == nivel]
+                if not forçado:
+                    return None, {"reason": "INTENSIDADE_INEXISTENTE"}
+                chosen["intensidade"] = forçado[0]
             axes = {axis: row["id"] for axis, row in chosen.items()}
             if self.combination(axes) in exact:
                 reason = "EXACT_REPEAT"
@@ -203,6 +272,7 @@ class BriefLibrary:
                 "axes": axes,
                 "brief": brief,
                 "movimento": motion,
+                "postura": pose.get("postura"),
             }
             payload["id"] = hashlib.sha256(
                 json.dumps(
@@ -243,9 +313,32 @@ class BriefLibrary:
             )
             self.journal_path.unlink()
 
-    def sample(self, count, *, dry_run=False, queue=False, emit=None):
+    def sample(self, count, *, intensidades=None, trava=None, situacao_unica=False, trava_data=None, dry_run=False, queue=False, emit=None):
         if type(count) is not int or not 1 <= count <= 1000:
             raise ValueError("qtd deve estar entre 1 e 1000.")
+        if intensidades is not None and len(intensidades) != count:
+            raise ValueError("intensidades deve ter o mesmo tamanho de count.")
+        if intensidades:
+            intensidades = [item.upper() for item in intensidades]
+        self._travados = None
+        self._trava_data = trava_data or __import__("datetime").date.today().isoformat()
+        trava_path = self.root / "trava" / f"{self.slug}.json"
+        self._trava_path = trava_path
+        if situacao_unica:
+            try:
+                salvo = json.loads(trava_path.read_text())
+                if salvo.get("data") == self._trava_data:
+                    self._travados = {}
+                    for eixo, ident in salvo["axes"].items():
+                        linha = [
+                            row
+                            for row in self.axes.get(eixo, {}).values()
+                            if row["id"] == ident
+                        ]
+                        if linha:
+                            self._travados[eixo] = linha[0]
+            except (OSError, ValueError, KeyError):
+                self._travados = None
         lock = None
         if not dry_run:
             lock = (self.root / ("." + self.slug + ".lock")).open("a")
@@ -260,7 +353,8 @@ class BriefLibrary:
             records = list(self.history())
             briefs, skipped = [], []
             for index in range(count):
-                brief, failure = self.draw(records)
+                alvo = intensidades[index] if intensidades else None
+                brief, failure = self.draw(records, alvo, trava, situacao_unica)
                 if brief is None:
                     skipped.append({"index": index + 1, **failure})
                     continue
@@ -314,6 +408,9 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description="Sortear briefs sem gerar mídia")
     parser.add_argument("--modelo", required=True)
     parser.add_argument("--qtd", type=int, default=1)
+    parser.add_argument("--intensidades")
+    parser.add_argument("--situacao-unica", action="store_true")
+    parser.add_argument("--trava-data", help="Data AAAA-MM-DD da trava.")
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--fila", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
@@ -324,6 +421,7 @@ def main(argv=None):
         "--models", type=Path, default=Path("/srv/autoshorts/config/models")
     )
     args = parser.parse_args(argv)
+    intensidades = args.intensidades.split(",") if args.intensidades else None
 
     def emit(result):
         if args.json:
@@ -346,7 +444,13 @@ def main(argv=None):
         card = ModelLibrary(args.models).read(args.modelo)
         library = BriefLibrary(args.library, card)
         result = library.sample(
-            args.qtd, dry_run=args.dry_run, queue=args.fila, emit=emit
+            args.qtd,
+            intensidades=intensidades,
+            situacao_unica=args.situacao_unica,
+            trava_data=args.trava_data,
+            dry_run=args.dry_run,
+            queue=args.fila,
+            emit=emit
         )
         if args.fila:
             summary = {k: v for k, v in result.items() if k != "briefs"}
@@ -364,9 +468,10 @@ def main(argv=None):
     except ValueError as exc:
         print(f"Sorteio não concluído: {exc}", file=sys.stderr)
         return 2
-    except (OSError, KeyError, TypeError):
+    except (OSError, KeyError, TypeError) as exc:
         print(
-            "Sorteio não concluído: confira eixos, IDs de assinatura e histórico.",
+            f"Sorteio não concluído: confira eixos, IDs de assinatura e histórico."
+            f" [{type(exc).__name__}: {exc}]",
             file=sys.stderr,
         )
         return 2

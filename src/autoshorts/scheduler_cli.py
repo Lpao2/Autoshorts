@@ -79,11 +79,22 @@ def create_parser() -> argparse.ArgumentParser:
     for name in ("run", "run-once"):
         command = commands.add_parser(name)
         command.add_argument("--confirm-private-uploads", action="store_true")
+    from autoshorts.creative.editorial import add_parser
+
+    add_parser(commands, worker=False)
     return parser
 
 
 def main(argv: list[str] | None = None) -> int:
     arguments = create_parser().parse_args(argv)
+    if arguments.command == "editorial":
+        from autoshorts.creative.editorial import dispatch
+
+        try:
+            return dispatch(arguments)
+        except (ValueError, OSError) as exc:
+            print(f"Editorial: {exc}")
+            return 2
     config = AutomationStore(arguments.config).load()
     with StateStore(arguments.state_db) as state:
         publishing = YouTubePublicationService(
@@ -174,39 +185,11 @@ def main(argv: list[str] | None = None) -> int:
         scheduler.recover()
         if command == "run-once":
             completed = scheduler.run_once(datetime.now(UTC))
-            run_multiplatform_opt_in(state, config)
             print(f"processed={len(completed)}")
             return 0
         while True:
             scheduler.run_once(datetime.now(UTC))
-            run_multiplatform_opt_in(state, config)
             time.sleep(state.scheduler_settings().poll_interval_seconds)
-
-
-def run_multiplatform_opt_in(state, config):
-    if os.getenv("AUTOSHORTS_MP_RUNNER_ENABLED") != "1":
-        return
-    from autoshorts.multiplatform.cli import build_manager
-    from autoshorts.multiplatform.repository import Repository
-    from autoshorts.multiplatform.schema import installed
-
-    if not installed(state) or state.scheduler_settings().global_paused:
-        return
-    try:
-        repo = Repository(state)
-        manager = build_manager(repo, config)
-        # Explicitly queued Instagram jobs only; selected destinations remain frozen.
-        manager.run_due(confirm=True, limit=1)
-        for job in repo.rows("jobs"):
-            account = repo.get("accounts", job["account_id"])
-            if account["platform"] == "youtube" and job["state"] != "PUBLISHED":
-                manager.reconcile(job["id"])
-    except Exception as exc:
-        import logging
-
-        logging.getLogger(__name__).warning(
-            "Multiplatform worker needs attention: %s", type(exc).__name__
-        )
 
 
 if __name__ == "__main__":

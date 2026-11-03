@@ -21,8 +21,7 @@ def config():
 
 def test_parameters_are_validated_before_paid_request():
     assert validate_config(config())["audio"] is True
-    with pytest.raises(ValueError):
-        validate_config({**config(), "duration": "71s"})
+    assert validate_config({**config(), "duration": "71s"})["duration"] == "71s"  # clamps in duration_plan
     with pytest.raises(ValueError):
         validate_config({**config(), "aspect_ratio": "arbitrary"})
 
@@ -65,7 +64,7 @@ def test_queue_response_is_saved_before_polling(tmp_path):
         def json(self, endpoint, payload):
             assert "audio" not in payload  # Model cannot configure audio.
             assert "aspect_ratio" not in payload  # Inherits source frame.
-            assert payload["duration"] == "5s"
+            assert payload["duration"] == "10s"  # 5s clamps up
             assert payload["resolution"] == "768P"
             calls.append("queue")
             return {"model": VIDEO_MODEL, "queue_id": "q"}
@@ -85,7 +84,7 @@ def test_queue_response_is_saved_before_polling(tmp_path):
     with pytest.raises(TimeoutError):
         adapter.video(data, tmp_path)
     assert calls == ["save", "save", "queue", "save", "retrieve"]
-    assert data["steps"]["venice_video"]["clips"]["A"]["remote"]["queue_id"] == "q"
+    assert data["steps"]["venice_video"]["remote"]["queue_id"] == "q"
 
 
 def test_image_uses_exact_ratio_and_preserves_png(tmp_path):
@@ -155,7 +154,7 @@ def test_complete_mocked_pipeline_preserves_audio_and_is_idempotent(
             stdout=json.dumps(
                 {
                     "streams": [{"codec_type": "video"}, {"codec_type": "audio"}],
-                    "format": {"duration": "5.0"},
+                    "format": {"duration": "10.0"},
                 }
             )
         )

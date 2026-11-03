@@ -155,7 +155,9 @@ def get_channel_inventory(
         if path.is_file():
             items.setdefault(
                 row["checksum"],
-                InventoryItem(row["checksum"], "READY", row["youtube_id"], path),
+                InventoryItem(
+                    row["checksum"], "READY", row["youtube_id"], path
+                ),
             )
     return ChannelInventory(publishing_channel_id, tuple(items.values()))
 
@@ -205,7 +207,9 @@ class PipelineChannelProducer:
                 ffprobe_path=self.settings.ffprobe_path,
                 ffmpeg_path=self.settings.ffmpeg_path,
             )
-            self.state.assign_source_to_channel(source_id, context.channel.channel_id)
+            self.state.assign_source_to_channel(
+                source_id, context.channel.channel_id
+            )
         else:
             current = self.state.get_video(source_id)
             if current is not None and current.status is VideoStatus.TRANSCRIBING:
@@ -243,31 +247,14 @@ class PipelineChannelProducer:
             state=self.state,
             provider=GeminiMetadataProvider(),
         )
-        # Optional additive bridge: no new destinations are activated or published.
-        try:
-            from dataclasses import asdict
-
-            from autoshorts.multiplatform.manager import observe_ready
-
-            ready = self.state.get_ready_artifact(source_id)
-            if ready:
-                observe_ready(
-                    self.state,
-                    context.channel.channel_id,
-                    ready.file_path,
-                    asdict(draft),
-                )
-        except Exception as exc:
-            LOGGER.warning(
-                "Multiplatform master registration requires attention: %s",
-                type(exc).__name__,
-            )
         result = draft.status.value
         if draft.review_policy is ReviewPolicy.AUTO_APPROVE:
             service = YouTubePublicationService(
                 self.config, self.state, FilesystemCredentialStore()
             )
-            scheduler = SchedulerService(self.config, self.state, _NoUploadExecutor())
+            scheduler = SchedulerService(
+                self.config, self.state, _NoUploadExecutor()
+            )
             draft, _job = approve_and_enqueue_metadata(
                 draft.draft_id,
                 state=self.state,
@@ -359,7 +346,9 @@ class Orchestrator:
         plans = tuple(self.inspect_channel(item) for item in self.active_channels())
         if dry_run:
             return CycleResult(plans, 0, (), ())
-        cycle_id = self.state.start_orchestrator_cycle(max_productions=max_productions)
+        cycle_id = self.state.start_orchestrator_cycle(
+            max_productions=max_productions
+        )
         outcomes: list[tuple[str, ProductionOutcome]] = []
         errors: list[tuple[str, str]] = []
         started = 0
@@ -391,7 +380,9 @@ class Orchestrator:
                 except Exception as exc:  # a channel must not abort the cycle
                     LOGGER.exception("Channel replenishment failed: %s", channel_id)
                     errors.append((plan.context.channel.name, str(exc)))
-                    self._record(cycle_id, plan, self._failure_result(exc), str(exc))
+                    self._record(
+                        cycle_id, plan, self._failure_result(exc), str(exc)
+                    )
                 finally:
                     self.state.release_orchestrator_lease(channel_id, self.owner)
             self.state.finish_orchestrator_cycle(
@@ -472,7 +463,9 @@ class Orchestrator:
             self.state.release_orchestrator_lease(channel_id, self.owner)
         return CycleResult((plan,), started, tuple(outcomes), tuple(errors))
 
-    def run(self, *, interval_seconds: int = 300, max_productions: int = 1) -> None:
+    def run(
+        self, *, interval_seconds: int = 300, max_productions: int = 1
+    ) -> None:
         if interval_seconds < 1:
             raise ValueError("interval_seconds must be positive.")
         while True:

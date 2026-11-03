@@ -100,10 +100,6 @@ class PublishedMediaRetention:
         return bool(row and row["pending"] == 0)
 
     def _needed_by_unpublished_publication(self, path: Path) -> bool:
-        from autoshorts.multiplatform.manager import master_is_pinned
-
-        if master_is_pinned(self.state, path):
-            return True
         return any(
             publication.status is not PublicationStatus.PUBLISHED
             and publication.video_path.expanduser().resolve(strict=False) == path

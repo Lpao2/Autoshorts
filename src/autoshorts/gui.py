@@ -526,9 +526,6 @@ class AutoShortsWindow:
         notebook.add(catalog, text="Biblioteca de temas")
         notebook.add(publication, text="Publicação YouTube")
         notebook.add(provisioning, text="Provisionamento YouTube")
-        from autoshorts.command_schedule_gui import CommandScheduleTab
-
-        self.command_schedule_tab = CommandScheduleTab(notebook)
         frame.columnconfigure(1, weight=1)
         frame.rowconfigure(9, weight=1)
         frame.rowconfigure(10, weight=1)
@@ -679,12 +676,6 @@ class AutoShortsWindow:
         self._build_catalog_tab(catalog)
         self._build_publication_tab(publication)
         self._build_provisioning_tab(provisioning)
-        from autoshorts.multiplatform.gui import ChannelManagement
-
-        self.channel_management = ChannelManagement(
-            notebook,self.state_db_path,default_automation_config_path()
-        )
-        notebook.add(self.channel_management,text="Gerenciamento de Canais")
         self.poll_id = self.root.after(75, self.poll)
 
     def _provisioning_service(self) -> YouTubeProvisioningService:
