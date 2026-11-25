@@ -1,0 +1,378 @@
+{
+  "global_errors": [],
+  "results": [
+    {
+      "id": "VOXEL-L01-I33",
+      "namespace": "K.MPVoxelCachorroMedioV2",
+      "actions": [
+        "repouso",
+        "atencao",
+        "andar",
+        "sentar",
+        "farejar",
+        "acompanhar_objeto"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I35",
+      "namespace": "K.MPVoxelGatoPeloCurtoV2",
+      "actions": [
+        "repouso",
+        "curiosidade",
+        "caminhar",
+        "sentar",
+        "observar_alvo",
+        "acompanhar_objeto",
+        "farejar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I36",
+      "namespace": "K.MPVoxelGatoPeloLongoV2",
+      "actions": [
+        "repouso",
+        "curiosidade",
+        "caminhar",
+        "sentar",
+        "descansar",
+        "observar_alvo",
+        "acompanhar_objeto"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I37",
+      "namespace": "K.MPVoxelCavaloV2",
+      "actions": [
+        "repouso",
+        "atencao",
+        "caminhar",
+        "observar_alvo",
+        "olhar_lado",
+        "mexer_orelhas",
+        "mover_cauda",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I38",
+      "namespace": "K.MPVoxelVacaV2",
+      "actions": [
+        "repouso",
+        "atencao",
+        "caminhar",
+        "alimentar",
+        "observar_alvo",
+        "mastigar",
+        "mover_orelhas",
+        "mover_cauda",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I39",
+      "namespace": "K.MPVoxelPorcoV2",
+      "actions": [
+        "repouso",
+        "atencao",
+        "caminhar",
+        "farejar_solo",
+        "observar_alvo",
+        "descansar",
+        "mover_orelhas",
+        "mexer_cauda",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I40",
+      "namespace": "K.MPVoxelOvelhaV2",
+      "actions": [
+        "repouso",
+        "atencao",
+        "caminhar",
+        "pastar",
+        "observar_alvo",
+        "descansar",
+        "mover_orelhas",
+        "mover_cauda",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I41",
+      "namespace": "K.MPVoxelCabraV2",
+      "actions": [
+        "repouso",
+        "atencao",
+        "caminhar",
+        "inclinar_cabeca",
+        "apoiar_degrau",
+        "examinar_rocha",
+        "observar_alvo",
+        "mover_orelhas",
+        "mover_cauda",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I42",
+      "namespace": "K.MPVoxelCoelhoV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "orientar_orelhas",
+        "salto_curto",
+        "aterrissar",
+        "observar_alvo",
+        "farejar",
+        "inclinar_cabeca",
+        "descansar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I43",
+      "namespace": "K.MPVoxelCamundongoV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "andar_curto",
+        "farejar",
+        "observar_alvo",
+        "orientar_orelhas",
+        "investigar_semente",
+        "balancar_cauda",
+        "descansar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I44",
+      "namespace": "K.MPVoxelEsquiloV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "orientar_orelhas",
+        "deslocar_solo",
+        "observar_alvo",
+        "investigar_objeto",
+        "segurar_objeto",
+        "examinar_objeto",
+        "devolver_objeto",
+        "balancar_cauda"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I45",
+      "namespace": "K.MPVoxelRaposaV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "orientar_orelhas",
+        "caminhar",
+        "farejar",
+        "observar_alvo",
+        "acompanhar_alvo",
+        "vigiar",
+        "abanar_cauda",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I46",
+      "namespace": "K.MPVoxelLoboV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "orientar_orelhas",
+        "caminhar",
+        "farejar",
+        "observar_alvo",
+        "acompanhar_alvo",
+        "vigiar",
+        "uivar_silencioso",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I47",
+      "namespace": "K.MPVoxelPardalV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "passos_curtos",
+        "inclinar_cabeca",
+        "observar_alvo",
+        "acompanhar_alvo",
+        "bicar_solo",
+        "abrir_asas",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I48",
+      "namespace": "K.MPVoxelCorujaV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "piscar",
+        "olhar_esquerda",
+        "olhar_direita",
+        "varrer_ambiente",
+        "observar_alvo",
+        "abrir_asas",
+        "ajeitar_penas",
+        "acomodar_poleiro"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I49",
+      "namespace": "K.MPVoxelTilapiaV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "nadar_lento",
+        "curva_suave_esquerda",
+        "curva_suave_direita",
+        "observar_alvo",
+        "abrir_nadadeiras",
+        "inspecionar",
+        "flutuar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I50",
+      "namespace": "K.MPVoxelTartarugaAquaticaV2",
+      "actions": [
+        "repousar",
+        "atencao",
+        "caminhar_lento",
+        "estender_pescoco",
+        "recolher_cabeca",
+        "observar_alvo",
+        "piscar",
+        "nadar_lento",
+        "curva_suave_esquerda",
+        "curva_suave_direita",
+        "remar_patas",
+        "parar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I51",
+      "namespace": "K.MPVoxelAguiaV2",
+      "actions": [
+        "repousar_pousada",
+        "atencao",
+        "observar_alvo",
+        "inclinar_cabeca",
+        "abrir_asas",
+        "preparar_voo",
+        "decolar",
+        "voar_planando",
+        "bater_asas",
+        "pousar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I52",
+      "namespace": "K.MPVoxelUrsoV2",
+      "actions": [
+        "respirar",
+        "observar",
+        "farejar",
+        "rugir",
+        "balancar_cauda"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I53",
+      "namespace": "K.MPVoxelLeaoV2",
+      "actions": [
+        "respirar",
+        "observar",
+        "rugir",
+        "balancar_cauda",
+        "vigiar"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I54",
+      "namespace": "K.MPVoxelTigreV2",
+      "actions": [
+        "respirar",
+        "observar",
+        "rosnar",
+        "espreitar",
+        "balancar_cauda"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I55",
+      "namespace": "K.MPVoxelElefanteV2",
+      "actions": [
+        "respirar",
+        "observar",
+        "trombetear",
+        "abanar_orelhas",
+        "balancar_cauda"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I56",
+      "namespace": "K.MPVoxelGirafaV2",
+      "actions": [
+        "respirar",
+        "observar",
+        "alcancar_folhas",
+        "olhar_lados",
+        "balancar_cauda"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I57",
+      "namespace": "K.MPVoxelMacacoPregoV2",
+      "actions": [
+        "respirar",
+        "observar",
+        "acenar",
+        "coçar",
+        "pendurar_cauda"
+      ],
+      "errors": []
+    },
+    {
+      "id": "VOXEL-L01-I58",
+      "namespace": "K.MPVoxelJacareV2",
+      "actions": [
+        "respirar",
+        "observar",
+        "estalar_mandibula",
+        "golpear_cauda",
+        "nadar"
+      ],
+      "errors": []
+    }
+  ]
+}

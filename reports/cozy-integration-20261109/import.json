@@ -1,0 +1,467 @@
+[
+  {
+    "archive": "PERSONAGEM-04-APRESENTADORA-CURIOSA-COZY-3D.zip",
+    "sha256": "986cbee6b691db6086fac24e293a8f0c5709c393b624cc0a28566c55e258ae0d",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I13-personagem-04-apresentadora-curiosa-cozy-3d",
+    "assignment_id": "L01-I13",
+    "item_index": 13,
+    "status": "EXTRACTED",
+    "hashes_verified": 26,
+    "namespaces": [
+      "MPCozyApresentadoraCuriosaV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-05-TECNICA-LABORATORIO-COZY-3D.zip",
+    "sha256": "823dbe14aadec3e27d272a7e1dff28485f2a2ad63b33bf63731564f315e6876e",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I15-personagem-05-tecnica-laboratorio-cozy-3d",
+    "assignment_id": "L01-I15",
+    "item_index": 15,
+    "status": "EXTRACTED",
+    "hashes_verified": 27,
+    "namespaces": [
+      "MPCozyTecnicaLaboratorioV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-06-ENGENHEIRO-MECANICO-COZY-3D.zip",
+    "sha256": "fbe3ed4b10208c47cf0c2d99de04beeb2556789a9e320e0f47ec22da9059695a",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I16-personagem-06-engenheiro-mecanico-cozy-3d",
+    "assignment_id": "L01-I16",
+    "item_index": 16,
+    "status": "EXTRACTED",
+    "hashes_verified": 28,
+    "namespaces": [
+      "MPCozyEngenheiroMecanicoV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-07-TECNICA-ELETRONICA-COZY-3D.zip",
+    "sha256": "3e74ea6213aeb42d19a29224fba3e968d227ddc62ba6ca75abcc045001196f90",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I17-personagem-07-tecnica-eletronica-cozy-3d",
+    "assignment_id": "L01-I17",
+    "item_index": 17,
+    "status": "EXTRACTED",
+    "hashes_verified": 30,
+    "namespaces": [
+      "MPCozyTecnicaEletronicaV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-08-ENGENHEIRA-CIVIL-COZY-3D.zip",
+    "sha256": "c1798918631ed5d9b1aeb25aff4212b23bf6d3f387e2056b9410ab943cd7970e",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I18-personagem-08-engenheira-civil-cozy-3d",
+    "assignment_id": "L01-I18",
+    "item_index": 18,
+    "status": "EXTRACTED",
+    "hashes_verified": 29,
+    "namespaces": [
+      "MPCozyEngenheiraCivilV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-09-PROFISSIONAL-CONSTRUCAO-COZY-3D.zip",
+    "sha256": "1cda8f14e04d8f91703d1ead3ac5ad35684358ad21315441f502c044a5554a3a",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I19-personagem-09-profissional-construcao-cozy-3d",
+    "assignment_id": "L01-I19",
+    "item_index": 19,
+    "status": "EXTRACTED",
+    "hashes_verified": 28,
+    "namespaces": [
+      "MPCozyProfissionalConstrucaoV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-10-MECANICA-MANUTENCAO-COZY-3D.zip",
+    "sha256": "a185750a470c3915b33c9a82ccd262bfa3114c843e0b6c9189e02383f5ba11b4",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I20-personagem-10-mecanica-manutencao-cozy-3d",
+    "assignment_id": "L01-I20",
+    "item_index": 20,
+    "status": "EXTRACTED",
+    "hashes_verified": 29,
+    "namespaces": [
+      "MPCozyMecanicaManutencaoV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-11-ESPECIALISTA-OPTICA-COZY-3D.zip",
+    "sha256": "04c88832f09467a933d66a8c7f5b2475921c623f2a2adbcd5550a4341251a532",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I21-personagem-11-especialista-optica-cozy-3d",
+    "assignment_id": "L01-I21",
+    "item_index": 21,
+    "status": "EXTRACTED",
+    "hashes_verified": 29,
+    "namespaces": [
+      "MPCozyEspecialistaOpticaV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-12-ASTRONOMA-COZY-3D.zip",
+    "sha256": "138970ea6de4bfcd608c6abf21e22c563e81c0181245fb5c81b2847a208450af",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I22-personagem-12-astronoma-cozy-3d",
+    "assignment_id": "L01-I22",
+    "item_index": 22,
+    "status": "EXTRACTED",
+    "hashes_verified": 30,
+    "namespaces": [
+      "MPCozyAtoresNucleoV1",
+      "MPCozyAstronomaV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-13-PILOTO-AERONAUTICO-COZY-3D.zip",
+    "sha256": "cb09d8af13bf340ef5b2d44325d87829f36d1ebbeecb04f9ff0c9d2602771d09",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I23-personagem-13-piloto-aeronautico-cozy-3d",
+    "assignment_id": "L01-I23",
+    "item_index": 23,
+    "status": "EXTRACTED",
+    "hashes_verified": 30,
+    "namespaces": [
+      "MPCozyPilotoAeronauticoV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-14-OPERADORA-INDUSTRIAL-COZY-3D.zip",
+    "sha256": "9e35dba0448ce75bfac765d337d862856f0966b01ff236af0063909734fb65ca",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I24-personagem-14-operadora-industrial-cozy-3d",
+    "assignment_id": "L01-I24",
+    "item_index": 24,
+    "status": "EXTRACTED",
+    "hashes_verified": 30,
+    "namespaces": [
+      "MPCozyAtoresNucleoV1",
+      "MPCozyOperadoraIndustrialV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-15-AGRICULTOR-COZY-3D.zip",
+    "sha256": "505a99ef8ac09c5668b46dc5ed25a243f822bdaebc2633cb087002ab3488cfc0",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I25-personagem-15-agricultor-cozy-3d",
+    "assignment_id": "L01-I25",
+    "item_index": 25,
+    "status": "EXTRACTED",
+    "hashes_verified": 31,
+    "namespaces": [
+      "MPCozyAgricultorV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-16-GEOLOGA-COZY-3D.zip",
+    "sha256": "7f9d29ce0af8dee12052621bc187024eaab8dc10c70ed106465fbbe48e0fa2c9",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I26-personagem-16-geologa-cozy-3d",
+    "assignment_id": "L01-I26",
+    "item_index": 26,
+    "status": "EXTRACTED",
+    "hashes_verified": 30,
+    "namespaces": [
+      "MPCozyGeologaV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-17-PROFISSIONAL-MINERACAO-COZY-3D.zip",
+    "sha256": "9c6ee3d8f749f92347dcfeb4ee53f31667794bc59fb17d0c3ee10baea0fcb2ac",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I27-personagem-17-profissional-mineracao-cozy-3d",
+    "assignment_id": "L01-I27",
+    "item_index": 27,
+    "status": "EXTRACTED",
+    "hashes_verified": 29,
+    "namespaces": [
+      "MPCozyProfissionalMineracaoV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-18-COZINHEIRA-DEMONSTRADORA-COZY-3D.zip",
+    "sha256": "58e17914f5af3a8494895f1543abbcaf2d945d731b7feb8ded38b56a16cfbd8a",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I28-personagem-18-cozinheira-demonstradora-cozy-3d",
+    "assignment_id": "L01-I28",
+    "item_index": 28,
+    "status": "EXTRACTED",
+    "hashes_verified": 29,
+    "namespaces": [
+      "MPCozyCozinheiraDemonstradoraV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-19-TECNICO-ALIMENTOS-COZY-3D.zip",
+    "sha256": "10578e1794cc41e3086a313159f05a8d3dfff90293fd100fcb5786202a6e5147",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I29-personagem-19-tecnico-alimentos-cozy-3d",
+    "assignment_id": "L01-I29",
+    "item_index": 29,
+    "status": "EXTRACTED",
+    "hashes_verified": 29,
+    "namespaces": [
+      "MPCozyTecnicoAlimentosV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-20-PESQUISADORA-BIOMECANICA-COZY-3D.zip",
+    "sha256": "7eda909e5438dda62207cc91f2444c4145285a4416c6e125ac3946cdf280d416",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I30-personagem-20-pesquisadora-biomecanica-cozy-3d",
+    "assignment_id": "L01-I30",
+    "item_index": 30,
+    "status": "EXTRACTED",
+    "hashes_verified": 29,
+    "namespaces": [
+      "MPCozyAtoresNucleoV1",
+      "MPCozyPesquisadoraBiomecanicaV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-21-ATLETA-DEMONSTRADOR-COZY-3D.zip",
+    "sha256": "fdf004bdd16ca678962d815ebe082e0a27b8020f1b37e1f67926fe57f2257c24",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I31-personagem-21-atleta-demonstrador-cozy-3d",
+    "assignment_id": "L01-I31",
+    "item_index": 31,
+    "status": "EXTRACTED",
+    "hashes_verified": 29,
+    "namespaces": [
+      "MPCozyAtoresNucleoV1",
+      "MPCozyAtletaDemonstradorV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-22-RELOJOEIRA-INVENTORA-COZY-3D.zip",
+    "sha256": "a40f2d68126f6d9940d7bbf002050d37edfea2dd5d8a9ebe386ef09603ed62d8",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I32-personagem-22-relojoeira-inventora-cozy-3d",
+    "assignment_id": "L01-I32",
+    "item_index": 32,
+    "status": "EXTRACTED",
+    "hashes_verified": 30,
+    "namespaces": [
+      "MPCozyRelojoeiraInventoraV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-23-CACHORRO-PEQUENO-COZY-3D.zip",
+    "sha256": "b5451761fa2c4898e880d996287917c8d5694d95d08af622ad9fe5ca450f04ad",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I34-personagem-23-cachorro-pequeno-cozy-3d",
+    "assignment_id": "L01-I34",
+    "item_index": 34,
+    "status": "EXTRACTED",
+    "hashes_verified": 32,
+    "namespaces": [
+      "MPCozyCaninosPequenosNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-24-GATO-PELO-LONGO-COZY-3D.zip",
+    "sha256": "381ed426eb0bf3690fcb0c731a0dca64fdf988f5f2b82ba038a0e00a21f98438",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I36-personagem-24-gato-pelo-longo-cozy-3d",
+    "assignment_id": "L01-I36",
+    "item_index": 36,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": [
+      "MPCozyFelinosLongosNucleoV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-25-CAVALO-COZY-3D.zip",
+    "sha256": "cfb1711bfc07614a63d1edef5fee2dca6c4bce46c4d09267095dd4c58998084d",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I37-personagem-25-cavalo-cozy-3d",
+    "assignment_id": "L01-I37",
+    "item_index": 37,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-26-VACA-COZY-3D.zip",
+    "sha256": "7ba0971ae61cfac3bdb7266bb95045474ca74c15431760ec6e8a360a781a63ee",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I38-personagem-26-vaca-cozy-3d",
+    "assignment_id": "L01-I38",
+    "item_index": 38,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-27-PORCO-COZY-3D.zip",
+    "sha256": "023f944636cf45e7f8f11f85ad6f9dca943ec029ee49a52ce3455da53d20d942",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I39-personagem-27-porco-cozy-3d",
+    "assignment_id": "L01-I39",
+    "item_index": 39,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-28-OVELHA-COZY-3D.zip",
+    "sha256": "fcd2d8e26f298e2972e5e2cdd6ec1ae466dd83043a2c542f8c1dff4b6f10f70a",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I40-personagem-28-ovelha-cozy-3d",
+    "assignment_id": "L01-I40",
+    "item_index": 40,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-29-CABRA-COZY-3D.zip",
+    "sha256": "a89cce0edfa87cef393d6027f3031f524238cb1e8810d4cda669c6893f5e51bf",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I41-personagem-29-cabra-cozy-3d",
+    "assignment_id": "L01-I41",
+    "item_index": 41,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-30-COELHO-COZY-3D.zip",
+    "sha256": "688a8c442b3e93aa3c3623b7a34c6305ece138939f6fd34efa6bab01e03966fd",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I42-personagem-30-coelho-cozy-3d",
+    "assignment_id": "L01-I42",
+    "item_index": 42,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-31-CAMUNDONGO-COZY-3D.zip",
+    "sha256": "e9a9313b1aa0aeab7ea3a7d2a5de8ed53222dd21df7534a4d615d014e35f0632",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I43-personagem-31-camundongo-cozy-3d",
+    "assignment_id": "L01-I43",
+    "item_index": 43,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-32-ESQUILO-COZY-3D.zip",
+    "sha256": "fe4a6c94781d59048ed004dfb21133634f6d52a0c48bffb305726689169415dc",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I44-personagem-32-esquilo-cozy-3d",
+    "assignment_id": "L01-I44",
+    "item_index": 44,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": [
+      "MPCozyCastanhaCenarioV1"
+    ]
+  },
+  {
+    "archive": "PERSONAGEM-33-RAPOSA-COZY-3D.zip",
+    "sha256": "2922b9574abad61bbde2d7532332fb24f330dc7fb7f792fd25759efe82aa23d1",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I45-personagem-33-raposa-cozy-3d",
+    "assignment_id": "L01-I45",
+    "item_index": 45,
+    "status": "EXTRACTED",
+    "hashes_verified": 31,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-34-LOBO-COZY-3D.zip",
+    "sha256": "00c22c23610658b5f92872f35edaffe1e2d32e5ee2a63953e915400a2d321a25",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I46-personagem-34-lobo-cozy-3d",
+    "assignment_id": "L01-I46",
+    "item_index": 46,
+    "status": "EXTRACTED",
+    "hashes_verified": 34,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-35-PARDAL-COZY-3D.zip",
+    "sha256": "de33f7f9687fd6530b950b40c83390534fcba3821d4bec56b83a2c444288c0dd",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I47-personagem-35-pardal-cozy-3d",
+    "assignment_id": "L01-I47",
+    "item_index": 47,
+    "status": "EXTRACTED",
+    "hashes_verified": 0,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-36-CORUJA-COZY-3D (1).zip",
+    "sha256": "171ac631d3c639aa5ed7b72b361af04c7eb7e02226d109dcbf7134fa1898525c",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I48-personagem-36-coruja-cozy-3d-(1)",
+    "assignment_id": "L01-I48",
+    "item_index": 48,
+    "status": "EXTRACTED",
+    "hashes_verified": 36,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-36-CORUJA-COZY-3D.zip",
+    "status": "DUPLICATE",
+    "same_as": "PERSONAGEM-36-CORUJA-COZY-3D (1).zip"
+  },
+  {
+    "archive": "PERSONAGEM-37-TILAPIA-COZY-3D (1).zip",
+    "sha256": "fa318a6a4ca20e1fdfe33fb80dd284fc4beee0254e2d8f6a26192051bba19c60",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I49-personagem-37-tilapia-cozy-3d-(1)",
+    "assignment_id": "L01-I49",
+    "item_index": 49,
+    "status": "EXTRACTED",
+    "hashes_verified": 35,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-37-TILAPIA-COZY-3D.zip",
+    "status": "DUPLICATE",
+    "same_as": "PERSONAGEM-37-TILAPIA-COZY-3D (1).zip"
+  },
+  {
+    "archive": "PERSONAGEM-38-TARTARUGA-AQUATICA-COZY-FACETADA-3D (1).zip",
+    "sha256": "e3f60707fc6bf7bab2cb492c8676ce9b56dcf564a8899b65892e13ff663c257e",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I50-personagem-38-tartaruga-aquatica-cozy-facetada-3d-(1)",
+    "assignment_id": "L01-I50",
+    "item_index": 50,
+    "status": "EXTRACTED",
+    "hashes_verified": 37,
+    "namespaces": []
+  },
+  {
+    "archive": "PERSONAGEM-38-TARTARUGA-AQUATICA-COZY-FACETADA-3D.zip",
+    "status": "DUPLICATE",
+    "same_as": "PERSONAGEM-38-TARTARUGA-AQUATICA-COZY-FACETADA-3D (1).zip"
+  },
+  {
+    "archive": "PILOTO-01-APRESENTADOR-COZY-3D.zip",
+    "sha256": "26ba7002bef9ba17fe3a365279f26bac8628c7b7d0326b864998fe3654c22646",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I14-piloto-01-apresentador-cozy-3d",
+    "assignment_id": "L01-I14",
+    "item_index": 14,
+    "status": "EXTRACTED",
+    "hashes_verified": 24,
+    "namespaces": [
+      "MPCozyApresentadorCuriosoV1",
+      "MPCozyAtoresNucleoV1"
+    ]
+  },
+  {
+    "archive": "PILOTO-02-CACHORRO-MEDIO-COZY-3D.zip",
+    "sha256": "1e63acef8213c0f423b3ce4ee770f32f411e360fac27ecf1d5fa1c49c9a32568",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I33-piloto-02-cachorro-medio-cozy-3d",
+    "assignment_id": "L01-I33",
+    "item_index": 33,
+    "status": "EXTRACTED",
+    "hashes_verified": 27,
+    "namespaces": [
+      "MPCozyCaninosNucleoV1"
+    ]
+  },
+  {
+    "archive": "PILOTO-03-GATO-PELO-CURTO-COZY-3D.zip",
+    "sha256": "dd2eab59b85ef85520137b11e1688205617098b287593d248dc33798dad10d39",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I35-piloto-03-gato-pelo-curto-cozy-3d",
+    "assignment_id": "L01-I35",
+    "item_index": 35,
+    "status": "EXTRACTED",
+    "hashes_verified": 26,
+    "namespaces": [
+      "MPCozyFelinosNucleoV1"
+    ]
+  }
+]

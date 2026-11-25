@@ -1,0 +1,9 @@
+{
+  "suite": "unittest discover -s experiments/voice-director-v04/listening-v01 -p test_*.py -v",
+  "final_tests": 7,
+  "failures": 0,
+  "errors": 0,
+  "initial_test_issue": "Teste de recusa da raiz esperava FileExistsError; contrato retorna ValueError. Expectativa corrigida antes da execução final.",
+  "synthesis_tests": "Não simulados. Somente cinco chamadas reais autorizadas.",
+  "measurement_unit_test": "PCM sintético apenas em memória, não entregue como áudio de voz."
+}

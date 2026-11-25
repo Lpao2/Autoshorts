@@ -1,0 +1,182 @@
+[
+  {
+    "channel": "grana-clara",
+    "topic": "Mecanismo térmico de impressão de comprovantes em maquininhas e caixas eletrônicos sem uso de tinta",
+    "environment": "C05-P4",
+    "namespace": "K.MPTerminalPagamentoV1",
+    "actor": "K.MPApresentadorCuriosoV1",
+    "actions": [],
+    "context_bytes": 142775
+  },
+  {
+    "channel": "eureca-rapida",
+    "topic": "# EURECA RÁPIDA — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado no\ndesenvolvimento e seleção de pautas para o Eureca Rápida.\n\nO canal revela a engenh",
+    "environment": "C17-P2",
+    "namespace": "K.MPTravasCotidianoV1",
+    "actor": "K.MPApresentadoraCuriosaV1",
+    "actions": [],
+    "context_bytes": 142657
+  },
+  {
+    "channel": "lente-aberta",
+    "topic": "Como a reflexão interna total mantém a luz presa dentro de uma fibra óptica",
+    "environment": "C09-P5",
+    "namespace": "K.MPPrismasFibrasV1",
+    "actor": "K.MPEspecialistaOpticaV1",
+    "actions": [],
+    "context_bytes": 148506
+  },
+  {
+    "channel": "motor-aberto",
+    "topic": "Como o conversor de torque transmite força sem contato mecânico direto",
+    "environment": "C10-P2",
+    "namespace": "K.MPTransmissaoV1",
+    "actor": "K.MPMecanicaManutencaoV1",
+    "actions": [],
+    "context_bytes": 151265
+  },
+  {
+    "channel": "energia-em-giro",
+    "topic": "Conversão de energia cinética de jatos de alta velocidade em energia mecânica rotativa na turbina Pelton através do impacto e deflexão em conchas de dupla cuba",
+    "environment": "C06-P1",
+    "namespace": "K.MPHidreletricaV1",
+    "actor": "K.MPEngenheiroMecanicoV1",
+    "actions": [
+      "K.MPFluxoEnergiaV1"
+    ],
+    "context_bytes": 162828
+  },
+  {
+    "channel": "voo-por-dentro",
+    "topic": "Como os ailerons controlam a rolagem e fazem o avião fazer curvas",
+    "environment": "C12-P2",
+    "namespace": "K.MPAerodinamicaAsasV1",
+    "actor": "K.MPPilotoAeronauticoV1",
+    "actions": [],
+    "context_bytes": 154767
+  },
+  {
+    "channel": "casa-em-corte",
+    "topic": "Como a água ganha pressão da caixa-d'água até a torneira pela diferença de altura e gravidade",
+    "environment": "C04-P5",
+    "namespace": "K.MPInstalacoesV1",
+    "actor": "K.MPEngenheiraCivilV1",
+    "actions": [],
+    "context_bytes": 156244
+  },
+  {
+    "channel": "campo-em-camadas",
+    "topic": "Formação do bulbo úmido na irrigação por gotejamento",
+    "environment": "C18-P2",
+    "namespace": "K.MPIrrigacaoV1",
+    "actor": "K.MPAgricultorV1",
+    "actions": [],
+    "context_bytes": 149492
+  },
+  {
+    "channel": "fabrica-aberta",
+    "topic": "Funcionamento interno de uma máquina injetora de plástico",
+    "environment": "C15-P3",
+    "namespace": "K.MPInjecaoExtrusaoV1",
+    "actor": "K.MPOperadoraIndustrialV1",
+    "actions": [
+      "K.MPCorteInternoProgressivoV1"
+    ],
+    "context_bytes": 161568
+  },
+  {
+    "channel": "colheita-3d",
+    "topic": "# COLHEITA 3D — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem máquinas agrícolas, mecanização rural,\nengenharia mecânica aplicada à agricultura\ne ",
+    "environment": "C03-P1",
+    "namespace": "K.MPTalhaoV1",
+    "actor": "K.MPAgricultorV1",
+    "actions": [],
+    "context_bytes": 152604
+  },
+  {
+    "channel": "prato-limpo",
+    "topic": "# PRATO LIMPO — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem engenharia de alimentos, equipamentos\nde processamento alimentício e tecnologias\nind",
+    "environment": "C14-P1",
+    "namespace": "K.MPLeiteV1",
+    "actor": "K.MPTecnicoAlimentosV1",
+    "actions": [],
+    "context_bytes": 167321
+  },
+  {
+    "channel": "do-fundo-da-terra",
+    "topic": "# DO FUNDO DA TERRA — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem geologia, recursos minerais, mineração,\nescavação, beneficiamento e engenharia",
+    "environment": "C08-P5",
+    "namespace": "K.MPBeneficiamentoMineralV1",
+    "actor": "K.MPGeologaV1",
+    "actions": [],
+    "context_bytes": 162552
+  },
+  {
+    "channel": "estrutura-viva",
+    "topic": "# ESTRUTURA VIVA — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem engenharia estrutural, resistência dos materiais,\nestática, estabilidade e compor",
+    "environment": "C13-P4",
+    "namespace": "K.MPEstruturaEdificioV1",
+    "actor": "K.MPProfissionalConstrucaoV1",
+    "actions": [],
+    "context_bytes": 156821
+  },
+  {
+    "channel": "canos-e-fluxos",
+    "topic": "# CANOS E FLUXOS — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem mecânica dos fluidos, hidráulica, pneumática,\nbombas, válvulas, tubulações e sist",
+    "environment": "C02-P4",
+    "namespace": "K.MPPneumaticaV1",
+    "actor": "K.MPEngenheiraCivilV1",
+    "actions": [
+      "K.MPValvulaMolaV1",
+      "K.MPRotorBombaV1"
+    ],
+    "context_bytes": 178440
+  },
+  {
+    "channel": "cidade-por-dentro",
+    "topic": "# CIDADE POR DENTRO — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem infraestrutura urbana, redes de serviços,\ntransportes, saneamento e sistemas f",
+    "environment": "C20-P2",
+    "namespace": "K.MPSaneamentoUrbanoV1",
+    "actor": "K.MPEngenheiraCivilV1",
+    "actions": [
+      "K.MPCorteInternoProgressivoV1"
+    ],
+    "context_bytes": 167449
+  },
+  {
+    "channel": "cronosfera",
+    "topic": "# CRONOSFERA — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem história da engenharia, máquinas históricas,\ninvenções mecânicas e evolução tecnológi",
+    "environment": "C16-P4",
+    "namespace": "K.MPMoinhosHistoricosV1",
+    "actor": "K.MPRelojoeiraInventoraV1",
+    "actions": [],
+    "context_bytes": 156850
+  },
+  {
+    "channel": "fabrica-em-movimento",
+    "topic": "# FÁBRICA EM MOVIMENTO — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem automação industrial, robótica, controle\nde processos discretos, linhas de ",
+    "environment": "C11-P5",
+    "namespace": "K.MPControleProcessoV1",
+    "actor": "K.MPOperadoraIndustrialV1",
+    "actions": [],
+    "context_bytes": 161714
+  },
+  {
+    "channel": "biomecanica-em-foco",
+    "topic": "# BIOMECÂNICA EM FOCO — DIRETRIZES EDITORIAIS\n\n## 1. IDENTIDADE E MISSÃO\n\nVocê atua como diretor editorial especializado\nem biomecânica humana, anatomia funcional,\ncinesiologia, mecânica do movimento\n",
+    "environment": "C07-P4",
+    "namespace": "K.MPMovimentoEsportivoV1",
+    "actor": "K.MPPesquisadoraBiomecanicaV1",
+    "actions": [],
+    "context_bytes": 158982
+  },
+  {
+    "channel": "tropa-pixel",
+    "topic": "Produzir vídeos educativos sobre mecanismos e construções voxel. Priorizar os seguintes objetos e sistemas: elevadores, guindastes, fazendas automáticas e sistemas de transporte em blocos. Cada vídeo ",
+    "environment": "C19-P3",
+    "namespace": "K.MPFazendaAutomatizadaVoxelV1",
+    "actor": "K.MPMecanicaManutencaoV1",
+    "actions": [],
+    "context_bytes": 130758
+  }
+]

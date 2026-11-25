@@ -1,0 +1,1019 @@
+{
+  "schema_version": 1,
+  "created_date": "2026-11-06",
+  "confirmed_channels": 20,
+  "requested_channels": 21,
+  "pending_channel_21": "Não identificado no catálogo; não criar identidade ou ativar conta por suposição.",
+  "status_values": [
+    "PROPOSED",
+    "IN_PROGRESS",
+    "READY_FOR_VISUAL_REVIEW",
+    "APPROVED",
+    "REGISTERED",
+    "BLOCKED"
+  ],
+  "assignments": [
+    {
+      "assignment_id": "C01-P1",
+      "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+      "youtube_channel_id": "UCBQp-H6k8qxvtQOwMIWizYg",
+      "channel": "Engenharia em 3D",
+      "package": "Oficina técnica",
+      "themes": "polias, engrenagens e rolamentos",
+      "status": "APPROVED",
+      "asset_package_id": "mp-oficina-v1"
+    },
+    {
+      "assignment_id": "C01-P2",
+      "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+      "youtube_channel_id": "UCBQp-H6k8qxvtQOwMIWizYg",
+      "channel": "Engenharia em 3D",
+      "package": "Laboratório de eletrônica",
+      "themes": "resistor e LED; fontes e sinais",
+      "status": "READY_FOR_VISUAL_REVIEW",
+      "asset_package_id": "mp-eletronica-v1"
+    },
+    {
+      "assignment_id": "C01-P3",
+      "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+      "youtube_channel_id": "UCBQp-H6k8qxvtQOwMIWizYg",
+      "channel": "Engenharia em 3D",
+      "package": "Bancada de fluidos",
+      "themes": "bombas, válvulas e pressão",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C01-P4",
+      "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+      "youtube_channel_id": "UCBQp-H6k8qxvtQOwMIWizYg",
+      "channel": "Engenharia em 3D",
+      "package": "Mesa de estruturas",
+      "themes": "treliças, alavancas e distribuição de forças",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C01-P5",
+      "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+      "youtube_channel_id": "UCBQp-H6k8qxvtQOwMIWizYg",
+      "channel": "Engenharia em 3D",
+      "package": "Bancada de instrumentação",
+      "themes": "sensores, medição e controle",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C02-P1",
+      "channel_id": "dbe07196-ee08-5f21-ba55-54912b12a32e",
+      "youtube_channel_id": "UCkk5QMiMICKlF6zLdQoul2w",
+      "channel": "Canos e Fluxos",
+      "package": "Circuito hidráulico transparente",
+      "themes": "vazão, perdas de carga e ramificações",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C02-P2",
+      "channel_id": "dbe07196-ee08-5f21-ba55-54912b12a32e",
+      "youtube_channel_id": "UCkk5QMiMICKlF6zLdQoul2w",
+      "channel": "Canos e Fluxos",
+      "package": "Sala de bombas",
+      "themes": "bomba centrífuga, sucção e recalque",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C02-P3",
+      "channel_id": "dbe07196-ee08-5f21-ba55-54912b12a32e",
+      "youtube_channel_id": "UCkk5QMiMICKlF6zLdQoul2w",
+      "channel": "Canos e Fluxos",
+      "package": "Bancada de válvulas",
+      "themes": "retenção, esfera e alívio em corte",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C02-P4",
+      "channel_id": "dbe07196-ee08-5f21-ba55-54912b12a32e",
+      "youtube_channel_id": "UCkk5QMiMICKlF6zLdQoul2w",
+      "channel": "Canos e Fluxos",
+      "package": "Central pneumática",
+      "themes": "compressor, reservatório e cilindro",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C02-P5",
+      "channel_id": "dbe07196-ee08-5f21-ba55-54912b12a32e",
+      "youtube_channel_id": "UCkk5QMiMICKlF6zLdQoul2w",
+      "channel": "Canos e Fluxos",
+      "package": "Hidráulica de potência",
+      "themes": "bomba, distribuidor e atuador",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C03-P1",
+      "channel_id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+      "youtube_channel_id": "UClQWWPnEM94GAM0Rqo4W-yQ",
+      "channel": "Colheita 3D",
+      "package": "Talhão mecanizado",
+      "themes": "tratores, implementos e tração",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C03-P2",
+      "channel_id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+      "youtube_channel_id": "UClQWWPnEM94GAM0Rqo4W-yQ",
+      "channel": "Colheita 3D",
+      "package": "Colheitadeira em corte",
+      "themes": "corte, trilha e separação de grãos",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C03-P3",
+      "channel_id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+      "youtube_channel_id": "UClQWWPnEM94GAM0Rqo4W-yQ",
+      "channel": "Colheita 3D",
+      "package": "Plantio de precisão",
+      "themes": "dosador, semente e sulcador",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C03-P4",
+      "channel_id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+      "youtube_channel_id": "UClQWWPnEM94GAM0Rqo4W-yQ",
+      "channel": "Colheita 3D",
+      "package": "Silo e secagem",
+      "themes": "aeração, elevador e transporte de grãos",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C03-P5",
+      "channel_id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+      "youtube_channel_id": "UClQWWPnEM94GAM0Rqo4W-yQ",
+      "channel": "Colheita 3D",
+      "package": "Estufa agrícola",
+      "themes": "ventilação, estrutura e controle ambiental",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C04-P1",
+      "channel_id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+      "youtube_channel_id": "UCkARgoUN74loenQfFg-h9DA",
+      "channel": "Casa em Corte",
+      "package": "Casa modular seccionada",
+      "themes": "paredes, lajes e camadas construtivas",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C04-P2",
+      "channel_id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+      "youtube_channel_id": "UCkARgoUN74loenQfFg-h9DA",
+      "channel": "Casa em Corte",
+      "package": "Cozinha e área de serviço",
+      "themes": "geladeira, máquina de lavar e exaustão",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C04-P3",
+      "channel_id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+      "youtube_channel_id": "UCkARgoUN74loenQfFg-h9DA",
+      "channel": "Casa em Corte",
+      "package": "Banheiro hidráulico",
+      "themes": "sifão, caixa de descarga e ralos",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C04-P4",
+      "channel_id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+      "youtube_channel_id": "UCkARgoUN74loenQfFg-h9DA",
+      "channel": "Casa em Corte",
+      "package": "Conforto térmico",
+      "themes": "isolamento, janela e ar-condicionado",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C04-P5",
+      "channel_id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+      "youtube_channel_id": "UCkARgoUN74loenQfFg-h9DA",
+      "channel": "Casa em Corte",
+      "package": "Instalações residenciais",
+      "themes": "percursos conceituais de água e eletricidade",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C05-P1",
+      "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+      "youtube_channel_id": "UCnPVVz0pFpN0qSJc7mSrr5Q",
+      "channel": "Grana Clara",
+      "package": "Caixa eletrônico em corte",
+      "themes": "transporte de cédulas e sensores",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C05-P2",
+      "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+      "youtube_channel_id": "UCnPVVz0pFpN0qSJc7mSrr5Q",
+      "channel": "Grana Clara",
+      "package": "Contagem e triagem",
+      "themes": "roletes, separação e detecção de espessura",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C05-P3",
+      "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+      "youtube_channel_id": "UCnPVVz0pFpN0qSJc7mSrr5Q",
+      "channel": "Grana Clara",
+      "package": "Cofres e fechaduras",
+      "themes": "travas e mecanismos genéricos em corte",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C05-P4",
+      "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+      "youtube_channel_id": "UCnPVVz0pFpN0qSJc7mSrr5Q",
+      "channel": "Grana Clara",
+      "package": "Terminal de pagamento",
+      "themes": "teclas, chip e comunicação conceitual",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C05-P5",
+      "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+      "youtube_channel_id": "UCnPVVz0pFpN0qSJc7mSrr5Q",
+      "channel": "Grana Clara",
+      "package": "Produção de cédulas e moedas",
+      "themes": "impressão, cunhagem e inspeção genéricas",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C06-P1",
+      "channel_id": "8da4d031-8e02-5c10-a725-381290b6b16a",
+      "youtube_channel_id": "UCXEER2imtvon7vcx_ZoglXQ",
+      "channel": "Energia em Giro",
+      "package": "Hidrelétrica seccionada",
+      "themes": "conduto, turbina e gerador",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C06-P2",
+      "channel_id": "8da4d031-8e02-5c10-a725-381290b6b16a",
+      "youtube_channel_id": "UCXEER2imtvon7vcx_ZoglXQ",
+      "channel": "Energia em Giro",
+      "package": "Parque eólico",
+      "themes": "pás, nacele e transmissão",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C06-P3",
+      "channel_id": "8da4d031-8e02-5c10-a725-381290b6b16a",
+      "youtube_channel_id": "UCXEER2imtvon7vcx_ZoglXQ",
+      "channel": "Energia em Giro",
+      "package": "Gerador eletromagnético",
+      "themes": "rotor, estator e indução",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C06-P4",
+      "channel_id": "8da4d031-8e02-5c10-a725-381290b6b16a",
+      "youtube_channel_id": "UCXEER2imtvon7vcx_ZoglXQ",
+      "channel": "Energia em Giro",
+      "package": "Usina térmica",
+      "themes": "caldeira, turbina e condensador",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C06-P5",
+      "channel_id": "8da4d031-8e02-5c10-a725-381290b6b16a",
+      "youtube_channel_id": "UCXEER2imtvon7vcx_ZoglXQ",
+      "channel": "Energia em Giro",
+      "package": "Sistema fotovoltaico",
+      "themes": "células, inversor e armazenamento",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C07-P1",
+      "channel_id": "2db803c6-840a-5604-ab7e-a37c1e08bcf1",
+      "youtube_channel_id": "UCzPnvGtL8FDIVHZBA_kJVvQ",
+      "channel": "Biomecânica em Foco",
+      "package": "Articulações em corte",
+      "themes": "joelho, ombro e amplitude",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C07-P2",
+      "channel_id": "2db803c6-840a-5604-ab7e-a37c1e08bcf1",
+      "youtube_channel_id": "UCzPnvGtL8FDIVHZBA_kJVvQ",
+      "channel": "Biomecânica em Foco",
+      "package": "Músculos e tendões",
+      "themes": "tração, inserções e alavancas",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C07-P3",
+      "channel_id": "2db803c6-840a-5604-ab7e-a37c1e08bcf1",
+      "youtube_channel_id": "UCzPnvGtL8FDIVHZBA_kJVvQ",
+      "channel": "Biomecânica em Foco",
+      "package": "Laboratório de marcha",
+      "themes": "pé, tornozelo e distribuição de carga",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C07-P4",
+      "channel_id": "2db803c6-840a-5604-ab7e-a37c1e08bcf1",
+      "youtube_channel_id": "UCzPnvGtL8FDIVHZBA_kJVvQ",
+      "channel": "Biomecânica em Foco",
+      "package": "Movimento esportivo",
+      "themes": "salto, pedalada e cadeia cinética",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C07-P5",
+      "channel_id": "2db803c6-840a-5604-ab7e-a37c1e08bcf1",
+      "youtube_channel_id": "UCzPnvGtL8FDIVHZBA_kJVvQ",
+      "channel": "Biomecânica em Foco",
+      "package": "Próteses e órteses",
+      "themes": "dobradiças, apoio e amortecimento conceituais",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C08-P1",
+      "channel_id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+      "youtube_channel_id": "UClfUJMVhOvDcupmf9K4iNUw",
+      "channel": "Do Fundo da Terra",
+      "package": "Terreno geológico em corte",
+      "themes": "estratos, falhas e minerais",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C08-P2",
+      "channel_id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+      "youtube_channel_id": "UClfUJMVhOvDcupmf9K4iNUw",
+      "channel": "Do Fundo da Terra",
+      "package": "Mina subterrânea",
+      "themes": "galerias, escoramento e ventilação conceituais",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C08-P3",
+      "channel_id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+      "youtube_channel_id": "UClfUJMVhOvDcupmf9K4iNUw",
+      "channel": "Do Fundo da Terra",
+      "package": "Mineração a céu aberto",
+      "themes": "bancadas, carregamento e transporte",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C08-P4",
+      "channel_id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+      "youtube_channel_id": "UClfUJMVhOvDcupmf9K4iNUw",
+      "channel": "Do Fundo da Terra",
+      "package": "Perfuração e sondagem",
+      "themes": "broca, haste e testemunho",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C08-P5",
+      "channel_id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+      "youtube_channel_id": "UClfUJMVhOvDcupmf9K4iNUw",
+      "channel": "Do Fundo da Terra",
+      "package": "Beneficiamento mineral",
+      "themes": "britador, peneira e separação",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C09-P1",
+      "channel_id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+      "youtube_channel_id": "UC7YrH40Ty-POs_ld6_yPNNA",
+      "channel": "Lente Aberta",
+      "package": "Bancada óptica",
+      "themes": "lentes, foco e formação de imagem",
+      "status": "READY_FOR_VISUAL_REVIEW",
+      "asset_package_id": "mp-optica-v1",
+      "review_episode": "optica-pacote-v1-demo",
+      "technical_review": "camera_motion_corrections_pending"
+    },
+    {
+      "assignment_id": "C09-P2",
+      "channel_id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+      "youtube_channel_id": "UC7YrH40Ty-POs_ld6_yPNNA",
+      "channel": "Lente Aberta",
+      "package": "Observatório",
+      "themes": "telescópio, montagem e orientação",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C09-P3",
+      "channel_id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+      "youtube_channel_id": "UC7YrH40Ty-POs_ld6_yPNNA",
+      "channel": "Lente Aberta",
+      "package": "Câmera em corte",
+      "themes": "lente, diafragma e sensor",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C09-P4",
+      "channel_id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+      "youtube_channel_id": "UC7YrH40Ty-POs_ld6_yPNNA",
+      "channel": "Lente Aberta",
+      "package": "Microscopia",
+      "themes": "objetiva, ocular e iluminação",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C09-P5",
+      "channel_id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+      "youtube_channel_id": "UC7YrH40Ty-POs_ld6_yPNNA",
+      "channel": "Lente Aberta",
+      "package": "Prismas e fibras",
+      "themes": "refração, dispersão e reflexão interna",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C10-P1",
+      "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+      "youtube_channel_id": "UCtHbRd3N4O36l8AbQJ3Yc2g",
+      "channel": "Motor Aberto",
+      "package": "Motor de combustão em corte",
+      "themes": "pistão, válvulas e virabrequim",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C10-P2",
+      "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+      "youtube_channel_id": "UCtHbRd3N4O36l8AbQJ3Yc2g",
+      "channel": "Motor Aberto",
+      "package": "Transmissão e diferencial",
+      "themes": "marchas, embreagem e curvas",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C10-P3",
+      "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+      "youtube_channel_id": "UCtHbRd3N4O36l8AbQJ3Yc2g",
+      "channel": "Motor Aberto",
+      "package": "Motor elétrico seccionado",
+      "themes": "rotor, estator e campo",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C10-P4",
+      "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+      "youtube_channel_id": "UCtHbRd3N4O36l8AbQJ3Yc2g",
+      "channel": "Motor Aberto",
+      "package": "Turbo e admissão",
+      "themes": "compressor, turbina e intercooler",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C10-P5",
+      "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+      "youtube_channel_id": "UCtHbRd3N4O36l8AbQJ3Yc2g",
+      "channel": "Motor Aberto",
+      "package": "Lubrificação e arrefecimento",
+      "themes": "bomba de óleo, galerias e radiador",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C11-P1",
+      "channel_id": "c54d4cd9-7c5a-503a-ac06-eb2b018a776d",
+      "youtube_channel_id": "UClRX0-L7gjxHQrq7Lh-1XRQ",
+      "channel": "Fábrica em Movimento",
+      "package": "Linha de montagem",
+      "themes": "estações, esteiras e sequência",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C11-P2",
+      "channel_id": "c54d4cd9-7c5a-503a-ac06-eb2b018a776d",
+      "youtube_channel_id": "UClRX0-L7gjxHQrq7Lh-1XRQ",
+      "channel": "Fábrica em Movimento",
+      "package": "Célula robótica",
+      "themes": "garra, alcance e montagem",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C11-P3",
+      "channel_id": "c54d4cd9-7c5a-503a-ac06-eb2b018a776d",
+      "youtube_channel_id": "UClRX0-L7gjxHQrq7Lh-1XRQ",
+      "channel": "Fábrica em Movimento",
+      "package": "Triagem automatizada",
+      "themes": "sensor, desvio e separação",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C11-P4",
+      "channel_id": "c54d4cd9-7c5a-503a-ac06-eb2b018a776d",
+      "youtube_channel_id": "UClRX0-L7gjxHQrq7Lh-1XRQ",
+      "channel": "Fábrica em Movimento",
+      "package": "Logística intrafabril",
+      "themes": "transportador, pallet e armazém",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C11-P5",
+      "channel_id": "c54d4cd9-7c5a-503a-ac06-eb2b018a776d",
+      "youtube_channel_id": "UClRX0-L7gjxHQrq7Lh-1XRQ",
+      "channel": "Fábrica em Movimento",
+      "package": "Controle de processo",
+      "themes": "sensores, atuadores e sincronização",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C12-P1",
+      "channel_id": "6b731389-e4fc-5751-a4b8-6031a2e91878",
+      "youtube_channel_id": "UCbCDnAqnIMTz3KwClxufpEg",
+      "channel": "Voo por Dentro",
+      "package": "Hangar e avião seccionado",
+      "themes": "estrutura, comandos e sistemas",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C12-P2",
+      "channel_id": "6b731389-e4fc-5751-a4b8-6031a2e91878",
+      "youtube_channel_id": "UCbCDnAqnIMTz3KwClxufpEg",
+      "channel": "Voo por Dentro",
+      "package": "Aerodinâmica de asas",
+      "themes": "perfil, sustentação e estol conceituais",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C12-P3",
+      "channel_id": "6b731389-e4fc-5751-a4b8-6031a2e91878",
+      "youtube_channel_id": "UCbCDnAqnIMTz3KwClxufpEg",
+      "channel": "Voo por Dentro",
+      "package": "Helicóptero",
+      "themes": "rotor, prato oscilante e controle",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C12-P4",
+      "channel_id": "6b731389-e4fc-5751-a4b8-6031a2e91878",
+      "youtube_channel_id": "UCbCDnAqnIMTz3KwClxufpEg",
+      "channel": "Voo por Dentro",
+      "package": "Propulsão aeronáutica",
+      "themes": "hélice, compressor e turbina",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C12-P5",
+      "channel_id": "6b731389-e4fc-5751-a4b8-6031a2e91878",
+      "youtube_channel_id": "UCbCDnAqnIMTz3KwClxufpEg",
+      "channel": "Voo por Dentro",
+      "package": "Drones e controle",
+      "themes": "rotores, atitude e estabilização",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C13-P1",
+      "channel_id": "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91",
+      "youtube_channel_id": "UCFCdFDM4AS12Olr0dKn2Htg",
+      "channel": "Estrutura Viva",
+      "package": "Laboratório de cargas",
+      "themes": "viga, pilar e flexão",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C13-P2",
+      "channel_id": "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91",
+      "youtube_channel_id": "UCFCdFDM4AS12Olr0dKn2Htg",
+      "channel": "Estrutura Viva",
+      "package": "Pontes e cabos",
+      "themes": "treliça, arco e suspensão",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C13-P3",
+      "channel_id": "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91",
+      "youtube_channel_id": "UCFCdFDM4AS12Olr0dKn2Htg",
+      "channel": "Estrutura Viva",
+      "package": "Fundações em corte",
+      "themes": "sapata, estaca e solo",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C13-P4",
+      "channel_id": "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91",
+      "youtube_channel_id": "UCFCdFDM4AS12Olr0dKn2Htg",
+      "channel": "Estrutura Viva",
+      "package": "Estrutura de edifício",
+      "themes": "pórtico, laje e contraventamento",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C13-P5",
+      "channel_id": "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91",
+      "youtube_channel_id": "UCFCdFDM4AS12Olr0dKn2Htg",
+      "channel": "Estrutura Viva",
+      "package": "Canteiro e içamento",
+      "themes": "grua, polias e equilíbrio",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C14-P1",
+      "channel_id": "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0",
+      "youtube_channel_id": "UCE4sLIf4piaMjIXeDj5eRqg",
+      "channel": "Prato Limpo",
+      "package": "Processamento de leite",
+      "themes": "pasteurização e homogeneização",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C14-P2",
+      "channel_id": "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0",
+      "youtube_channel_id": "UCE4sLIf4piaMjIXeDj5eRqg",
+      "channel": "Prato Limpo",
+      "package": "Moagem e panificação",
+      "themes": "moinho, misturador e forno",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C14-P3",
+      "channel_id": "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0",
+      "youtube_channel_id": "UCE4sLIf4piaMjIXeDj5eRqg",
+      "channel": "Prato Limpo",
+      "package": "Envase e embalagem",
+      "themes": "dosagem, selagem e transporte",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C14-P4",
+      "channel_id": "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0",
+      "youtube_channel_id": "UCE4sLIf4piaMjIXeDj5eRqg",
+      "channel": "Prato Limpo",
+      "package": "Refrigeração industrial",
+      "themes": "trocador, evaporador e túnel",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C14-P5",
+      "channel_id": "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0",
+      "youtube_channel_id": "UCE4sLIf4piaMjIXeDj5eRqg",
+      "channel": "Prato Limpo",
+      "package": "Separação e processamento",
+      "themes": "centrífuga, filtro e extrusora",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C15-P1",
+      "channel_id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+      "youtube_channel_id": "UC6CGDaSCgky7hHlLtWdwINA",
+      "channel": "Fábrica Aberta",
+      "package": "Máquinas-ferramenta",
+      "themes": "torno, fresa e cavaco conceituais",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C15-P2",
+      "channel_id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+      "youtube_channel_id": "UC6CGDaSCgky7hHlLtWdwINA",
+      "channel": "Fábrica Aberta",
+      "package": "Prensas e conformação",
+      "themes": "matriz, punção e força",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C15-P3",
+      "channel_id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+      "youtube_channel_id": "UC6CGDaSCgky7hHlLtWdwINA",
+      "channel": "Fábrica Aberta",
+      "package": "Injeção e extrusão",
+      "themes": "rosca, aquecimento e molde",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C15-P4",
+      "channel_id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+      "youtube_channel_id": "UC6CGDaSCgky7hHlLtWdwINA",
+      "channel": "Fábrica Aberta",
+      "package": "Redutores industriais",
+      "themes": "engrenagens, eixo e mancais",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C15-P5",
+      "channel_id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+      "youtube_channel_id": "UC6CGDaSCgky7hHlLtWdwINA",
+      "channel": "Fábrica Aberta",
+      "package": "União e corte",
+      "themes": "soldagem, corte e fixação conceituais",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C16-P1",
+      "channel_id": "29a3bbf5-e958-5913-bb1c-111080a0638b",
+      "youtube_channel_id": "UCEfdvicqIBbwpS25MAfVMNQ",
+      "channel": "Cronosfera",
+      "package": "Relojoaria histórica",
+      "themes": "escapamento, pêndulo e corda",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C16-P2",
+      "channel_id": "29a3bbf5-e958-5913-bb1c-111080a0638b",
+      "youtube_channel_id": "UCEfdvicqIBbwpS25MAfVMNQ",
+      "channel": "Cronosfera",
+      "package": "Máquina a vapor",
+      "themes": "caldeira, cilindro e volante",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C16-P3",
+      "channel_id": "29a3bbf5-e958-5913-bb1c-111080a0638b",
+      "youtube_channel_id": "UCEfdvicqIBbwpS25MAfVMNQ",
+      "channel": "Cronosfera",
+      "package": "Oficina de impressão",
+      "themes": "prensa, tipos e rolos",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C16-P4",
+      "channel_id": "29a3bbf5-e958-5913-bb1c-111080a0638b",
+      "youtube_channel_id": "UCEfdvicqIBbwpS25MAfVMNQ",
+      "channel": "Cronosfera",
+      "package": "Moinhos históricos",
+      "themes": "vento, água e transmissão",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C16-P5",
+      "channel_id": "29a3bbf5-e958-5913-bb1c-111080a0638b",
+      "youtube_channel_id": "UCEfdvicqIBbwpS25MAfVMNQ",
+      "channel": "Cronosfera",
+      "package": "Instrumentos antigos",
+      "themes": "autômatos, navegação e medição",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C17-P1",
+      "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+      "youtube_channel_id": "UCwIclRNC6kcv6_fgi5OKn_Q",
+      "channel": "Eureca Rápida",
+      "package": "Objetos de escrita",
+      "themes": "caneta, lapiseira e apontador",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C17-P2",
+      "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+      "youtube_channel_id": "UCwIclRNC6kcv6_fgi5OKn_Q",
+      "channel": "Eureca Rápida",
+      "package": "Travas do cotidiano",
+      "themes": "cadeado, zíper e fecho",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C17-P3",
+      "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+      "youtube_channel_id": "UCwIclRNC6kcv6_fgi5OKn_Q",
+      "channel": "Eureca Rápida",
+      "package": "Bombeamento doméstico",
+      "themes": "borrifador, dispenser e válvula",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C17-P4",
+      "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+      "youtube_channel_id": "UCwIclRNC6kcv6_fgi5OKn_Q",
+      "channel": "Eureca Rápida",
+      "package": "Cozinha mecânica",
+      "themes": "abridor, saca-rolhas e moedor",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C17-P5",
+      "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+      "youtube_channel_id": "UCwIclRNC6kcv6_fgi5OKn_Q",
+      "channel": "Eureca Rápida",
+      "package": "Pequenos mecanismos",
+      "themes": "guarda-chuva, trena e grampeador",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C18-P1",
+      "channel_id": "d67bbadd-70d0-59ef-ad44-dace633f1d99",
+      "youtube_channel_id": "UCE67-JtfcT9f18-_NKfKVmg",
+      "channel": "Campo em Camadas",
+      "package": "Solo agrícola em corte",
+      "themes": "poros, raízes e infiltração",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C18-P2",
+      "channel_id": "d67bbadd-70d0-59ef-ad44-dace633f1d99",
+      "youtube_channel_id": "UCE67-JtfcT9f18-_NKfKVmg",
+      "channel": "Campo em Camadas",
+      "package": "Irrigação",
+      "themes": "gotejo, aspersão e distribuição",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C18-P3",
+      "channel_id": "d67bbadd-70d0-59ef-ad44-dace633f1d99",
+      "youtube_channel_id": "UCE67-JtfcT9f18-_NKfKVmg",
+      "channel": "Campo em Camadas",
+      "package": "Drenagem rural",
+      "themes": "tubos, lençol e escoamento",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C18-P4",
+      "channel_id": "d67bbadd-70d0-59ef-ad44-dace633f1d99",
+      "youtube_channel_id": "UCE67-JtfcT9f18-_NKfKVmg",
+      "channel": "Campo em Camadas",
+      "package": "Água na propriedade",
+      "themes": "captação, reservatório e bombeamento",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C18-P5",
+      "channel_id": "d67bbadd-70d0-59ef-ad44-dace633f1d99",
+      "youtube_channel_id": "UCE67-JtfcT9f18-_NKfKVmg",
+      "channel": "Campo em Camadas",
+      "package": "Terreno e conservação",
+      "themes": "curvas de nível, terraços e erosão",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C19-P1",
+      "channel_id": "45e8c122-7235-5822-ac9e-dd22b730a1fb",
+      "youtube_channel_id": "UCHme58OWkPOJFeuiYnk7X9w",
+      "channel": "Tropa Pixel",
+      "package": "Oficina voxel",
+      "themes": "engrenagens e mecanismos em blocos",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C19-P2",
+      "channel_id": "45e8c122-7235-5822-ac9e-dd22b730a1fb",
+      "youtube_channel_id": "UCHme58OWkPOJFeuiYnk7X9w",
+      "channel": "Tropa Pixel",
+      "package": "Construção vertical voxel",
+      "themes": "elevadores, guinchos e contrapesos",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C19-P3",
+      "channel_id": "45e8c122-7235-5822-ac9e-dd22b730a1fb",
+      "youtube_channel_id": "UCHme58OWkPOJFeuiYnk7X9w",
+      "channel": "Tropa Pixel",
+      "package": "Fazenda automatizada voxel",
+      "themes": "plantio, coleta e transporte conceituais",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C19-P4",
+      "channel_id": "45e8c122-7235-5822-ac9e-dd22b730a1fb",
+      "youtube_channel_id": "UCHme58OWkPOJFeuiYnk7X9w",
+      "channel": "Tropa Pixel",
+      "package": "Fábrica voxel",
+      "themes": "esteiras, separadores e pistões",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C19-P5",
+      "channel_id": "45e8c122-7235-5822-ac9e-dd22b730a1fb",
+      "youtube_channel_id": "UCHme58OWkPOJFeuiYnk7X9w",
+      "channel": "Tropa Pixel",
+      "package": "Infraestrutura voxel",
+      "themes": "pontes, água e transporte em blocos",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C20-P1",
+      "channel_id": "cd5b8926-7f43-5477-901c-ce538e964a71",
+      "youtube_channel_id": "UClOOYes179TOuea0IJFMlcA",
+      "channel": "Cidade por Dentro",
+      "package": "Rua em corte",
+      "themes": "redes de água, energia e comunicação",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C20-P2",
+      "channel_id": "cd5b8926-7f43-5477-901c-ce538e964a71",
+      "youtube_channel_id": "UClOOYes179TOuea0IJFMlcA",
+      "channel": "Cidade por Dentro",
+      "package": "Saneamento urbano",
+      "themes": "reservatório, elevatória e tratamento",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C20-P3",
+      "channel_id": "cd5b8926-7f43-5477-901c-ce538e964a71",
+      "youtube_channel_id": "UClOOYes179TOuea0IJFMlcA",
+      "channel": "Cidade por Dentro",
+      "package": "Metrô e ferrovia",
+      "themes": "via, estação e mudança de trilho",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C20-P4",
+      "channel_id": "cd5b8926-7f43-5477-901c-ce538e964a71",
+      "youtube_channel_id": "UClOOYes179TOuea0IJFMlcA",
+      "channel": "Cidade por Dentro",
+      "package": "Túneis e escavação",
+      "themes": "tuneladora, revestimento e ventilação",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    },
+    {
+      "assignment_id": "C20-P5",
+      "channel_id": "cd5b8926-7f43-5477-901c-ce538e964a71",
+      "youtube_channel_id": "UClOOYes179TOuea0IJFMlcA",
+      "channel": "Cidade por Dentro",
+      "package": "Drenagem e mobilidade",
+      "themes": "galerias, reservatórios e tráfego conceitual",
+      "status": "PROPOSED",
+      "asset_package_id": null
+    }
+  ]
+}

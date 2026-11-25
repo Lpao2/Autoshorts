@@ -1,0 +1,121 @@
+{
+  "episodes": [
+    {
+      "episode": "original-22af14ba901c85047b589a33",
+      "topic": "Mecanismo de leitura e comunicação por indução em terminais NFC/aproximação",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "FAILED",
+      "stage": "visual_review",
+      "issued_calls": 3,
+      "measured_calls": 3,
+      "unmeasured_calls": 0,
+      "calls": [
+        {
+          "kind": "authoring",
+          "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-22af14ba901c85047b589a33/testes/model-usage.json",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 0,
+          "input_tokens": 59206,
+          "output_tokens": 16344,
+          "reasoning_output_tokens": 5114,
+          "total_tokens": 75550
+        },
+        {
+          "kind": "repair-1",
+          "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-22af14ba901c85047b589a33/testes/codex-repair/1/usage.json",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 55680,
+          "input_tokens": 84341,
+          "output_tokens": 1218,
+          "reasoning_output_tokens": 843,
+          "total_tokens": 85559
+        },
+        {
+          "kind": "repair-2",
+          "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-22af14ba901c85047b589a33/testes/codex-repair/2/usage.json",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 70528,
+          "input_tokens": 102992,
+          "output_tokens": 8201,
+          "reasoning_output_tokens": 5848,
+          "total_tokens": 111193
+        }
+      ],
+      "total": {
+        "input_tokens": 246539,
+        "output_tokens": 25763,
+        "cached_input_tokens": 126208,
+        "reasoning_output_tokens": 11805,
+        "total_tokens": 272302,
+        "noncached_input_tokens": 120331
+      },
+      "mp4_exists": false
+    },
+    {
+      "episode": "original-70aca390ae3abe2a1813ebe3",
+      "topic": "Mecanismo térmico de impressão de comprovantes em maquininhas e caixas eletrônicos sem uso de tinta",
+      "model": "gpt-6.1-sol",
+      "effort": "high",
+      "status": "FAILED",
+      "stage": "visual_review",
+      "issued_calls": 3,
+      "measured_calls": 3,
+      "unmeasured_calls": 0,
+      "calls": [
+        {
+          "kind": "authoring",
+          "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-70aca390ae3abe2a1813ebe3/testes/model-usage.json",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 0,
+          "input_tokens": 59208,
+          "output_tokens": 37779,
+          "reasoning_output_tokens": 22560,
+          "total_tokens": 96987
+        },
+        {
+          "kind": "repair-1",
+          "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-70aca390ae3abe2a1813ebe3/testes/codex-repair/1/usage.json",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 30208,
+          "input_tokens": 61313,
+          "output_tokens": 1450,
+          "reasoning_output_tokens": 984,
+          "total_tokens": 62763
+        },
+        {
+          "kind": "repair-2",
+          "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-70aca390ae3abe2a1813ebe3/testes/codex-repair/2/usage.json",
+          "model": "gpt-6.1-sol",
+          "effort": "high",
+          "cache_write_input_tokens": 0,
+          "cached_input_tokens": 34432,
+          "input_tokens": 69147,
+          "output_tokens": 8758,
+          "reasoning_output_tokens": 6245,
+          "total_tokens": 77905
+        }
+      ],
+      "total": {
+        "input_tokens": 189668,
+        "output_tokens": 47987,
+        "cached_input_tokens": 64640,
+        "reasoning_output_tokens": 29789,
+        "total_tokens": 237655,
+        "noncached_input_tokens": 125028
+      },
+      "mp4_exists": false
+    }
+  ],
+  "note": "Recorded input+output tokens. Cached input and reasoning are subsets, not extra totals. Unmeasured calls are unknown, never assumed free. MP4 existence does not prove approval/publication."
+}

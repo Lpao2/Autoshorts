@@ -1,0 +1,226 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AutoShorts 3D worker production manifest v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "job_id",
+    "channel_id",
+    "youtube_channel_id",
+    "pipeline",
+    "topic_id",
+    "status",
+    "attempt",
+    "worker_id",
+    "started_at",
+    "completed_at",
+    "output_files",
+    "checksums",
+    "metadata",
+    "quality_result",
+    "error"
+  ],
+  "properties": {
+    "job_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "channel_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "youtube_channel_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "topic_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "worker_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "pipeline": {
+      "const": "maquina-preguica-3d"
+    },
+    "status": {
+      "const": "validated"
+    },
+    "attempt": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "error": {
+      "type": "null"
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "output_files": {
+      "type": "object",
+      "required": [
+        "video",
+        "cover",
+        "metadata",
+        "timeline",
+        "quality",
+        "speech_quality"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "video": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+        },
+        "cover": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+        },
+        "metadata": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+        },
+        "timeline": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+        },
+        "quality": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+        },
+        "speech_quality": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,127}$"
+        }
+      }
+    },
+    "checksums": {
+      "type": "object",
+      "required": [
+        "video",
+        "cover",
+        "metadata",
+        "timeline",
+        "quality",
+        "speech_quality"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "video": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "cover": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "metadata": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "timeline": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "quality": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "speech_quality": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "required": [
+        "title",
+        "description",
+        "tags",
+        "privacy_status",
+        "made_for_kids",
+        "contains_synthetic_media",
+        "has_paid_product_placement",
+        "category_id",
+        "default_language"
+      ],
+      "properties": {
+        "privacy_status": {
+          "const": "private"
+        },
+        "publish_at": {
+          "type": "null"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 5000
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "made_for_kids": {
+          "type": "boolean"
+        },
+        "contains_synthetic_media": {
+          "type": "boolean"
+        },
+        "has_paid_product_placement": {
+          "type": "boolean"
+        }
+      }
+    },
+    "quality_result": {
+      "type": "object",
+      "required": [
+        "passed",
+        "checks",
+        "duration",
+        "sha256"
+      ],
+      "properties": {
+        "passed": {
+          "const": true
+        },
+        "duration": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 180
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "checks": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "const": true
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema": "autoshorts.causal-mechanism.v1",
+  "channel": "Engenharia em 3D",
+  "name": "guincho-mecanismo-antirretorno",
+  "mapping": {
+    "intro": "gancho",
+    "build": [
+      "estrutura",
+      "tambor",
+      "corda",
+      "manivela",
+      "roda"
+    ],
+    "attempt": "tentativa",
+    "failure": "consequencia",
+    "rewind": "rewind",
+    "install": "instalar_lingueta",
+    "proof": "resultado",
+    "cta": "conclusao"
+  },
+  "corrective_part": "lingueta",
+  "checkpoint_state": {
+    "estrutura": true,
+    "tambor": true,
+    "corda": true,
+    "manivela": true,
+    "roda": true,
+    "lingueta": false
+  },
+  "failure_checkpoint": {
+    "plano": "consequencia",
+    "word": "soltamos",
+    "occurrence": 0
+  },
+  "rewind_cue": {
+    "plano": "rewind",
+    "word": "resolver",
+    "occurrence": 0
+  },
+  "rewind_duration": 1.45,
+  "reason": "A carga desce sem lingueta; voltamos apenas a queda e instalamos o bloqueio.",
+  "visible_actions": [
+    "A carga sobe em reverso apenas pela queda; a manivela da subida inicial nao e repetida.",
+    "A carga fica suspensa enquanto a lingueta e instalada e travada na catraca.",
+    "Depois a carga fica suspensa com a lingueta durante o teste final."
+  ],
+  "presenter": {
+    "selection": "existing_channel_catalog",
+    "intro": "presenter_to_mechanism",
+    "outro": "mechanism_to_presenter_follow_cta"
+  },
+  "assets": {
+    "selection": "existing_catalog_first",
+    "fallback": "validated_procedural_registered"
+  },
+  "sound": {
+    "required": true,
+    "source_strategy": "user_installed_asset",
+    "mix_gain": 0.27,
+    "music_policy": "keep_existing_mix"
+  },
+  "render_validation": "not_executed_by_template_installer"
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+    "date": "2026-11-07",
+    "effort": "high",
+    "model": "gpt-6.1-sol",
+    "plan": {
+      "plan_id": "daily-2026-11-07-grana-clara",
+      "state": "READY",
+      "topic": "Mecanismo de leitura e comunicação por indução em terminais NFC/aproximação"
+    },
+    "production_started_at": 1794106410.025723,
+    "revision": "daily-2026-11-07",
+    "schema_version": 1,
+    "slug": "grana-clara",
+    "started_at": 1794106403.452089,
+    "state": "PRODUCING",
+    "youtube_id": "UCnPVVz0pFpN0qSJc7mSrr5Q",
+    "episode_status": {
+      "status": "RUNNING",
+      "stage": null,
+      "completed": [],
+      "context_bytes": 150018,
+      "authoring_started": 1794106410.6990418
+    },
+    "improved_guidance": true,
+    "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-22af14ba901c85047b589a33"
+  }
+]

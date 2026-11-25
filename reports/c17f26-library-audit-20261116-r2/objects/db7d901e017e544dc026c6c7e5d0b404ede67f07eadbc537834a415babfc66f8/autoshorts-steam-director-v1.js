@@ -1,0 +1,26 @@
+/* M4-D79 — visible condensate mist, a specialization of D78, not thermodynamics. */
+(function(root,factory){'use strict';const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else if(root.K)api.install(root.K);else throw Error('M4-D79: load after K');})(globalThis,function(){'use strict';
+ const version='1.0.0',NS='steamDirectorV1';
+ const presets=Object.freeze(Object.fromEntries(Object.entries({
+  kettle:{count:64,emission:8,life:3.4,rise:.76,spread:.13,radius:.035,size:.20,growth:2.4,opacity:.42,color:0xe7edf0,wind:[.12,0,.03],mistDelay:.12,clearAfter:1.5,clearDuration:1.5},
+  valve:{count:42,emission:2.8,life:2.5,rise:.24,spread:.19,radius:.025,size:.18,growth:2.8,opacity:.42,color:0xe1e9ed,wind:[.88,0,.04],mistDelay:.06,clearAfter:.95,clearDuration:1.25},
+  cooling:{count:72,emission:9,life:4.4,rise:.38,spread:.26,radius:.20,size:.26,growth:2.7,opacity:.40,color:0xe8e9e4,wind:[-.12,0,.06],mistDelay:.16,clearAfter:2.1,clearDuration:1.95}
+ }).map(([k,v])=>[k,Object.freeze({...v,wind:Object.freeze(v.wind)})])));
+ const clamp=x=>Math.max(0,Math.min(1,x)),smooth=x=>{x=clamp(x);return x*x*(3-2*x);};
+ function number(x,n,min,max){if(!Number.isFinite(x)||x<min||x>max)throw RangeError(n);return x;}
+ function requireSmoke(s){if(s?.version!=='1.0.0'||['create','bindSprites','bindNative','bindDistant','textureData'].some(k=>typeof s[k]!=='function'))throw TypeError('D78 smokeDirectorV1 1.0.0 required');return s;}
+ const fields=['id','start','origin','to','floor','seed','count','emission','life','rise','spread','radius','size','growth','opacity','intensity','color','wind','nativeScale','nativeRhythm','nativeHeight','mistDelay','clearAfter','clearDuration','preset'];
+ function create(options={},dependency=globalThis.K?.smokeDirectorV1){const smoke=requireSmoke(dependency);if(!options||typeof options!=='object'||Array.isArray(options))throw TypeError('options');const {mode='production',events=[]}=options;if(!Array.isArray(events)||events.length>64)throw RangeError('events');if(!['production','exploration'].includes(mode))throw RangeError('mode');
+ const definitions=events.map(raw=>{if(!raw||typeof raw!=='object'||Array.isArray(raw))throw TypeError('event');for(const k of Object.keys(raw))if(!fields.includes(k))throw Error('unknown steam field: '+k);const preset=raw.preset??'kettle';if(!Object.hasOwn(presets,preset))throw RangeError('preset');const p=presets[preset],r={...p,...raw},life=number(r.life,'life',.15,mode==='production'?8:20),delay=number(raw.mistDelay??Math.min(p.mistDelay,life*.1),'mistDelay',0,life),after=number(raw.clearAfter??Math.min(p.clearAfter,life*.55),'clearAfter',0,life),duration=number(raw.clearDuration??Math.min(p.clearDuration,life-after),'clearDuration',.01,life);if(delay>=after||after+duration>life+1e-9)throw RangeError('mist timing: delay < clearAfter and clearAfter + clearDuration <= life');const {mistDelay,clearAfter,clearDuration,...event}=r;return {preset,delay,after,duration,event:{...event,preset:'chimney'}};});
+ const core=smoke.create({mode,events:definitions.map(d=>d.event)}),meta=Object.freeze(core.events.map((e,i)=>{const d=definitions[i];return Object.freeze({...e,preset:d.preset,mistDelay:d.delay,clearAfter:d.after,clearDuration:d.duration});})),byId=new Map(meta.map(e=>[e.id,e]));
+ const visibility=(age,e)=>smooth((age-e.mistDelay)/Math.min(.22,Math.max(.01,(e.clearAfter-e.mistDelay)*.5)))*(1-smooth((age-e.clearAfter)/e.clearDuration));
+ function sample(t,gain=1){return core.sample(t,gain).flatMap(p=>{const opacity=p.opacity*visibility(p.age,byId.get(p.event));return opacity>0?[{...p,opacity}]:[];});}
+ // Native effect has no per-puff control; cap its event envelope after last birth.
+ function states(t,gain=1){return core.states(t,gain).map(s=>{const e=byId.get(s.event.id),end=e.clearAfter+e.clearDuration,tail=s.age-e.emission,active=s.active&&s.age<e.emission+end;const fade=smooth((s.age-e.mistDelay)/.22)*(1-smooth((tail-e.clearAfter)/e.clearDuration));return {...s,event:e,active,gain:active?s.gain*fade:0};});}
+ return Object.freeze({mode,events:meta,capacity:core.capacity,sample,states});}
+ function bindSprites(T,scene,plan,options={},smoke=globalThis.K?.smokeDirectorV1){return requireSmoke(smoke).bindSprites(T,scene,plan,options);}
+ function bindDistant(K,T,scene,plan,options={}){return requireSmoke(K?.smokeDirectorV1).bindDistant(K,T,scene,plan,options);}
+ function bindNative(K,plan,options={}){return requireSmoke(K?.smokeDirectorV1).bindNative(K,plan,options);}
+ function textureData(n=64,smoke=globalThis.K?.smokeDirectorV1){return requireSmoke(smoke).textureData(n);}
+ const installed=new WeakMap();const api=Object.freeze({version,presets,create,bindSprites,bindDistant,bindNative,textureData,install(K){if(!K||typeof K!=='object')throw TypeError('K');if(installed.has(K)){if(K[NS]!==installed.get(K))throw Error('namespace collision: '+NS);return installed.get(K);}if(K[NS]!==undefined)throw Error('namespace collision: '+NS);const local=Object.freeze({...api,create:o=>create(o,K.smokeDirectorV1),bindSprites:(T,s,p,o)=>bindSprites(T,s,p,o,K.smokeDirectorV1),textureData:n=>textureData(n,K.smokeDirectorV1)});K[NS]=local;installed.set(K,local);return local;}});return api;
+});

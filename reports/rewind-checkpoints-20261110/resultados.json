@@ -1,0 +1,40 @@
+{
+  "duration": 43.382,
+  "content_seconds": 37.45002,
+  "rewinds": [
+    [
+      6.445458,
+      7.845458
+    ],
+    [
+      20.245604,
+      21.645604
+    ]
+  ],
+  "render_seconds": 77.702,
+  "render_frames": 1302,
+  "max_objects": 355,
+  "max_triangles": 28498,
+  "dense_frames": 151,
+  "dense_failures": [],
+  "boundary_deltas": [
+    {
+      "id": "retorno1",
+      "max_transform_jump": 0
+    },
+    {
+      "id": "retorno2",
+      "max_transform_jump": 0
+    }
+  ],
+  "speech_passed": true,
+  "effect_relative_db": [
+    -8.946074391222385,
+    -8.709918097439786
+  ],
+  "voice_unchanged_outside_effects": true,
+  "unchanged_phrase_wavs": 7,
+  "tts_model_version": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff",
+  "tts_worker_pid": 1422177,
+  "preview_sha256": "48052e6a45f0fa6e4901ba72e7da33d480871c2e2cab185c6054681c3bb4fb10"
+}

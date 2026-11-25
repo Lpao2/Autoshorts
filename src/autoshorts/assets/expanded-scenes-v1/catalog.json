@@ -1,0 +1,891 @@
+{
+  "agent_selection_enabled": false,
+  "audit_id": "026-fa0b1d6aa1203eed3a0f",
+  "dependency_hashes": [
+    "22f82f37b0db2dfd73d5a410ded65baa478dbbc6de2e35e17c455cfee2bf6bf6",
+    "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50",
+    "304059929d79142d47cf48ec22219c35f7a7fa6728ff36286e5289e46d7a0a23",
+    "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6",
+    "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866",
+    "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3",
+    "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192",
+    "ede403bae92cdc5587f973b549740658b41b09e42c6dfb4a4f2116e32c06bb37"
+  ],
+  "native_hashes": {
+    "canal/pecas/00-0-mp-voxel-nucleo-v2.js": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571",
+    "canal/pecas/00-1-mp-voxel-fauna-core-v2.js": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c",
+    "canal/pecas/00-2-mp-voxel-quadrupedes-v2.js": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae",
+    "canal/pecas/00-3-mp-voxel-quelonios-nucleo-v2.js": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891",
+    "canal/pecas/autoshorts-actor-direction-v1.js": "bd1aa83086c74883fd6319349ae65058e6e23d78ba729098ad30ffa6a5380c3f",
+    "canal/pecas/autoshorts-annotation-readability-v1.js": "bd2a74121f512818f6750c3b6ea0c9c5f6a472743c875c619fb71d0db9efb154",
+    "canal/pecas/autoshorts-assembly-director-v1.js": "53d028a5c4d630e03815498feb259fc5a8ab497bac53635150c31be2b6c13daf",
+    "canal/pecas/autoshorts-camera-continuity-v1.js": "ce94f849555c225431888df613d91b1463416b1d4767a55c20afaf2e7c83e22b",
+    "canal/pecas/autoshorts-isolated-camera-v1.js": "f79c34b7e8d43e7c50aa2e07bf2da30fea39db4b87e699778e9cbfe6951653ca",
+    "canal/pecas/autoshorts-layout-seguro.js": "63a2e73cb5050c8febe79ffc4d453e44980f9dad7d8979c5fa62c52282b27727",
+    "canal/pecas/autoshorts-physical-dimensions-v1.js": "bfb326915fdbe9c9a3c657f2c724a262e3561b63b5e500959ff09bc62ac1180e",
+    "canal/pecas/autoshorts-rewind-director-v1.js": "ea97fc6679245e6ffd4092016a71a08199ef712e58ac2b4f88284bdcbf13e189",
+    "canal/pecas/autoshorts-scene-environment-v1.js": "19343fc8ba4e685070e37bba456c4752eb7b5359cab18ae0c36487b85e82aa17",
+    "canal/pecas/autoshorts-spatial-v1.js": "e57881ab5b8a3b3c878bc71bd998877fb5ab22854880bbb011073c181bf181e2",
+    "canal/pecas/autoshorts-visual-direction-v1.js": "675b42310f2814399fdf441d9196d9db893650866b67b75a9c5881add19dec13",
+    "canal/pecas/mp-abrir-fechar-dobradica-v1.js": "b017b670d3fcf39eda3cc254e0266c95efb591dd1f0694066d1480319db34ca1",
+    "canal/pecas/mp-acionar-botao-alavanca-v1.js": "3ac9665e5bf814c222a1efa5d28ac921a778c2c8fdaa9f68753e310536472f7d",
+    "canal/pecas/mp-aerodinamica-asas-v1.js": "f6f8e98bae220ee6ce25cef2f7005d797e007cca55a0f92aacc40e5818edbd62",
+    "canal/pecas/mp-agricultor-v1.js": "8117f67227f7030f68734850d8c26f0ef4197560b99746b2cf798cabe610ac1a",
+    "canal/pecas/mp-agua-propriedade-v1.js": "0ace83617c6dfeeb9f89ae86020a14a0910fa3a3658f24f1d8a5aab2a6f5610c",
+    "canal/pecas/mp-ajustar-lente-anteparo-v1.js": "35023e7f30037330e06bb372f3c93a0b7c31a7abf2d752c9eacf98518fe328a8",
+    "canal/pecas/mp-ajuste-formacao-imagem-v1.js": "f624546f1723e682ae8f2f7d6cb41ed223626ffeb8ca84717745dc81adae013c",
+    "canal/pecas/mp-ajuste-mola-v1.js": "e28c087dc5bcf9f5a640e277084a4bfe71b5b8b7f1bfb068871529ac7b82bf1a",
+    "canal/pecas/mp-apresentador-curioso-v1.js": "88f13e767c119515ffccfb8bead10e3ca206fc2891de979df14e3b3287647383",
+    "canal/pecas/mp-apresentadora-curiosa-v1.js": "7593d3b3698adc2dc18a4676e3821ac2b4df16347d4e313512ebf51a0dddf46c",
+    "canal/pecas/mp-articulacao-musculo-tendao-v1.js": "59b86459e9f31e1ae7070da294e85af98bb7549fbe9151cd507ff4010c2c657a",
+    "canal/pecas/mp-articulacoes-v1.js": "6eba7cc8c62ec91709cbd91b2a484b7f6907835479e43a03186133935a0b3c48",
+    "canal/pecas/mp-astronoma-v1.js": "0df7c8396c82000c6212b6426a419078c71a532bfeefd5f1edeca63789c07bb2",
+    "canal/pecas/mp-atleta-demonstrador-v1.js": "c5e5e9d2328182d7132e819e2995c8605282cca780caea6fe3ab12c7ad8f9864",
+    "canal/pecas/mp-atores-auditoria-v1.js": "b00b4c330b4958eabcb7b75a232e9c412019e664a4c979fa5de080248615ad8e",
+    "canal/pecas/mp-atores-nucleo-v1.js": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54",
+    "canal/pecas/mp-aves-pequenas-nucleo-v1.js": "8210663c915051479f550601b069c406eea8fa2bdc9312b795d2cb12b07fbacd",
+    "canal/pecas/mp-aviacao-v1.js": "35e11569c5195f3ee9992d8c6ec029664519a998c3d823f428252c48c9a2c617",
+    "canal/pecas/mp-banheiro-hidraulico-v1.js": "17dac7e215eda12db67c993c4dd6cc77c7f8a17e9688f60b236b6c62cbe28b43",
+    "canal/pecas/mp-beneficiamento-mineral-v1.js": "1552554307d3e849beecf28a2f0e2d4c7cc2d0f2d778e13535d3435d28642ca0",
+    "canal/pecas/mp-biela-manivela-pistao-v1.js": "4ffe3a144294f6dd79e0a1417da7f8d9d1cfa853bf64fb043cc119013f0424b7",
+    "canal/pecas/mp-bombas-v1.js": "8a6c753c48bb0eef4a4d7c073240dd9d45c16ac3c6b6d036bfee3fd5d1733848",
+    "canal/pecas/mp-bombeamento-domestico-v1.js": "0ff4242dbc944098ba36bb9a46ffab3389478c0ef440e78d31e4c5f5a6c8bf61",
+    "canal/pecas/mp-bovinos-nucleo-v1.js": "34a684a11ed0850a4ab41a0d2390ae3f15c34a73710dfc96dc27781799879414",
+    "canal/pecas/mp-braco-robotico-v1.js": "6d7f649b404fda8c1823257b74360a2203b5b90df7007c7f9196f61d220154ae",
+    "canal/pecas/mp-cabra-v1.js": "53d9771a06c2e54d1b33403eebc15fc8bb03b1bd157adc39a48851613ce47ce2",
+    "canal/pecas/mp-cachorro-medio-v1.js": "b1cbf02142ab66ebf0e8e72f520e65e4ea0846ecb28f8aab701e564bb9019295",
+    "canal/pecas/mp-cachorro-pequeno-v1.js": "42e2e5ac3792781b5e32640150e3241be04505fddb0aad1ac10695b09cdf3acf",
+    "canal/pecas/mp-caixa-eletronico-v1.js": "1fe7ab4e85248b3419a836a5cfe8e2dfad3f0a7129b4e37f2c91d5abe4501261",
+    "canal/pecas/mp-came-seguidor-v1.js": "3cbef5aca6ae6adb379e29968cdcf0eda239b23ee1c29b71222346cced451665",
+    "canal/pecas/mp-camera-corte-v1.js": "fe80ae22595ccce59c9d81ddfe6eaa2f772ea72d5c4abd150b2b105431112fc8",
+    "canal/pecas/mp-caminho-aberto-bloqueado-v1.js": "49445bf9ae11ee6168749b9761a9c1a484e9178c92205389796fb42debc3ea58",
+    "canal/pecas/mp-camundongo-v1.js": "4fa160cd211e8019bad27b2ccb07c8c99a76a20998108fc06fb00cdb73117470",
+    "canal/pecas/mp-caninos-nucleo-v1.js": "7c4ada0fd0473e3a5768cfd1ccbd9591dbe050c0c0161ef6bc98427fe779d86e",
+    "canal/pecas/mp-canteiro-icamento-v1.js": "00dcea8911c005746971f6e8365a60bbd6c0bc11b4c32f37e23bb08c70ba9200",
+    "canal/pecas/mp-caprinos-nucleo-v1.js": "d516b0b58496bf90c23c9fba30fd74c5e1f4b7ae82ca650138cbb609bac58b8c",
+    "canal/pecas/mp-carcaca-transparente-v1.js": "0ead22cf343a2fc4371c9f211b25608811d6a29baed95fa7ebc2f73f5ce07693",
+    "canal/pecas/mp-carga-deformacao-v1.js": "967bf72c02bd22436813cfcb0d8c00f57c6fbbdccef49684975e478c56dc21a1",
+    "canal/pecas/mp-casa-modular-v1.js": "71f312ddfc700a70b18700dd2d008be85848dd837531e9dd98b2a78a623aff3b",
+    "canal/pecas/mp-catraca-lingueta-v1.js": "98125f3aa07745cea5a03408faf9ff71969a6345afdd7c61450b977f6d4ddc94",
+    "canal/pecas/mp-cavalo-v1.js": "f550e06590f1c8133e65986c046ce863cddd28665225fefe86a6a0835dced945",
+    "canal/pecas/mp-celula-robotica-v1.js": "7923939eb713ba28d6662848994bed2d3326fc20b5eaa2256f224a1faf474999",
+    "canal/pecas/mp-coelho-v1.js": "3d0393c80f46e69b466331c306f9d2f0823be7fd3ff7b52aa56381948280da76",
+    "canal/pecas/mp-cofres-fechaduras-v1.js": "8f2e3fbe2d6dee6d7275f343d61e9c1f7cabb9bf8f0116e501e9afd868dc7939",
+    "canal/pecas/mp-colheitadeira-v1.js": "7f41fe10998912ce14c7ba7a90433e5d5732979472f8e3e9836a1b1fa132e14b",
+    "canal/pecas/mp-com-sem-componente-v1.js": "777858653fdf086f9852320c944f5f5ff037ff9127762530ccb265c887930eff",
+    "canal/pecas/mp-comparacao-lado-a-lado-v1.js": "83ce759611d1235c1ea6d58b59ba935142cc20cb2c3ec5dee485a80c7694b888",
+    "canal/pecas/mp-comparacao-viga-v1.js": "a7c5efef3e1387e4e067f6cef6e237b7ef2de1c885c96f2250fe4d2ad9d3d5d5",
+    "canal/pecas/mp-conduzir-peca-esteira-v1.js": "d1b2bd7ffaed4f68e5369f3423fcc4be4583c415082391d88cfbed76960c8a9c",
+    "canal/pecas/mp-conforto-termico-v1.js": "547fc52c6783458d57c1b5bef22c9b17d1c6bac58d82dff51a97bb9618312242",
+    "canal/pecas/mp-congelar-anotar-v1.js": "7ae1fc566c787bde14860022715a258d207ae723fc8f7c337fbc237eb044af0b",
+    "canal/pecas/mp-conjunto-detalhe-v1.js": "781fa1cc1ed82ece8337354962fe0b69700da16c6b6c09fc4c2346eb6cb68080",
+    "canal/pecas/mp-construcao-vertical-voxel-v1.js": "6620f253c706e9819e3c0726f935ae648b9d24c788616067767c5ca2c7518b49",
+    "canal/pecas/mp-contagem-triagem-v1.js": "b1ea28aee3b95ee487593071b17ab886009805c0885f6c354d1fdfece3b6c0a1",
+    "canal/pecas/mp-controle-processo-v1.js": "2e806c4b3afbc5e872bbd4f8670053dd2fe61fad596e111b13b9972c88d6f27e",
+    "canal/pecas/mp-coroas-corrente-v1.js": "83fc35db5bdbaace0bb7fd76906d524e4e14c2428675d0233950410f46379d93",
+    "canal/pecas/mp-corte-interno-progressivo-v1.js": "a03d52bab773083e1fb16565a521f02e0ae7ef245910d2bc0828b042fe22d511",
+    "canal/pecas/mp-coruja-v1.js": "c3fb4719a01dc8487872290f86582d2fb97efc6a27bb6a7cccfa186067c43d6c",
+    "canal/pecas/mp-corujas-nucleo-v1.js": "b3cd364392ff5c7c2637d026703e9d318922173acb96d5c63bb465d548f08769",
+    "canal/pecas/mp-cozinha-mecanica-v1.js": "bd56b0b925108bfd1220b8dc6baf309a63ff36d8ccdf5cf1ba196ef7d3b9445c",
+    "canal/pecas/mp-cozinha-servico-v1.js": "f60da6bdc4aec1a4b058ab4d246dc786739eeec67f9b79e7cd0d20ff1f2c09b4",
+    "canal/pecas/mp-cozinheira-demonstradora-v1.js": "e28fe824443927d9551e011e96e7d153a48af2a3207c9907e767368f5c6811ae",
+    "canal/pecas/mp-cozy-agricultor-v1.js": "47ee3a103238d10a6b5e2e6f6bd3c656506e6628804fa17e2183513c25673629",
+    "canal/pecas/mp-cozy-apresentador-curioso-v1.js": "312de788cfb8aafd1758464a9bdc475a87c4458a2ad1c74372d0bf57508c9c38",
+    "canal/pecas/mp-cozy-apresentadora-curiosa-v1.js": "6becc153c4730e1c9e0c34352795d4bbe6163b834161f4d017eebe37063be7f2",
+    "canal/pecas/mp-cozy-astronoma-v1.js": "71f3d92b105c4627bd2d6fba864be82edda28a92a0c7e501ee464f35de4e720e",
+    "canal/pecas/mp-cozy-atleta-demonstrador-v1.js": "17134728930585dad90788f44b0cef477204826fc2edd6e29a2c033c9e6fa007",
+    "canal/pecas/mp-cozy-atores-nucleo-v1.js": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314",
+    "canal/pecas/mp-cozy-aves-pequenas-nucleo-v1.js": "3a72f496ca01b4f424046ee434c9155a6d738747e3ef5a0a88c9f6a30c04cabf",
+    "canal/pecas/mp-cozy-bovinos-nucleo-v1.js": "d5020f4ba4295cc88840230d7fb90734ff9ad51783812ccefeaf1ffa13812fd3",
+    "canal/pecas/mp-cozy-cabra-v1.js": "4ed1e3ce8ee215c9137362467f53f6378a165f015c8a9a69eaf759b295d9c0f8",
+    "canal/pecas/mp-cozy-cachorro-medio-v1.js": "628d5395af6238e5f6bf3c654eb3f7dab97107de898cb12c6c8e610d9f9ef754",
+    "canal/pecas/mp-cozy-cachorro-pequeno-v1.js": "553fc6d8bbbf722e8a7c3c09c82cd3a0e2c752b5868b3347c6c80b3f217abbbf",
+    "canal/pecas/mp-cozy-camundongo-v1.js": "ffcbafb2b7e841594f33d80e8361db5e3c53206188afbe44e92224e03854542a",
+    "canal/pecas/mp-cozy-caninos-nucleo-v1.js": "c28b2904974188373ee238e8d71bd0f38cac42ac989fb3d3e94bb9f35f01f9a5",
+    "canal/pecas/mp-cozy-caninos-pequenos-nucleo-v1.js": "9ad9979c76205b97184e19d781eb86046346bad51ebbd4bb0f92d0d279a5ac5d",
+    "canal/pecas/mp-cozy-caprinos-nucleo-v1.js": "706e5aeb9761df7eee24a3234cd340b7fe86b8093f74a137e1e2d473fc320b51",
+    "canal/pecas/mp-cozy-castanha-cenario-v1.js": "3c63628065b82b7e0997e5abd4a2c4486849df50f6c289909f46319879379ae8",
+    "canal/pecas/mp-cozy-cavalo-v1.js": "f3d50b17f9225c768c64c6b5f8ae5a0caa3de77cd2bf9a088fc1c291f20c9644",
+    "canal/pecas/mp-cozy-coelho-v1.js": "c55197cdd6856142f6c99a8cc70d1d97c7f437de5306af31ae6b02d974797132",
+    "canal/pecas/mp-cozy-coruja-v1.js": "c0eb811bbe1ea98556a07fc64ebbfef779378f14ce22abf5ec24e3e2e9699ded",
+    "canal/pecas/mp-cozy-corujas-nucleo-v1.js": "aa2a4c164bf9b371c1e89c9c7cfb653e2b7db1005bfd58794c92dc47de891793",
+    "canal/pecas/mp-cozy-cozinheira-demonstradora-v1.js": "64ed064440dd3defa65bc744a70f1f4e4f0a06918b36bb966f988e0f20874436",
+    "canal/pecas/mp-cozy-engenheira-civil-v1.js": "408cf0ff38ab3f5186755a4fffa0e582f605fab2c1e543aa35ef48227560cb43",
+    "canal/pecas/mp-cozy-engenheiro-mecanico-v1.js": "a12856dd29830e9e7d53583c63477978a7cab49ae1fbff4cdaca878b69cf7491",
+    "canal/pecas/mp-cozy-equinos-nucleo-v1.js": "563ed89db938b2ba9895f7a060172bdb510554289a422695c81558121f96414f",
+    "canal/pecas/mp-cozy-especialista-optica-v1.js": "2813a7f1750879c18b2c910e7f6a72271a01cbe22a5ff782531f8798b062ee64",
+    "canal/pecas/mp-cozy-esquilo-v1.js": "4cf57bc1e1b5749f379eb98502940bb2bd1e45317f7d55e9b420605b8294469e",
+    "canal/pecas/mp-cozy-esquilos-nucleo-v1.js": "ef42a407404b52e7d44962d576627e015db80e7072018c03a57831db2debdde8",
+    "canal/pecas/mp-cozy-felinos-longos-nucleo-v1.js": "7384a8fd7f649a489a3af26195505248659140b14b04b8a31a7c887b9b65261e",
+    "canal/pecas/mp-cozy-felinos-nucleo-v1.js": "b2e32f157487ecd013876f158df064df1821a810d3343d3734e445db664d2c8a",
+    "canal/pecas/mp-cozy-gato-pelo-curto-v1.js": "7dd3ead12424fbe23c2518300648097526849d867b39f8fa9109b831cd9d7d21",
+    "canal/pecas/mp-cozy-gato-pelo-longo-v1.js": "e44f20808e0a3ff4a5bf91327f4774b5193368bcaae8d0ddf43f82859a9b84f6",
+    "canal/pecas/mp-cozy-geologa-v1.js": "2fa17e3ccf1737d6435c33fa82b18647cd5f11c524fc4984ce6b99ed1891f204",
+    "canal/pecas/mp-cozy-lagomorfos-nucleo-v1.js": "6d2c4d5a93159933424c53a45b44634b0fb7c5c45f562abf08b062c02c7b1519",
+    "canal/pecas/mp-cozy-lobo-v1.js": "e0ccc0f990f31722f1a11bf69d2abe26b0db37f27f6a85874cbd93e37e555d23",
+    "canal/pecas/mp-cozy-lobos-nucleo-v1.js": "eb02cd445c6b38dc7bd9307bdbe0a28fad5dc727720735917cbec8dcd6203e4e",
+    "canal/pecas/mp-cozy-mecanica-manutencao-v1.js": "602e6cb70fe3e139e68192902ff6119a75f2ee3e73e51f8855ccfe445230c03d",
+    "canal/pecas/mp-cozy-operadora-industrial-v1.js": "0129c944a7daf7ae019b920379ea4fd7c3f7f28ed9744b050643dd33b40096ff",
+    "canal/pecas/mp-cozy-ovelha-v1.js": "007a906004079a7c0eaed2d1bc7f00cdb8a48b8ae7610208c1c15040f12ecb08",
+    "canal/pecas/mp-cozy-ovinos-nucleo-v1.js": "9415557650dc47f81dbcd2bbd9b592d05beedd63a4815d76d292d5eee1f8f5ba",
+    "canal/pecas/mp-cozy-pardal-v1.js": "6b790b1dd650e1704083ff6f390f2ba3d200d0c4ed9f6c77bb5148bd62272642",
+    "canal/pecas/mp-cozy-peixes-nucleo-v1.js": "9a728e37a42d4d9dd65fb333bef38cee19a466b5394b17f864f7427735696fce",
+    "canal/pecas/mp-cozy-pesquisadora-biomecanica-v1.js": "ab0d46b389000907c68859b497ff349cbf3968ed89cfaa6e58c233b94a1ae4ce",
+    "canal/pecas/mp-cozy-piloto-aeronautico-v1.js": "9a8b6cc1dfc40ddd51045180ad2fbec894a0738b03b2979a740450678a15e413",
+    "canal/pecas/mp-cozy-porco-v1.js": "49feb68f54728f6be5eaea0e72c34621acd9ac023391518ad5fce489ec14a81e",
+    "canal/pecas/mp-cozy-profissional-construcao-v1.js": "5a4ed9834623bc6f7c779e044a59ae1da7cceeba0c3503a9adad5e1bb967e219",
+    "canal/pecas/mp-cozy-profissional-mineracao-v1.js": "0daa53cede016902b63f1880c891ce6f40ab4e326296b3bd770098630be15b87",
+    "canal/pecas/mp-cozy-quelonios-nucleo-v1.js": "da05dce74e4a21578564721b5251d07c2a2b738ee3d69df8f046acf63b5c41a9",
+    "canal/pecas/mp-cozy-raposa-v1.js": "25b0dcefe8ef58ec5ecb3f63c8602a27eb5f0c956f89d72e9272425c5d1f5e9b",
+    "canal/pecas/mp-cozy-raposas-nucleo-v1.js": "df33bf22a526ef0387719f7cc9663b516b089105698c620bba6a67d825d179ae",
+    "canal/pecas/mp-cozy-relojoeira-inventora-v1.js": "f0627b843bba5493e1db1dad47ae78da28bed773c896cfc2eff4895b9c9229a2",
+    "canal/pecas/mp-cozy-roedores-nucleo-v1.js": "2f709a6bfc3764ce26c4dc727af78081890db22924d93817a203e1075e8f01c9",
+    "canal/pecas/mp-cozy-suinos-nucleo-v1.js": "8ac0cc5a71bf121341b4839a2a3bb42d8eac5a6eb9236f67442e902f13ecf170",
+    "canal/pecas/mp-cozy-tartaruga-aquatica-v1.js": "8095b59a2a5177b976a2eccd078bc6b6a802f8b666008825d11654ccd50df679",
+    "canal/pecas/mp-cozy-tecnica-eletronica-v1.js": "b6dd62021a3f8890ced255fb94ad1911afcd7b3160eb95fbb113029cab273d87",
+    "canal/pecas/mp-cozy-tecnica-laboratorio-v1.js": "c8788357dd97e044ffa5341cabfd50acd82813a1ee1d67bf236fc4d7ad834dc6",
+    "canal/pecas/mp-cozy-tecnico-alimentos-v1.js": "a8ed384416bda8c2c0c9dbe30dfd2fe04e0f3e37f002d4c48a843b295245930a",
+    "canal/pecas/mp-cozy-tilapia-v1.js": "6ac9f956cca4147227245ef08fd4a262a571d8fd15e479a1707aafaaf582b062",
+    "canal/pecas/mp-cozy-vaca-v1.js": "f4eae96c40a3ab80f68b1bbe4bbaeb7b27de7b5eef81624e96e072eb9d6e753c",
+    "canal/pecas/mp-cremalheira-pinhao-v1.js": "ebdff3ce4d38bc44bd8f0abfb68e9c4950c3578125cbb6907596506c3f0e99fb",
+    "canal/pecas/mp-desgaste-folga-v1.js": "1e9371fdfcd138815f660062c2a71c7f77e7f3950a7e2b7b66c86d8309ff038c",
+    "canal/pecas/mp-deslizar-suporte-trilho-v1.js": "35a1280a11c040167205fe334d6e5c1601c65a03b040bbf69df03ce40efd87f9",
+    "canal/pecas/mp-destaque-isolamento-v1.js": "621d726e67eaa01b7ba7e06f96662e3f0a8886de42535cad7430753f07520feb",
+    "canal/pecas/mp-drenagem-mobilidade-v1.js": "182696c017f7834f9583036e99a53680dd8a6215de8a537d4e56c9715198fbf5",
+    "canal/pecas/mp-drenagem-rural-v1.js": "f70d1eed69a1fdc37c61da3a7726e14ec080ea107271052a98663eda8c95eda0",
+    "canal/pecas/mp-drones-controle-v1.js": "467833f2ba466d7ed6c3ebc939e5583941886a15ea6d32134c315db97bdc4fb5",
+    "canal/pecas/mp-eletronica-v1.js": "015acfba316a48519f4b2d6bfc29c7e2c614e801d025cb23dfd43157447995fb",
+    "canal/pecas/mp-empurrar-puxar-deslizante-v1.js": "ece4a38e50da9c7b842315fa0542e8b3b3fad1888a4ddd96538e85290c97c022",
+    "canal/pecas/mp-encaixar-tampa-peca-v1.js": "b6933306fecc1073ad2400d37b7e78b35736adf8aa7a05834df5193a572ec080",
+    "canal/pecas/mp-engenheira-civil-v1.js": "614c4e074623fa64398ff890ede4ca606aa96b0ccd2d7129a0402e9f144dda82",
+    "canal/pecas/mp-engenheiro-mecanico-v1.js": "fb74e9dd0d39c0667f5ed7c81dd2caf95bac48d78640a7fdbfb18be8c483c230",
+    "canal/pecas/mp-engrenagens-acopladas-v1.js": "ce301b4532d7b0fad062f991a0a6addd6916e0826fb12da7ac6910f94127b2b3",
+    "canal/pecas/mp-envase-embalagem-v1.js": "8c2bcadf95cf0732177ea63c4cbae907a6cb27df9c6d1c741068ffa99cb89914",
+    "canal/pecas/mp-eolica-v1.js": "a07f3cc5912c3406cab404ae96200284c988f350dd0b1998e05c3117753c535d",
+    "canal/pecas/mp-equinos-nucleo-v1.js": "d14dd5149f4d222865b4cf3ae9da2652f73b0e5f576925d182b84f74bbb26c81",
+    "canal/pecas/mp-escrita-v1.js": "08ae3c066c20c13423a21d2686c1b470ef62d84ba2cc8bb1d819c37af0f55277",
+    "canal/pecas/mp-especialista-optica-v1.js": "253fdcf63efa33f12db494532ee4599b5044e02642423e198d47d1f477ccd1d6",
+    "canal/pecas/mp-esquilo-v1.js": "600a81e3653b0f0e7a319e4cfedfc4ee10d3811d9047348a1b04f41fc024c76e",
+    "canal/pecas/mp-esquilos-nucleo-v1.js": "2be6e74410def598d7db6ea5bef8e314128bcaf55588021223ff7b9e5e75a85a",
+    "canal/pecas/mp-esteira-transportadora-v1.js": "3b26af9b6f1c3f717333534488cf65c617fb638f7a38dc49d122d87d80a4d90e",
+    "canal/pecas/mp-estrutura-edificio-v1.js": "4a53a13bb7ddc5a8443a48333f8d39ee61641b04a232094acc11feec25a4d41a",
+    "canal/pecas/mp-estruturas-v1.js": "fec16669a6e963ca9274f6f9bfa93a01707f1f932993ee5e0f2b22d93ac00456",
+    "canal/pecas/mp-estufa-agricola-v1.js": "069f4f8034a64d4afd659d3ac5598f7624ed3587f222fbfd1bafac11363f7708",
+    "canal/pecas/mp-fabrica-voxel-v1.js": "beb3c59a3fab5fead6e0fc9dbb9a7bc6825967274bbf142b55c7cdb2828ec2d6",
+    "canal/pecas/mp-falha-recuperacao-controlada-v1.js": "ebe54117777b231245ca0ef98ba1709dd54dd7868942bfdef65ae9818ff3c7d7",
+    "canal/pecas/mp-fazenda-automatizada-voxel-v1.js": "7e6f6bb6c648b8d558006df9949f0d8b4dc1ea266bc2b05fe62cbda6b243c0cd",
+    "canal/pecas/mp-felinos-nucleo-v1.js": "72510bd5d89b266a6b60f61485843868b4c7cf710b15803129f7f8ffd5bb740a",
+    "canal/pecas/mp-fluxo-energia-v1.js": "6c014a47425e3dac372a6e9898ae1a704d65cd0e89aae37fe1a79c6e0b22225d",
+    "canal/pecas/mp-fluxos-v1.js": "03fa18592daafa0414fc777c2a38b97263e817decf756839f467a2559a99cecb",
+    "canal/pecas/mp-fotovoltaico-v1.js": "76ca38c6b0cedf3c8258b388e236c83261dccba8b08da04dcbc8b801957141ef",
+    "canal/pecas/mp-fundacoes-v1.js": "9924ea291126b12427bf637e5d8b3c9ceb9a5fe09f499ceead14b257770fb04c",
+    "canal/pecas/mp-gato-pelo-curto-v1.js": "a89ec1800d68154b01b7a971f5d5719504a648c4a898fbb2b0275d661824c1a7",
+    "canal/pecas/mp-gato-pelo-longo-v1.js": "3533b72cd11f0f9dbf3bab973dfdd6f4af71e126eb26f9f4f52b4876489a6c5d",
+    "canal/pecas/mp-geologa-v1.js": "6824f86a808296c609c26196686eac6324726cfff1b9707b166a6a4d1be982a1",
+    "canal/pecas/mp-geologia-v1.js": "0ec62e92801b4e5eed088e3142ddc8666df6ba54d3cc1b5f38f9cd00fa77bc7c",
+    "canal/pecas/mp-gerador-v1.js": "3abc8224473edd3de3214655d3332d00691bb60e7105ee83416e97a0c678c89f",
+    "canal/pecas/mp-girar-botao-seletor-v1.js": "30fba4783695a584d8f04d47990fa0b1fb3476e71b8244a4506263bbe6cb5317",
+    "canal/pecas/mp-girar-manivela-v1.js": "375e51892b5c599ca27582602e9202daa48b6fcb6c2cc2de4af986c735c8fa5c",
+    "canal/pecas/mp-helicoptero-v1.js": "ff27c69c388ed2b0e9423139a90fde4b54a0daf5bef6c9262565ce17ee56bbfd",
+    "canal/pecas/mp-hidraulica-potencia-v1.js": "f865c2ca20a8cc0215e39fed3e6a6a834aa3d097c6bf722fc00e0bbdcea815a7",
+    "canal/pecas/mp-hidreletrica-v1.js": "ca1e1f957a5c14bd961f3d0428d142f2d222a41b55d8221e05f85ed9e41db932",
+    "canal/pecas/mp-infraestrutura-voxel-v1.js": "caf71288959680126deb018abf86f947af4fdb60ae6f8b686e70fcd536506695",
+    "canal/pecas/mp-injecao-e-extrusao-v1.js": "efc081dab2e6ff5c6aed7154e5903af1cc87870749f3fd867141599bb4ddd4e0",
+    "canal/pecas/mp-inserir-retirar-conector-v1.js": "2a6e9a78fc1d44faa1c81997faee0d038fc3720e02ac595a12c98458e08658ee",
+    "canal/pecas/mp-instalacoes-residenciais-v1.js": "4df9be38e775f861c76bb0b15f425fdeadeb80c01f6f9e4617e53b4aaf17e330",
+    "canal/pecas/mp-instrumentos-antigos-v1.js": "e4e14092fc2e71499d716683e689e65cc645ba34b14a3d2fe61a2bb9c6711ced",
+    "canal/pecas/mp-irrigacao-v1.js": "fed86d455200037fc1ed8e7a98421813e9819c1fc0b70b52547f03814cca4fd0",
+    "canal/pecas/mp-laboratorio-marcha-v1.js": "43824dd2a32627cd05cb779ab0dfb70beedc9099dd01c79c76268acd8f8f9e53",
+    "canal/pecas/mp-lagomorfos-nucleo-v1.js": "0289aadf7190f404f94bdcbf257a46bbfa0c2a3015e3d0091bd9545ad7905dd8",
+    "canal/pecas/mp-leite-v1.js": "e43d4e869dd762c57eb0501dd017dfb6167a1dee2034ac1d990b795bc7fc1e63",
+    "canal/pecas/mp-linha-montagem-v1.js": "946fa42367b2a7954ad39043a7b875c02a02970fdfd0e9bd90b711d4c34715a9",
+    "canal/pecas/mp-lobo-v1.js": "a0db28b93c97f7cd57d02066c23f4289fa15f19adb28445068741dfed138c5a2",
+    "canal/pecas/mp-lobos-nucleo-v1.js": "01695b0e7b4526f791dcd6988fdea435d3784f9ec03104aab1cb4f16ac532d32",
+    "canal/pecas/mp-logistica-intrafabril-v1.js": "08f19dbcfc928886e73335acc38852b30a6441ad286d8926925b7a3dac7c441b",
+    "canal/pecas/mp-lubrificacao-arrefecimento-v1.js": "4e7c4bdf774b27ab0b39978f38efb6f37ffebdfd2a01fc0fca46cc37683dbbb2",
+    "canal/pecas/mp-maquina-vapor-v1.js": "d6e5074f79cf66397e623b92306d4b0828946db21556200265a06f567a7b8633",
+    "canal/pecas/mp-maquinas-ferramenta-v1.js": "9c86cc10e9dcb543691ec4adad2b6ed7e881ee4f223183fb21f8f2827111e2bc",
+    "canal/pecas/mp-marcha-pedalada-humana-v1.js": "80019c42232d321120418187d2ad04b6414c26b6bdb13c78216feaa4d7e74e82",
+    "canal/pecas/mp-mecanica-manutencao-v1.js": "4d5921becb340e254cae0cde6ead961614cdef46bc82feb78120776a2e0bcfa5",
+    "canal/pecas/mp-metro-ferrovia-v1.js": "e30ea3013407735fd59fba5d69b6d00503a0184485ed484eaaff91964f0764a5",
+    "canal/pecas/mp-microscopia-v1.js": "97bd1a744f3e66665df144f598afb41367d7fff02af033ba0a54fa2bc995848a",
+    "canal/pecas/mp-mina-ceu-aberto-v1.js": "dd98628e755d9d44f303cccd34c3af13bbe9acac29c0a5a62c9a44355d8492a6",
+    "canal/pecas/mp-mina-subterranea-v1.js": "7f66f966cd81ebc815c878133706b9442264e9ae0cceab1022af038fd3671213",
+    "canal/pecas/mp-moagem-panificacao-v1.js": "9ed038fe5132847222e35511d17a8499875249bc329a51ae2491842f5c66bb58",
+    "canal/pecas/mp-moinhos-historicos-v1.js": "6c6a1678711541a741f299d6fe691f9a4daf310ab8be9e66f1222cdc983cc0c5",
+    "canal/pecas/mp-motor-eletrico-v1.js": "0811eb9a4519d39da5a0e3763f0e52e58a5538d59c28bd37d92ea8c59e4bdc49",
+    "canal/pecas/mp-motor-v1.js": "83d391c24a6e27dbbc8d848ffc8c0b5fd4123b2e167d0174b7f18463f94d416b",
+    "canal/pecas/mp-movimento-esportivo-v1.js": "5fc27eaf4d325ad8078a02f38570a0afbdca6c7eb4a513f1942daf515ffe763a",
+    "canal/pecas/mp-mudanca-escala-v1.js": "93e40371617c60a85a2f64535402e6bd337dee71991bd45ce7d512cada457b76",
+    "canal/pecas/mp-musculos-tendoes-v1.js": "cca253f47f49cf681011917fc05792e957beac01e1dcb86bdf61ba714ec0be71",
+    "canal/pecas/mp-objetos-de-escrita-v1.js": "d3cdc94d146d7ba43ede5def074a30511a93b665f46811154787ca190a0642ae",
+    "canal/pecas/mp-observatorio-v1.js": "366cb5e725252909a4e05552d5001bb1901d9a99ea57ddd0db9365184126a319",
+    "canal/pecas/mp-oficina-impressao-v1.js": "3257089e8fa60af0c66ea7d3e76238a5a128af459b2899e5aa410a742518fcd2",
+    "canal/pecas/mp-oficina-v1.js": "66ab2053721bf466e4be16b3d060b11d78be477561c6215cc7b6bb1f0695d380",
+    "canal/pecas/mp-oficina-voxel-v1.js": "c5ad73ec92b0c209b12bc3dc49e2f0952317446b63323e798a65648d4b44e352",
+    "canal/pecas/mp-operadora-industrial-v1.js": "74f7cd0e046bb70fcfd242e5964a53ff61a5164ce009fb28c5e3a40b1d21c90c",
+    "canal/pecas/mp-optica-v1.js": "36de9317213f6c794a68188af63ca867d5a4cdeac7796ee8b3ae8d6fc2c169ae",
+    "canal/pecas/mp-ovelha-v1.js": "4f6b2584f4451c26c67d7b342eeb2e07be70f2a5b66f52c011f0fb0d6c989315",
+    "canal/pecas/mp-ovinos-nucleo-v1.js": "55a72fe8ce5b017fcdee7617dedef5550ef02762c56677bb6bafc94d66ebce72",
+    "canal/pecas/mp-parafuso-porca-avanco-v1.js": "3aba94cfef8b446d561690e78ddb8326c7d6ee7d4740c1b2c5336975ba8ac6ed",
+    "canal/pecas/mp-pardal-v1.js": "2dbfc48f9a9d09399db4db2622bdcb8dfa454ac03cdeba5ca1eaeecbf5b7d2d8",
+    "canal/pecas/mp-pegar-transportar-soltar-v1.js": "cc6eeca057dad01b024f3d7f5757a92f6d9d4de0a26620a696cd1d472401fa69",
+    "canal/pecas/mp-peixes-nucleo-v1.js": "fe4b26aa7f420d206d0aaf6bda6734988cf36d8cb190f85aa16d88dd09993f3e",
+    "canal/pecas/mp-pequenos-mecanismos-v1.js": "20d4e4a827ebf7c3f61744e0458badc5b16c86f5e6538d7764e5a59bdd190861",
+    "canal/pecas/mp-perfuracao-sondagem-v1.js": "41296e4f962235d0e5f2ec4673506df7081d0adbb2c22507bf26f56b14ce1e03",
+    "canal/pecas/mp-pesquisadora-biomecanica-v1.js": "a9eee9cadf9bf188d19561527bc37d449a18d17ee73a9dcbdacc00e4550e39f1",
+    "canal/pecas/mp-piloto-aeronautico-v1.js": "60ce9a33adb46a224a4a51a2a7ea886cc37c4bab2e371c9f0137d1c118c2b0c1",
+    "canal/pecas/mp-plantio-v1.js": "8083d86e449780c475b905fbd02040e333f8fba595bfecf87eae0a38e888cd7f",
+    "canal/pecas/mp-pneumatica-v1.js": "80ffb745e5ca76f03dee4a2912c0c4f41a54ea88a975b65b87e83e966d061c42",
+    "canal/pecas/mp-polias-correia-v1.js": "f9c063a155453bd26fa315573ef1e9093a001f1ec1e57848fe0bd627a1f0f4bd",
+    "canal/pecas/mp-pontes-cabos-v1.js": "e501ea0e890ebaf78d43ad15736bd837548f74b380a6412ada8bfb00c2619187",
+    "canal/pecas/mp-porco-v1.js": "d4326231ece24af139c1723502446a5fccd1cb02567d510faa0742999b7c678c",
+    "canal/pecas/mp-posicionar-instrumento-v1.js": "30e34ccd90164b83f11e8951089f1b7a7d0094e0569473b1a486f3cff4193c40",
+    "canal/pecas/mp-prensas-e-conformacao-v1.js": "ae1620734f239f8648aaaf77733079756f860b188137d6959e51a09e4ec04446",
+    "canal/pecas/mp-prismas-fibras-v1.js": "06ddcef10b8202858180ebcbf6053df914176d9b1d565b03468e356637a7948a",
+    "canal/pecas/mp-processamento-leite-v1.js": "e698bff362ce3a2710051ff078059c134af87b82ba1f67ebfff91da54a4201ad",
+    "canal/pecas/mp-producao-cedulas-moedas-v1.js": "3300e4a1e213538c48bd6f89db8325d45dd0a0614e5790eda0ecbdf28c04c977",
+    "canal/pecas/mp-profissional-construcao-v1.js": "65d4312eeb5b9c188e14c703c70511eb6ee55a7bcc02d18a538aaceead62cb55",
+    "canal/pecas/mp-profissional-mineracao-v1.js": "1073de25754fd4bc17b7a21b0d79e3d80cd7998f47de1db70af7a2a92ceb7aec",
+    "canal/pecas/mp-propulsao-aeronautica-v1.js": "76a33e48afeee98397f1f44c391266cbb8685742bd132cd1e51b6730bc096d13",
+    "canal/pecas/mp-propulsao-animal-v1.js": "4d7978605143ff7ef3eb3df0da38a871fcbda320a9ddc73323eacdd0fc52d2dc",
+    "canal/pecas/mp-proteses-orteses-v1.js": "43282d8588a10fc7639f46468bee36f5bea0a51b615d497b85f231074ec3c576",
+    "canal/pecas/mp-quelonios-nucleo-v1.js": "f6ea4abda3ab3ee0f53bb10286b87eea89cb9e68afed3259667ed6d019cf33e5",
+    "canal/pecas/mp-raposa-v1.js": "7cd2d73bc18b307c3b79fc07b8abb6870e9c012851eac629f2c917de3b414840",
+    "canal/pecas/mp-raposas-nucleo-v1.js": "a40af7b36e4ce225749ea8ea4602083777678c32904f53aa7781d71d252d2d87",
+    "canal/pecas/mp-redutores-industriais-v1.js": "6d8f0eb33c1ab3692b902fe8a8559e28f6092ba491ff3935192c8ca566077ee5",
+    "canal/pecas/mp-refrigeracao-industrial-v1.js": "12dd84f96c249209d58f60454a6343803afa458ca84c5ed4ec68529d1489a081",
+    "canal/pecas/mp-relojoaria-historica-v1.js": "88ac6a34d6c81228c5c0a9c168308205f63e079f6af2f369a4edb49fd76e2ab2",
+    "canal/pecas/mp-relojoaria-v1.js": "5599e93d566938b150fec303552152c8ab5b9e185f6580b519f2da72ec84f8e0",
+    "canal/pecas/mp-relojoeira-inventora-v1.js": "4396f7631332c927694159bca7febb51f5ef548681561beb07723b5f119c52e9",
+    "canal/pecas/mp-retirar-recolocar-componente-v1.js": "bc3e4ab17b5b5d0417ac0bf97b40ce77e1e62e6b90eb08650dcff027d1c7b92f",
+    "canal/pecas/mp-retorno-gancho-v1.js": "f5c2a0f98da2ba332d9e0f79cf3a6feb071ce064516ccdfaa112303be8e51ae3",
+    "canal/pecas/mp-roedores-nucleo-v1.js": "b2481f6dd15eac27f318bfa856361bfad5db9c481af36cc8514059eda408ffb3",
+    "canal/pecas/mp-rosquear-desrosquear-v1.js": "0affe0bc3cced4457f988d87bfd8132685eee66f51da09bd233468b8379a16e2",
+    "canal/pecas/mp-rotor-bomba-v1.js": "27adae3b1fc47642724e5300d48ca7c125edbdbcb653afd042708f55b3c00ddb",
+    "canal/pecas/mp-rua-corte-v1.js": "68fabea0fc2421a8962610d929dc2a10d1a788d6c926541ac45282630c619435",
+    "canal/pecas/mp-saneamento-urbano-v1.js": "219f9ddf2f35d24f81ebf5e19c2b4c713b18d7622209fd40d0d01003e06ebbc4",
+    "canal/pecas/mp-seguir-percurso-v1.js": "80315f46dca0a8367eb5f3e002f5c4b56653f11cc98af009535862ec91e7ce8d",
+    "canal/pecas/mp-sensor-atuador-v1.js": "0d35450ff9cc3e7db5d8433c140ea2e4d1e5480abe2c0729657d6cfce8b555b7",
+    "canal/pecas/mp-separacao-processamento-v1.js": "2eecd6cfb61b752541e27c24690bae5250617ef9628da6f8ee0c7354d25edaa3",
+    "canal/pecas/mp-silo-secagem-v1.js": "960ebfe8587eccb96b19739a2a7286805e20fc312d374daaea017b4548562618",
+    "canal/pecas/mp-solo-agricola-v1.js": "1a4cf174336313a25f798f8d90554c71b558f74a936c86746a2ce25fbeea8407",
+    "canal/pecas/mp-suinos-nucleo-v1.js": "cecdf9b30ac2e0f536ee3190a033f47f498fadd6c896f412fe73acc3c7b1139e",
+    "canal/pecas/mp-talhao-v1.js": "dd0e0fd8a900f92e3effe8e8e651fa2227e91b759f3150fb56d78b1351cf5070",
+    "canal/pecas/mp-tartaruga-aquatica-v1.js": "12a69b1fefbb7c44244790065af1f6255143671e81c77fcc2d454d0dc613b804",
+    "canal/pecas/mp-tecnica-eletronica-v1.js": "5fe50f139b7464a32eb7a40e03f374fc8b714f098afb652e6a79ef9edca76b76",
+    "canal/pecas/mp-tecnica-laboratorio-v1.js": "e9226228bef3e820ab45d7ad2d78187a04c7e70bb2da2196c236a1701b55a505",
+    "canal/pecas/mp-tecnico-alimentos-v1.js": "4137a99ba886a859290ffcf538966c3768e8799a87f959d5020bb981d35cb77d",
+    "canal/pecas/mp-termica-v1.js": "7b2068051a4b65a412e6e7a0f998e6d34aba0bdd1adfdf10686b85d4fdccc76b",
+    "canal/pecas/mp-terminal-pagamento-v1.js": "efa55851e44ef12e242574f58d684ddbe41c57b4cc622c1b2bbdcf0162f0ce4a",
+    "canal/pecas/mp-terreno-conservacao-v1.js": "168719b6436a5749474563da4e2dd9a72f8c56f44238f95a0e268bd73081d679",
+    "canal/pecas/mp-tilapia-v1.js": "ad63cef9aa1a20ce56bdc1c45b541318b6b359c9a18f4bbb6bda0ee0e274340e",
+    "canal/pecas/mp-transferir-recipiente-v1.js": "3718dfbbbc933fb008b133b38f560c1be922c320c43f282dceea336e1c541061",
+    "canal/pecas/mp-transmissao-diferencial-v1.js": "e488ed4823d326497f20af297b8cfd75a70e009762442ce5dedc601205e201df",
+    "canal/pecas/mp-travas-do-cotidiano-v1.js": "dbd3e4c8903cfed2ccf99211b31cf1104e0754b905c4097b589e621f02fb2bee",
+    "canal/pecas/mp-trem-pouso-articulado-v1.js": "bc314a39f5876ec91ba43280e2217fa364375fde3f129d329e6b606a53b374ee",
+    "canal/pecas/mp-triagem-automatizada-v1.js": "7732eb472ca1e292afcb969b674e0eab9a063d7b718ded6d2c2db35ae587ee61",
+    "canal/pecas/mp-tuneis-escavacao-v1.js": "d73e16feb59b690b313c27efbd6b97b6aef743c3fdbb4822b0fe88caafed3d3e",
+    "canal/pecas/mp-turbo-admissao-v1.js": "c3df792318e0ca3c420cef7e52717264f9ca9a4dec0523a747af8ffd7b2580de",
+    "canal/pecas/mp-uniao-corte-v1.js": "c51ce45a4021e50b6a1955bad6c756e7947fedb54dd396ca41764f378113dec9",
+    "canal/pecas/mp-usinagem-v1.js": "390e054c281cdffdf88175723edf1737ab9243961c909d281116f47770778d53",
+    "canal/pecas/mp-vaca-v1.js": "c35cb674e678c8de63f4bc6d7ee57930b75cb10ec86e52517f69c43eb47dccb0",
+    "canal/pecas/mp-valvula-mola-v1.js": "1dcbc2e651a7ed0aee54a531d1e8e1a89eac1199bd9cef7afe1933a1bed01e4b",
+    "canal/pecas/mp-valvulas-v1.js": "e3bc2caae1aaa48232dd5e9e88dd5359eb9adfed3baf83be074eaa6dbc960ce0",
+    "canal/pecas/mp-vista-explodida-remontagem-v1.js": "02740e2f27dc61534227ef914beba5f094fbee31ab3e4dc754ece0751d97066d",
+    "canal/pecas/mp-voxel-aguia-v2.js": "2105510568091067a138c4a667690aa424c42c91eedf8698ba5c2f0294b9d6c2",
+    "canal/pecas/mp-voxel-cabra-v2.js": "a2b241acc4adfe773fcac386eb7df5682a5c1448ab03797b27ce9e49ba53fa58",
+    "canal/pecas/mp-voxel-cachorro-medio-v2.js": "9855a3668f21335e15004fdc657858c9ccf0467972d7ffa91ac371a608a36cfa",
+    "canal/pecas/mp-voxel-camundongo-v2.js": "1fac635d2944e97c92828840a38a5ec4390d3c3749a1e5edaa4bb4ff3e24e2b1",
+    "canal/pecas/mp-voxel-cavalo-v2.js": "c6358c5e97949f5f839ec23566c110dbe53d3cf19e3a926d249bdeac1eab054a",
+    "canal/pecas/mp-voxel-coelho-v2.js": "f8b4ff140993c4cc4dbd81e2d4c9dbe4aea99388f4fdfa129e9958bcf633c779",
+    "canal/pecas/mp-voxel-coruja-v2.js": "6575515de3dcaee456f42378e6d63d04a07f32f6ea37be18e2ed339e70841b31",
+    "canal/pecas/mp-voxel-elefante-v2.js": "725f0e3277f9547e6c734b5412089554c3b58d6e133cf46121da3becf8cbb1b6",
+    "canal/pecas/mp-voxel-esquilo-v2.js": "e4686954bc201cb5965813046596849417ea7355a23616641ce2c73b2207077c",
+    "canal/pecas/mp-voxel-gato-pelo-curto-v2.js": "b92e193a2ab190b813fe555d8efae54211862b31a8ef7bcb125e935f65f55a5b",
+    "canal/pecas/mp-voxel-gato-pelo-longo-v2.js": "c70ae9e15b5dc6c1e19d23d5f38ba084c3d2830dba15d3c62e443736db336035",
+    "canal/pecas/mp-voxel-girafa-v2.js": "dc62a870cd1def412fd28a06d0a714ffcd714b67f9f4d0328d1b26b45f958443",
+    "canal/pecas/mp-voxel-jacare-v2.js": "b948a5145102d3aefc8787f9f063ce17d9ebce5bfdd8ba2c76ac38f46ecd221b",
+    "canal/pecas/mp-voxel-leao-v2.js": "4f42628cfebd687f916b383eae0c60bf7fe40d9fc29cd58fb886ae49aac018f4",
+    "canal/pecas/mp-voxel-lobo-v2.js": "eebd0c4c9d131ff9c9acace5e6bb3cc195f4b3c0ab2744bce29889aa3938be08",
+    "canal/pecas/mp-voxel-macaco-prego-v2.js": "e7e9783284fdd7d12210557cfe70721c4d8af85bf59966e98b7c4c804e9fc5ec",
+    "canal/pecas/mp-voxel-ovelha-v2.js": "7129e511d89f00b14dd05c795f9f5eb15f483aadd3257f33d820bdc1ec3d4f16",
+    "canal/pecas/mp-voxel-pardal-v2.js": "7cf2eb5ed0aacdf2a79a0fed15bc4aaaa26b01f99a350ab0e53f00fad68284a9",
+    "canal/pecas/mp-voxel-porco-v2.js": "b6646db2f0b46434ecb7e75da705378425af88ab21868ae1a238a9637b800305",
+    "canal/pecas/mp-voxel-raposa-v2.js": "f017f7aa557337ffcc969218ab67a63aa4c78681553622b6192a46e97123312e",
+    "canal/pecas/mp-voxel-tartaruga-aquatica-v2.js": "715acce528ac1258136a485677b9267dca6039eb987fc74a25f5e0383d95df0b",
+    "canal/pecas/mp-voxel-tigre-v2.js": "389bd26bd5ea2122cdd70e10145fbfaa35321d3e83d462436314f74a445f0ec1",
+    "canal/pecas/mp-voxel-tilapia-v2.js": "a69b5c3bc3c93f56734722e8e656ae6c3c3cd28dfd93b608fce10985d5208919",
+    "canal/pecas/mp-voxel-urso-v2.js": "0881a6d50a081354d12816b759758b12926516f80b572d989b7d63df316210d5",
+    "canal/pecas/mp-voxel-vaca-v2.js": "ca4973a2e7938f97f39935cc1e571b1305d5537d80dd6bc047d9f0f8359ead47",
+    "motor/bichos.js": "965503946c8d48a5f20424a61eb634f9222a47d2e7e9a1ec26252d689fe64aea",
+    "motor/cenarios.js": "108c18bb035aed202b1c443702c545cc81ac7ce20046529908448fefc5bc0c9e",
+    "motor/kit.js": "2b4e3e2bb55a83507c47e263d33991270d67e839c786101aec303d971d5d226e",
+    "motor/modelos/kenney-cidade.js": "f7aaff5fb0fab64b48eeec580a0cffc9c44edfeb2236a7bcd7c33f3d771bd2d6",
+    "motor/render.js": "fa4fd6dbf525b80d4765ad6289cc4f6c55a48cfbaaecf26ababfdb428437d404",
+    "node_modules/three/build/three.min.js": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+  },
+  "note": "Requires verified composition with each educational model and editorial review before enabling automatic selection.",
+  "production_enabled": false,
+  "scenes": {
+    "mp-agua-modular-v1.js@4a04453bfb53d0d2a331d9d39049d22ab50f736e1d0d9abd6d18950648c3fe28": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPAguaModularV1",
+      "id": "mp-agua-modular-v1.js@4a04453bfb53d0d2a331d9d39049d22ab50f736e1d0d9abd6d18950648c3fe28",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1347,
+        "actorMeshes": 67,
+        "meshes": 2,
+        "sceneContribution": 9661
+      },
+      "name": "mp-agua-modular-v1.js",
+      "profile": "defaults",
+      "sha": "4a04453bfb53d0d2a331d9d39049d22ab50f736e1d0d9abd6d18950648c3fe28"
+    },
+    "mp-ambiente-espacial-v1.js@bd105a8ccbd0b64b08eaafb209899d1559b0e1634d71fa75c668e46eb218bc5a": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPAmbienteEspacialV1",
+      "id": "mp-ambiente-espacial-v1.js@bd105a8ccbd0b64b08eaafb209899d1559b0e1634d71fa75c668e46eb218bc5a",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1388,
+        "actorMeshes": 67,
+        "meshes": 30,
+        "sceneContribution": 11404
+      },
+      "name": "mp-ambiente-espacial-v1.js",
+      "profile": "defaults",
+      "sha": "bd105a8ccbd0b64b08eaafb209899d1559b0e1634d71fa75c668e46eb218bc5a"
+    },
+    "mp-armazem-industrial-v1.js@deaa1342ce423d3b05942d32b65d48e071756229a6befc73b2914164b477ba91": {
+      "dependencies": [
+        {
+          "namespace": "MPParedesV1",
+          "sha": "22f82f37b0db2dfd73d5a410ded65baa478dbbc6de2e35e17c455cfee2bf6bf6"
+        },
+        {
+          "namespace": "MPAmbientesInternosV1",
+          "sha": "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192"
+        },
+        {
+          "namespace": "MPDecoracaoV1",
+          "sha": "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPArmazemIndustrialV1",
+      "id": "mp-armazem-industrial-v1.js@deaa1342ce423d3b05942d32b65d48e071756229a6befc73b2914164b477ba91",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1170,
+        "actorMeshes": 67,
+        "meshes": 768,
+        "sceneContribution": 15932
+      },
+      "name": "mp-armazem-industrial-v1.js",
+      "profile": "defaults",
+      "sha": "deaa1342ce423d3b05942d32b65d48e071756229a6befc73b2914164b477ba91"
+    },
+    "mp-armazenamento-modular-v1.js@8e009f6f3ef73fc3c901ce969128c2293e89be76bc0f611c21ee66ce026e45d2": {
+      "dependencies": [],
+      "editorial_status": "REVIEW_VISIBILITY",
+      "factory": "MPArmazenamentoModularV1",
+      "id": "mp-armazenamento-modular-v1.js@8e009f6f3ef73fc3c901ce969128c2293e89be76bc0f611c21ee66ce026e45d2",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 44,
+        "actorMeshes": 67,
+        "meshes": 12,
+        "sceneContribution": 2099
+      },
+      "name": "mp-armazenamento-modular-v1.js",
+      "profile": "defaults",
+      "sha": "8e009f6f3ef73fc3c901ce969128c2293e89be76bc0f611c21ee66ce026e45d2"
+    },
+    "mp-decoracao-contextual-v1.js@747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPDecoracaoV1",
+      "id": "mp-decoracao-contextual-v1.js@747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 1267,
+        "actorMeshes": 67,
+        "meshes": 21,
+        "sceneContribution": 508
+      },
+      "name": "mp-decoracao-contextual-v1.js",
+      "profile": "defaults",
+      "sha": "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3"
+    },
+    "mp-decoracao-industrial-v1.js@02148ee88fb9b8db7f824677ccd407d0a11c506c7f2d41075bb6a4a8e9365e25": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPDecoracaoIndustrialV1",
+      "id": "mp-decoracao-industrial-v1.js@02148ee88fb9b8db7f824677ccd407d0a11c506c7f2d41075bb6a4a8e9365e25",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 1225,
+        "actorMeshes": 67,
+        "meshes": 2,
+        "sceneContribution": 295
+      },
+      "name": "mp-decoracao-industrial-v1.js",
+      "profile": "defaults",
+      "sha": "02148ee88fb9b8db7f824677ccd407d0a11c506c7f2d41075bb6a4a8e9365e25"
+    },
+    "mp-decoracao-residencial-v1.js@cba90614b3a8f3011c1839e6b7c768819c55eb59d351ce4c44f9a827fa09d03d": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPDecoracaoResidencialV1",
+      "id": "mp-decoracao-residencial-v1.js@cba90614b3a8f3011c1839e6b7c768819c55eb59d351ce4c44f9a827fa09d03d",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 1059,
+        "actorMeshes": 67,
+        "meshes": 4,
+        "sceneContribution": 1604
+      },
+      "name": "mp-decoracao-residencial-v1.js",
+      "profile": "defaults",
+      "sha": "cba90614b3a8f3011c1839e6b7c768819c55eb59d351ce4c44f9a827fa09d03d"
+    },
+    "mp-decoracao-rural-v1.js@89aa8e6cdc57a1de0ed859719df3c1f1cc58f27d82f4e5be56216aeac1441f50": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPDecoracaoRuralV1",
+      "id": "mp-decoracao-rural-v1.js@89aa8e6cdc57a1de0ed859719df3c1f1cc58f27d82f4e5be56216aeac1441f50",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 1025,
+        "actorMeshes": 67,
+        "meshes": 3,
+        "sceneContribution": 462
+      },
+      "name": "mp-decoracao-rural-v1.js",
+      "profile": "defaults",
+      "sha": "89aa8e6cdc57a1de0ed859719df3c1f1cc58f27d82f4e5be56216aeac1441f50"
+    },
+    "mp-decoracao-urbana-v1.js@f8d06406e4a53bf548be61b6fb81a15bef329c154bb3af3153ec3ae920c43a2e": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPDecoracaoUrbanaV1",
+      "id": "mp-decoracao-urbana-v1.js@f8d06406e4a53bf548be61b6fb81a15bef329c154bb3af3153ec3ae920c43a2e",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 1211,
+        "actorMeshes": 67,
+        "meshes": 3,
+        "sceneContribution": 720
+      },
+      "name": "mp-decoracao-urbana-v1.js",
+      "profile": "defaults",
+      "sha": "f8d06406e4a53bf548be61b6fb81a15bef329c154bb3af3153ec3ae920c43a2e"
+    },
+    "mp-flora-modular-v1.js@c3ec4a52475ec271a539bc501917be10349cd1d8c1f23b8420c43eaec8154918": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPFloraModularV1",
+      "id": "mp-flora-modular-v1.js@c3ec4a52475ec271a539bc501917be10349cd1d8c1f23b8420c43eaec8154918",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 1054,
+        "actorMeshes": 67,
+        "meshes": 32,
+        "sceneContribution": 2351
+      },
+      "name": "mp-flora-modular-v1.js",
+      "profile": "defaults",
+      "sha": "c3ec4a52475ec271a539bc501917be10349cd1d8c1f23b8420c43eaec8154918"
+    },
+    "mp-floresta-temperada-v1.js@64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866": {
+      "dependencies": [
+        {
+          "namespace": "MPTerrenoContinuoV1",
+          "sha": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        },
+        {
+          "namespace": "MPVegetacaoV1",
+          "sha": "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6"
+        },
+        {
+          "namespace": "MPCaminhosV1",
+          "sha": "304059929d79142d47cf48ec22219c35f7a7fa6728ff36286e5289e46d7a0a23"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPFlorestaTemperadaV1",
+      "id": "mp-floresta-temperada-v1.js@64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1349,
+        "actorMeshes": 67,
+        "meshes": 394,
+        "sceneContribution": 13506
+      },
+      "name": "mp-floresta-temperada-v1.js",
+      "profile": "defaults",
+      "sha": "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866"
+    },
+    "mp-floresta-tropical-v1.js@ede403bae92cdc5587f973b549740658b41b09e42c6dfb4a4f2116e32c06bb37": {
+      "dependencies": [
+        {
+          "namespace": "MPTerrenoContinuoV1",
+          "sha": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        },
+        {
+          "namespace": "MPVegetacaoV1",
+          "sha": "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6"
+        },
+        {
+          "namespace": "MPCaminhosV1",
+          "sha": "304059929d79142d47cf48ec22219c35f7a7fa6728ff36286e5289e46d7a0a23"
+        },
+        {
+          "namespace": "MPFlorestaTemperadaV1",
+          "sha": "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPFlorestaTropicalV1",
+      "id": "mp-floresta-tropical-v1.js@ede403bae92cdc5587f973b549740658b41b09e42c6dfb4a4f2116e32c06bb37",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1348,
+        "actorMeshes": 67,
+        "meshes": 368,
+        "sceneContribution": 13991
+      },
+      "name": "mp-floresta-tropical-v1.js",
+      "profile": "defaults",
+      "sha": "ede403bae92cdc5587f973b549740658b41b09e42c6dfb4a4f2116e32c06bb37"
+    },
+    "mp-hangar-aeronautico-v1.js@180f846f455542c9281b6d626a4dac4ed787d0ea6223d7737b8d132750e0f432": {
+      "dependencies": [
+        {
+          "namespace": "MPParedesV1",
+          "sha": "22f82f37b0db2dfd73d5a410ded65baa478dbbc6de2e35e17c455cfee2bf6bf6"
+        },
+        {
+          "namespace": "MPAmbientesInternosV1",
+          "sha": "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192"
+        },
+        {
+          "namespace": "MPDecoracaoV1",
+          "sha": "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3"
+        }
+      ],
+      "editorial_status": "REVIEW_VISIBILITY",
+      "factory": "MPHangarAeronauticoV1",
+      "id": "mp-hangar-aeronautico-v1.js@180f846f455542c9281b6d626a4dac4ed787d0ea6223d7737b8d132750e0f432",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 419,
+        "actorMeshes": 67,
+        "meshes": 235,
+        "sceneContribution": 16110
+      },
+      "name": "mp-hangar-aeronautico-v1.js",
+      "profile": "defaults",
+      "sha": "180f846f455542c9281b6d626a4dac4ed787d0ea6223d7737b8d132750e0f432"
+    },
+    "mp-mobiliario-modular-v1.js@4880a7e17e95fae202c5259f5593c28fbcf52eaa7ef01ab2cf66a77400a87655": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPMobiliarioModularV1",
+      "id": "mp-mobiliario-modular-v1.js@4880a7e17e95fae202c5259f5593c28fbcf52eaa7ef01ab2cf66a77400a87655",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 1037,
+        "actorMeshes": 67,
+        "meshes": 5,
+        "sceneContribution": 868
+      },
+      "name": "mp-mobiliario-modular-v1.js",
+      "profile": "defaults",
+      "sha": "4880a7e17e95fae202c5259f5593c28fbcf52eaa7ef01ab2cf66a77400a87655"
+    },
+    "mp-montanhas-vales-v1.js@d7b8e3ad384d15810c599b594b5744ff69b23cd27f886704abd016ea0747ce0a": {
+      "dependencies": [
+        {
+          "namespace": "MPTerrenoContinuoV1",
+          "sha": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        },
+        {
+          "namespace": "MPVegetacaoV1",
+          "sha": "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6"
+        },
+        {
+          "namespace": "MPCaminhosV1",
+          "sha": "304059929d79142d47cf48ec22219c35f7a7fa6728ff36286e5289e46d7a0a23"
+        },
+        {
+          "namespace": "MPFlorestaTemperadaV1",
+          "sha": "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPMontanhasValesV1",
+      "id": "mp-montanhas-vales-v1.js@d7b8e3ad384d15810c599b594b5744ff69b23cd27f886704abd016ea0747ce0a",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1322,
+        "actorMeshes": 67,
+        "meshes": 151,
+        "sceneContribution": 14467
+      },
+      "name": "mp-montanhas-vales-v1.js",
+      "profile": "defaults",
+      "sha": "d7b8e3ad384d15810c599b594b5744ff69b23cd27f886704abd016ea0747ce0a"
+    },
+    "mp-oceano-subaquatico-v1.js@95e968a82bc02c5c351ad34b27cb90dd26f6ebc430fa8ac91ec121baf2e0fd4a": {
+      "dependencies": [
+        {
+          "namespace": "MPTerrenoContinuoV1",
+          "sha": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPOceanoSubaquaticoV1",
+      "id": "mp-oceano-subaquatico-v1.js@95e968a82bc02c5c351ad34b27cb90dd26f6ebc430fa8ac91ec121baf2e0fd4a",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1271,
+        "actorMeshes": 67,
+        "meshes": 14,
+        "sceneContribution": 11352
+      },
+      "name": "mp-oceano-subaquatico-v1.js",
+      "profile": "defaults",
+      "sha": "95e968a82bc02c5c351ad34b27cb90dd26f6ebc430fa8ac91ec121baf2e0fd4a"
+    },
+    "mp-praia-litoral-v1.js@61e9e9fac52002a980151ee401a319a8e9d356f65021915a7fdf8255f11e1b50": {
+      "dependencies": [
+        {
+          "namespace": "MPVegetacaoV1",
+          "sha": "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6"
+        },
+        {
+          "namespace": "MPCaminhosV1",
+          "sha": "304059929d79142d47cf48ec22219c35f7a7fa6728ff36286e5289e46d7a0a23"
+        },
+        {
+          "namespace": "MPTerrenoContinuoV1",
+          "sha": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        },
+        {
+          "namespace": "MPFlorestaTemperadaV1",
+          "sha": "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866"
+        },
+        {
+          "namespace": "MPFlorestaTropicalV1",
+          "sha": "ede403bae92cdc5587f973b549740658b41b09e42c6dfb4a4f2116e32c06bb37"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPPraiaLitoralV1",
+      "id": "mp-praia-litoral-v1.js@61e9e9fac52002a980151ee401a319a8e9d356f65021915a7fdf8255f11e1b50",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1272,
+        "actorMeshes": 67,
+        "meshes": 89,
+        "sceneContribution": 8795
+      },
+      "name": "mp-praia-litoral-v1.js",
+      "profile": "defaults",
+      "sha": "61e9e9fac52002a980151ee401a319a8e9d356f65021915a7fdf8255f11e1b50"
+    },
+    "mp-regioes-polares-v1.js@11bbbd25cf876d3fc3910af20eecb03aa2610e52335881e1c5ca82fa75e96002": {
+      "dependencies": [
+        {
+          "namespace": "MPTerrenoContinuoV1",
+          "sha": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        }
+      ],
+      "editorial_status": "REVIEW_VISIBILITY",
+      "factory": "MPRegioesPolaresV1",
+      "id": "mp-regioes-polares-v1.js@11bbbd25cf876d3fc3910af20eecb03aa2610e52335881e1c5ca82fa75e96002",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 639,
+        "actorMeshes": 67,
+        "meshes": 18,
+        "sceneContribution": 12632
+      },
+      "name": "mp-regioes-polares-v1.js",
+      "profile": "defaults",
+      "sha": "11bbbd25cf876d3fc3910af20eecb03aa2610e52335881e1c5ca82fa75e96002"
+    },
+    "mp-rios-lagos-v1.js@b54d817badf07d882fd78ded05c557c126e1a721592145bd3e128ac3a2d5aed3": {
+      "dependencies": [
+        {
+          "namespace": "MPTerrenoContinuoV1",
+          "sha": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        },
+        {
+          "namespace": "MPVegetacaoV1",
+          "sha": "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6"
+        },
+        {
+          "namespace": "MPCaminhosV1",
+          "sha": "304059929d79142d47cf48ec22219c35f7a7fa6728ff36286e5289e46d7a0a23"
+        },
+        {
+          "namespace": "MPFlorestaTemperadaV1",
+          "sha": "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPRiosLagosV1",
+      "id": "mp-rios-lagos-v1.js@b54d817badf07d882fd78ded05c557c126e1a721592145bd3e128ac3a2d5aed3",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1269,
+        "actorMeshes": 67,
+        "meshes": 114,
+        "sceneContribution": 11590
+      },
+      "name": "mp-rios-lagos-v1.js",
+      "profile": "defaults",
+      "sha": "b54d817badf07d882fd78ded05c557c126e1a721592145bd3e128ac3a2d5aed3"
+    },
+    "mp-rochas-relevo-v1.js@086e42de6f37e8f4abc99a76cc4965b82a5249f7aede684c6c7a019a078b8446": {
+      "dependencies": [],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPRochasRelevoV1",
+      "id": "mp-rochas-relevo-v1.js@086e42de6f37e8f4abc99a76cc4965b82a5249f7aede684c6c7a019a078b8446",
+      "kind": "objeto_de_apoio",
+      "metrics": {
+        "actorContribution": 1025,
+        "actorMeshes": 67,
+        "meshes": 1,
+        "sceneContribution": 611
+      },
+      "name": "mp-rochas-relevo-v1.js",
+      "profile": "defaults",
+      "sha": "086e42de6f37e8f4abc99a76cc4965b82a5249f7aede684c6c7a019a078b8446"
+    },
+    "mp-savana-v1.js@b30ac4b4a4669438786c979f152172fbd0249f79ef11f982c267d08ce294a759": {
+      "dependencies": [
+        {
+          "namespace": "MPTerrenoContinuoV1",
+          "sha": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        },
+        {
+          "namespace": "MPVegetacaoV1",
+          "sha": "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6"
+        },
+        {
+          "namespace": "MPCaminhosV1",
+          "sha": "304059929d79142d47cf48ec22219c35f7a7fa6728ff36286e5289e46d7a0a23"
+        },
+        {
+          "namespace": "MPFlorestaTemperadaV1",
+          "sha": "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPSavanaV1",
+      "id": "mp-savana-v1.js@b30ac4b4a4669438786c979f152172fbd0249f79ef11f982c267d08ce294a759",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1538,
+        "actorMeshes": 67,
+        "meshes": 195,
+        "sceneContribution": 11466
+      },
+      "name": "mp-savana-v1.js",
+      "profile": "defaults",
+      "sha": "b30ac4b4a4669438786c979f152172fbd0249f79ef11f982c267d08ce294a759"
+    },
+    "mp-tratamento-agua-v1.js@175eb9170f306d78126f17c8f39cb9edeb0e2f12949bb2520d52edf1bac646cc": {
+      "dependencies": [
+        {
+          "namespace": "MPParedesV1",
+          "sha": "22f82f37b0db2dfd73d5a410ded65baa478dbbc6de2e35e17c455cfee2bf6bf6"
+        },
+        {
+          "namespace": "MPAmbientesInternosV1",
+          "sha": "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192"
+        },
+        {
+          "namespace": "MPDecoracaoV1",
+          "sha": "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3"
+        }
+      ],
+      "editorial_status": "REVIEW_VISIBILITY",
+      "factory": "MPEstacaoTratamentoAguaV1",
+      "id": "mp-tratamento-agua-v1.js@175eb9170f306d78126f17c8f39cb9edeb0e2f12949bb2520d52edf1bac646cc",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 87,
+        "actorMeshes": 67,
+        "meshes": 175,
+        "sceneContribution": 13759
+      },
+      "name": "mp-tratamento-agua-v1.js",
+      "profile": "defaults",
+      "sha": "175eb9170f306d78126f17c8f39cb9edeb0e2f12949bb2520d52edf1bac646cc"
+    },
+    "mp-usina-energia-v1.js@15ca2f069f936ff25cc8b1f3963c6eb9d05fea5d3294cc78b72559d93751fc1c": {
+      "dependencies": [
+        {
+          "namespace": "MPParedesV1",
+          "sha": "22f82f37b0db2dfd73d5a410ded65baa478dbbc6de2e35e17c455cfee2bf6bf6"
+        },
+        {
+          "namespace": "MPAmbientesInternosV1",
+          "sha": "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192"
+        },
+        {
+          "namespace": "MPDecoracaoV1",
+          "sha": "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3"
+        }
+      ],
+      "editorial_status": "PILOT_CANDIDATE",
+      "factory": "MPUsinaEnergiaV1",
+      "id": "mp-usina-energia-v1.js@15ca2f069f936ff25cc8b1f3963c6eb9d05fea5d3294cc78b72559d93751fc1c",
+      "kind": "ambiente",
+      "metrics": {
+        "actorContribution": 1089,
+        "actorMeshes": 67,
+        "meshes": 229,
+        "sceneContribution": 15937
+      },
+      "name": "mp-usina-energia-v1.js",
+      "profile": "defaults",
+      "sha": "15ca2f069f936ff25cc8b1f3963c6eb9d05fea5d3294cc78b72559d93751fc1c"
+    }
+  },
+  "source_hashes": [
+    "02148ee88fb9b8db7f824677ccd407d0a11c506c7f2d41075bb6a4a8e9365e25",
+    "086e42de6f37e8f4abc99a76cc4965b82a5249f7aede684c6c7a019a078b8446",
+    "11bbbd25cf876d3fc3910af20eecb03aa2610e52335881e1c5ca82fa75e96002",
+    "15ca2f069f936ff25cc8b1f3963c6eb9d05fea5d3294cc78b72559d93751fc1c",
+    "175eb9170f306d78126f17c8f39cb9edeb0e2f12949bb2520d52edf1bac646cc",
+    "180f846f455542c9281b6d626a4dac4ed787d0ea6223d7737b8d132750e0f432",
+    "4880a7e17e95fae202c5259f5593c28fbcf52eaa7ef01ab2cf66a77400a87655",
+    "4a04453bfb53d0d2a331d9d39049d22ab50f736e1d0d9abd6d18950648c3fe28",
+    "61e9e9fac52002a980151ee401a319a8e9d356f65021915a7fdf8255f11e1b50",
+    "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866",
+    "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3",
+    "89aa8e6cdc57a1de0ed859719df3c1f1cc58f27d82f4e5be56216aeac1441f50",
+    "8e009f6f3ef73fc3c901ce969128c2293e89be76bc0f611c21ee66ce026e45d2",
+    "95e968a82bc02c5c351ad34b27cb90dd26f6ebc430fa8ac91ec121baf2e0fd4a",
+    "b30ac4b4a4669438786c979f152172fbd0249f79ef11f982c267d08ce294a759",
+    "b54d817badf07d882fd78ded05c557c126e1a721592145bd3e128ac3a2d5aed3",
+    "bd105a8ccbd0b64b08eaafb209899d1559b0e1634d71fa75c668e46eb218bc5a",
+    "c3ec4a52475ec271a539bc501917be10349cd1d8c1f23b8420c43eaec8154918",
+    "cba90614b3a8f3011c1839e6b7c768819c55eb59d351ce4c44f9a827fa09d03d",
+    "d7b8e3ad384d15810c599b594b5744ff69b23cd27f886704abd016ea0747ce0a",
+    "deaa1342ce423d3b05942d32b65d48e071756229a6befc73b2914164b477ba91",
+    "ede403bae92cdc5587f973b549740658b41b09e42c6dfb4a4f2116e32c06bb37",
+    "f8d06406e4a53bf548be61b6fb81a15bef329c154bb3af3153ec3ae920c43a2e"
+  ],
+  "status": "SCENE_ASSETS_PINNED_FOR_EDITOR",
+  "version": 1
+}

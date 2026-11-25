@@ -1,0 +1,18 @@
+{
+  "at": 1794106403.260922,
+  "action": "archive_stale_circuit",
+  "archive": "/home/lpao/.local/state/autoshorts/original-cycle/circuit-resolved-health-1794106403260867135.json",
+  "cause": "Saved narration fallback none; current production_voice normalizes it; real Chatterbox adapter/cache smoke passed",
+  "tts": {
+    "engine": "chatterbox",
+    "actual_engine": "chatterbox",
+    "model": "0.1.7",
+    "seconds": 3.84,
+    "elapsed": 32.429,
+    "cache_reused": true,
+    "same_file": true,
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/polias-atuacao-v1-teste/testes/health-tts/narracao/chatterbox/5a77d408a10e590e6861b5b12e11926fbc1d23e1082fc62e90417bbaf7ed5ef1.wav"
+  },
+  "tests": 45,
+  "server_services_changed": false
+}

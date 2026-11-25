@@ -1,0 +1,10 @@
+{
+  "changed_phrases": [
+    8
+  ],
+  "unchanged_phrases": 11,
+  "expected": "Na chegada, o ar comprimido move uma haste. Ela aciona uma pequena placa, que empurra a peça para a calha lateral.",
+  "heard": "Na chegada, o ar-complimido move uma haste. Ela aciona uma pequena placa, que empurra a peça para a calha lateral.",
+  "quality_status": "APPROVED",
+  "passed": true
+}

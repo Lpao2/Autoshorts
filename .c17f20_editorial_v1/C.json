@@ -1,0 +1,16 @@
+{
+  "status": "BLOCKED",
+  "post_attempts": 0,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    }
+  ],
+  "model": "claude-sonnet-5-5",
+  "error_type": "URLError",
+  "error": "<urlopen error [Errno 101] Network is unreachable>"
+}

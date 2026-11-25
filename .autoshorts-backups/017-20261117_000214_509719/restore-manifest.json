@@ -1,0 +1,14 @@
+{
+  "created": [
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/expanded-model-direction-v1/admission.json",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/expanded-model-direction-v1/executor.js",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/expanded-model-direction-v1/autoshorts-didactic-arrows-v1.js",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/expanded-model-direction-v1/effects.js",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/library_model_direction_v1.py",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/expanded-model-direction-v1/enabled.json"
+  ],
+  "originals": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/library_models_v1.py": "b2750f3d4fc8102b1bd2e6859b98f220d1a41d68731c7384160784c25a94018c",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/library_operations.py": "c2e22abf31814133def4f6d8e92115c8acc3a05646e80bdce62f70795619af7a"
+  }
+}

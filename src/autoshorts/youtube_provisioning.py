@@ -134,6 +134,17 @@ def handle_candidates(channel_name: str) -> tuple[str, str, str]:
     return base, f"{base}1", f"{base}2"
 
 
+
+def new_channel_handle_candidates(
+    plan: PlannedChannelBrand,
+) -> tuple[str, str, str]:
+    first = plan.preferred_handle
+    if not first.casefold().endswith("oficial"):
+        first = pretty_handle_base(plan.public_name)
+    stem = first[:-len("Oficial")]
+    return first, f"{stem}1Oficial", f"{stem}2Oficial"
+
+
 def persistent_profile_path(project_root: Path, google_identity_id: str) -> Path:
     if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]{0,127}", google_identity_id):
         raise ValueError("Unsafe GoogleIdentity ID for browser profile.")
@@ -242,7 +253,15 @@ class YouTubeProvisioningService:
                     identity_id,
                     plan.brand_plan_id,
                     plan.public_name,
-                    handle_candidates(plan.public_name),
+                    (
+                        (plan.preferred_handle, *plan.backup_handles)
+                        if plan.theme_key == "animacao3d-engenharia"
+                        else (
+                            handle_candidates(plan.public_name)
+                            if record and record.youtube_channel_id
+                            else new_channel_handle_candidates(plan)
+                        )
+                    ),
                     logo or Path(),
                 )
                 result.append(

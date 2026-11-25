@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "FAILED": 5,
+    "NEEDS_VISUAL_UPGRADE": 1,
+    "BACKLOG": 2,
+    "SCHEDULED": 11
+  },
+  "circuit_open": false,
+  "library": "/home/lpao/Desktop/assets/Biblioteca-Visual-3D",
+  "verified_packages": 248
+}

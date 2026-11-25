@@ -1,0 +1,26 @@
+{
+  "rollout_at": "2026-11-16T23:08:14.747151+00:00",
+  "channels": {
+    "80ccd65e-05e3-5b4d-b9af-52978a32d1d8": {
+      "backlog": 0,
+      "preserved_legacy_drafts": [
+        351,
+        352,
+        353,
+        544,
+        545,
+        546,
+        547,
+        552
+      ]
+    },
+    "61a07986-cb2e-591b-b328-3cab1a5139cc": {
+      "backlog": 1,
+      "preserved_legacy_drafts": []
+    },
+    "6e1e6173-bd7b-59a3-bf34-496f201844a6": {
+      "backlog": 1,
+      "preserved_legacy_drafts": []
+    }
+  }
+}

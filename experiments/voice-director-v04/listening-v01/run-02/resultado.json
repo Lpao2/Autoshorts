@@ -1,0 +1,473 @@
+{
+  "status": "generated_pending_listening",
+  "human_review": "pendente",
+  "calls": 5,
+  "seed": 42,
+  "device": "cpu",
+  "params": {
+    "exaggeration": 0.56,
+    "temperature": 0.8,
+    "cfg_weight": 0.45
+  },
+  "inputs": [
+    "O que interrompeu a enxurrada?",
+    "Um terraco agricola desacelera a agua e permite que parte dela se infiltre.",
+    "O que interrompeu a enxurrada? Um terraco agricola desacelera a agua e permite que parte dela se infiltre.",
+    "A engrenagem maior gira mais devagar, mas transmite mais torque.",
+    "A engrenagem maior gira mais devagar. mas transmite mais torque."
+  ],
+  "target_gap_ms": 710,
+  "metrics": {
+    "raw-1.wav": {
+      "duration_s": 2.04,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.11,
+          "duration_ms": 110.0,
+          "edge": true
+        },
+        {
+          "start_s": 1.455,
+          "end_s": 1.51,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.57,
+          "end_s": 2.04,
+          "duration_ms": 470.0,
+          "edge": true
+        }
+      ],
+      "sha256": "b3fcf39bafd21ff6240113da9616222134458e93f2eb9ff4805e41f8f984d68f",
+      "generation_seconds": 34.97198099498928
+    },
+    "raw-2.wav": {
+      "duration_s": 5.12,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.44,
+          "duration_ms": 440.0,
+          "edge": true
+        },
+        {
+          "start_s": 1.12,
+          "end_s": 1.19,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.535,
+          "end_s": 2.61,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.1,
+          "end_s": 3.195,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.315,
+          "end_s": 4.38,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.5,
+          "end_s": 5.12,
+          "duration_ms": 620.0,
+          "edge": true
+        }
+      ],
+      "sha256": "2f9ca4034c74d34cd77740ec7a4f8d47d5ecfe2cd7d3ed57a6a40c57ab4bbfa7",
+      "generation_seconds": 43.34911833899969
+    },
+    "raw-3.wav": {
+      "duration_s": 7.0,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.35,
+          "duration_ms": 350.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.635,
+          "end_s": 0.685,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.845,
+          "end_s": 2.46,
+          "duration_ms": 615.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.57,
+          "end_s": 2.625,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.89,
+          "end_s": 2.945,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.205,
+          "end_s": 3.265,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.7,
+          "end_s": 4.77,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.105,
+          "end_s": 5.155,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.24,
+          "end_s": 5.305,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.255,
+          "end_s": 6.345,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.46,
+          "end_s": 7.0,
+          "duration_ms": 540.0,
+          "edge": true
+        }
+      ],
+      "sha256": "04d1a6a47b4b013063697f36d80521f6dc92a703dcafad8ac1a70b3b7dc2355c",
+      "generation_seconds": 55.8649203350069
+    },
+    "raw-4.wav": {
+      "duration_s": 4.64,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.355,
+          "duration_ms": 355.0,
+          "edge": true
+        },
+        {
+          "start_s": 2.37,
+          "end_s": 2.73,
+          "duration_ms": 360.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.91,
+          "end_s": 3.985,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.095,
+          "end_s": 4.64,
+          "duration_ms": 545.0,
+          "edge": true
+        }
+      ],
+      "sha256": "c1074ee2b8343d2ad45ea2402da6e63e255ffcaf520d0c8fc762b3577828e502",
+      "generation_seconds": 43.43113178800559
+    },
+    "raw-5.wav": {
+      "duration_s": 4.76,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.105,
+          "duration_ms": 105.0,
+          "edge": true
+        },
+        {
+          "start_s": 2.3,
+          "end_s": 2.74,
+          "duration_ms": 440.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.755,
+          "end_s": 3.805,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.03,
+          "end_s": 4.11,
+          "duration_ms": 80.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.165,
+          "end_s": 4.76,
+          "duration_ms": 595.0,
+          "edge": true
+        }
+      ],
+      "sha256": "d3fd9aad874d595e6e14ec0fdeba71684ebcd325308105cc3d6e7c99fd3c9677",
+      "generation_seconds": 43.79745025699958
+    },
+    "teste2-Y.wav": {
+      "duration_s": 4.76,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.105,
+          "duration_ms": 105.0,
+          "edge": true
+        },
+        {
+          "start_s": 2.3,
+          "end_s": 2.74,
+          "duration_ms": 440.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.755,
+          "end_s": 3.805,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.03,
+          "end_s": 4.11,
+          "duration_ms": 80.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.165,
+          "end_s": 4.76,
+          "duration_ms": 595.0,
+          "edge": true
+        }
+      ],
+      "sha256": "d3fd9aad874d595e6e14ec0fdeba71684ebcd325308105cc3d6e7c99fd3c9677"
+    },
+    "teste1-Y.wav": {
+      "duration_s": 7.16,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.11,
+          "duration_ms": 110.0,
+          "edge": true
+        },
+        {
+          "start_s": 1.455,
+          "end_s": 1.51,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.57,
+          "end_s": 2.48,
+          "duration_ms": 910.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.16,
+          "end_s": 3.23,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.575,
+          "end_s": 4.65,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.14,
+          "end_s": 5.235,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.355,
+          "end_s": 6.42,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.54,
+          "end_s": 7.16,
+          "duration_ms": 620.0,
+          "edge": true
+        }
+      ],
+      "sha256": "492f3f67cf26c6cd25c0450707257684a6f8e469c461d69c55620d39aa9733a5"
+    },
+    "teste2-X.wav": {
+      "duration_s": 4.64,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.355,
+          "duration_ms": 355.0,
+          "edge": true
+        },
+        {
+          "start_s": 2.37,
+          "end_s": 2.73,
+          "duration_ms": 360.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.91,
+          "end_s": 3.985,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.095,
+          "end_s": 4.64,
+          "duration_ms": 545.0,
+          "edge": true
+        }
+      ],
+      "sha256": "c1074ee2b8343d2ad45ea2402da6e63e255ffcaf520d0c8fc762b3577828e502"
+    },
+    "teste1-X.wav": {
+      "duration_s": 7.0,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.35,
+          "duration_ms": 350.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.635,
+          "end_s": 0.685,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.845,
+          "end_s": 2.46,
+          "duration_ms": 615.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.57,
+          "end_s": 2.625,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.89,
+          "end_s": 2.945,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.205,
+          "end_s": 3.265,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.7,
+          "end_s": 4.77,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.105,
+          "end_s": 5.155,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.24,
+          "end_s": 5.305,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.255,
+          "end_s": 6.345,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.46,
+          "end_s": 7.0,
+          "duration_ms": 540.0,
+          "edge": true
+        }
+      ],
+      "sha256": "04d1a6a47b4b013063697f36d80521f6dc92a703dcafad8ac1a70b3b7dc2355c"
+    }
+  },
+  "errors": [],
+  "resources_sha256": {
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/ve.pt": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/t3_pt_br.safetensors": "074aaf65255eb9cb960288f7cc72e09d3b5008f6e0b14868c0d4e5b0bd7cbb6c",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/s3gen.pt": "f7abce4b196dae2d08d9296cbebc6521b046079577643b42a19a03499d08721e",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/grapheme_mtl_merged_expanded_v1.json": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf",
+    "/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e"
+  },
+  "runtime_version": "2.6.0+cpu",
+  "question_answer_boundary": {
+    "natural_edge_silence_ms": 910.0,
+    "inserted_ms": 0,
+    "measured_total_ms": 910.0
+  }
+}

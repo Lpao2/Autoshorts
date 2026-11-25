@@ -1,0 +1,8 @@
+[Unit]
+Description=Open new AutoShorts previews in the desktop player
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/lpao/Documents/ChatGPT/Autoshorts
+ExecStart=/home/lpao/Documents/ChatGPT/Autoshorts/.venv/bin/python -m autoshorts.preview_opener
+TimeoutStartSec=90

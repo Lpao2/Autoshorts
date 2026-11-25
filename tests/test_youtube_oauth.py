@@ -131,9 +131,7 @@ def test_connect_requires_confirmation_before_persisting(tmp_path, monkeypatch):
     state.close()
 
 
-def test_guided_connection_requires_exact_expected_channel_id(
-    tmp_path, monkeypatch
-):
+def test_guided_connection_requires_exact_expected_channel_id(tmp_path, monkeypatch):
     target, state, secrets = service(tmp_path, monkeypatch)
     pending = target.begin_connection("lol-a")
     with pytest.raises(OAuthCredentialError, match="OAUTH_CHANNEL_MISMATCH"):
@@ -283,7 +281,45 @@ def test_outdated_scope_requires_reauth_without_destroying_binding(
 
 
 def test_youtube_signup_required_is_safe_non_persistable_error():
-    with pytest.raises(
-        OAuthCredentialError, match="OAUTH_IDENTITY_WITHOUT_CHANNEL"
-    ):
+    with pytest.raises(OAuthCredentialError, match="OAUTH_IDENTITY_WITHOUT_CHANNEL"):
         _raise_identity_error(RuntimeError("youtubeSignupRequired"))
+
+
+def test_reconnect_binding_when_previous_token_file_is_missing(tmp_path, monkeypatch):
+    target, state, secrets = service(tmp_path, monkeypatch)
+    try:
+        first = connect(target)
+        secrets.delete(first.credential_ref)
+        state.save_channel_binding(replace(first, status="DISCONNECTED"))
+        second = target.confirm_expected_connection(
+            target.begin_connection("lol-a"), "UC-A"
+        )
+        assert second.status == "CONNECTED"
+        assert (secrets.root / second.credential_ref).is_file()
+        assert target.verify_binding("lol-a").youtube_channel_id == "UC-A"
+    finally:
+        state.close()
+
+
+@pytest.mark.parametrize("failure", [TimeoutError, ConnectionError])
+def test_transient_verification_does_not_revoke_saved_binding(
+    tmp_path, monkeypatch, failure
+):
+    class TransientBackend(Backend):
+        def identify_channel(self, credentials):
+            raise failure("network failure containing secret-access-token")
+
+    target, state, secrets = service(tmp_path, monkeypatch)
+    binding = connect(target)
+    before = secrets.read(binding.credential_ref)
+    target.backend = TransientBackend()
+    try:
+        with pytest.raises(
+            OAuthCredentialError, match="verification unavailable"
+        ) as error:
+            target.verify_binding("lol-a")
+        assert "secret-access-token" not in str(error.value)
+        assert state.get_channel_binding("lol-a") == binding
+        assert secrets.read(binding.credential_ref) == before
+    finally:
+        state.close()

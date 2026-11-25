@@ -26,7 +26,9 @@ CHANNEL_SWITCHER = (
     "https://www.youtube.com/channel_switcher?next=%2Faccount&feature=settings"
 )
 ADD_OR_MANAGE = re.compile(
-    r"^(Adicionar ou gerenciar canais|Add or manage (?:your )?channels)$", re.I
+    r"^(Adicionar ou (?:gerenciar|gerir)(?: (?:os seus|seus))? canais|"
+    r"Add or manage (?:your )?channels)$",
+    re.I,
 )
 CREATE_CHANNEL = re.compile(r"^(Crie um canal|Criar um canal|Create a channel)$", re.I)
 CREATE_CHANNEL_BUTTON = re.compile(r"^(Criar canal|Create channel)$", re.I)
@@ -105,8 +107,15 @@ class PlaywrightYouTubeAdapter:
                     return
             if navigation_completed:
                 self.page.wait_for_timeout(1_500)
-            if not self._page_closed() and usable():
-                return
+            # Settings links mount after DOMContentLoaded. Re-navigating after
+            # one early read can repeatedly cancel the same asynchronous render.
+            for check in range(10 if navigation_completed else 1):
+                if self._page_closed():
+                    break
+                if usable():
+                    return
+                if navigation_completed and check < 9:
+                    self.page.wait_for_timeout(500)
             if attempt < attempts:
                 self._prepare_navigation_retry()
                 self.page.wait_for_timeout(attempt * 1_000)

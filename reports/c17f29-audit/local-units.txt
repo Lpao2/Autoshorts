@@ -1,0 +1,39 @@
+# /home/lpao/.config/systemd/user/autoshorts-original-3d.service
+[Unit]
+Description=AutoShorts original 3D daily production on principal
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/lpao/Documents/ChatGPT/Autoshorts
+Environment=PYTHONUNBUFFERED=1
+Environment=AUTOSHORTS_3D_AUTO_SCHEDULE=1
+Environment=PATH=/home/lpao/.nvm/versions/node/v24.22.2/bin:/home/lpao/.local/bin:/usr/local/bin:/usr/bin:/bin
+ExecStart=/usr/bin/systemd-inhibit --what=idle:sleep --mode=block --who=AutoShorts3D --why=Producao3D /home/lpao/Documents/ChatGPT/Autoshorts/.venv/bin/python -m autoshorts.original_cycle run-once --model gpt-6.1-sol --effort high
+TimeoutStartSec=infinity
+TimeoutStopSec=30
+KillMode=control-group
+UMask=0077
+Nice=5
+
+[Install]
+WantedBy=default.target
+
+# /home/lpao/.config/systemd/user/autoshorts-original-3d.service.d/library.conf
+[Service]
+ExecStart=
+ExecStart=/usr/bin/systemd-inhibit --what=idle:sleep --mode=block --who=AutoShorts3D --why=Producao3D /home/lpao/Documents/ChatGPT/Autoshorts/.venv/bin/python -m autoshorts.original_cycle run-once --backend library --model baidu/ernie-5.5-flash-preview:free --effort high
+Environment=AUTOSHORTS_3D_SPEECH_REPAIR=0
+
+# /home/lpao/.config/systemd/user/autoshorts-original-3d.timer
+[Unit]
+Description=Check the daily original 3D queue every five minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=5min
+Unit=autoshorts-original-3d.service
+
+[Install]
+WantedBy=timers.target

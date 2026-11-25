@@ -1,0 +1,30 @@
+[
+  {
+    "canonical": "O que interrompeu a enxurrada? Um terraco agricola desacelera a agua e permite que parte dela se infiltre.",
+    "input": "O que interrompeu a enxurrada? Um terraco agricola desacelera a agua e permite que parte dela se infiltre.",
+    "canonical_sha256": "50d23990351bfc5f8ad6e210e6cb41f661e382a61004e25a59d2838c7f9cd4b7",
+    "words_exact": true,
+    "characters_exact": true
+  },
+  {
+    "canonical": "O que interrompeu a enxurrada? Um terraco agricola desacelera a agua e permite que parte dela se infiltre.",
+    "input": "O que interrompeu a enxurrada? Um terraco agricola desacelera a agua e permite que parte dela se infiltre.",
+    "canonical_sha256": "50d23990351bfc5f8ad6e210e6cb41f661e382a61004e25a59d2838c7f9cd4b7",
+    "words_exact": true,
+    "characters_exact": true
+  },
+  {
+    "canonical": "A engrenagem maior gira mais devagar, mas transmite mais torque.",
+    "input": "A engrenagem maior gira mais devagar, mas transmite mais torque.",
+    "canonical_sha256": "0a4535c5af130eaaeb5cf1b561fe73247d506ac3e8f4c575fc9c28a9f4b18324",
+    "words_exact": true,
+    "characters_exact": true
+  },
+  {
+    "canonical": "A engrenagem maior gira mais devagar, mas transmite mais torque.",
+    "input": "A engrenagem maior gira mais devagar. mas transmite mais torque.",
+    "canonical_sha256": "0a4535c5af130eaaeb5cf1b561fe73247d506ac3e8f4c575fc9c28a9f4b18324",
+    "words_exact": true,
+    "characters_exact": false
+  }
+]

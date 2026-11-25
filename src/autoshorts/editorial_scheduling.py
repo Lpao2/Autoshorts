@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, replace
+from datetime import datetime, timedelta
 
 from autoshorts.automation_config import AutomationConfig
 from autoshorts.editorial_sources import PostingWindow, ThemePostingProfile
@@ -55,10 +56,33 @@ def resolve_channel_posting_schedule(
             strategy=override.strategy or posting.strategy,
             confidence=override.confidence or posting.confidence,
         )
+    windows = state.posting_windows(posting.posting_profile_id)
+    channel = next(c for c in theme.channels if c.channel_id == publishing_channel_id)
+    policy = channel.posting_policy
+    if "original-3d" in channel.production_profile.recipes and policy.posting_windows:
+        posting = replace(posting, timezone=policy.timezone)
+        windows = tuple(
+            PostingWindow(
+                window_id=-(i + 1),
+                posting_profile_id=posting.posting_profile_id,
+                priority=i + 1,
+                start_local_time=value,
+                end_local_time=(
+                    datetime.strptime(value, "%H:%M") + timedelta(minutes=30)
+                ).strftime("%H:%M"),
+                days_of_week=("Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"),
+                experimental=i > 0,
+                enabled=True,
+                created_at="",
+                updated_at="",
+            )
+            for i, value in enumerate(policy.posting_windows)
+        )
+        inherited = False
     return ResolvedPostingSchedule(
         theme.output_subdirectory,
         posting,
-        state.posting_windows(posting.posting_profile_id),
+        windows,
         publishing_channel_id,
         inherited,
     )

@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "tts_inferences": 0,
+  "asr_inferences": 1,
+  "previous_files_unchanged": 248,
+  "reference_binary_identical": true,
+  "all_original_frames_preserved": true,
+  "nonzero_amplitude_steps_identical": true,
+  "discontinuities_at_insertions": [
+    {
+      "after": "fim,",
+      "new_entry_step": 0,
+      "new_exit_step": 0,
+      "exact_zero_boundary": true
+    },
+    {
+      "after": "desaparecer.",
+      "new_entry_step": 0,
+      "new_exit_step": 0,
+      "exact_zero_boundary": true
+    }
+  ],
+  "clipping_samples": {
+    "referencia.wav": 0,
+    "refinada.wav": 0
+  },
+  "text_and_caption_hashes_match": true,
+  "actual_pause_durations_verified": true,
+  "blind_audio_order_verified": true,
+  "html_self_contained": true,
+  "metrics": {
+    "referencia.wav": {
+      "duration_s": 48.56,
+      "estimated_speech_s": 34.01,
+      "sha256": "4618604b436e5e6c3dda352c660d15449558cbb7ed458176754ad38f4aaa0db5",
+      "peak_dbfs": -4.124488919498343
+    },
+    "refinada.wav": {
+      "duration_s": 48.775,
+      "estimated_speech_s": 34.01,
+      "sha256": "6a25f31a2412774188bbfef1225f12959a1567e87f4a8f91d6b815ae5b0dd5ea",
+      "peak_dbfs": -4.124488919498343
+    }
+  },
+  "artifact_sha256": {
+    "referencia.wav": "4618604b436e5e6c3dda352c660d15449558cbb7ed458176754ad38f4aaa0db5",
+    "refinada.wav": "6a25f31a2412774188bbfef1225f12959a1567e87f4a8f91d6b815ae5b0dd5ea",
+    "comparar.html": "1213876dcbe6dbcb3437149d55f97a85ce6433b72f11cfa49dd1966ec8b43ca8",
+    "resultado.json": "85dc4b6cbf525a13fb51f3e5253aac19a96ab7fc54125af6dd62296da6ad5f4f",
+    "mapeamento.json": "d9df37f635f8a77986a4aebb60e0ed1cb8585880cf5f59bda159bd693e2b8205",
+    "README.md": "2742ff6282dac9d2a41b3e0ae7ca653ef22bf8ae0fd2dd3c716ba33095f4305d"
+  },
+  "listening_status": "Pendente; verificações numéricas não aprovam naturalidade."
+}

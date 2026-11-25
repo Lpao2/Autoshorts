@@ -1,0 +1,87 @@
+{
+  "tema": "Por que o snack estufa e o macarrão não?",
+  "premissa": "P1",
+  "tempos": "estimados",
+  "blocos": [
+    {
+      "id": "01",
+      "fase": "gancho",
+      "aprox": "0–5 s",
+      "fala": "Olha o que acontece nessa saída: a massa atravessa um furinho e cresce na mesma hora. Como?",
+      "imagem": "Abrir DIRETO no close do furo, acompanhando uma porção estreita que expande ao sair. Fundo simples; o furo permanece imóvel.",
+      "descoberta": "Existe uma transformação visível que precisa de explicação.",
+      "assets": "matriz, porcao_snack",
+      "criterio": "A expansão ocupa parte grande e nítida do quadro nos primeiros 2 s."
+    },
+    {
+      "id": "02",
+      "fase": "hipotese",
+      "aprox": "5–10 s",
+      "fala": "Parece que o bico infla tudo, né? Só que ele continua exatamente do mesmo tamanho.",
+      "imagem": "Mostrar contorno fixo da matriz; porção cresce do lado de fora. Evitar personagem cobrindo a saída.",
+      "descoberta": "O orifício não se alarga: hipótese inicial descartada.",
+      "assets": "matriz, porcao_snack",
+      "criterio": "É possível distinguir o tamanho do furo do volume do produto."
+    },
+    {
+      "id": "03",
+      "fase": "investigacao",
+      "aprox": "10–16 s",
+      "fala": "O segredo começa antes: a rosca empurra a mistura pelo cilindro enquanto ela é trabalhada e aquecida.",
+      "imagem": "Recuar pela MESMA máquina até o corte didático; revelar rosca girando e marcadores avançando, sem perder orientação espacial.",
+      "descoberta": "Há transformação no interior antes do efeito externo.",
+      "assets": "rosca, cilindro, massa01",
+      "criterio": "Movimento da rosca e avanço de material visíveis simultaneamente."
+    },
+    {
+      "id": "04",
+      "fase": "causa",
+      "aprox": "16–22 s",
+      "fala": "Nesse tipo de snack, a massa chega quente e sob pressão perto da matriz, com água ainda presente.",
+      "imagem": "Close da parte final do cilindro e matriz; material permanece estreito; contraste entre “antes” e “depois” sem números fictícios.",
+      "descoberta": "Pressão/temperatura/água importam para o resultado.",
+      "assets": "matriz, porcao_snack, massa08",
+      "criterio": "Não mostrar bolhas de vapor crescendo dentro do cilindro."
+    },
+    {
+      "id": "05",
+      "fase": "revelacao",
+      "aprox": "22–30 s",
+      "fala": "Ao sair, a pressão despenca. Parte dessa água vira vapor, e as bolhas fazem a massa expandir.",
+      "imagem": "Manter close e seguir a porção pela passagem; crescer radialmente APÓS cruzar a matriz; contornos dos vazios só quando visíveis.",
+      "descoberta": "A mudança de pressão explica o crescimento rápido.",
+      "assets": "matriz, porcao_snack",
+      "criterio": "A expansão começa fora da matriz e acompanha a frase “ao sair”."
+    },
+    {
+      "id": "06",
+      "fase": "replay_opcional",
+      "aprox": "30–35 s",
+      "fala": "Repara de novo: antes do furo, compacta; logo depois, cheia de espaços.",
+      "imagem": "Se houver ganho real: rewind didático de até 1,5 s com ícone, estática e scratch aprovado apenas durante a VOLTA; depois close que compara estados. Se não couber, usar corte explicativo sem rewind.",
+      "descoberta": "O espectador vê com clareza ONDE ocorre a mudança.",
+      "assets": "matriz, porcao_snack",
+      "criterio": "Replay revela o antes/depois melhor que a primeira passagem; áudio não encobre TTS."
+    },
+    {
+      "id": "07",
+      "fase": "contraste",
+      "aprox": "35–43 s",
+      "fala": "E o macarrão? Ele também pode passar por uma matriz, mas é produzido em outras condições, para manter seu desenho.",
+      "imagem": "Mostrar amostras lado a lado, rótulos “snack diretamente expandido” e “macarrão”; deixar evidente que são processos distintos.",
+      "descoberta": "Não é comparação da mesma massa submetida à mesma máquina.",
+      "assets": "amostra_snack, amostra_macarrao, matriz_massas",
+      "criterio": "Sem simular que a extrusora do snack se transforma instantaneamente numa fábrica de macarrão."
+    },
+    {
+      "id": "08",
+      "fase": "payoff",
+      "aprox": "43–51 s",
+      "fala": "Então não é o furo que decide tudo. É o estado da massa e o que acontece com a pressão na saída.",
+      "imagem": "Comparação rápida da expansão junto à matriz com as duas amostras estáveis; resposta visível antes de qualquer CTA.",
+      "descoberta": "Resposta completa à pergunta da abertura.",
+      "assets": "matriz, porcao_snack, amostra_snack, amostra_macarrao",
+      "criterio": "Terminar com demonstração conclusiva, não tela genérica."
+    }
+  ]
+}

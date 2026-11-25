@@ -1,0 +1,70 @@
+{
+  "version": 2,
+  "channels": {
+    "campo-em-camadas": {
+      "descriptor_sha256": "648a679bc081fbb174e034368e2f301f631c1b571a2cd1bbeb7512b54e11f8b8",
+      "capabilities": [
+        "camera_push",
+        "camera_pull",
+        "camera_arc"
+      ]
+    },
+    "casa-em-corte": {
+      "descriptor_sha256": "19b489c6d6b657ca090a4c1cc6447ab457f5d4ba0299c123033aa81c1ffbab7c",
+      "capabilities": [
+        "camera_push",
+        "camera_pull",
+        "camera_arc"
+      ]
+    },
+    "colheita-3d": {
+      "descriptor_sha256": "3bc70752fd64d45c906395916b8b597dc5a04151e34cc9dc62a00074e06d13b7",
+      "capabilities": [
+        "camera_push",
+        "camera_pull",
+        "camera_arc"
+      ]
+    },
+    "energia-em-giro": {
+      "descriptor_sha256": "d56c9d822902e5ddf6244a7962a8c2fb128df612dc55d414d252c2283aa31b00",
+      "capabilities": [
+        "camera_push",
+        "camera_pull",
+        "camera_arc"
+      ]
+    },
+    "eureca-rapida": {
+      "descriptor_sha256": "2255cf95965e87973509fc58cd4b8ea4cc001f6e219b9f5dc8911b84427c1844",
+      "capabilities": [
+        "camera_push",
+        "camera_pull",
+        "camera_arc"
+      ]
+    },
+    "fabrica-aberta": {
+      "descriptor_sha256": "23b58351f99e57e5df83ad80456e95aa6af42796755023b64fe493ee835dfeaf",
+      "capabilities": [
+        "camera_push",
+        "camera_pull",
+        "camera_arc"
+      ]
+    },
+    "prato-limpo": {
+      "descriptor_sha256": "07ec56b60515b980e6ea4b7489464c72d35f5fdafe36eeb3abaa696b9ff5e83e",
+      "capabilities": [
+        "camera_push",
+        "camera_pull",
+        "camera_arc"
+      ]
+    },
+    "voo-por-dentro": {
+      "descriptor_sha256": "7a4004af9d2433d126d1c762f6117d4028b672184d10e7af51bab92d3aa9a8bd",
+      "capabilities": [
+        "camera_push",
+        "camera_pull",
+        "camera_arc"
+      ]
+    }
+  },
+  "executor_sha256": "b8efa77ced8c50f9eb5e47713b1baeed819907d001fa81cbb1209e3fd41d154b"
+}

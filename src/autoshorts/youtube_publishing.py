@@ -137,7 +137,7 @@ class YouTubeUploadFailure(RuntimeError):
 
 
 class GoogleYouTubeUploadBackend:
-    """Official resumable videos.insert adapter with bounded transport retries."""
+    "Official resumable videos.insert adapter with bounded transport retries."
 
     def upload(
         self,
@@ -242,6 +242,8 @@ class YouTubePublicationService:
         publishing_channel_id: str,
         video_path: Path,
         metadata: PublicationMetadata,
+        *,
+        allow_unconnected_review: bool = False,
     ) -> PublicationRecord:
         channel, identity = self._target(publishing_channel_id)
         theme = next(t for t in self.config.themes if channel in t.channels)
@@ -262,7 +264,21 @@ class YouTubePublicationService:
                 category_id=market.youtube_category_id,
                 category_name=market.youtube_category_name,
             )
-        binding = self._connected_binding(channel, identity)
+        if allow_unconnected_review:
+            # Review ingestion needs a verified destination mapping, not live tokens.
+            # Approval/upload still use the unchanged strict _connected_binding path.
+            binding = self.state_store.get_channel_binding(channel.channel_id)
+            if (
+                binding is None
+                or binding.status not in {"DISCONNECTED", "CONNECTED"}
+                or binding.google_identity_id != identity.identity_id
+                or binding.youtube_channel_id != channel.youtube_channel_id
+            ):
+                raise ValueError("Review target has no matching channel mapping.")
+            if metadata.privacy_status != "private" or metadata.publish_at:
+                raise ValueError("Unconnected review must be private and unscheduled.")
+        else:
+            binding = self._connected_binding(channel, identity)
         kit = self.state_store.get_approved_brand_kit(channel.channel_id)
         if kit is None or not kit.source_plan_id:
             raise ValueError(

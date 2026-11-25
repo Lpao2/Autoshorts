@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "catalog_sha256": "89f608267151ed713619e4133ac283c7d8eddada3f67821c12f91808866d1433",
+  "models": {
+    "mp-m02-transformadores-v1.js@dac5d22a0663b0ef3bd7eceb55ca2c3e4b73c5e2e4bfcfd2ef70fd10809a3261": {
+      "descriptor_sha256": "34b6e28d6da040e33ff7ecb24866748562692e4387ded3583520c546c84d5b66",
+      "pairs": {
+        "reveal": {
+          "conjunto": {
+            "nucleo": "carcacaFrente"
+          }
+        }
+      }
+    },
+    "mp-m02-motores-cc-v1.js@2544f3fc56c2052440a95b4f9e4cd0af8a3fa46b77180b1ca7d5bbd84289b23c": {
+      "descriptor_sha256": "0133e21ff1c0190005362d76ea1f783117188013946932ac35d47a99c50c8186",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "rotor": "carcacaFrente"
+          }
+        }
+      }
+    },
+    "mp-m02-asas-v1.js@ee8d3d91cb30fd72925c3e613ec925ad81e95bf39ef5146eca3ab6afc6607052": {
+      "descriptor_sha256": "c661febfdafd47ed13349d4efb9f1f0a21fc7c40538673fd6ef36bc3877e1c62",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "nervurasE": "revestimentoE"
+          }
+        }
+      }
+    },
+    "mp-m02-redutores-v1.js@48b675741fb651c8d8cfeca6e2d69ddf21129a1d1b2aa48ff00ce1c135bc2322": {
+      "descriptor_sha256": "684446c3074bd7e8e4fbacb2dfcbf5e665436e235a330dbd4d38ac25782bef6c",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "roda1": "tampaFrontal"
+          }
+        }
+      }
+    },
+    "mp-m02-atuadores-pneumaticos-v1.js@3a0bcd0d069b908beea2a9ffc9f55b5a9f488019c154ff1ba969f8e3cc93fec0": {
+      "descriptor_sha256": "e291d1c4cc9b84f3fea34ce2b647ac9f84976afc2974e5189dd22c67ea0a12a5",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "pistao": "carcacaFrontal"
+          }
+        }
+      }
+    },
+    "mp-m02-cambio-v1.js@55f2850e4358d6e2539e0d69f1d15fde33ef269551d3e06f76cd3d1bd1e48c9a": {
+      "descriptor_sha256": "7933ad009f555bedef2083db02e2856830af01660300c429448ef598824b42a0",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "eixoEntrada": "carcacaFrontal"
+          }
+        }
+      }
+    },
+    "mp-m02-capacitores-v1.js@60f99bdec54f47c60e0527965ceedf2f3f0af06cf6369044aa81b32e08770338": {
+      "descriptor_sha256": "fc0976158d716aed7e536268f1d0faec2302e73de0502d70f6da8319a4e8190b",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "dieletrico": "carcacaFrente"
+          }
+        }
+      }
+    },
+    "mp-m02-cilindros-v1.js@fd639d54cafa87d3540da1d61a01bd4cd96cae3a19a0be26ec821c19511c1724": {
+      "descriptor_sha256": "cba4e09ca80cd255a76602adde7d2c6c5d81805fc5680d32065b9fb05b6b3ed9",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "pistao": "camisaFrontal"
+          }
+        }
+      }
+    },
+    "mp-m02-diodos-v1.js@e9aad3928b8b8ca569cddb803e6a227b28572fe191b96caa720df3632ddf17e7": {
+      "descriptor_sha256": "9d3d5894e6a1ef1b6ffb6a5db99446b0b4b996d354794e4a6015997e41e75bc5",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "juncao": "carcacaFrente"
+          }
+        }
+      }
+    },
+    "mp-m02-direcao-v1.js@4da02a927ac8e3d179a9dac7222750b844dc0d8d3fb02268db0b07e51a1a7dab": {
+      "descriptor_sha256": "1856e0b2c0b6ffc479136229177138fdff59346118d08a30ca21be44ccdc00cf",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "cremalheira": "carcaca"
+          }
+        }
+      }
+    },
+    "mp-m02-fontes-v1.js@b72c31c5a3b438b74cb657d4ad89cd69a95556382dd897017cdcae305323a372": {
+      "descriptor_sha256": "6ce2446fd946bce397607ee4d165f7591cd4817832de0ec0a96c9e9600f2d625",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "indutor": "carcaca"
+          }
+        }
+      }
+    },
+    "mp-m02-indutores-v1.js@1ac450f0a710d51d891d88270d1371dbe9a8ecb00e1e2321aaf7f2048da1481d": {
+      "descriptor_sha256": "e68b3a2fab0f1d16fe8a766e0a08ef0784b154539ad51f1a1759a1656592ae75",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "nucleo": "carcacaFrente"
+          }
+        }
+      }
+    },
+    "mp-m02-inversores-v1.js@718d3bd201727fb0030b21b771a695a5224b4270f755bdbde9634194a24675de": {
+      "descriptor_sha256": "15b4a6fc81c205dc4a3b0d24482b93e3e0f11bb8b471a6933ecbe1e49df88c10",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "capacitor": "carcaca"
+          }
+        }
+      }
+    },
+    "mp-m02-macacos-prensas-v1.js@2bec618eadaea4c91154f5d884a0cb3a2a084859f85548403a2fdfb245bbe1e7": {
+      "descriptor_sha256": "9f30c20091dc63f80a092ecc7229353345f7ab42d1972926ab44f23ba2f693fd",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "pistao": "carcacaFrontal"
+          }
+        },
+        "separate_cover": {
+          "detalhe": {
+            "pistao": "carcacaFrontal"
+          }
+        }
+      }
+    },
+    "mp-m02-microcontroladores-v1.js@cf890894100874e98dbf0e11a67c956d6e66b19c8925bc529648054483dc54c2": {
+      "descriptor_sha256": "7dbf08e2d6cddc4b4274a393293cb7b2f338fdb31009e663b824dc6ddc8d3dc9",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "cpu": "carcaca"
+          }
+        }
+      }
+    },
+    "mp-m02-reles-v1.js@0487a6d64504f692e118dceb71c678bc55caf16c24acf8321ca5c4ba174d4edb": {
+      "descriptor_sha256": "e21c23c474670d8d183077db5a2e6e091c4cba79f663cb84c1829fb0d4f6f29e",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "armadura": "carcacaFrente"
+          }
+        }
+      }
+    },
+    "mp-m02-resistores-v1.js@1740356d264c85a3956a568e567c1c5dfe11dac672e8b7c9383fd6a223a6b26c": {
+      "descriptor_sha256": "404cec57fb1d6150ac725d2a926434cb8ef1e8849ae10045ce8896ab8698db1f",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "substrato": "carcacaFrente"
+          }
+        }
+      }
+    },
+    "mp-m02-transistores-v1.js@20f7537bb7c0f05f6c19cb2ae12bfeef72a5467649c4e59e7b5a237041378196": {
+      "descriptor_sha256": "c33a0ad5174c3cb48ef9465b78d7a098e19e8b98a562ae598115f0cf751d895d",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "regioes": "carcacaFrente"
+          }
+        }
+      }
+    },
+    "mp-m02108-liquidificadores-v1.js@81d14c11be1c67155ed498f491a2828323e22d5dcd2f5495791642ca0f924b4b": {
+      "descriptor_sha256": "eb8c11341520357e2861b56c48cad461da7852b938a1afa1448d8ce07f594559",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "rotor": "carcaca"
+          }
+        }
+      }
+    },
+    "mp-m02115-ferramentas-eletricas-v1.js@0ffd8aa295f54ef7e3ed1c7875d09c0080f332fd192c754f5132196660eccd36": {
+      "descriptor_sha256": "c9b4e32aa314fb242ccd06e23aa17505e430929ab44127dc90fe013f5fcd5989",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "transmissao": "carcaca"
+          }
+        }
+      }
+    },
+    "mp-m02117-cameras-v1.js@14a6d13cde83db33efcb14cacfb497dded74c9a26c19e884d3f03fa64c0f496f": {
+      "descriptor_sha256": "0ac75a6a9c43816847fec9d1ec7988ab9b0f84153c6e737b113bc20eb77bb8eb",
+      "pairs": {
+        "reveal": {
+          "detalhe": {
+            "sensor": "carcaca"
+          }
+        }
+      }
+    }
+  }
+}

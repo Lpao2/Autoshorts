@@ -1,0 +1,222 @@
+[
+  {
+    "id": "dbe07196-ee08-5f21-ba55-54912b12a32e",
+    "name": "Canos e Fluxos",
+    "youtube_id": "UCkk5QMiMICKlF6zLdQoul2w",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Canos e Fluxos é um canal de explicações visuais sobre hidráulica e circulação de fluidos. Em animações 3D, mostramos como funcionam bombas, válvulas, tubulações e sistemas de abastecimento, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+    "name": "Colheita 3D",
+    "youtube_id": "UClQWWPnEM94GAM0Rqo4W-yQ",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Colheita 3D é um canal de explicações visuais sobre mecanização agrícola. Em animações 3D, mostramos como funcionam colheitadeiras, plantadeiras, tratores, estufas e silos, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+    "name": "Casa em Corte",
+    "youtube_id": "UCkARgoUN74loenQfFg-h9DA",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Casa em Corte é um canal de explicações visuais sobre funcionamento interno das residências. Em animações 3D, mostramos como funcionam instalações elétricas, paredes, isolamento e redes hidráulicas domésticas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+    "name": "Grana Clara",
+    "youtube_id": "UCnPVVz0pFpN0qSJc7mSrr5Q",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Grana Clara é um canal de explicações visuais sobre máquinas e sistemas financeiros. Em animações 3D, mostramos como funcionam caixas eletrônicos, cofres, terminais de pagamento e contadoras de dinheiro, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "8da4d031-8e02-5c10-a725-381290b6b16a",
+    "name": "Energia em Giro",
+    "youtube_id": "UCXEER2imtvon7vcx_ZoglXQ",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Energia em Giro é um canal de explicações visuais sobre produção e transformação de energia. Em animações 3D, mostramos como funcionam geradores, turbinas, usinas eólicas e sistemas hidrelétricos, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "2db803c6-840a-5604-ab7e-a37c1e08bcf1",
+    "name": "Biomecânica em Foco",
+    "youtube_id": "UCzPnvGtL8FDIVHZBA_kJVvQ",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Biomecânica em Foco é um canal de explicações visuais sobre mecânica do corpo humano. Em animações 3D, mostramos como funcionam joelhos, ombros, articulações, músculos e alavancas corporais, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+    "name": "Do Fundo da Terra",
+    "youtube_id": "UClfUJMVhOvDcupmf9K4iNUw",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Do Fundo da Terra é um canal de explicações visuais sobre mineração e geologia. Em animações 3D, mostramos como funcionam minas, perfuratrizes, escavadeiras e camadas minerais, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+    "name": "Lente Aberta",
+    "youtube_id": "UC7YrH40Ty-POs_ld6_yPNNA",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Lente Aberta é um canal de explicações visuais sobre óptica e instrumentos científicos. Em animações 3D, mostramos como funcionam lentes, telescópios, câmeras, microscópios e prismas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+    "name": "Motor Aberto",
+    "youtube_id": "UCtHbRd3N4O36l8AbQJ3Yc2g",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Motor Aberto é um canal de explicações visuais sobre motores e transmissões. Em animações 3D, mostramos como funcionam pistões, virabrequins, turbinas e caixas de câmbio, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "c54d4cd9-7c5a-503a-ac06-eb2b018a776d",
+    "name": "Fábrica em Movimento",
+    "youtube_id": "UClRX0-L7gjxHQrq7Lh-1XRQ",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Fábrica em Movimento é um canal de explicações visuais sobre automação e linhas de montagem. Em animações 3D, mostramos como funcionam braços robóticos, esteiras transportadoras e células de fabricação, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "6b731389-e4fc-5751-a4b8-6031a2e91878",
+    "name": "Voo por Dentro",
+    "youtube_id": "UCbCDnAqnIMTz3KwClxufpEg",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Voo por Dentro é um canal de explicações visuais sobre engenharia aeronáutica. Em animações 3D, mostramos como funcionam aviões, helicópteros, asas, drones e turbinas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91",
+    "name": "Estrutura Viva",
+    "youtube_id": "UCFCdFDM4AS12Olr0dKn2Htg",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Estrutura Viva é um canal de explicações visuais sobre engenharia civil e estruturas. Em animações 3D, mostramos como funcionam pontes, fundações, vigas, treliças e guindastes, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0",
+    "name": "Prato Limpo",
+    "youtube_id": "UCE4sLIf4piaMjIXeDj5eRqg",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Prato Limpo é um canal de explicações visuais sobre engenharia de produção alimentícia. Em animações 3D, mostramos como funcionam moinhos, fornos industriais, pasteurizadores e linhas de envase, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+    "name": "Fábrica Aberta",
+    "youtube_id": "UC6CGDaSCgky7hHlLtWdwINA",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Fábrica Aberta é um canal de explicações visuais sobre funcionamento interno das máquinas industriais. Em animações 3D, mostramos como funcionam máquinas em corte, engrenagens, prensas e equipamentos de produção, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível"
+  },
+  {
+    "id": "29a3bbf5-e958-5913-bb1c-111080a0638b",
+    "name": "Cronosfera",
+    "youtube_id": "UCEfdvicqIBbwpS25MAfVMNQ",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Cronosfera é um canal de explicações visuais sobre máquinas e invenções históricas. Em animações 3D, mostramos como funcionam relógios mecânicos, máquinas a vapor e prensas antigas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+    "name": "Eureca Rápida",
+    "youtube_id": "UCwIclRNC6kcv6_fgi5OKn_Q",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Eureca Rápida é um canal de explicações visuais sobre mecanismos dos objetos cotidianos. Em animações 3D, mostramos como funcionam cadeados, canetas, zíperes e fechaduras, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "d67bbadd-70d0-59ef-ad44-dace633f1d99",
+    "name": "Campo em Camadas",
+    "youtube_id": "UCE67-JtfcT9f18-_NKfKVmg",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Campo em Camadas é um canal de explicações visuais sobre sistemas físicos das fazendas e do solo. Em animações 3D, mostramos como funcionam camadas do solo, irrigação, drenagem e infraestrutura agrícola, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "45e8c122-7235-5822-ac9e-dd22b730a1fb",
+    "name": "Tropa Pixel",
+    "youtube_id": "UCHme58OWkPOJFeuiYnk7X9w",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Tropa Pixel é um canal de explicações visuais sobre mecanismos e construções voxel. Em animações 3D, mostramos como funcionam elevadores, guindastes, fazendas automáticas e sistemas de transporte em blocos, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "cd5b8926-7f43-5477-901c-ce538e964a71",
+    "name": "Cidade por Dentro",
+    "youtube_id": "UClOOYes179TOuea0IJFMlcA",
+    "enabled": true,
+    "production_enabled": true,
+    "recipes": [
+      "original-3d"
+    ],
+    "description": "Cidade por Dentro é um canal de explicações visuais sobre infraestrutura urbana. Em animações 3D, mostramos como funcionam metrôs, túneis, saneamento e redes elétricas subterrâneas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível."
+  },
+  {
+    "id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+    "name": "Engenharia em 3D",
+    "youtube_id": "UCBQp-H6k8qxvtQOwMIWizYg",
+    "enabled": true,
+    "production_enabled": false,
+    "recipes": [
+      "engrenagens-14"
+    ],
+    "description": "Explicações visuais de mecanismos e princípios de engenharia usando animações 3D."
+  }
+]

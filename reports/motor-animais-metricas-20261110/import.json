@@ -1,0 +1,87 @@
+[
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-A-TRES-PILOTOS.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-A-TRES-PILOTOS",
+    "sha256": "6943b6fd0557810828f0d083279227cce1083b53bfa3d14eb94adde9132f401d"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-02-GATO-PELO-CURTO.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-02-GATO-PELO-CURTO",
+    "sha256": "91579165512010ec420c59e5835b4eabc871e7592571da6ba7e4081fadd331a1"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-03-GATO-PELO-LONGO.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-03-GATO-PELO-LONGO",
+    "sha256": "01bb8223f696354d41aaea5298d2699471a53c78cf776ba671244e484f8f6cd8"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-04-CAVALO.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-04-CAVALO",
+    "sha256": "617f5406fe859cd11c3d15768cdca3c83c1ec443b73861d5c51b337e11efd26c"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-05-VACA.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-05-VACA",
+    "sha256": "27563cecddc4b307be1a97edf0ccbde95d6b56eda57cfdd27bf1c555fee22c09"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-06-OVELHA.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-06-OVELHA",
+    "sha256": "01288312e906dca06f0c6149338d8dd92a19346fa63aea36fd94895ae9e48a29"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-07-CABRA.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-07-CABRA",
+    "sha256": "947d26c7b2f39b8b480f0aaec39d3c1f242dbaa66af3b5c65e6b560499ed95d2"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-08-COELHO.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-08-COELHO",
+    "sha256": "9812ac4de7be7b71171c396886e20fccae5075d688a9df6586ee630dd096a895"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-09-CAMUNDONGO.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-09-CAMUNDONGO",
+    "sha256": "3c4bb1198fe6cae1453f87b3336a8ff13656d3bb0862227adb840a505451498c"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-10-ESQUILO.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-10-ESQUILO",
+    "sha256": "6d033d1063c7bf73dc92092e7fcc609a71505f6eb00cebcecbe16f39391a8842"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-11-RAPOSA.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-11-RAPOSA",
+    "sha256": "56facc86ff0bf9eee2efa3724b5508af71d4d0d7097bf4b575c21f1eb826f691"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-12-LOBO.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-12-LOBO",
+    "sha256": "22809440b985de636e7d3f927258dc797ca88fa6340f5935511a3e0d8c14b408"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-13-PARDAL.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-13-PARDAL",
+    "sha256": "590ef1c6564ee887d0a8d2f5b32ab62a98b23f81f4990a0352882162ec03fe60"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-14-TILAPIA.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-14-TILAPIA",
+    "sha256": "64f0a03d1ebf256e640581af74a500363701037431003491d9eb910ab052946b"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-15-TARTARUGA-AQUATICA.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-15-TARTARUGA-AQUATICA",
+    "sha256": "9b3ed87f10399dc1eab86077423e4f3cd335b613d27653e322b532131f02fec3"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-16-AGUIA.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-16-AGUIA",
+    "sha256": "96bd1ae562615981600d5002fa2bee51a2965a74955d062e8925d2beba979999"
+  },
+  {
+    "archive": "/home/lpao/Desktop/Biblioteca-Visual-3D/00-ZIPs-Recebidos/MP-VOXEL-ETAPA-B-ANIMAIS-20-26.zip",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-ANIMAIS-20-26",
+    "sha256": "2bd368f1bb52c2f9119c38ff7a8e67616aea5a2a20cfad3968b37ac0a2bf2ce5"
+  }
+]

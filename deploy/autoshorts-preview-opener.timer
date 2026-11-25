@@ -1,0 +1,10 @@
+[Unit]
+Description=Watch for new AutoShorts previews
+
+[Timer]
+OnActiveSec=2s
+OnUnitInactiveSec=15s
+Unit=autoshorts-preview-opener.service
+
+[Install]
+WantedBy=timers.target

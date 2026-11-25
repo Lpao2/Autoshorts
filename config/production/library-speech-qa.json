@@ -1,0 +1,5 @@
+{
+  "mode": "diagnostic",
+  "human_review": "sampling",
+  "note": "Transcript mismatches are warnings; audio/media integrity remains mandatory. Set mode=strict to restore transcript blocking."
+}

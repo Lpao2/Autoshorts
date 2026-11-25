@@ -1,0 +1,1064 @@
+[
+  {
+    "episode": "original-0dcfe1f3576a414b1665d33b",
+    "topic": "Válvula de retenção de portinhola (check valve)",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "visual_review",
+    "completed": [
+      "authoring",
+      "syntax"
+    ],
+    "started_at": 1793942716.6389742,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0dcfe1f3576a414b1665d33b/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 54952,
+        "output_tokens": 22815,
+        "reasoning_output_tokens": 6732,
+        "total_tokens": 77767
+      }
+    ],
+    "total": {
+      "input_tokens": 54952,
+      "output_tokens": 22815,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 6732,
+      "total_tokens": 77767,
+      "noncached_input_tokens": 54952
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-1fd342198fc23dfba075ea13",
+    "topic": "Homogeneização de leite e quebra de glóbulos de gordura",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "narration",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts"
+    ],
+    "started_at": 1793996621.464906,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1fd342198fc23dfba075ea13/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 55763,
+        "output_tokens": 15992,
+        "reasoning_output_tokens": 4131,
+        "total_tokens": 71755
+      }
+    ],
+    "total": {
+      "input_tokens": 55763,
+      "output_tokens": 15992,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 4131,
+      "total_tokens": 71755,
+      "noncached_input_tokens": 55763
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-210a0aea0f94ed829e0f3fa8",
+    "topic": "Conversão de energia cinética e de pressão em energia mecânica rotativa na turbina Francis",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "SCHEDULED",
+    "stage": "delivery",
+    "completed": [
+      "authoring",
+      "syntax",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "visual_review",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1793980303.9023087,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-210a0aea0f94ed829e0f3fa8/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 52480,
+        "input_tokens": 52685,
+        "output_tokens": 25726,
+        "reasoning_output_tokens": 8337,
+        "total_tokens": 78411
+      }
+    ],
+    "total": {
+      "input_tokens": 52685,
+      "output_tokens": 25726,
+      "cached_input_tokens": 52480,
+      "reasoning_output_tokens": 8337,
+      "total_tokens": 78411,
+      "noncached_input_tokens": 205
+    },
+    "mp4_exists": true,
+    "publication_id": 380,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-22af14ba901c85047b589a33",
+    "topic": "Mecanismo de leitura e comunicação por indução em terminais NFC/aproximação",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "visual_review",
+    "completed": [
+      "authoring",
+      "syntax"
+    ],
+    "started_at": 1794106410.674324,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-22af14ba901c85047b589a33/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 59206,
+        "output_tokens": 16344,
+        "reasoning_output_tokens": 5114,
+        "total_tokens": 75550
+      },
+      {
+        "kind": "repair-1",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-22af14ba901c85047b589a33/testes/codex-repair/1/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 55680,
+        "input_tokens": 84341,
+        "output_tokens": 1218,
+        "reasoning_output_tokens": 843,
+        "total_tokens": 85559
+      },
+      {
+        "kind": "repair-2",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-22af14ba901c85047b589a33/testes/codex-repair/2/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 70528,
+        "input_tokens": 102992,
+        "output_tokens": 8201,
+        "reasoning_output_tokens": 5848,
+        "total_tokens": 111193
+      }
+    ],
+    "total": {
+      "input_tokens": 246539,
+      "output_tokens": 25763,
+      "cached_input_tokens": 126208,
+      "reasoning_output_tokens": 11805,
+      "total_tokens": 272302,
+      "noncached_input_tokens": 120331
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-26f7c9bf9cba8e132cfe1c94",
+    "topic": "Por que a imagem fica de cabeça para baixo numa lente? Mostre na bancada óptica como os raios se cruzam e o que muda ao aproximar o objeto.",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "VALIDATED",
+    "stage": "package",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1794009889.6111462,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-26f7c9bf9cba8e132cfe1c94/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 54478,
+        "output_tokens": 13131,
+        "reasoning_output_tokens": 4563,
+        "total_tokens": 67609
+      }
+    ],
+    "total": {
+      "input_tokens": 54478,
+      "output_tokens": 13131,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 4563,
+      "total_tokens": 67609,
+      "noncached_input_tokens": 54478
+    },
+    "mp4_exists": true,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-272cd002b14646cb4ca4cb04",
+    "topic": "Por que uma bicicleta precisa de marchas para subir uma ladeira? Mostre o esforço numa marcha pesada, a mudança na relação e o compromisso entre força e velocidade.",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "VALIDATED",
+    "stage": "package",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1793996217.9324243,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-272cd002b14646cb4ca4cb04/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 11520,
+        "input_tokens": 48188,
+        "output_tokens": 26697,
+        "reasoning_output_tokens": 11809,
+        "total_tokens": 74885
+      },
+      {
+        "kind": "repair-1",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-272cd002b14646cb4ca4cb04/testes/codex-repair/1/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 64640,
+        "input_tokens": 97599,
+        "output_tokens": 2872,
+        "reasoning_output_tokens": 2576,
+        "total_tokens": 100471
+      }
+    ],
+    "total": {
+      "input_tokens": 145787,
+      "output_tokens": 29569,
+      "cached_input_tokens": 76160,
+      "reasoning_output_tokens": 14385,
+      "total_tokens": 175356,
+      "noncached_input_tokens": 69627
+    },
+    "mp4_exists": true,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-2b986001dec60ccc17ecd754",
+    "topic": "Como o prato oscilante controla o voo do helicóptero",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "narration",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts"
+    ],
+    "started_at": 1793988059.8506937,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-2b986001dec60ccc17ecd754/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 53874,
+        "output_tokens": 18856,
+        "reasoning_output_tokens": 4648,
+        "total_tokens": 72730
+      }
+    ],
+    "total": {
+      "input_tokens": 53874,
+      "output_tokens": 18856,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 4648,
+      "total_tokens": 72730,
+      "noncached_input_tokens": 53874
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-3065e8951275fc60cbc01d86",
+    "topic": "Como usar um telescópio para observar estrelas?",
+    "model": "gpt-6.1-sol",
+    "effort": "xhigh",
+    "status": "PUBLISHED",
+    "stage": "published",
+    "completed": [
+      "authoring",
+      "syntax",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1793847700.5690491,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-3065e8951275fc60cbc01d86/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "xhigh",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 47918,
+        "output_tokens": 33738,
+        "reasoning_output_tokens": 15708,
+        "total_tokens": 81656
+      }
+    ],
+    "total": {
+      "input_tokens": 47918,
+      "output_tokens": 33738,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 15708,
+      "total_tokens": 81656,
+      "noncached_input_tokens": 47918
+    },
+    "mp4_exists": true,
+    "publication_id": 367,
+    "remote_video_id": "jbpT9602f44"
+  },
+  {
+    "episode": "original-416a2405fbaf865166c32e7d",
+    "topic": "Como funciona um disjuntor termomagnético?",
+    "model": "gpt-6.1-sol",
+    "effort": null,
+    "status": "FAILED",
+    "stage": "fidelity",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts",
+      "narration",
+      "speech_qa"
+    ],
+    "started_at": 1793844779.7820048,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-416a2405fbaf865166c32e7d/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": null,
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 50340,
+        "output_tokens": 10137,
+        "reasoning_output_tokens": 93,
+        "total_tokens": 60477
+      }
+    ],
+    "total": {
+      "input_tokens": 50340,
+      "output_tokens": 10137,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 93,
+      "total_tokens": 60477,
+      "noncached_input_tokens": 50340
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-498dc6b1aab4a41840824b0a",
+    "topic": "Mecanismo interno do borrifador manual (gatilho)",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "READY_FOR_REVIEW",
+    "stage": "delivery",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1793976211.846045,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-498dc6b1aab4a41840824b0a/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 50647,
+        "output_tokens": 26201,
+        "reasoning_output_tokens": 8804,
+        "total_tokens": 76848
+      }
+    ],
+    "total": {
+      "input_tokens": 50647,
+      "output_tokens": 26201,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 8804,
+      "total_tokens": 76848,
+      "noncached_input_tokens": 50647
+    },
+    "mp4_exists": true,
+    "publication_id": 378,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-54de095e9418dd2b62e5cdb0",
+    "topic": "Sistema de trilha e separação axial em colheitadeiras de grãos",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "narration",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts"
+    ],
+    "started_at": 1793996271.2380598,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-54de095e9418dd2b62e5cdb0/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 54827,
+        "output_tokens": 14576,
+        "reasoning_output_tokens": 3624,
+        "total_tokens": 69403
+      },
+      {
+        "kind": "repair-1",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-54de095e9418dd2b62e5cdb0/testes/codex-repair/1/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 56704,
+        "input_tokens": 85776,
+        "output_tokens": 965,
+        "reasoning_output_tokens": 693,
+        "total_tokens": 86741
+      }
+    ],
+    "total": {
+      "input_tokens": 140603,
+      "output_tokens": 15541,
+      "cached_input_tokens": 56704,
+      "reasoning_output_tokens": 4317,
+      "total_tokens": 156144,
+      "noncached_input_tokens": 83899
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-70aca390ae3abe2a1813ebe3",
+    "topic": "Mecanismo térmico de impressão de comprovantes em maquininhas e caixas eletrônicos sem uso de tinta",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "visual_review",
+    "completed": [
+      "authoring",
+      "syntax"
+    ],
+    "started_at": 1794127340.9008038,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-70aca390ae3abe2a1813ebe3/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 59208,
+        "output_tokens": 37779,
+        "reasoning_output_tokens": 22560,
+        "total_tokens": 96987
+      },
+      {
+        "kind": "repair-1",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-70aca390ae3abe2a1813ebe3/testes/codex-repair/1/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 30208,
+        "input_tokens": 61313,
+        "output_tokens": 1450,
+        "reasoning_output_tokens": 984,
+        "total_tokens": 62763
+      },
+      {
+        "kind": "repair-2",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-70aca390ae3abe2a1813ebe3/testes/codex-repair/2/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 34432,
+        "input_tokens": 69147,
+        "output_tokens": 8758,
+        "reasoning_output_tokens": 6245,
+        "total_tokens": 77905
+      }
+    ],
+    "total": {
+      "input_tokens": 189668,
+      "output_tokens": 47987,
+      "cached_input_tokens": 64640,
+      "reasoning_output_tokens": 29789,
+      "total_tokens": 237655,
+      "noncached_input_tokens": 125028
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-8344ce5de4bcf072f0146794",
+    "topic": "Por que duas polias de tamanhos diferentes mudam a velocidade de uma correia?",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "VALIDATED",
+    "stage": "package",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1794093245.358204,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-8344ce5de4bcf072f0146794/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 55680,
+        "input_tokens": 55795,
+        "output_tokens": 15345,
+        "reasoning_output_tokens": 4949,
+        "total_tokens": 71140
+      },
+      {
+        "kind": "repair-1",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-8344ce5de4bcf072f0146794/testes/codex-repair/1/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 24448,
+        "input_tokens": 49234,
+        "output_tokens": 1348,
+        "reasoning_output_tokens": 939,
+        "total_tokens": 50582
+      }
+    ],
+    "total": {
+      "input_tokens": 105029,
+      "output_tokens": 16693,
+      "cached_input_tokens": 80128,
+      "reasoning_output_tokens": 5888,
+      "total_tokens": 121722,
+      "noncached_input_tokens": 24901
+    },
+    "mp4_exists": true,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-84866e58a4a88f07deb2eaab",
+    "topic": "Mecanismo de catraca e mola em espiral da trena retrátil",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "visual_review",
+    "completed": [
+      "authoring",
+      "syntax"
+    ],
+    "started_at": 1794107003.4773433,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-84866e58a4a88f07deb2eaab/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 11520,
+        "input_tokens": 59971,
+        "output_tokens": 21118,
+        "reasoning_output_tokens": 8286,
+        "total_tokens": 81089
+      }
+    ],
+    "total": {
+      "input_tokens": 59971,
+      "output_tokens": 21118,
+      "cached_input_tokens": 11520,
+      "reasoning_output_tokens": 8286,
+      "total_tokens": 81089,
+      "noncached_input_tokens": 48451
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-93f72f68ed2337d8c76ead55",
+    "topic": "Como o diferencial automotivo permite curvas sem arrastar as rodas",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "mixed_speech_qa",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix"
+    ],
+    "started_at": 1793979367.0695198,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-93f72f68ed2337d8c76ead55/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 52245,
+        "output_tokens": 31288,
+        "reasoning_output_tokens": 14248,
+        "total_tokens": 83533
+      },
+      {
+        "kind": "repair-1",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-93f72f68ed2337d8c76ead55/testes/codex-repair/1/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 67328,
+        "input_tokens": 104090,
+        "output_tokens": 3021,
+        "reasoning_output_tokens": 2537,
+        "total_tokens": 107111
+      },
+      {
+        "kind": "repair-2",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-93f72f68ed2337d8c76ead55/testes/codex-repair/2/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 140288,
+        "input_tokens": 181081,
+        "output_tokens": 1882,
+        "reasoning_output_tokens": 1233,
+        "total_tokens": 182963
+      }
+    ],
+    "total": {
+      "input_tokens": 337416,
+      "output_tokens": 36191,
+      "cached_input_tokens": 207616,
+      "reasoning_output_tokens": 18018,
+      "total_tokens": 373607,
+      "noncached_input_tokens": 129800
+    },
+    "mp4_exists": true,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-94f7482ca8c100fe8eaffa4b",
+    "topic": "Como a biela e a manivela transformam o vai e vem de um pistão em rotação?",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "VALIDATED",
+    "stage": "package",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1794093264.4325984,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-94f7482ca8c100fe8eaffa4b/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 56445,
+        "output_tokens": 19259,
+        "reasoning_output_tokens": 6732,
+        "total_tokens": 75704
+      },
+      {
+        "kind": "repair-1",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-94f7482ca8c100fe8eaffa4b/testes/codex-repair/1/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 24960,
+        "input_tokens": 50726,
+        "output_tokens": 1143,
+        "reasoning_output_tokens": 836,
+        "total_tokens": 51869
+      }
+    ],
+    "total": {
+      "input_tokens": 107171,
+      "output_tokens": 20402,
+      "cached_input_tokens": 24960,
+      "reasoning_output_tokens": 7568,
+      "total_tokens": 127573,
+      "noncached_input_tokens": 82211
+    },
+    "mp4_exists": true,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-954ca05ce00e35ed7e2240f6",
+    "topic": "Mecanismo interno do borrifador manual (gatilho)",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "SCHEDULED",
+    "stage": "delivery",
+    "completed": [
+      "authoring",
+      "syntax",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "visual_review",
+      "music_mix",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1793976211.846045,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-954ca05ce00e35ed7e2240f6/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 50647,
+        "output_tokens": 26201,
+        "reasoning_output_tokens": 8804,
+        "total_tokens": 76848
+      }
+    ],
+    "total": {
+      "input_tokens": 50647,
+      "output_tokens": 26201,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 8804,
+      "total_tokens": 76848,
+      "noncached_input_tokens": 50647
+    },
+    "mp4_exists": true,
+    "publication_id": 381,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-9a7228d04f31e27e1c23b18c",
+    "topic": "Como os prismas de Porro desviram a imagem dentro de um binóculo",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "SCHEDULED",
+    "stage": "delivery",
+    "completed": [
+      "authoring",
+      "syntax",
+      "tts",
+      "narration",
+      "visual_review",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1793978070.7046132,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-9a7228d04f31e27e1c23b18c/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 51200,
+        "input_tokens": 51354,
+        "output_tokens": 21290,
+        "reasoning_output_tokens": 5178,
+        "total_tokens": 72644
+      }
+    ],
+    "total": {
+      "input_tokens": 51354,
+      "output_tokens": 21290,
+      "cached_input_tokens": 51200,
+      "reasoning_output_tokens": 5178,
+      "total_tokens": 72644,
+      "noncached_input_tokens": 154
+    },
+    "mp4_exists": true,
+    "publication_id": 382,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-9f32a47c97bddcb685f4bdb2",
+    "topic": "Como o sifão e o fecho hídrico impedem o retorno de gases e mau cheiro do esgoto para dentro de casa",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "narration",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts"
+    ],
+    "started_at": 1793942210.3687491,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-9f32a47c97bddcb685f4bdb2/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 53036,
+        "output_tokens": 24602,
+        "reasoning_output_tokens": 8804,
+        "total_tokens": 77638
+      }
+    ],
+    "total": {
+      "input_tokens": 53036,
+      "output_tokens": 24602,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 8804,
+      "total_tokens": 77638,
+      "noncached_input_tokens": 53036
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-b067f4f9082897c8b16cad07",
+    "topic": "Mecanismo de separação por fricção em contadoras de cédulas",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "SCHEDULED",
+    "stage": "delivery",
+    "completed": [
+      "authoring",
+      "syntax",
+      "tts",
+      "narration",
+      "speech_qa",
+      "fidelity",
+      "visual_review_final",
+      "render",
+      "music_mix",
+      "visual_review",
+      "mixed_speech_qa",
+      "video_qa",
+      "package"
+    ],
+    "started_at": 1793941692.5449796,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-b067f4f9082897c8b16cad07/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 0,
+        "input_tokens": 49807,
+        "output_tokens": 24804,
+        "reasoning_output_tokens": 8463,
+        "total_tokens": 74611
+      }
+    ],
+    "total": {
+      "input_tokens": 49807,
+      "output_tokens": 24804,
+      "cached_input_tokens": 0,
+      "reasoning_output_tokens": 8463,
+      "total_tokens": 74611,
+      "noncached_input_tokens": 49807
+    },
+    "mp4_exists": true,
+    "publication_id": 379,
+    "remote_video_id": null
+  },
+  {
+    "episode": "original-d71e6c58896926e5f6a342e9",
+    "topic": "Funcionamento interno de uma prensa excêntrica mecânica",
+    "model": "gpt-6.1-sol",
+    "effort": "high",
+    "status": "FAILED",
+    "stage": "narration",
+    "completed": [
+      "authoring",
+      "syntax",
+      "visual_review",
+      "tts"
+    ],
+    "started_at": 1793995798.8462393,
+    "calls": [
+      {
+        "kind": "authoring",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-d71e6c58896926e5f6a342e9/testes/model-usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 11520,
+        "input_tokens": 53212,
+        "output_tokens": 19999,
+        "reasoning_output_tokens": 5696,
+        "total_tokens": 73211
+      },
+      {
+        "kind": "repair-1",
+        "file": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-d71e6c58896926e5f6a342e9/testes/codex-repair/1/usage.json",
+        "model": "gpt-6.1-sol",
+        "effort": "high",
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 63360,
+        "input_tokens": 95660,
+        "output_tokens": 866,
+        "reasoning_output_tokens": 620,
+        "total_tokens": 96526
+      }
+    ],
+    "total": {
+      "input_tokens": 148872,
+      "output_tokens": 20865,
+      "cached_input_tokens": 74880,
+      "reasoning_output_tokens": 6316,
+      "total_tokens": 169737,
+      "noncached_input_tokens": 73992
+    },
+    "mp4_exists": false,
+    "publication_id": null,
+    "remote_video_id": null
+  }
+]

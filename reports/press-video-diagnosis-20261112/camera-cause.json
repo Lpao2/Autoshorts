@@ -1,0 +1,61 @@
+{
+  "camera": [
+    9.427180710423777,
+    3.515425298955836,
+    -15.662859773969494
+  ],
+  "target": [
+    1.75,
+    1.8111945449017848,
+    -1.18
+  ],
+  "hits": [
+    {
+      "name": "background-wall",
+      "ancestor": "continuous-environment",
+      "distance": 13.64679610197872
+    },
+    {
+      "name": "",
+      "ancestor": "",
+      "distance": 14.443333104207323
+    },
+    {
+      "name": "",
+      "ancestor": "",
+      "distance": 16.406227999060878
+    }
+  ],
+  "lights": [
+    {
+      "type": "HemisphereLight",
+      "name": "",
+      "intensity": 0.68
+    },
+    {
+      "type": "DirectionalLight",
+      "name": "",
+      "intensity": 0
+    },
+    {
+      "type": "DirectionalLight",
+      "name": "",
+      "intensity": 0.20400000000000001
+    },
+    {
+      "type": "DirectionalLight",
+      "name": "",
+      "intensity": 2.1
+    },
+    {
+      "type": "DirectionalLight",
+      "name": "",
+      "intensity": 1.02
+    },
+    {
+      "type": "DirectionalLight",
+      "name": "",
+      "intensity": 1.12
+    }
+  ]
+}

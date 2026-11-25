@@ -129,7 +129,12 @@ def test_health_orphan_review_and_approved_without_job_then_clear():
             (status, "2026-11-01T12:00:00Z", "2026-11-01T12:00:00Z"),
         )
         issues = collect_pipeline_health(c, now)
-        assert len(issues) == 1 and issues[0]["kind"] == "UNSCHEDULED_PUBLICATION"
+        assert len(issues) == 1
+        reviewing = status == "READY_FOR_REVIEW"
+        assert issues[0]["kind"] == (
+            "AWAITING_REVIEW" if reviewing else "UNSCHEDULED_PUBLICATION"
+        )
+        assert issues[0]["severity"] == ("info" if reviewing else "error")
         assert "Publication 1" in issues[0]["detail"]
     c.execute("INSERT INTO publication_jobs VALUES(1,'SCHEDULED')")
     assert not collect_pipeline_health(c, now)

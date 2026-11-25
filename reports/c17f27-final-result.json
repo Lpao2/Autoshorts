@@ -1,0 +1,125 @@
+{
+  "schema": "autoshorts.review-delivery.v1",
+  "status": "READY_FOR_HUMAN_REVIEW",
+  "publication": false,
+  "mode": "exploration",
+  "title": "Como funciona o diferencial automotivo",
+  "duration_seconds": 101.61560399999999,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "shots": 10,
+  "words": 259,
+  "video_sha256": "7cdec3953643ab0ed618fdb28ff117701d0e3ec38a03ccbed5d7995a22a5483c",
+  "voice": {
+    "engine": "Chatterbox PT-BR v0.3",
+    "director": "voice-director-ptbr-v0.5",
+    "reference": "engenharia-alex-sintetica-v1"
+  },
+  "origin": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f27-motor-aberto-diferencial-speechfix1",
+  "mixed_speech_coverage": 0.9810606060606061,
+  "reported_api_cost_usd": 0,
+  "music": false,
+  "sound_effects": 17,
+  "files": [
+    {
+      "path": "LEIA-ME.txt",
+      "sha256": "3fd9fd2b5dfa016bd1a30b7201fa76f230452d2320c6efa89719c7bea8b7b383",
+      "bytes": 497
+    },
+    {
+      "path": "capa.png",
+      "sha256": "fc6353433ed01e418d15ee6dcb5c80538c476f3eb0a5991aa6ecd6ed99e39b10",
+      "bytes": 936715
+    },
+    {
+      "path": "cena.js",
+      "sha256": "8910b8426a1c9c844ba6896765aaf39f6eff6f7d70bd958a875ada8b0096ed38",
+      "bytes": 32274
+    },
+    {
+      "path": "custos-ia.json",
+      "sha256": "db7ef00bc8dd860fa77370b9441a2e27d6b96750a7f4309a29495a34eb3f8671",
+      "bytes": 1474
+    },
+    {
+      "path": "folha.jpg",
+      "sha256": "0aeb2545d984f17fa6d6d548072a9fb9370c3de50532aa753324cb561aa7930e",
+      "bytes": 247818
+    },
+    {
+      "path": "narracao.wav",
+      "sha256": "927e2f6a942892a613180935bf3503b8855254f0181bbb625fda4836ea19a105",
+      "bytes": 9755176
+    },
+    {
+      "path": "plano.json",
+      "sha256": "a6ce63cc9e79ee73c3a86c2d0b16367d38e7502d26d1c10d676f9780dd62b374",
+      "bytes": 3854
+    },
+    {
+      "path": "quadros-do-mp4.jpg",
+      "sha256": "ea649e4d55138619724b7b4c3e22027733c452125a8e9db983ab2940cc987da7",
+      "bytes": 60790
+    },
+    {
+      "path": "roteiro.json",
+      "sha256": "fd547ab7a0699579bb30b9029907fecb4daf5444b60d0ce1e5caa15775001416",
+      "bytes": 3327
+    },
+    {
+      "path": "timeline.json",
+      "sha256": "4d3d67b1b6261889908b1d953d16356ec41e74a4b7f32af3e1c1c0b5f42d8280",
+      "bytes": 45303
+    },
+    {
+      "path": "validacao/library-encoded-media.json",
+      "sha256": "efd5de90936d30c7ac6476504b10fcceef6f95a4fd31fa874ce57e2b7b64e995",
+      "bytes": 286
+    },
+    {
+      "path": "validacao/library-run.json",
+      "sha256": "913f2247587b24b6ce6442d005b30484da5dc0ec82b7f74dbab2592e2cb051ad",
+      "bytes": 1441
+    },
+    {
+      "path": "validacao/library-video-qa.json",
+      "sha256": "14d3b3da907c288afcf20b0bf4eb73a6e54503e2ed02f9e99cb813fbe7603414",
+      "bytes": 4100
+    },
+    {
+      "path": "validacao/mix-relatorio.json",
+      "sha256": "848cc4a06cbebba5d1f786763aaba829562e9b74536835875d61a8571b636537",
+      "bytes": 119
+    },
+    {
+      "path": "validacao/qa-alinhamento.json",
+      "sha256": "3e5aa764a72974a5f464370212caefe80ce634de03df68aca8d8dc817e1e1f75",
+      "bytes": 53592
+    },
+    {
+      "path": "validacao/qa-fala-mix.json",
+      "sha256": "438bf382c2003301de90ea92638aff9345b4c7f3888fb5fac154983515678401",
+      "bytes": 4547
+    },
+    {
+      "path": "validacao/qa-narracao.json",
+      "sha256": "f92947eeb93b1c50940b058d6888c71c6cc6c60c924f4901ba1bb5fac2f64da8",
+      "bytes": 49913
+    },
+    {
+      "path": "validacao/revisao.txt",
+      "sha256": "3587caea195f0d5a811bf8eff9b7be5f129783441fa9f615bbac6736878527b2",
+      "bytes": 2631
+    },
+    {
+      "path": "video.mp4",
+      "sha256": "7cdec3953643ab0ed618fdb28ff117701d0e3ec38a03ccbed5d7995a22a5483c",
+      "bytes": 52132300
+    }
+  ],
+  "delivery": "/home/lpao/Desktop/arquivos_chatgpt/C17F27_Motor_Aberto_20261116",
+  "zip": "/home/lpao/Desktop/arquivos_chatgpt/C17F27_Motor_Aberto_20261116.zip"
+}

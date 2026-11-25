@@ -1,0 +1,118 @@
+{
+  "00-0-mp-voxel-nucleo-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+    "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+  },
+  "00-1-mp-voxel-fauna-core-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+    "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+  },
+  "00-2-mp-voxel-quadrupedes-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+    "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+  },
+  "00-3-mp-voxel-quelonios-nucleo-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+    "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+  },
+  "mp-voxel-aguia-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-aguia-v2.js",
+    "sha256": "2105510568091067a138c4a667690aa424c42c91eedf8698ba5c2f0294b9d6c2"
+  },
+  "mp-voxel-cabra-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-cabra-v2.js",
+    "sha256": "a2b241acc4adfe773fcac386eb7df5682a5c1448ab03797b27ce9e49ba53fa58"
+  },
+  "mp-voxel-cachorro-medio-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-cachorro-medio-v2.js",
+    "sha256": "9855a3668f21335e15004fdc657858c9ccf0467972d7ffa91ac371a608a36cfa"
+  },
+  "mp-voxel-camundongo-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-camundongo-v2.js",
+    "sha256": "1fac635d2944e97c92828840a38a5ec4390d3c3749a1e5edaa4bb4ff3e24e2b1"
+  },
+  "mp-voxel-cavalo-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-cavalo-v2.js",
+    "sha256": "c6358c5e97949f5f839ec23566c110dbe53d3cf19e3a926d249bdeac1eab054a"
+  },
+  "mp-voxel-coelho-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-coelho-v2.js",
+    "sha256": "f8b4ff140993c4cc4dbd81e2d4c9dbe4aea99388f4fdfa129e9958bcf633c779"
+  },
+  "mp-voxel-coruja-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-coruja-v2.js",
+    "sha256": "6575515de3dcaee456f42378e6d63d04a07f32f6ea37be18e2ed339e70841b31"
+  },
+  "mp-voxel-elefante-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-elefante-v2.js",
+    "sha256": "725f0e3277f9547e6c734b5412089554c3b58d6e133cf46121da3becf8cbb1b6"
+  },
+  "mp-voxel-esquilo-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-esquilo-v2.js",
+    "sha256": "e4686954bc201cb5965813046596849417ea7355a23616641ce2c73b2207077c"
+  },
+  "mp-voxel-gato-pelo-curto-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-gato-pelo-curto-v2.js",
+    "sha256": "b92e193a2ab190b813fe555d8efae54211862b31a8ef7bcb125e935f65f55a5b"
+  },
+  "mp-voxel-gato-pelo-longo-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-gato-pelo-longo-v2.js",
+    "sha256": "c70ae9e15b5dc6c1e19d23d5f38ba084c3d2830dba15d3c62e443736db336035"
+  },
+  "mp-voxel-girafa-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-girafa-v2.js",
+    "sha256": "dc62a870cd1def412fd28a06d0a714ffcd714b67f9f4d0328d1b26b45f958443"
+  },
+  "mp-voxel-jacare-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-jacare-v2.js",
+    "sha256": "b948a5145102d3aefc8787f9f063ce17d9ebce5bfdd8ba2c76ac38f46ecd221b"
+  },
+  "mp-voxel-leao-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-leao-v2.js",
+    "sha256": "4f42628cfebd687f916b383eae0c60bf7fe40d9fc29cd58fb886ae49aac018f4"
+  },
+  "mp-voxel-lobo-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-lobo-v2.js",
+    "sha256": "eebd0c4c9d131ff9c9acace5e6bb3cc195f4b3c0ab2744bce29889aa3938be08"
+  },
+  "mp-voxel-macaco-prego-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-macaco-prego-v2.js",
+    "sha256": "e7e9783284fdd7d12210557cfe70721c4d8af85bf59966e98b7c4c804e9fc5ec"
+  },
+  "mp-voxel-ovelha-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-ovelha-v2.js",
+    "sha256": "7129e511d89f00b14dd05c795f9f5eb15f483aadd3257f33d820bdc1ec3d4f16"
+  },
+  "mp-voxel-pardal-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-pardal-v2.js",
+    "sha256": "7cf2eb5ed0aacdf2a79a0fed15bc4aaaa26b01f99a350ab0e53f00fad68284a9"
+  },
+  "mp-voxel-porco-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-porco-v2.js",
+    "sha256": "b6646db2f0b46434ecb7e75da705378425af88ab21868ae1a238a9637b800305"
+  },
+  "mp-voxel-raposa-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-raposa-v2.js",
+    "sha256": "f017f7aa557337ffcc969218ab67a63aa4c78681553622b6192a46e97123312e"
+  },
+  "mp-voxel-tartaruga-aquatica-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-tartaruga-aquatica-v2.js",
+    "sha256": "715acce528ac1258136a485677b9267dca6039eb987fc74a25f5e0383d95df0b"
+  },
+  "mp-voxel-tigre-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-tigre-v2.js",
+    "sha256": "389bd26bd5ea2122cdd70e10145fbfaa35321d3e83d462436314f74a445f0ec1"
+  },
+  "mp-voxel-tilapia-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-tilapia-v2.js",
+    "sha256": "a69b5c3bc3c93f56734722e8e656ae6c3c3cd28dfd93b608fce10985d5208919"
+  },
+  "mp-voxel-urso-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-urso-v2.js",
+    "sha256": "0881a6d50a081354d12816b759758b12926516f80b572d989b7d63df316210d5"
+  },
+  "mp-voxel-vaca-v2.js": {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-vaca-v2.js",
+    "sha256": "ca4973a2e7938f97f39935cc1e571b1305d5537d80dd6bc047d9f0f8359ead47"
+  }
+}

@@ -1,0 +1,1011 @@
+{
+  "schema_version": 1,
+  "created_date": "2026-11-07",
+  "lots": {
+    "L01": [
+      {
+        "lot": "L01",
+        "item": 1,
+        "assignment_id": "C07-P2",
+        "category": "cenarios-mecanismos",
+        "channel": "Biomecânica em Foco",
+        "name": "Músculos e tendões",
+        "scope": "tração, inserções e alavancas",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 2,
+        "assignment_id": "C07-P3",
+        "category": "cenarios-mecanismos",
+        "channel": "Biomecânica em Foco",
+        "name": "Laboratório de marcha",
+        "scope": "pé, tornozelo e distribuição de carga",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 3,
+        "assignment_id": "C07-P4",
+        "category": "cenarios-mecanismos",
+        "channel": "Biomecânica em Foco",
+        "name": "Movimento esportivo",
+        "scope": "salto, pedalada e cadeia cinética",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 4,
+        "assignment_id": "C07-P5",
+        "category": "cenarios-mecanismos",
+        "channel": "Biomecânica em Foco",
+        "name": "Próteses e órteses",
+        "scope": "dobradiças, apoio e amortecimento conceituais",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 5,
+        "assignment_id": "C08-P2",
+        "category": "cenarios-mecanismos",
+        "channel": "Do Fundo da Terra",
+        "name": "Mina subterrânea",
+        "scope": "galerias, escoramento e ventilação conceituais",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 6,
+        "assignment_id": "C08-P3",
+        "category": "cenarios-mecanismos",
+        "channel": "Do Fundo da Terra",
+        "name": "Mineração a céu aberto",
+        "scope": "bancadas, carregamento e transporte",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 7,
+        "assignment_id": "C08-P4",
+        "category": "cenarios-mecanismos",
+        "channel": "Do Fundo da Terra",
+        "name": "Perfuração e sondagem",
+        "scope": "broca, haste e testemunho",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 8,
+        "assignment_id": "C08-P5",
+        "category": "cenarios-mecanismos",
+        "channel": "Do Fundo da Terra",
+        "name": "Beneficiamento mineral",
+        "scope": "britador, peneira e separação",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 9,
+        "assignment_id": "C09-P2",
+        "category": "cenarios-mecanismos",
+        "channel": "Lente Aberta",
+        "name": "Observatório",
+        "scope": "telescópio, montagem e orientação",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 10,
+        "assignment_id": "C09-P3",
+        "category": "cenarios-mecanismos",
+        "channel": "Lente Aberta",
+        "name": "Câmera em corte",
+        "scope": "lente, diafragma e sensor",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 11,
+        "assignment_id": "C09-P4",
+        "category": "cenarios-mecanismos",
+        "channel": "Lente Aberta",
+        "name": "Microscopia",
+        "scope": "objetiva, ocular e iluminação",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 12,
+        "assignment_id": "C09-P5",
+        "category": "cenarios-mecanismos",
+        "channel": "Lente Aberta",
+        "name": "Prismas e fibras",
+        "scope": "refração, dispersão e reflexão interna",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 13,
+        "assignment_id": "L01-I13",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Apresentadora curiosa",
+        "scope": "Humana adulta; surpresa contida, investigar, apontar e explicar",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 14,
+        "assignment_id": "L01-I14",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Apresentador curioso",
+        "scope": "Humano adulto; dúvida, tentativa, descoberta e explicação",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 15,
+        "assignment_id": "L01-I15",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Técnica de laboratório",
+        "scope": "Humana adulta; observar amostra, ajustar instrumento e comparar resultados",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 16,
+        "assignment_id": "L01-I16",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Engenheiro mecânico",
+        "scope": "Humano adulto; inspecionar eixo, girar controle e acompanhar mecanismo",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 17,
+        "assignment_id": "L01-I17",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Técnica de eletrônica",
+        "scope": "Humana adulta; observar circuito, operar botão e ler instrumento",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 18,
+        "assignment_id": "L01-I18",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Engenheira civil",
+        "scope": "Humana adulta; examinar maquete, indicar carga e comparar estruturas",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 19,
+        "assignment_id": "L01-I19",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Profissional de construção",
+        "scope": "Humano adulto; medir peça, posicionar componente e observar encaixe",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 20,
+        "assignment_id": "L01-I20",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Mecânica de manutenção",
+        "scope": "Humana adulta; localizar defeito, remover cobertura e testar controle",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 21,
+        "assignment_id": "L01-I21",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Especialista em óptica",
+        "scope": "Humano adulto; ajustar suporte, acompanhar imagem e observar anteparo",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 22,
+        "assignment_id": "L01-I22",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Astrônoma",
+        "scope": "Humana adulta; olhar para o céu, ajustar montagem e usar ocular",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 23,
+        "assignment_id": "L01-I23",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Piloto ou demonstrador aeronáutico",
+        "scope": "Humano adulto; indicar comandos e acompanhar superfícies móveis",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 24,
+        "assignment_id": "L01-I24",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Operadora industrial",
+        "scope": "Humana adulta; acompanhar esteira, acionar comando e observar resultado",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 25,
+        "assignment_id": "L01-I25",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Agricultor",
+        "scope": "Humano adulto; examinar solo, observar planta e operar controle ilustrativo",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 26,
+        "assignment_id": "L01-I26",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Geóloga",
+        "scope": "Humana adulta; examinar estrato, amostra e maquete de terreno",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 27,
+        "assignment_id": "L01-I27",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Profissional de mineração",
+        "scope": "Humano adulto; observar perfuração e indicar percurso em maquete",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 28,
+        "assignment_id": "L01-I28",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Cozinheira demonstradora",
+        "scope": "Humana adulta; observar transformação, ajustar utensílio e comparar resultados",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 29,
+        "assignment_id": "L01-I29",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Técnico de alimentos",
+        "scope": "Humano adulto; acompanhar fluxo, observar envase e ler instrumento",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 30,
+        "assignment_id": "L01-I30",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Pesquisadora de biomecânica",
+        "scope": "Humana adulta; indicar articulação e demonstrar amplitude moderada",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 31,
+        "assignment_id": "L01-I31",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Atleta demonstrador",
+        "scope": "Humano adulto; equilíbrio, agachamento e preparação para movimento, sem acrobacia",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 32,
+        "assignment_id": "L01-I32",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Relojoeira ou inventora histórica",
+        "scope": "Humana adulta; examinar mecanismo, ajustar manivela e observar transmissão",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 33,
+        "assignment_id": "L01-I33",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Cachorro de porte médio",
+        "scope": "Cão doméstico genérico; andar, sentar, farejar e acompanhar objeto",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 34,
+        "assignment_id": "L01-I34",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Cachorro de porte pequeno",
+        "scope": "Cão doméstico com proporções próprias; passos curtos, curiosidade e repouso",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 35,
+        "assignment_id": "L01-I35",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Gato de pelo curto",
+        "scope": "Gato doméstico; andar, sentar, seguir alvo com olhos/cabeça e curiosidade",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 36,
+        "assignment_id": "L01-I36",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Gato de pelo longo",
+        "scope": "Gato doméstico com volumes de pelagem leves; caminhar, descansar e observar",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 37,
+        "assignment_id": "L01-I37",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Cavalo",
+        "scope": "Anatomia e articulações equinas estilizadas; passo lento, repouso e olhar",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 38,
+        "assignment_id": "L01-I38",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Vaca",
+        "scope": "Bovino; passo lento, postura de alimentação e observação",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 39,
+        "assignment_id": "L01-I39",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Porco",
+        "scope": "Suíno; caminhar, farejar solo e repousar",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 40,
+        "assignment_id": "L01-I40",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Ovelha",
+        "scope": "Ovino; caminhar, pastar e observar, pelagem em volumes moderados",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 41,
+        "assignment_id": "L01-I41",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Cabra",
+        "scope": "Caprino; caminhar, deslocar cabeça e apoiar-se em terreno baixo",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 42,
+        "assignment_id": "L01-I42",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Coelho",
+        "scope": "Coelho doméstico; repousar, orientar orelhas e pequeno salto com aterrissagem",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 43,
+        "assignment_id": "L01-I43",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Camundongo",
+        "scope": "Roedor pequeno; andar, farejar e observar; tamanho explicitamente escalado",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 44,
+        "assignment_id": "L01-I44",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Esquilo",
+        "scope": "Esquilo genérico estilizado; observar, segurar objeto e deslocar-se no chão",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 45,
+        "assignment_id": "L01-I45",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Raposa",
+        "scope": "Canídeo; caminhar, orientar orelhas e acompanhar alvo",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 46,
+        "assignment_id": "L01-I46",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Lobo",
+        "scope": "Canídeo de proporções distintas do cão; caminhar, observar e repousar",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 47,
+        "assignment_id": "L01-I47",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Pardal",
+        "scope": "Ave pequena; postura, pequenos passos e movimento de cabeça",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 48,
+        "assignment_id": "L01-I48",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Coruja",
+        "scope": "Ave; postura no poleiro, piscar e rotação limitada e plausível da cabeça",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 49,
+        "assignment_id": "L01-I49",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Tilápia",
+        "scope": "Peixe; nado lento, curva suave e movimento coerente de nadadeiras",
+        "status": "TODO"
+      },
+      {
+        "lot": "L01",
+        "item": 50,
+        "assignment_id": "L01-I50",
+        "category": "personagens",
+        "channel": "COMPARTILHADO",
+        "name": "Tartaruga aquática",
+        "scope": "Quelônio; apoio no solo, movimento lento e nado demonstrativo separado",
+        "status": "TODO"
+      }
+    ],
+    "L02": [
+      {
+        "lot": "L02",
+        "item": 1,
+        "assignment_id": "L02-I01",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Pegar, transportar e soltar",
+        "scope": "Mão e objeto com pontos de pega e apoio, sem teletransporte",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 2,
+        "assignment_id": "L02-I02",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Empurrar e puxar deslizante",
+        "scope": "Objeto apoiado, mão acompanhando deslocamento e limites",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 3,
+        "assignment_id": "L02-I03",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Girar botão ou seletor",
+        "scope": "Pega, ângulo, batente e leitura do ajuste",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 4,
+        "assignment_id": "L02-I04",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Acionar botão ou alavanca",
+        "scope": "Contato, curso e retorno determinístico",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 5,
+        "assignment_id": "L02-I05",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Girar manivela",
+        "scope": "Mão segue ponto circular e braço respeita alcance",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 6,
+        "assignment_id": "L02-I06",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Deslizar suporte em trilho",
+        "scope": "Carrinho, batentes e posição final exata",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 7,
+        "assignment_id": "L02-I07",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Inserir e retirar conector",
+        "scope": "Eixo de inserção, orientação e encaixe",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 8,
+        "assignment_id": "L02-I08",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Encaixar tampa ou peça",
+        "scope": "Posição de montagem e sequência sem interpenetração",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 9,
+        "assignment_id": "L02-I09",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Abrir e fechar tampa ou porta",
+        "scope": "Pivô correto, dobradiça e limites de curso",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 10,
+        "assignment_id": "L02-I10",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Rosquear e desrosquear",
+        "scope": "Rotação vinculada ao avanço por passo de rosca",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 11,
+        "assignment_id": "L02-I11",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Posicionar instrumento de medição",
+        "scope": "Instrumento toca faces-alvo sem comprimir sólidos",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 12,
+        "assignment_id": "L02-I12",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Transferir recipiente",
+        "scope": "Pega e apoio; demonstrar conteúdo apenas se o recurso existir",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 13,
+        "assignment_id": "L02-I13",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Ajustar lente e anteparo",
+        "scope": "Personagem comanda deslocamento; coordenadas seguem o modelo óptico",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 14,
+        "assignment_id": "L02-I14",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Conduzir peça à esteira",
+        "scope": "Contato com superfície e transferência sem saltos",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 15,
+        "assignment_id": "L02-I15",
+        "category": "manipulacao",
+        "channel": "COMPARTILHADO",
+        "name": "Retirar e recolocar componente",
+        "scope": "Desmontagem guiada e retorno aos encaixes originais",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 16,
+        "assignment_id": "L02-I16",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Engrenagens acopladas",
+        "scope": "Passo comum, raios primitivos e velocidades proporcionais",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 17,
+        "assignment_id": "L02-I17",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Polias e correia",
+        "scope": "Tangência, sentido e razão de transmissão definidos",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 18,
+        "assignment_id": "L02-I18",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Coroas e corrente",
+        "scope": "Passo, rota e relação de transmissão didáticos",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 19,
+        "assignment_id": "L02-I19",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Biela, manivela e pistão",
+        "scope": "Cinemática analítica, curso e contatos coerentes",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 20,
+        "assignment_id": "L02-I20",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Came e seguidor",
+        "scope": "Perfil e elevação, contato sem atravessar superfície",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 21,
+        "assignment_id": "L02-I21",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Parafuso e porca de avanço",
+        "scope": "Rotação, passo e deslocamento axial",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 22,
+        "assignment_id": "L02-I22",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Cremalheira e pinhão",
+        "scope": "Deslocamento linear ligado ao raio primitivo",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 23,
+        "assignment_id": "L02-I23",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Válvula com mola",
+        "scope": "Curso, sede, batentes e abertura coerentes",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 24,
+        "assignment_id": "L02-I24",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Rotor de bomba",
+        "scope": "Rotação com percurso ilustrativo separado do cálculo físico",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 25,
+        "assignment_id": "L02-I25",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Esteira transportadora",
+        "scope": "Velocidade da peça corresponde à correia quando sem escorregamento",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 26,
+        "assignment_id": "L02-I26",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Braço robótico articulado",
+        "scope": "Juntas, limites e trajetórias com pontos de pega",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 27,
+        "assignment_id": "L02-I27",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Trem de pouso ou dobradiça articulada",
+        "scope": "Sequência de articulações e travamento ilustrativo",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 28,
+        "assignment_id": "L02-I28",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Articulação músculo-tendão",
+        "scope": "Eixo, amplitude e mudança de comprimento plausíveis",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 29,
+        "assignment_id": "L02-I29",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Marcha e pedalada humana",
+        "scope": "Contatos de pés/mãos e articulações, somente com rig compatível",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 30,
+        "assignment_id": "L02-I30",
+        "category": "movimentos-mecanismos",
+        "channel": "COMPARTILHADO",
+        "name": "Propulsão animal demonstrativa",
+        "scope": "Adaptadores separados para passo quadrúpede e nado; sem marcha universal",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 31,
+        "assignment_id": "L02-I31",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Com e sem componente",
+        "scope": "Remoção altera a função por razão física explicitada",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 32,
+        "assignment_id": "L02-I32",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Caminho aberto e bloqueado",
+        "scope": "Fluxo ilustrativo respeita as conexões e o bloqueio",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 33,
+        "assignment_id": "L02-I33",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Aumentar e diminuir ajuste",
+        "scope": "Variação de um parâmetro com consequência verificável",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 34,
+        "assignment_id": "L02-I34",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Comparação antes e depois",
+        "scope": "Mesmo enquadramento e mesmas condições relevantes",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 35,
+        "assignment_id": "L02-I35",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Entrada e saída de energia",
+        "scope": "Transformação com perdas conceituais, sem energia gratuita",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 36,
+        "assignment_id": "L02-I36",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Carga e deformação",
+        "scope": "Resposta ilustrativa limitada, sem alegar análise estrutural validada",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 37,
+        "assignment_id": "L02-I37",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Desgaste e folga",
+        "scope": "Aumento controlado de folga com efeito no movimento",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 38,
+        "assignment_id": "L02-I38",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Sensor e resposta do atuador",
+        "scope": "Evento, atraso declarado e mudança de estado",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 39,
+        "assignment_id": "L02-I39",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Ajuste e formação de imagem",
+        "scope": "Objeto, foco, anteparo e ampliação coerentes",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 40,
+        "assignment_id": "L02-I40",
+        "category": "causa-efeito",
+        "channel": "COMPARTILHADO",
+        "name": "Falha e recuperação controlada",
+        "scope": "Causa, consequência e restauração do estado, sem caos decorativo",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 41,
+        "assignment_id": "L02-I41",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Vista explodida e remontagem",
+        "scope": "Separar pelos eixos de montagem e voltar ao repouso",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 42,
+        "assignment_id": "L02-I42",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Corte interno progressivo",
+        "scope": "Revelar interior sem alterar dimensões das peças",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 43,
+        "assignment_id": "L02-I43",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Carcaça transparente",
+        "scope": "Opacity e depthWrite sem desaparecer o mecanismo inteiro",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 44,
+        "assignment_id": "L02-I44",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Conjunto para detalhe",
+        "scope": "Câmera e alvo contínuos, sem aumentar o objeto",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 45,
+        "assignment_id": "L02-I45",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Seguir percurso",
+        "scope": "Câmera acompanha fluxo ou peça sem atravessar sólidos",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 46,
+        "assignment_id": "L02-I46",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Comparação lado a lado",
+        "scope": "Mesma escala e condições com áreas seguras",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 47,
+        "assignment_id": "L02-I47",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Destaque e isolamento",
+        "scope": "Diminuir atenção do fundo preservando relações espaciais",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 48,
+        "assignment_id": "L02-I48",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Congelar e anotar",
+        "scope": "Pausa didática, rótulos e retomada por tempo absoluto",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 49,
+        "assignment_id": "L02-I49",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Mudança de escala didática",
+        "scope": "Transição declarada macro/micro, mantendo referência visual",
+        "status": "TODO"
+      },
+      {
+        "lot": "L02",
+        "item": 50,
+        "assignment_id": "L02-I50",
+        "category": "transicoes-visuais",
+        "channel": "COMPARTILHADO",
+        "name": "Retorno ao gancho",
+        "scope": "Repetir composição inicial com o resultado transformado",
+        "status": "TODO"
+      }
+    ]
+  },
+  "note": "Propostas para próxima geração; nenhum novo pacote construído nesta tarefa. Cidade por Dentro não é um dos 12 pendentes deste lote; permanece no ciclo original."
+}

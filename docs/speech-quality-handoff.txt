@@ -1,0 +1,181 @@
+MISSÃO — MELHORAR A NARRAÇÃO LOCAL PT-BR DO AUTOSHORTS + MÁQUINA PREGUIÇA 3D
+
+PROJETOS
+Máquina: /home/lpao/Desktop/maquina-preguica-3d
+AutoShorts: /home/lpao/Documents/ChatGPT/Autoshorts
+TTS local: /home/lpao/tts-lab
+Leia os AGENTS.md aplicáveis. Trabalhe no áudio, preservando as melhorias visuais.
+
+OBJETIVO
+Conseguir narração educativa em português brasileiro clara, natural e expressiva,
+com qualidade percebida profissional. Resolver com testes de escuta e código real,
+sem prometer que um modelo gratuito necessariamente igualará o ElevenLabs.
+Priorizar processamento local sem custo por chamada, compatível com automação
+multicanal, cache, retomada e sincronização de cenas/legendas.
+
+ESTADO OPERACIONAL
+O produtor foi bloqueado automaticamente ao acabar a cota Codex. Agora, a pedido
+do usuário, autoshorts-original-3d.timer está parado E desabilitado. O serviço de
+produção está inativo. Não reativar timer/produção nem remover circuit-open.json.
+Não alterar o publicador, pipelines de cortes ou serviços operacionais do servidor.
+Personagens cozy estão sendo desenvolvidos em outra frente; não trabalhar nisso.
+
+PROBLEMA REAL / HISTÓRICO DE ESCUTA
+- Chatterbox já gera WAVs locais e usa cache. Kokoro existe como alternativa local.
+- A voz tinha troca perceptível de S por X: “essax peçax”, “opóshtush”. Uma referência
+  sintética local baseada em Alex melhorou muito isso num teste e foi aprovada.
+  Não presumir que a melhora esteja garantida para qualquer frase ou configuração.
+- O usuário escolheu exaggeration 0.95 após comparar amostras, mas os vídeos ainda
+  soam um pouco robóticos, uniformes e com entonação insuficiente.
+- Perguntas não recebem curva interrogativa convincente; explicações e descobertas
+  têm pouca diferença de intenção. O usuário exemplificou o contraste desejado:
+  “Por que a engrenagem maior gira mais devagar?” [curiosidade/pergunta]
+  “Porque ela tem o dobro de dentes!” [resposta e descoberta]
+  “A velocidade cai pela metade, porém o torque aumenta proporcionalmente.”
+  [explicação e contraste, com ênfase nos termos relevantes]
+- Uma amostra denominada P1 foi preferida ao falar com essa intenção. Localize sua
+  evidência, se disponível; não invente parâmetros pelo nome.
+- Kokoro já recebeu feedback: dicção melhor em um teste, mas timbre menos natural
+  e claro. É referência comparativa, não uma troca aprovada automaticamente.
+- Pronúncia técnica: “torque” deve soar “tórque”; legenda preserva texto original.
+- O usuário aceita leve aceleração para caber no vídeo. Não precisa proibir atempo,
+  mas acelerar pouco e testar o efeito na qualidade/tempo das legendas.
+- Efeitos sonoros antes estavam altos/inadequados. Isole a voz no diagnóstico para
+  não confundir síntese, mixagem e efeitos. Não introduza efeitos novos.
+
+CONFIGURAÇÃO ENCONTRADA EM 08/11/2026 — CONFIRMAR ANTES DE MODIFICAR
+Máquina/canal/vozes.json, narrador engenharia-expressiva-aprovada-v1:
+motor=chatterbox
+id=engenharia-alex-sintetica-v1
+referencia=engenharia-alex-sintetica-v1
+exaggeration=0.95
+temperature=0.65
+cfg_weight=0.7
+seed=42
+velocidade=1
+acelerar=auto
+limiteAceleracao=1.05
+preparacaoTexto.ativar=true
+pronuncias: Torque -> Tórque; torque -> tórque
+
+Esta é a configuração do narrador, NÃO prova dos parâmetros finais por frase.
+creative_episode.production_voice aplica overrides do perfil de canal, e pode
+haver preparação/direção por frase. Rastreie o valor efetivo enviado ao serviço,
+a referência realmente utilizada e o motor que realmente respondeu. Não corrija
+somente o arquivo de preset se algum override o anular depois.
+
+Referências locais existentes:
+/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav
+/home/lpao/tts-lab/referencias/p12-kokoro-alex-sintetica.wav
+Audite duração, ruído, cortes, ritmo e origem; áudio sintético como referência
+pode carregar limitações de prosódia. Isso é hipótese a testar, não diagnóstico.
+Usar somente vozes/referências autorizadas. Não extrair/clonar a voz de um link
+público do ElevenLabs presumindo autorização de reprodução.
+
+ARQUIVOS RELEVANTES
+- /home/lpao/tts-lab/tts_service.py: serviço real e worker de inferência.
+- /home/lpao/tts-lab/chatterbox_api.py: entrada de compatibilidade, chama tts_service.
+- /home/lpao/tts-lab/ttsctl.py: gerenciamento do serviço.
+- Máquina/motor/chatterbox.js e motor/render.js: ler para rastrear síntese,
+  velocidade, corte de silêncio, concatenação, mix e alinhamento. NÃO editar motor/.
+  Use as extensões/configurações e os pontos de integração existentes.
+- AutoShorts/src/autoshorts/creative_episode.py: narrador, overrides e pipeline.
+- AutoShorts/src/autoshorts/creative_direction.py: investigar a direção existente.
+- AutoShorts/src/autoshorts/creative_speech.py, speech_qa.py, speech_alignment.py,
+  speech_validation.py, speech_confirmation.py, speech_reservations.py e
+  audio_remix.py: QA, alinhamento, ressalvas e mixagem.
+- AutoShorts/tools/analyze_voice_intention.py e test_voice_intention.py: reutilizar
+  ferramentas pertinentes, conferindo o que realmente fazem antes de executar.
+- AutoShorts/docs/speech-quality-pt-br.md: políticas de equivalência e ressalvas.
+- Máquina/videos/original-0d70834e80ee488378cfdc84: moagem, episódio recente para
+  inspecionar áudio/cache/relatórios. Preservar MP4 e entrega existentes.
+- Máquina/videos/original-3065e8951275fc60cbc01d86: telescópio, histórico útil de
+  divergências ASR/legenda. Não usar apenas transcrição como medida de naturalidade.
+Não ler/imprimir credenciais, logos base64, contextos de autoria ou logs inteiros.
+
+ETAPA 1 — DIAGNÓSTICO COM EVIDÊNCIA
+1. Traçar texto original -> texto de síntese -> parâmetros/referência/engine -> WAV
+   original -> tratamento/atempo -> mix do MP4 -> alinhamento. Guardar proveniência.
+2. Ouvir WAVs reais e os mesmos trechos extraídos do MP4 em pasta separada. Igualar
+   volume de comparação sem sobrescrever originais. Medir duração, clipping, pausas,
+   caudas/truncamento e aceleração efetiva. Separar falha ASR de falha sonora real.
+3. Investigar frase excessivamente segmentada, perda de contexto entre chamadas,
+   pontuação, respiração, cortes de silêncio, texto fonético e parâmetros extremos.
+4. Confirmar o modelo Chatterbox instalado, sua variante, idioma realmente usado,
+   versões, dispositivo, memória e caminhos dos pesos. Há RX 590 AMD: NÃO presumir
+   CUDA/NVIDIA ou suporte funcional de GPU. Medir backend real e CPU antes de mudar.
+5. Classificar causas comprovadas e hipóteses. Não concluir “é o prompt” sem comparar.
+
+ETAPA 2 — TESTE CONTROLADO PEQUENO
+Não regenerar um episódio inteiro. Escolher três trechos curtos: pergunta natural,
+explicação técnica e resposta expressiva com contraste. Incluir S/Z, números e torque.
+Manter conteúdo e seed comparáveis; mudar um fator por vez, com poucos candidatos.
+
+Comparar:
+A. Baseline real atual, sem pós-aceleração.
+B. Chatterbox com parâmetros moderados/estáveis, conforme limites da versão instalada.
+C. Melhor candidato com intenção por frase e pausas adequadas.
+D. Mesmo candidato em velocidade original e com até 1.05x de aceleração.
+E. Kokoro como referência de dicção, quando útil.
+F. Referência vocal alternativa autorizada, apenas se disponível e pertinente.
+
+Não fazer busca combinatória enorme. Registre parâmetros completos, textos de
+síntese/legenda, hash da referência, seed, duração, engine, tempo de geração e
+velocidade relativa ao áudio. Salvar WAVs e comparativo HTML simples para escuta
+humana, com identificação curta e reprodução dos trechos equivalentes.
+Não inventar escuta/nota: pedir a avaliação do usuário sobre dicção, naturalidade,
+entonação e timbre. Métricas/ASR não substituem essa aprovação.
+
+ETAPA 3 — DIREÇÃO VOCAL COMPATÍVEL
+Implementar um contrato pequeno para intenção: pergunta/curiosidade, explicação,
+descoberta, alerta e contraste, com pausas, palavras de ênfase e intensidade limitada.
+Primeiro conferir o que o backend realmente aceita. Chatterbox pode não ter controle
+direto de pitch, SSML ou emoção; não inventar parâmetros ignorados pelo serviço.
+Usar recursos disponíveis e preparação textual moderada. Pontuação repetida “???”
+e “!!!” não é solução comprovada por si só. Temperature não é um botão de animação.
+Mapear intenção para controles reais e documentar limitações/efeitos colaterais.
+
+Preservar o texto original das legendas. Texto adaptado para pronúncia deve manter
+conteúdo, números, negações e termos protegidos. Alinhar a fala REAL e atualizar
+tempos após aceleração. Não encurtar palavras ou cortar a cauda para caber no plano.
+Preferir ajustar a duração da cena quando a fala natural precisar de mais espaço,
+preservando movimentos e transições contínuas já implementados.
+
+ETAPA 4 — SE O CHATTERBOX NÃO ATINGIR QUALIDADE SUFICIENTE
+Comparar de forma objetiva com outra opção local, incluindo Qwen-TTS caso realmente
+suporte o português e seja compatível com licença, recursos e hardware disponíveis.
+Verificar documentação oficial atual e a variante exata; não assumir suporte pelo
+nome comercial. Não afirmar que Qwen já está instalado. Não fazer downloads enormes,
+instalar dependências globais ou trocar produção antes de apresentar necessidade,
+tamanho, requisitos e teste pequeno. Instalações experimentais ficam isoladas em
+tts-lab, se autorizadas. Primeiro aproveitar o que já está instalado.
+
+Não recorrer a ElevenLabs/premium, não consumir APIs pagas, não chamar outro
+Codex/Gemini automaticamente. Prioridade é qualidade de voz; não otimizar só para
+ser rápido se o resultado continuar ruim. Relatar os limites honestamente.
+
+ETAPA 5 — ROBUSTEZ E INTEGRAÇÃO APÓS ESCUTA
+Preservar timeout efetivo com recuperação de worker, shutdown/restart, modelo
+carregado entre chamadas, serialização de inferência e cache atômico já existentes.
+Cache separa motor/modelo/versão/parâmetros/seed/texto preparado/hash de referência
+e alterações relevantes de preparação; nenhuma amostra pode usar áudio antigo
+achando que testou parâmetros novos. Não apagar caches aprovados globalmente.
+Fallback deve ser explícito, local e registrar engine efetivo; nunca premium oculto.
+Configuração por narrador/canal, mantendo roteiros antigos compatíveis e snapshots
+de episódios já entregues. Não substituir vozes antigas silenciosamente.
+
+Executar testes úteis de propagação dos parâmetros, cache miss/hit, fallback,
+retomada, preservação de texto, alinhamento com aceleração, cauda e referências.
+Testar negativos: parâmetro inválido, worker travado e WAV incompleto. Reutilizar
+testes existentes; não criar testes que apenas copiam a implementação.
+Não afrouxar QA para declarar melhoria vocal. A política balanced existente aceita
+algumas divergências pequenas e comprovadas, não perda de sentido/números/negação.
+
+ENTREGA ESPERADA
+1. Diagnóstico: causa comprovada versus hipóteses, síntese versus pós-processamento.
+2. WAVs comparáveis + painel de escuta + tabela de parâmetros e tempos reais.
+3. Correções de código/configuração e testes executados, com arquivos exatos.
+4. Recomendação técnica e limitações; aprovação humana antes da troca do padrão.
+5. Instrução de integração e rollback que preserva episódios e caches entregues.
+Produção/timer permanecem parados. Não renderizar episódio completo, publicar ou
+fazer upload nesta tarefa. Comece auditando e gerando o comparativo pequeno real.

@@ -1,0 +1,5 @@
+from chatterbox.src.chatterbox.tts import ChatterboxTTS
+            MODEL = ChatterboxTTS.from_pretrained(TARGET_DEVICE)
+            MODEL = ChatterboxTTS.from_pretrained("cpu")
+    if device == "cuda" and torch.cuda.is_available():
+    device = current_model.device

@@ -1,0 +1,2377 @@
+[
+  {
+    "assignment_id": "VOXEL-L01-I33",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I33/CONTROLES.md",
+        "sha256": "5378e43a91d1c6554b9524f1d9356a3a272c5a5d89356208425a2a59a7fcfaf8"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I33/demo/cena.js",
+        "sha256": "ece8b5f6381a4cfb797d1c6ebe1fc8d26473548d0204b5c8839825810743f339"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I33/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I33/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-cachorro-medio-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-cachorro-medio-v2.js",
+        "sha256": "9855a3668f21335e15004fdc657858c9ccf0467972d7ffa91ac371a608a36cfa"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 33,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I33/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelCachorroMedioV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-cachorro-medio-v2",
+    "package_name": "cachorro-medio",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I33",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-A-TRES-PILOTOS/MP-VOXEL-ETAPA-A",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 33,
+        "triangles": 1496
+      },
+      {
+        "t": 5,
+        "calls": 33,
+        "triangles": 1496
+      },
+      {
+        "t": 9,
+        "calls": 33,
+        "triangles": 1496
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I33",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I35",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I35/CONTROLES.md",
+        "sha256": "23914085c1d2595d8696bb8b2d55026045272475c89d27122e48c365f6e5ed95"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I35/demo/cena.js",
+        "sha256": "4c67c750027bd33c18d487f28ba45c40ea55bd185b7b1c47513d7e689a4b71cd"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I35/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I35/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPFelinosNucleoV1",
+        "path": "canal/pecas/mp-felinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-gato-pelo-curto-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-gato-pelo-curto-v2.js",
+        "sha256": "b92e193a2ab190b813fe555d8efae54211862b31a8ef7bcb125e935f65f55a5b"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 35,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I35-l01-i35-gato-pelo-curto-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I35/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelGatoPeloCurtoV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-gato-pelo-curto-v2",
+    "package_name": "gato-pelo-curto",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I35",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-02-GATO-PELO-CURTO",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 50,
+        "triangles": 1664
+      },
+      {
+        "t": 5,
+        "calls": 50,
+        "triangles": 1664
+      },
+      {
+        "t": 9,
+        "calls": 50,
+        "triangles": 1664
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I35",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I36",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I36/CONTROLES.md",
+        "sha256": "43d62f4152791fe743a1f23a64989cd3a57b46c30e6cafb44b5725ac00abe743"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I36/demo/cena.js",
+        "sha256": "df1b1aa8a496b5036f64e3f5abd5d0dc0ee6f9ec416bb1866f1c34a4b4794835"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I36/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I36/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPFelinosNucleoV1",
+        "path": "canal/pecas/mp-felinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-gato-pelo-longo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-gato-pelo-longo-v2.js",
+        "sha256": "c70ae9e15b5dc6c1e19d23d5f38ba084c3d2830dba15d3c62e443736db336035"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 36,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I36-l01-i36-gato-pelo-longo-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I36/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelGatoPeloLongoV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-gato-pelo-longo-v2",
+    "package_name": "gato-pelo-longo",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I36",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-03-GATO-PELO-LONGO",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 52,
+        "triangles": 1672
+      },
+      {
+        "t": 5,
+        "calls": 52,
+        "triangles": 1672
+      },
+      {
+        "t": 9,
+        "calls": 52,
+        "triangles": 1672
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I36",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I37",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I37/CONTROLES.md",
+        "sha256": "040349b894c9a565433ea01aae99b0a4b7b55dd156b33fcd658a3acf1cbf689d"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I37/demo/cena.js",
+        "sha256": "3706165811e3fb57e02cee6c9fcd2239248a25f31ad3539817969c86b3cea1c4"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I37/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I37/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPEquinosNucleoV1",
+        "path": "canal/pecas/mp-equinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-cavalo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-cavalo-v2.js",
+        "sha256": "c6358c5e97949f5f839ec23566c110dbe53d3cf19e3a926d249bdeac1eab054a"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 37,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I37-l01-i37-cavalo-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I37/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelCavaloV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-cavalo-v2",
+    "package_name": "cavalo",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I37",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-04-CAVALO",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 48,
+        "triangles": 1644
+      },
+      {
+        "t": 5,
+        "calls": 48,
+        "triangles": 1644
+      },
+      {
+        "t": 9,
+        "calls": 48,
+        "triangles": 1644
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I37",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I38",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I38/CONTROLES.md",
+        "sha256": "c985126c9dca75b8a6e2294634eaff667d3a43b51b5b3a68610118b8768248f8"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I38/demo/cena.js",
+        "sha256": "f6cde9082b0bf34e746c6094f91a214a94c7e879111315e3b250b34b2506be63"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I38/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I38/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPBovinosNucleoV1",
+        "path": "canal/pecas/mp-bovinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-vaca-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-vaca-v2.js",
+        "sha256": "ca4973a2e7938f97f39935cc1e571b1305d5537d80dd6bc047d9f0f8359ead47"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 38,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I38-l01-i38-vaca-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I38/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelVacaV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-vaca-v2",
+    "package_name": "vaca",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I38",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-05-VACA/MP-VOXEL-ETAPA-B-05-VACA",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 54,
+        "triangles": 1752
+      },
+      {
+        "t": 5,
+        "calls": 54,
+        "triangles": 1752
+      },
+      {
+        "t": 9,
+        "calls": 54,
+        "triangles": 1752
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I38",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I39",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I39/CONTROLES.md",
+        "sha256": "357828894708b5650c6cc69d14c5c160f1c152fbd0ddca0b087b67af74a0d2a4"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I39/demo/cena.js",
+        "sha256": "620f3dbba01111962ecec179ea82a5bcca810082e3d4ca15be3d5ca291feca4b"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I39/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I39/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPSuinosNucleoV1",
+        "path": "canal/pecas/mp-suinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-porco-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-porco-v2.js",
+        "sha256": "b6646db2f0b46434ecb7e75da705378425af88ab21868ae1a238a9637b800305"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 39,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I39-l01-i39-porco-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I39/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelPorcoV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-porco-v2",
+    "package_name": "porco",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I39",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-A-TRES-PILOTOS/MP-VOXEL-ETAPA-A",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 47,
+        "triangles": 1664
+      },
+      {
+        "t": 5,
+        "calls": 47,
+        "triangles": 1664
+      },
+      {
+        "t": 9,
+        "calls": 47,
+        "triangles": 1664
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I39",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I40",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I40/CONTROLES.md",
+        "sha256": "e0b81e75953d963551e1f7438208e739a82ed7b8bded86f9002fa52cd26cdc1a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I40/demo/cena.js",
+        "sha256": "926b670473a57ceb3d490807bcc964e735cbdcfa5b81e3d9a7b5172aff54e6bb"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I40/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I40/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPOvinosNucleoV1",
+        "path": "canal/pecas/mp-ovinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-ovelha-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-ovelha-v2.js",
+        "sha256": "7129e511d89f00b14dd05c795f9f5eb15f483aadd3257f33d820bdc1ec3d4f16"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 40,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I40-l01-i40-ovelha-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I40/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelOvelhaV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-ovelha-v2",
+    "package_name": "ovelha",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I40",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-06-OVELHA",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 55,
+        "triangles": 1756
+      },
+      {
+        "t": 5,
+        "calls": 55,
+        "triangles": 1756
+      },
+      {
+        "t": 9,
+        "calls": 55,
+        "triangles": 1756
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I40",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I41",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I41/CONTROLES.md",
+        "sha256": "e57afef218371236fcafeb788f8fc7fe600de922d768eef81e6a7c9ff076a9b9"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I41/demo/cena.js",
+        "sha256": "2344ecfa3f2e6f8da647512f18dffdb5d8119010a52d7c7e4669ef4b9337e215"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I41/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I41/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaprinosNucleoV1",
+        "path": "canal/pecas/mp-caprinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-cabra-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-cabra-v2.js",
+        "sha256": "a2b241acc4adfe773fcac386eb7df5682a5c1448ab03797b27ce9e49ba53fa58"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 41,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I41-l01-i41-cabra-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I41/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelCabraV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-cabra-v2",
+    "package_name": "cabra",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I41",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-07-CABRA",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 47,
+        "triangles": 1664
+      },
+      {
+        "t": 5,
+        "calls": 47,
+        "triangles": 1664
+      },
+      {
+        "t": 9,
+        "calls": 47,
+        "triangles": 1664
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I41",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I42",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I42/CONTROLES.md",
+        "sha256": "b2e4aee095c2bcbea141913e4a4c46f987fcf89152fd3f441be952852ef4b875"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I42/demo/cena.js",
+        "sha256": "5afcedfd83d6868d478f2d2e60a95d715921ef18009012840aed8f8878304117"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I42/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I42/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPLagomorfosNucleoV1",
+        "path": "canal/pecas/mp-lagomorfos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-coelho-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-coelho-v2.js",
+        "sha256": "f8b4ff140993c4cc4dbd81e2d4c9dbe4aea99388f4fdfa129e9958bcf633c779"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 42,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I42-l01-i42-coelho-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I42/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelCoelhoV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-coelho-v2",
+    "package_name": "coelho",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I42",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-08-COELHO",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 40,
+        "triangles": 1604
+      },
+      {
+        "t": 5,
+        "calls": 40,
+        "triangles": 1604
+      },
+      {
+        "t": 9,
+        "calls": 40,
+        "triangles": 1604
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I42",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I43",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I43/CONTROLES.md",
+        "sha256": "f495f538b189a045995641b6d6cc0399b53b610dff7c75e8cf5b307884d6856b"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I43/demo/cena.js",
+        "sha256": "4ae1e8f80ec937d480c686903140f57a8ab07da60f8332b1e8efb53532813ae9"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I43/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I43/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPRoedoresNucleoV1",
+        "path": "canal/pecas/mp-roedores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-camundongo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-camundongo-v2.js",
+        "sha256": "1fac635d2944e97c92828840a38a5ec4390d3c3749a1e5edaa4bb4ff3e24e2b1"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 43,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I43-l01-i43-camundongo-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I43/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelCamundongoV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-camundongo-v2",
+    "package_name": "camundongo",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I43",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-09-CAMUNDONGO",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 46,
+        "triangles": 1668
+      },
+      {
+        "t": 5,
+        "calls": 46,
+        "triangles": 1668
+      },
+      {
+        "t": 9,
+        "calls": 46,
+        "triangles": 1668
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I43",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I44",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I44/CONTROLES.md",
+        "sha256": "9ea3833dc87b9204e499647052541aab70807356c81489150b760c3bea8b605a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I44/demo/cena.js",
+        "sha256": "e5f9c8396b2a4557b5262a831b2f643b9a9393e108301faa5c0da55d19aa87c0"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I44/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I44/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPEsquilosNucleoV1",
+        "path": "canal/pecas/mp-esquilos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-esquilo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-esquilo-v2.js",
+        "sha256": "e4686954bc201cb5965813046596849417ea7355a23616641ce2c73b2207077c"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 44,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I44-l01-i44-esquilo-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I44/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelEsquiloV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-esquilo-v2",
+    "package_name": "esquilo",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I44",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-10-ESQUILO",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 49,
+        "triangles": 1648
+      },
+      {
+        "t": 5,
+        "calls": 49,
+        "triangles": 1648
+      },
+      {
+        "t": 9,
+        "calls": 49,
+        "triangles": 1648
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I44",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I45",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I45/CONTROLES.md",
+        "sha256": "35c3bc891347595743500bb98162e5120693baa3ba6bbfea1abfcca740b32460"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I45/demo/cena.js",
+        "sha256": "6cdb3a6a9938abcf062003f69fa17754ad47dfa12ac3550fc40d1e0757edf8de"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I45/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I45/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPRaposasNucleoV1",
+        "path": "canal/pecas/mp-raposas-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-raposa-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-raposa-v2.js",
+        "sha256": "f017f7aa557337ffcc969218ab67a63aa4c78681553622b6192a46e97123312e"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 45,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I45-l01-i45-raposa-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I45/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelRaposaV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-raposa-v2",
+    "package_name": "raposa",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I45",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-11-RAPOSA",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 49,
+        "triangles": 1656
+      },
+      {
+        "t": 5,
+        "calls": 49,
+        "triangles": 1656
+      },
+      {
+        "t": 9,
+        "calls": 49,
+        "triangles": 1656
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I45",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I46",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I46/CONTROLES.md",
+        "sha256": "a7271fa9317733f990893c5554e6a3efbd14f99e524a8e7790734029d19d8846"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I46/demo/cena.js",
+        "sha256": "0a8da4b718636f23a603ae6096f7bf2377ebf2f87173ac137651203e4f08f409"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I46/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I46/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPLobosNucleoV1",
+        "path": "canal/pecas/mp-lobos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-lobo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-lobo-v2.js",
+        "sha256": "eebd0c4c9d131ff9c9acace5e6bb3cc195f4b3c0ab2744bce29889aa3938be08"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 46,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I46-l01-i46-lobo-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I46/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelLoboV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-lobo-v2",
+    "package_name": "lobo",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I46",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-12-LOBO",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 45,
+        "triangles": 1608
+      },
+      {
+        "t": 5,
+        "calls": 45,
+        "triangles": 1608
+      },
+      {
+        "t": 9,
+        "calls": 45,
+        "triangles": 1608
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I46",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I47",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I47/CONTROLES.md",
+        "sha256": "5b8029129290e1ba1b6c707faa7b545e16de3b141eb4107c4436fe65a9d198a8"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I47/demo/cena.js",
+        "sha256": "49606e5c2678f0c1f3fec276a0fb5a544c2702a2e8160d9a8e93c1292a31273f"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I47/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I47/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAvesPequenasNucleoV1",
+        "path": "canal/pecas/mp-aves-pequenas-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-pardal-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-pardal-v2.js",
+        "sha256": "7cf2eb5ed0aacdf2a79a0fed15bc4aaaa26b01f99a350ab0e53f00fad68284a9"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 47,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I47-l01-i47-pardal-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I47/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelPardalV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-pardal-v2",
+    "package_name": "pardal",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I47",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-13-PARDAL",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 43,
+        "triangles": 1604
+      },
+      {
+        "t": 5,
+        "calls": 43,
+        "triangles": 1604
+      },
+      {
+        "t": 9,
+        "calls": 43,
+        "triangles": 1604
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I47",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I48",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I48/CONTROLES.md",
+        "sha256": "6097b133b4b2bdbac19286483276c859c88441a40af436c7dff837a4a15c7f4c"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I48/demo/cena.js",
+        "sha256": "1090abe69d69e8f2b9e29beafeeaa606eb983b6576a3675bf52b271f945c0487"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I48/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I48/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCorujasNucleoV1",
+        "path": "canal/pecas/mp-corujas-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-coruja-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-coruja-v2.js",
+        "sha256": "6575515de3dcaee456f42378e6d63d04a07f32f6ea37be18e2ed339e70841b31"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 48,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I48-l01-i48-coruja-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I48/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelCorujaV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-coruja-v2",
+    "package_name": "coruja",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I48",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-A-TRES-PILOTOS/MP-VOXEL-ETAPA-A",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 55,
+        "triangles": 1996
+      },
+      {
+        "t": 5,
+        "calls": 55,
+        "triangles": 1996
+      },
+      {
+        "t": 9,
+        "calls": 55,
+        "triangles": 1996
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I48",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I49",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I49/CONTROLES.md",
+        "sha256": "a928679c7d899e57fee0648d449126735a905ccdbe09171adaab1245a295ca00"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I49/demo/cena.js",
+        "sha256": "838f7b8558b87cdf812c8226828c301bd86226f58082099689f29861b5d4f21a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I49/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I49/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPPeixesNucleoV1",
+        "path": "canal/pecas/mp-peixes-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-tilapia-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-tilapia-v2.js",
+        "sha256": "a69b5c3bc3c93f56734722e8e656ae6c3c3cd28dfd93b608fce10985d5208919"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 49,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I49-l01-i49-tilapia-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I49/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelTilapiaV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-tilapia-v2",
+    "package_name": "tilapia",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I49",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-14-TILAPIA",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 35,
+        "triangles": 1644
+      },
+      {
+        "t": 5,
+        "calls": 35,
+        "triangles": 1644
+      },
+      {
+        "t": 9,
+        "calls": 35,
+        "triangles": 1644
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I49",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I50",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I50/CONTROLES.md",
+        "sha256": "fe8536f83db7e4d389717e9b0e81d7e066db53acd253caca2ca78a7742600a51"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I50/demo/cena.js",
+        "sha256": "c5ddca279888b64b5411849ad0f63af5c32a3c7823e68177a3a3da9bac2fda30"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I50/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I50/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPQueloniosNucleoV1",
+        "path": "canal/pecas/mp-quelonios-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-tartaruga-aquatica-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-tartaruga-aquatica-v2.js",
+        "sha256": "715acce528ac1258136a485677b9267dca6039eb987fc74a25f5e0383d95df0b"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 50,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I50-l01-i50-tartaruga-aquatica-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I50/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelTartarugaAquaticaV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-tartaruga-aquatica-v2",
+    "package_name": "tartaruga-aquatica",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I50",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-15-TARTARUGA-AQUATICA",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 119,
+        "triangles": 1814
+      },
+      {
+        "t": 5,
+        "calls": 119,
+        "triangles": 1814
+      },
+      {
+        "t": 9,
+        "calls": 119,
+        "triangles": 1814
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I50",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I51",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I51/CONTROLES.md",
+        "sha256": "fd149940871f4823a45bd6a0e9c2922f36a83bd8c0f1b2c6a26056d115630c44"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I51/demo/cena.js",
+        "sha256": "f6d4a5ed1243bc837dd2e51630326b2e820d3ea93f075ea5183c6209bba03be4"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I51/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I51/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-aguia-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-aguia-v2.js",
+        "sha256": "2105510568091067a138c4a667690aa424c42c91eedf8698ba5c2f0294b9d6c2"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 51,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I51/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelAguiaV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-aguia-v2",
+    "package_name": "aguia",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I51",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-16-AGUIA/MP-VOXEL-ETAPA-B-16-AGUIA",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 52,
+        "triangles": 1832
+      },
+      {
+        "t": 5,
+        "calls": 52,
+        "triangles": 1832
+      },
+      {
+        "t": 9,
+        "calls": 52,
+        "triangles": 1832
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I51",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I52",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I52/CONTROLES.md",
+        "sha256": "4789bb56442c83a2673e7e4ddcd1534042bc759348ae9f1b53af5d4272533e48"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I52/demo/cena.js",
+        "sha256": "43953a28ed5b5cb957a75dfe20c0ff47654555057777b2cfdf907d6b7d42735f"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I52/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I52/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-urso-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-urso-v2.js",
+        "sha256": "0881a6d50a081354d12816b759758b12926516f80b572d989b7d63df316210d5"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 52,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I52/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelUrsoV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-urso-v2",
+    "package_name": "urso",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I52",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-ANIMAIS-20-26/MP-VOXEL-ETAPA-B-I52-I58",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 28,
+        "triangles": 1284
+      },
+      {
+        "t": 5,
+        "calls": 28,
+        "triangles": 1284
+      },
+      {
+        "t": 9,
+        "calls": 28,
+        "triangles": 1284
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I52",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I53",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I53/CONTROLES.md",
+        "sha256": "a96f48ad39d0674353563ee2f2673e276cdf6f773d15ece7a933cec5e9656410"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I53/demo/cena.js",
+        "sha256": "12a29e883797e40ed8584c4624e1fdabacc6889c9321db627375347b91f3c34f"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I53/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I53/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-leao-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-leao-v2.js",
+        "sha256": "4f42628cfebd687f916b383eae0c60bf7fe40d9fc29cd58fb886ae49aac018f4"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 53,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I53/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelLeaoV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-leao-v2",
+    "package_name": "leao",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I53",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-ANIMAIS-20-26/MP-VOXEL-ETAPA-B-I52-I58",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 37,
+        "triangles": 1392
+      },
+      {
+        "t": 5,
+        "calls": 37,
+        "triangles": 1392
+      },
+      {
+        "t": 9,
+        "calls": 37,
+        "triangles": 1392
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I53",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I54",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I54/CONTROLES.md",
+        "sha256": "adc0bc9b99de30adb63ef0f70a5611fd13fd281494522125101d3ffd6f3fc5a3"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I54/demo/cena.js",
+        "sha256": "ab05bd4070355ef917fa07c03b55e9d17ed3a8b7fa9bd17ef7412f616fc999e2"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I54/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I54/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-tigre-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-tigre-v2.js",
+        "sha256": "389bd26bd5ea2122cdd70e10145fbfaa35321d3e83d462436314f74a445f0ec1"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 54,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I54/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelTigreV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-tigre-v2",
+    "package_name": "tigre",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I54",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-ANIMAIS-20-26/MP-VOXEL-ETAPA-B-I52-I58",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 50,
+        "triangles": 1548
+      },
+      {
+        "t": 5,
+        "calls": 50,
+        "triangles": 1548
+      },
+      {
+        "t": 9,
+        "calls": 50,
+        "triangles": 1548
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I54",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I55",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I55/CONTROLES.md",
+        "sha256": "32db38b521d96c9b2ec6a13aababc7ea4219bc2c4d7dbc3899ad1966ea9fc8a1"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I55/demo/cena.js",
+        "sha256": "4b5d2582e2c1ae0a24ae2f019dfc59346e21d3a8baff105707389ea3f7c408dd"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I55/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I55/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-elefante-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-elefante-v2.js",
+        "sha256": "725f0e3277f9547e6c734b5412089554c3b58d6e133cf46121da3becf8cbb1b6"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 55,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I55/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelElefanteV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-elefante-v2",
+    "package_name": "elefante",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I55",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-ANIMAIS-20-26/MP-VOXEL-ETAPA-B-I52-I58",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 33,
+        "triangles": 1332
+      },
+      {
+        "t": 5,
+        "calls": 33,
+        "triangles": 1332
+      },
+      {
+        "t": 9,
+        "calls": 33,
+        "triangles": 1332
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I55",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I56",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I56/CONTROLES.md",
+        "sha256": "bdbb7aeacac5ad30e7a6f5855955593d1a82831a0816ecbbfbcc8b9ef310c729"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I56/demo/cena.js",
+        "sha256": "52ff1e7f81ebd1a2f85c5f20a342b7c421f96f1e8192d3e5f7048fc1e73e64fd"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I56/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I56/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-girafa-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-girafa-v2.js",
+        "sha256": "dc62a870cd1def412fd28a06d0a714ffcd714b67f9f4d0328d1b26b45f958443"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 56,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I56/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelGirafaV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-girafa-v2",
+    "package_name": "girafa",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I56",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-ANIMAIS-20-26/MP-VOXEL-ETAPA-B-I52-I58",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 44,
+        "triangles": 1468
+      },
+      {
+        "t": 5,
+        "calls": 44,
+        "triangles": 1468
+      },
+      {
+        "t": 9,
+        "calls": 44,
+        "triangles": 1468
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I56",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I57",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I57/CONTROLES.md",
+        "sha256": "3c938ffd04d1c7f323518297982c6d0b3cd05629de119f245641a27984779710"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I57/demo/cena.js",
+        "sha256": "615975bd75bd5a76579c1679252ea57fddcfe7b385892c479d3498f3c813a7c2"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I57/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I57/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-macaco-prego-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-macaco-prego-v2.js",
+        "sha256": "e7e9783284fdd7d12210557cfe70721c4d8af85bf59966e98b7c4c804e9fc5ec"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 57,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I57/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelMacacoPregoV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-macaco-prego-v2",
+    "package_name": "macaco-prego",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I57",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-ANIMAIS-20-26/MP-VOXEL-ETAPA-B-I52-I58",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 31,
+        "triangles": 1320
+      },
+      {
+        "t": 5,
+        "calls": 31,
+        "triangles": 1320
+      },
+      {
+        "t": 9,
+        "calls": 31,
+        "triangles": 1320
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I57",
+    "variant": "voxel-v2"
+  },
+  {
+    "assignment_id": "VOXEL-L01-I58",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I58/CONTROLES.md",
+        "sha256": "0e023c4ccb8408c35eb0f2a61649edaf6fbf8bae4a3722dd6deed58345ca8eba"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I58/demo/cena.js",
+        "sha256": "da8de17eb260b95a67789acd625473e529136a7c4da2f43e1398fb419bfadab9"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I58/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I58/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "00-0-mp-voxel-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-0-mp-voxel-nucleo-v2.js",
+        "sha256": "09e6d7c3f1372e558647e90d2878f95a7703fb0572b27b80bf8d6634ebf73571"
+      },
+      {
+        "name": "00-1-mp-voxel-fauna-core-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-1-mp-voxel-fauna-core-v2.js",
+        "sha256": "e4a38e173a8ba66fe710573898ce8855ee8cb566be2a666c92069a58d402936c"
+      },
+      {
+        "name": "00-2-mp-voxel-quadrupedes-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-2-mp-voxel-quadrupedes-v2.js",
+        "sha256": "5050dadadc12b0ce16e56073217c5203cf98defc61c93ee2889e5822bf4dfeae"
+      },
+      {
+        "name": "00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/00-3-mp-voxel-quelonios-nucleo-v2.js",
+        "sha256": "b30d255d89e0922c61a32ee86a32578506c5be37479687d4e546588a02f37891"
+      },
+      {
+        "name": "mp-voxel-jacare-v2.js",
+        "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/runtime-sources/mp-voxel-jacare-v2.js",
+        "sha256": "b948a5145102d3aefc8787f9f063ce17d9ebce5bfdd8ba2c76ac38f46ecd221b"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 58,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "manuals": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/motor-animais-metricas-20261110/VOXEL-L01-I58/CONTROLES.md"
+    ],
+    "namespace": "K.MPVoxelJacareV2",
+    "namespaceCount": 294,
+    "package_id": "voxel-jacare-v2",
+    "package_name": "jacare",
+    "preview_folder": "reports/motor-animais-metricas-20261110/VOXEL-L01-I58",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Animais-Voxel-v2/MP-VOXEL-ETAPA-B-ANIMAIS-20-26/MP-VOXEL-ETAPA-B-I52-I58",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 51,
+        "triangles": 1468
+      },
+      {
+        "t": 5,
+        "calls": 51,
+        "triangles": 1468
+      },
+      {
+        "t": 9,
+        "calls": 51,
+        "triangles": 1468
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I58",
+    "variant": "voxel-v2"
+  }
+]

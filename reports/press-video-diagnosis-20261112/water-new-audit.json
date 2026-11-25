@@ -1,0 +1,1000 @@
+{
+  "schema_version": 1,
+  "assembly": {
+    "required": true,
+    "passed": true,
+    "issues": [],
+    "records": [
+      {
+        "part": "agua",
+        "time": 1.3699999999999999,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "agua",
+        "time": 1.565,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "agua",
+        "time": 1.7599999999999998,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "curvatura",
+        "time": 24.346396000000002,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "curvatura",
+        "time": 24.616396,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "curvatura",
+        "time": 24.886396,
+        "visible": true,
+        "position_error": 0
+      }
+    ]
+  },
+  "camera_editing": {
+    "version": 1,
+    "plans": {
+      "gancho": {
+        "hold": false,
+        "shot": "anchor_0",
+        "intent": "continuar",
+        "reason": "A subida aparece ao lado do guia, preservando origem e resultado."
+      },
+      "poros": {
+        "hold": true,
+        "shot": "anchor_1",
+        "intent": "manter",
+        "reason": "Observar a água preenchendo os intervalos, distinguindo poros e sólidos."
+      },
+      "referencia": {
+        "hold": true,
+        "shot": "anchor_1",
+        "intent": "manter",
+        "reason": "Comparar a linha fixa com o preenchimento que já aparece acima dela."
+      },
+      "curvatura": {
+        "hold": true,
+        "shot": "anchor_2",
+        "intent": "manter",
+        "reason": "A interface côncava precisa de leitura estável entre os grãos adjacentes."
+      },
+      "pressao": {
+        "hold": false,
+        "shot": "anchor_2",
+        "intent": "continuar",
+        "reason": "Observar a continuidade da coluna enquanto sua extremidade sobe."
+      },
+      "capilaridade": {
+        "hold": false,
+        "shot": "anchor_2",
+        "intent": "continuar",
+        "reason": "Nomear o movimento mantendo visíveis o líquido e sua interface."
+      },
+      "limite": {
+        "hold": true,
+        "shot": "anchor_3",
+        "intent": "manter",
+        "reason": "Reunir origem e altura atingida, observando a estabilização."
+      },
+      "conclusao": {
+        "hold": true,
+        "shot": "anchor_3",
+        "intent": "manter",
+        "reason": "Conservar o resultado e o guia durante a conclusão e o convite nativo."
+      }
+    },
+    "cuts": []
+  },
+  "camera_continuity": {
+    "version": 1,
+    "anchored": true,
+    "groups": [
+      {
+        "shot": "abertura",
+        "start": 0.15,
+        "end": 7.118979,
+        "from": {
+          "position": [
+            -4.425152171337737,
+            1.9991104890350373,
+            10.027447231191916
+          ],
+          "quaternion": [
+            -0.06644087222465349,
+            0.059546640172123876,
+            0.003972203513237452,
+            0.9960040309865661
+          ],
+          "fov": 54.08384494096793,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            -4.425152171337737,
+            1.9991104890350373,
+            10.027447231191916
+          ],
+          "quaternion": [
+            -0.06644087222465349,
+            0.059546640172123876,
+            0.003972203513237452,
+            0.9960040309865661
+          ],
+          "fov": 54.08384494096793,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "perfil",
+        "start": 7.118979,
+        "end": 20.746396,
+        "from": {
+          "position": [
+            -3.8135127863112324,
+            1.7519126678687296,
+            7.905726770805616
+          ],
+          "quaternion": [
+            -0.06644087222465349,
+            0.0595466401721239,
+            0.003972203513237453,
+            0.9960040309865661
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            -3.8135127863112324,
+            1.7519126678687296,
+            7.905726770805616
+          ],
+          "quaternion": [
+            -0.06644087222465349,
+            0.0595466401721239,
+            0.003972203513237453,
+            0.9960040309865661
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "poro",
+        "start": 20.746396,
+        "end": 42.956834,
+        "from": {
+          "position": [
+            -4.352930426031643,
+            1.5376144064361088,
+            5.941739319406604
+          ],
+          "quaternion": [
+            -0.04274823091086589,
+            0.019969733568437103,
+            0.0008546229056854234,
+            0.9988859134630371
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            -4.352930426031643,
+            1.5376144064361088,
+            5.941739319406604
+          ],
+          "quaternion": [
+            -0.04274823091086589,
+            0.019969733568437103,
+            0.0008546229056854234,
+            0.9988859134630371
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "resultado",
+        "start": 42.956834,
+        "end": 64.723584,
+        "from": {
+          "position": [
+            -4.2194186945341485,
+            2.507689503271724,
+            11.74189287122182
+          ],
+          "quaternion": [
+            -0.06644087222465352,
+            0.059546640172123876,
+            0.003972203513237453,
+            0.9960040309865661
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            -4.2194186945341485,
+            2.507689503271724,
+            11.74189287122182
+          ],
+          "quaternion": [
+            -0.06644087222465352,
+            0.059546640172123876,
+            0.003972203513237453,
+            0.9960040309865661
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        }
+      }
+    ],
+    "segments": [
+      {
+        "at": 7.118979,
+        "mode": "smooth",
+        "start": 5.918979,
+        "end": 8.318979,
+        "from": {
+          "position": [
+            -4.425152171337737,
+            1.9991104890350373,
+            10.027447231191916
+          ],
+          "quaternion": [
+            -0.06644087222465349,
+            0.059546640172123876,
+            0.003972203513237452,
+            0.9960040309865661
+          ],
+          "fov": 54.08384494096793,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            -3.8135127863112324,
+            1.7519126678687296,
+            7.905726770805616
+          ],
+          "quaternion": [
+            -0.06644087222465349,
+            0.0595466401721239,
+            0.003972203513237453,
+            0.9960040309865661
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "at": 20.746396,
+        "mode": "smooth",
+        "start": 19.546396,
+        "end": 21.946396,
+        "from": {
+          "position": [
+            -3.8135127863112324,
+            1.7519126678687296,
+            7.905726770805616
+          ],
+          "quaternion": [
+            -0.06644087222465349,
+            0.0595466401721239,
+            0.003972203513237453,
+            0.9960040309865661
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            -4.352930426031643,
+            1.5376144064361088,
+            5.941739319406604
+          ],
+          "quaternion": [
+            -0.04274823091086589,
+            0.019969733568437103,
+            0.0008546229056854234,
+            0.9988859134630371
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "at": 42.956834,
+        "mode": "smooth",
+        "start": 41.756834,
+        "end": 44.156834,
+        "from": {
+          "position": [
+            -4.352930426031643,
+            1.5376144064361088,
+            5.941739319406604
+          ],
+          "quaternion": [
+            -0.04274823091086589,
+            0.019969733568437103,
+            0.0008546229056854234,
+            0.9988859134630371
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            -4.2194186945341485,
+            2.507689503271724,
+            11.74189287122182
+          ],
+          "quaternion": [
+            -0.06644087222465352,
+            0.059546640172123876,
+            0.003972203513237453,
+            0.9960040309865661
+          ],
+          "fov": 53.488652758815306,
+          "near": 0.1,
+          "far": 400
+        }
+      }
+    ],
+    "approved_cuts": [],
+    "converted_cuts": [],
+    "issues": [],
+    "effective_editing": {
+      "version": 1,
+      "plans": {
+        "gancho": {
+          "hold": false,
+          "shot": "anchor_0",
+          "intent": "continuar",
+          "reason": "A subida aparece ao lado do guia, preservando origem e resultado."
+        },
+        "poros": {
+          "hold": true,
+          "shot": "anchor_1",
+          "intent": "manter",
+          "reason": "Observar a água preenchendo os intervalos, distinguindo poros e sólidos."
+        },
+        "referencia": {
+          "hold": true,
+          "shot": "anchor_1",
+          "intent": "manter",
+          "reason": "Comparar a linha fixa com o preenchimento que já aparece acima dela."
+        },
+        "curvatura": {
+          "hold": true,
+          "shot": "anchor_2",
+          "intent": "manter",
+          "reason": "A interface côncava precisa de leitura estável entre os grãos adjacentes."
+        },
+        "pressao": {
+          "hold": false,
+          "shot": "anchor_2",
+          "intent": "continuar",
+          "reason": "Observar a continuidade da coluna enquanto sua extremidade sobe."
+        },
+        "capilaridade": {
+          "hold": false,
+          "shot": "anchor_2",
+          "intent": "continuar",
+          "reason": "Nomear o movimento mantendo visíveis o líquido e sua interface."
+        },
+        "limite": {
+          "hold": true,
+          "shot": "anchor_3",
+          "intent": "manter",
+          "reason": "Reunir origem e altura atingida, observando a estabilização."
+        },
+        "conclusao": {
+          "hold": true,
+          "shot": "anchor_3",
+          "intent": "manter",
+          "reason": "Conservar o resultado e o guia durante a conclusão e o convite nativo."
+        }
+      },
+      "cuts": []
+    }
+  },
+  "transition_checks": [
+    {
+      "at": 7.118979,
+      "position_delta": 0.014465477564707818,
+      "angle_delta": 0,
+      "passed": true
+    },
+    {
+      "at": 20.746396,
+      "position_delta": 0.01333296842616212,
+      "angle_delta": 0.0006031958666759865,
+      "passed": true
+    },
+    {
+      "at": 42.956834,
+      "position_delta": 0.03829547289275209,
+      "angle_delta": 0.0006031958659397592,
+      "passed": true
+    }
+  ],
+  "timeline_plans": [
+    {
+      "plan": "gancho",
+      "tail": false,
+      "required_actor": true
+    },
+    {
+      "plan": "poros",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "referencia",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "curvatura",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "pressao",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "capilaridade",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "limite",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "conclusao",
+      "tail": false,
+      "required_actor": true
+    }
+  ],
+  "acting": [
+    {
+      "plan": "gancho",
+      "required": true,
+      "measured_joints": 7,
+      "max_angle_radians": 0.8088133112888186,
+      "passed": true
+    },
+    {
+      "plan": "poros",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "referencia",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "curvatura",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "pressao",
+      "required": false,
+      "measured_joints": 0,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "capilaridade",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "limite",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "conclusao",
+      "required": true,
+      "measured_joints": 7,
+      "max_angle_radians": 0.6671919591551864,
+      "passed": true
+    }
+  ],
+  "closing_card": {
+    "required": true,
+    "passed": true,
+    "time": 59.069542,
+    "handle": "@campoemcamadas"
+  },
+  "object_motion": [
+    {
+      "plan": "gancho",
+      "targets": {
+        "agua_ascendente": {
+          "distinct_transforms": 12
+        }
+      }
+    },
+    {
+      "plan": "poros",
+      "targets": {}
+    },
+    {
+      "plan": "referencia",
+      "targets": {}
+    },
+    {
+      "plan": "curvatura",
+      "targets": {}
+    },
+    {
+      "plan": "pressao",
+      "targets": {
+        "agua_ascendente": {
+          "distinct_transforms": 11
+        },
+        "superficie_agua": {
+          "distinct_transforms": 11
+        }
+      }
+    },
+    {
+      "plan": "capilaridade",
+      "targets": {
+        "agua_ascendente": {
+          "distinct_transforms": 8
+        },
+        "superficie_agua": {
+          "distinct_transforms": 8
+        }
+      }
+    },
+    {
+      "plan": "limite",
+      "targets": {
+        "agua_ascendente": {
+          "distinct_transforms": 8
+        },
+        "superficie_agua": {
+          "distinct_transforms": 8
+        }
+      }
+    },
+    {
+      "plan": "conclusao",
+      "targets": {}
+    }
+  ],
+  "object_visibility": [
+    {
+      "plan": "gancho",
+      "objects": [
+        "perfil",
+        "agua_ascendente",
+        "personagem"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "poros",
+      "objects": [
+        "graos",
+        "agua"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "referencia",
+      "objects": [
+        "nivel_freatico",
+        "agua_ascendente"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "curvatura",
+      "objects": [
+        "superficie_agua",
+        "agua_ascendente"
+      ],
+      "samples": 12,
+      "all_visible": false
+    },
+    {
+      "plan": "pressao",
+      "objects": [
+        "agua_ascendente",
+        "superficie_agua"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "capilaridade",
+      "objects": [
+        "agua_ascendente",
+        "superficie_agua"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "limite",
+      "objects": [
+        "perfil",
+        "agua_ascendente",
+        "superficie_agua"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "conclusao",
+      "objects": [
+        "perfil",
+        "nivel_freatico",
+        "agua_ascendente",
+        "personagem"
+      ],
+      "samples": 12,
+      "all_visible": true
+    }
+  ],
+  "contract_adjustments": [
+    {
+      "kind": "audience_presentation_orientation",
+      "yaw": 0.24069678388480684
+    }
+  ],
+  "passed": false,
+  "frames": 120,
+  "failures": [
+    {
+      "plan": "gancho",
+      "time": 1.5437958,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "agua_ascendente",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "gancho",
+      "time": 3.6344895,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "agua_ascendente",
+          "visible_pixels": 1,
+          "projected_pixels": 2,
+          "visible_fraction": 0.5,
+          "subject_luminance": 0.2802431372549019,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "curvatura",
+      "time": 22.237604400000002,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "curvatura",
+      "time": 24.474417000000003,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "curvatura",
+      "time": 26.711229600000003,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "pressao",
+      "time": 29.7814964,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "pressao",
+      "time": 32.150084,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "pressao",
+      "time": 34.5186716,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "capilaridade",
+      "time": 37.4695508,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 2,
+          "projected_pixels": 2,
+          "visible_fraction": 1,
+          "subject_luminance": 0.8882807843137255,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "capilaridade",
+      "time": 39.527282,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 2,
+          "projected_pixels": 2,
+          "visible_fraction": 1,
+          "subject_luminance": 0.8882807843137255,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "capilaridade",
+      "time": 41.5850132,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 2,
+          "projected_pixels": 2,
+          "visible_fraction": 1,
+          "subject_luminance": 0.623013725490196,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "limite",
+      "time": 44.2873756,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "limite",
+      "time": 46.283187999999996,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "limite",
+      "time": 48.2790004,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "superficie_agua",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "conclusao",
+      "time": 52.6323504,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "nivel_freatico",
+          "visible_pixels": 2,
+          "projected_pixels": 2,
+          "visible_fraction": 1,
+          "subject_luminance": 0.545464705882353,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "conclusao",
+      "time": 57.166563,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "nivel_freatico",
+          "visible_pixels": 2,
+          "projected_pixels": 2,
+          "visible_fraction": 1,
+          "subject_luminance": 0.545464705882353,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "conclusao",
+      "time": 61.7007756,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "nivel_freatico",
+          "visible_pixels": 2,
+          "projected_pixels": 2,
+          "visible_fraction": 1,
+          "subject_luminance": 0.545464705882353,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "deterministic": true,
+  "bounded_camera_drift": false,
+  "warnings": [],
+  "determinism_differences": [],
+  "layout_stats": {
+    "version": 1,
+    "movedText": 3,
+    "unresolved": [],
+    "cameras": []
+  }
+}

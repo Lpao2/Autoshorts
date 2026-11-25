@@ -1,0 +1,182 @@
+{
+  "slug": "eureca-rapida",
+  "status": "READY",
+  "namespace": "MPM02099EscritaV1",
+  "actor_namespace": "K.MPCozyApresentadoraCuriosaV1",
+  "actor_position": [
+    2.05,
+    0,
+    0.800000011920929
+  ],
+  "gestures": [
+    "explicar",
+    "apontar",
+    "curiosidade",
+    "descoberta"
+  ],
+  "environment_mode": "workshop",
+  "floor_keys": [
+    "_expandedFloor"
+  ],
+  "targets": [
+    {
+      "id": "corpo",
+      "keys": [
+        "partes",
+        "corpo"
+      ],
+      "bounds": {
+        "min": [
+          -0.335999995470047,
+          0.5150000025331974,
+          -0.335999995470047
+        ],
+        "max": [
+          0.41499999672174454,
+          4.875000076442957,
+          0.335999995470047
+        ]
+      }
+    },
+    {
+      "id": "botao",
+      "keys": [
+        "partes",
+        "botao"
+      ],
+      "bounds": {
+        "min": [
+          -0.2240000069141388,
+          4.634999998658896,
+          -0.2240000069141388
+        ],
+        "max": [
+          0.2240000069141388,
+          5.179000000357628,
+          0.2240000069141388
+        ]
+      }
+    },
+    {
+      "id": "came",
+      "keys": [
+        "partes",
+        "came"
+      ],
+      "bounds": {
+        "min": [
+          -0.2675000014901161,
+          4.080000004321336,
+          -0.2675000014901161
+        ],
+        "max": [
+          0.2675000014901161,
+          4.625000006109476,
+          0.2675000014901161
+        ]
+      }
+    },
+    {
+      "id": "mola",
+      "keys": [
+        "partes",
+        "mola"
+      ],
+      "bounds": {
+        "min": [
+          -0.19058062136173248,
+          0.9340691436827183,
+          -0.19068996608257294
+        ],
+        "max": [
+          0.19096876680850983,
+          1.49580641284585,
+          0.19093210995197296
+        ]
+      }
+    },
+    {
+      "id": "refil",
+      "keys": [
+        "partes",
+        "refil"
+      ],
+      "bounds": {
+        "min": [
+          -0.11999999731779099,
+          0.5049999882280827,
+          -0.11999999731779099
+        ],
+        "max": [
+          0.11999999731779099,
+          4.1450000573694705,
+          0.11999999731779099
+        ]
+      }
+    },
+    {
+      "id": "esfera",
+      "keys": [
+        "partes",
+        "esfera"
+      ],
+      "bounds": {
+        "min": [
+          -0.052000001072883606,
+          0.5419999992251396,
+          -0.052000001072883606
+        ],
+        "max": [
+          0.052000001072883606,
+          0.6570000012218953,
+          0.052000001072883606
+        ]
+      }
+    },
+    {
+      "id": "escrita",
+      "keys": [
+        "partes",
+        "escrita"
+      ],
+      "bounds": {
+        "min": [
+          -1.25,
+          0,
+          -0.800000011920929
+        ],
+        "max": [
+          1.25,
+          0.09600000008940697,
+          0.800000011920929
+        ]
+      }
+    }
+  ],
+  "model_keys": [
+    "grupo",
+    "g",
+    "partes",
+    "pois",
+    "portas",
+    "atualizar",
+    "componente",
+    "pontoInteresse",
+    "descartar"
+  ],
+  "expanded_model_id": "mp-m02099-escrita-v1.js@764ae5f8ba03c3c0bcf7f6534949bda0a0efdc6a2410e9ac1d3a3cfc03cc1d1d",
+  "manuals": [
+    "/home/lpao/Desktop/assets/AutoShorts-Biblioteca-Expandida-v1/integration-candidates/015-7cfaa14589ba518fd611/manual-objects/c9a7d2a30ec926fab8b67f7444929794a987d7abfa3d203ee54acbaca883733b.md"
+  ],
+  "detail_targets_sampled": [
+    "botao",
+    "came",
+    "refil",
+    "esfera"
+  ],
+  "wide_targets_sampled": [
+    "corpo",
+    "mola",
+    "escrita"
+  ]
+}

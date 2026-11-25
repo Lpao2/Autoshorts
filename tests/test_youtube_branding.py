@@ -171,9 +171,7 @@ def test_banner_only_preserves_channel_settings_and_skips_watermark(tmp_path):
         "trackingAnalyticsAccountId": "UA-preserve",
         "title": "YouTube A",
     }
-    assert backend.updates[0]["image"]["bannerExternalUrl"].endswith(
-        "new-banner"
-    )
+    assert backend.updates[0]["image"]["bannerExternalUrl"].endswith("new-banner")
     store.close()
 
 
@@ -312,3 +310,45 @@ def test_oversize_banner_uses_persisted_delivery_asset(tmp_path):
     assert selected.file_path == delivery
     assert selected.file_size == len(b"delivery")
     store.close()
+
+
+def test_existing_old_banner_does_not_count_as_new_upload(tmp_path):
+    backend = Backend()
+    target, state, channel = _service(tmp_path, backend=backend)
+    try:
+        target.apply_banner_only(channel.channel_id)
+        assert backend.uploads == 1 and len(backend.updates) == 1
+        assert (
+            backend.updates[0]["image"]["bannerExternalUrl"]
+            == "https://upload.example/new-banner"
+        )
+    finally:
+        state.close()
+
+
+def test_paused_branding_requires_explicit_opt_in_and_never_enables_channel(tmp_path):
+    target, state, channel = _service(tmp_path)
+    try:
+        target.config = replace(
+            target.config,
+            themes=tuple(
+                replace(
+                    t, channels=tuple(replace(c, enabled=False) for c in t.channels)
+                )
+                for t in target.config.themes
+            ),
+        )
+        with pytest.raises(ValueError, match="disabled"):
+            target.apply_banner_only(channel.channel_id)
+        target.allow_paused_branding = True
+        target.apply_banner_and_description(
+            channel.channel_id, "New approved description"
+        )
+        assert not target.config.themes[0].channels[0].enabled
+        assert not target.backend.watermarks
+        assert (
+            target.backend.remote["brandingSettings"]["channel"]["description"]
+            == "New approved description"
+        )
+    finally:
+        state.close()

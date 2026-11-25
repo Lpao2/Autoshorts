@@ -1,0 +1,3085 @@
+[
+  {
+    "assignment_id": "COZY-L01-I13",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I13-personagem-04-apresentadora-curiosa-cozy-3d/canal/pecas/MP-COZY-APRESENTADORA-CURIOSA-V1.md",
+        "sha256": "d1ff133ec58a4b69f1140fb035388546406751b0e0ac26ece9306c4e28e57dc2"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I13/demo/cena.js",
+        "sha256": "cadc53555efd0e60e4c0ce5a63372015172dd6c9e91cccbaf6d4ce5dab424f59"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I13/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I13/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-apresentadora-curiosa-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I13-personagem-04-apresentadora-curiosa-cozy-3d/canal/pecas/mp-cozy-apresentadora-curiosa-v1.js",
+        "sha256": "6becc153c4730e1c9e0c34352795d4bbe6163b834161f4d017eebe37063be7f2"
+      },
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I13-personagem-04-apresentadora-curiosa-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 13,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I13-personagem-04-apresentadora-curiosa-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I13-personagem-04-apresentadora-curiosa-cozy-3d/canal/pecas/MP-COZY-APRESENTADORA-CURIOSA-V1.md"
+    ],
+    "namespace": "K.MPCozyApresentadoraCuriosaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i13-apresentadora-curiosa-v1",
+    "package_name": "l01-i13-apresentadora-curiosa-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I13",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I13-personagem-04-apresentadora-curiosa-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 49,
+        "triangles": 10908
+      },
+      {
+        "t": 5,
+        "calls": 49,
+        "triangles": 10908
+      },
+      {
+        "t": 9,
+        "calls": 49,
+        "triangles": 10908
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I13",
+    "legacy_namespace": "K.MPApresentadoraCuriosaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I15",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I15-personagem-05-tecnica-laboratorio-cozy-3d/canal/pecas/MP-COZY-TECNICA-LABORATORIO-V1.md",
+        "sha256": "434934699f3880e1d118f8876914594073f3310a6598084e43ceee2f94cef798"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I15/demo/cena.js",
+        "sha256": "8bc8b997023274ff78701b63a8b97b1be9948009fa902a79ffe0d93771e770f6"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I15/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I15/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I15-personagem-05-tecnica-laboratorio-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-tecnica-laboratorio-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I15-personagem-05-tecnica-laboratorio-cozy-3d/canal/pecas/mp-cozy-tecnica-laboratorio-v1.js",
+        "sha256": "c8788357dd97e044ffa5341cabfd50acd82813a1ee1d67bf236fc4d7ad834dc6"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 15,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I15-personagem-05-tecnica-laboratorio-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I15-personagem-05-tecnica-laboratorio-cozy-3d/canal/pecas/MP-COZY-TECNICA-LABORATORIO-V1.md"
+    ],
+    "namespace": "K.MPCozyTecnicaLaboratorioV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i15-tecnica-laboratorio-v1",
+    "package_name": "l01-i15-tecnica-laboratorio-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I15",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I15-personagem-05-tecnica-laboratorio-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 53,
+        "triangles": 13608
+      },
+      {
+        "t": 5,
+        "calls": 53,
+        "triangles": 13608
+      },
+      {
+        "t": 9,
+        "calls": 53,
+        "triangles": 13608
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I15",
+    "legacy_namespace": "K.MPTecnicaLaboratorioV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I16",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I16-personagem-06-engenheiro-mecanico-cozy-3d/canal/pecas/MP-COZY-ENGENHEIRO-MECANICO-V1.md",
+        "sha256": "1ff40baaa65bf55e8b7dd2be3e6ed84adeec464864322e1414a73a45e58f7727"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I16/demo/cena.js",
+        "sha256": "4d66d8b4f223abc5f5d1c18eb9f6286c70c47a3ccfa224d29a1052c4afe5250a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I16/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I16/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I16-personagem-06-engenheiro-mecanico-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-engenheiro-mecanico-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I16-personagem-06-engenheiro-mecanico-cozy-3d/canal/pecas/mp-cozy-engenheiro-mecanico-v1.js",
+        "sha256": "a12856dd29830e9e7d53583c63477978a7cab49ae1fbff4cdaca878b69cf7491"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 16,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I16-personagem-06-engenheiro-mecanico-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I16-personagem-06-engenheiro-mecanico-cozy-3d/canal/pecas/MP-COZY-ENGENHEIRO-MECANICO-V1.md"
+    ],
+    "namespace": "K.MPCozyEngenheiroMecanicoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i16-engenheiro-mecanico-v1",
+    "package_name": "l01-i16-engenheiro-mecanico-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I16",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I16-personagem-06-engenheiro-mecanico-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 58,
+        "triangles": 14472
+      },
+      {
+        "t": 5,
+        "calls": 58,
+        "triangles": 14472
+      },
+      {
+        "t": 9,
+        "calls": 58,
+        "triangles": 14472
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I16",
+    "legacy_namespace": "K.MPEngenheiroMecanicoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I17",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I17-personagem-07-tecnica-eletronica-cozy-3d/canal/pecas/MP-COZY-TECNICA-ELETRONICA-V1.md",
+        "sha256": "341bd1ead070d48ac730ae03387accf6792cffb940012d69db9ada40b09f7a7b"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I17/demo/cena.js",
+        "sha256": "383226f3221c3bcd80fadefa52295bc8c0fd6a8288aa71e9bd1dd102ca58c6ce"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I17/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I17/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I17-personagem-07-tecnica-eletronica-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-tecnica-eletronica-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I17-personagem-07-tecnica-eletronica-cozy-3d/canal/pecas/mp-cozy-tecnica-eletronica-v1.js",
+        "sha256": "b6dd62021a3f8890ced255fb94ad1911afcd7b3160eb95fbb113029cab273d87"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 17,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I17-personagem-07-tecnica-eletronica-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I17-personagem-07-tecnica-eletronica-cozy-3d/canal/pecas/MP-COZY-TECNICA-ELETRONICA-V1.md"
+    ],
+    "namespace": "K.MPCozyTecnicaEletronicaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i17-tecnica-eletronica-v1",
+    "package_name": "l01-i17-tecnica-eletronica-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I17",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I17-personagem-07-tecnica-eletronica-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 59,
+        "triangles": 15012
+      },
+      {
+        "t": 5,
+        "calls": 59,
+        "triangles": 15012
+      },
+      {
+        "t": 9,
+        "calls": 59,
+        "triangles": 15012
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I17",
+    "legacy_namespace": "K.MPTecnicaEletronicaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I18",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I18-personagem-08-engenheira-civil-cozy-3d/canal/pecas/MP-COZY-ENGENHEIRA-CIVIL-V1.md",
+        "sha256": "9b69ec7d4ed300bea5c8eb98424c2363fa94ec81e1052849139d77f07fd68262"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I18/demo/cena.js",
+        "sha256": "820226b57d7598446534353934ed1f0cac36d0b6f2f61cca72d741da15ea524a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I18/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I18/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I18-personagem-08-engenheira-civil-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-engenheira-civil-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I18-personagem-08-engenheira-civil-cozy-3d/canal/pecas/mp-cozy-engenheira-civil-v1.js",
+        "sha256": "408cf0ff38ab3f5186755a4fffa0e582f605fab2c1e543aa35ef48227560cb43"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 18,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I18-personagem-08-engenheira-civil-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I18-personagem-08-engenheira-civil-cozy-3d/canal/pecas/MP-COZY-ENGENHEIRA-CIVIL-V1.md"
+    ],
+    "namespace": "K.MPCozyEngenheiraCivilV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i18-engenheira-civil-v1",
+    "package_name": "l01-i18-engenheira-civil-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I18",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I18-personagem-08-engenheira-civil-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 67,
+        "triangles": 15552
+      },
+      {
+        "t": 5,
+        "calls": 67,
+        "triangles": 15552
+      },
+      {
+        "t": 9,
+        "calls": 67,
+        "triangles": 15552
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I18",
+    "legacy_namespace": "K.MPEngenheiraCivilV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I19",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I19-personagem-09-profissional-construcao-cozy-3d/canal/pecas/MP-COZY-PROFISSIONAL-CONSTRUCAO-V1.md",
+        "sha256": "869cafac209261d80619aea52b00603eb61cd270c7943f6f64cd495650b3aba5"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I19/demo/cena.js",
+        "sha256": "a5b79a36f234a58b6d6d44f8b5e742a84e091fb00af1802d97a7f1250f4df7fa"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I19/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I19/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I19-personagem-09-profissional-construcao-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-profissional-construcao-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I19-personagem-09-profissional-construcao-cozy-3d/canal/pecas/mp-cozy-profissional-construcao-v1.js",
+        "sha256": "5a4ed9834623bc6f7c779e044a59ae1da7cceeba0c3503a9adad5e1bb967e219"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 19,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I19-personagem-09-profissional-construcao-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I19-personagem-09-profissional-construcao-cozy-3d/canal/pecas/MP-COZY-PROFISSIONAL-CONSTRUCAO-V1.md"
+    ],
+    "namespace": "K.MPCozyProfissionalConstrucaoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i19-profissional-construcao-v1",
+    "package_name": "l01-i19-profissional-construcao-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I19",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I19-personagem-09-profissional-construcao-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 66,
+        "triangles": 15660
+      },
+      {
+        "t": 5,
+        "calls": 66,
+        "triangles": 15660
+      },
+      {
+        "t": 9,
+        "calls": 66,
+        "triangles": 15660
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I19",
+    "legacy_namespace": "K.MPProfissionalConstrucaoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I20",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I20-personagem-10-mecanica-manutencao-cozy-3d/canal/pecas/MP-COZY-MECANICA-MANUTENCAO-V1.md",
+        "sha256": "813a4fe5c42deb23a7d50483067ba3b58b59b3190d41be1a89136abe0f16ef1d"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I20/demo/cena.js",
+        "sha256": "e8ae9a6a6145847bc6edfc9ff20e9ff5a3c13eccf78e7e51abbfc1eebf99ded7"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I20/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I20/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I20-personagem-10-mecanica-manutencao-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-mecanica-manutencao-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I20-personagem-10-mecanica-manutencao-cozy-3d/canal/pecas/mp-cozy-mecanica-manutencao-v1.js",
+        "sha256": "602e6cb70fe3e139e68192902ff6119a75f2ee3e73e51f8855ccfe445230c03d"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 20,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I20-personagem-10-mecanica-manutencao-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I20-personagem-10-mecanica-manutencao-cozy-3d/canal/pecas/MP-COZY-MECANICA-MANUTENCAO-V1.md"
+    ],
+    "namespace": "K.MPCozyMecanicaManutencaoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i20-mecanica-manutencao-v1",
+    "package_name": "l01-i20-mecanica-manutencao-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I20",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I20-personagem-10-mecanica-manutencao-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 67,
+        "triangles": 14688
+      },
+      {
+        "t": 5,
+        "calls": 67,
+        "triangles": 14688
+      },
+      {
+        "t": 9,
+        "calls": 67,
+        "triangles": 14688
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I20",
+    "legacy_namespace": "K.MPMecanicaManutencaoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I21",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I21-personagem-11-especialista-optica-cozy-3d/canal/pecas/MP-COZY-ESPECIALISTA-OPTICA-V1.md",
+        "sha256": "19a8e54acf41c7b642948512d28e0c6f8b60ba813a3317f9154542cdb300bf61"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I21/demo/cena.js",
+        "sha256": "92d2b500f3dd60c13b7fee738d01c478dcc603e2c408b39b5ced5afc15ffbf0e"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I21/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I21/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I21-personagem-11-especialista-optica-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-especialista-optica-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I21-personagem-11-especialista-optica-cozy-3d/canal/pecas/mp-cozy-especialista-optica-v1.js",
+        "sha256": "2813a7f1750879c18b2c910e7f6a72271a01cbe22a5ff782531f8798b062ee64"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 21,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I21-personagem-11-especialista-optica-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I21-personagem-11-especialista-optica-cozy-3d/canal/pecas/MP-COZY-ESPECIALISTA-OPTICA-V1.md"
+    ],
+    "namespace": "K.MPCozyEspecialistaOpticaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i21-especialista-optica-v1",
+    "package_name": "l01-i21-especialista-optica-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I21",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I21-personagem-11-especialista-optica-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 62,
+        "triangles": 13932
+      },
+      {
+        "t": 5,
+        "calls": 62,
+        "triangles": 13932
+      },
+      {
+        "t": 9,
+        "calls": 62,
+        "triangles": 13932
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I21",
+    "legacy_namespace": "K.MPEspecialistaOpticaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I22",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I22-personagem-12-astronoma-cozy-3d/canal/pecas/MP-COZY-ASTRONOMA-V1.md",
+        "sha256": "1bad295757200cdb696b3d8ba9256e490d22c0a612a2b2657a12945c852a4ec4"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I22/demo/cena.js",
+        "sha256": "873427f140261cf8971b14d156ff48ffd738c44e0a53c56e3e1a78b9113d3819"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I22/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I22/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-astronoma-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I22-personagem-12-astronoma-cozy-3d/canal/pecas/mp-cozy-astronoma-v1.js",
+        "sha256": "71f3d92b105c4627bd2d6fba864be82edda28a92a0c7e501ee464f35de4e720e"
+      },
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I22-personagem-12-astronoma-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 22,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I22-personagem-12-astronoma-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I22-personagem-12-astronoma-cozy-3d/canal/pecas/MP-COZY-ASTRONOMA-V1.md"
+    ],
+    "namespace": "K.MPCozyAstronomaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i22-astronoma-v1",
+    "package_name": "l01-i22-astronoma-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I22",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I22-personagem-12-astronoma-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 63,
+        "triangles": 14148
+      },
+      {
+        "t": 5,
+        "calls": 63,
+        "triangles": 14148
+      },
+      {
+        "t": 9,
+        "calls": 63,
+        "triangles": 14148
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I22",
+    "legacy_namespace": "K.MPAstronomaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I23",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I23-personagem-13-piloto-aeronautico-cozy-3d/canal/pecas/MP-COZY-PILOTO-AERONAUTICO-V1.md",
+        "sha256": "3545d7feec5bd632a46039e4e802a5a07a64b06c75ccc93f384400d358e8809f"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I23/demo/cena.js",
+        "sha256": "2708461f5b7984ddaac1becd8f8b99664381ae98d922f40ba8502e6989a6e737"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I23/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I23/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I23-personagem-13-piloto-aeronautico-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-piloto-aeronautico-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I23-personagem-13-piloto-aeronautico-cozy-3d/canal/pecas/mp-cozy-piloto-aeronautico-v1.js",
+        "sha256": "9a8b6cc1dfc40ddd51045180ad2fbec894a0738b03b2979a740450678a15e413"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 23,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I23-personagem-13-piloto-aeronautico-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I23-personagem-13-piloto-aeronautico-cozy-3d/canal/pecas/MP-COZY-PILOTO-AERONAUTICO-V1.md"
+    ],
+    "namespace": "K.MPCozyPilotoAeronauticoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i23-piloto-aeronautico-v1",
+    "package_name": "l01-i23-piloto-aeronautico-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I23",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I23-personagem-13-piloto-aeronautico-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 65,
+        "triangles": 13500
+      },
+      {
+        "t": 5,
+        "calls": 65,
+        "triangles": 13500
+      },
+      {
+        "t": 9,
+        "calls": 65,
+        "triangles": 13500
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I23",
+    "legacy_namespace": "K.MPPilotoAeronauticoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I24",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I24-personagem-14-operadora-industrial-cozy-3d/canal/pecas/MP-COZY-OPERADORA-INDUSTRIAL-V1.md",
+        "sha256": "5c2c13e4d18682b737f86d7b07f0c93bab61409789099c209b38d64169413547"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I24/demo/cena.js",
+        "sha256": "5072462dd26ec93399f6d0629958ead48eaaac4a4d9d047b93325d4cc0b76ef4"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I24/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I24/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I24-personagem-14-operadora-industrial-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-operadora-industrial-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I24-personagem-14-operadora-industrial-cozy-3d/canal/pecas/mp-cozy-operadora-industrial-v1.js",
+        "sha256": "0129c944a7daf7ae019b920379ea4fd7c3f7f28ed9744b050643dd33b40096ff"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 24,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I24-personagem-14-operadora-industrial-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I24-personagem-14-operadora-industrial-cozy-3d/canal/pecas/MP-COZY-OPERADORA-INDUSTRIAL-V1.md"
+    ],
+    "namespace": "K.MPCozyOperadoraIndustrialV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i24-operadora-industrial-v1",
+    "package_name": "l01-i24-operadora-industrial-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I24",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I24-personagem-14-operadora-industrial-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 61,
+        "triangles": 14148
+      },
+      {
+        "t": 5,
+        "calls": 61,
+        "triangles": 14148
+      },
+      {
+        "t": 9,
+        "calls": 61,
+        "triangles": 14148
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I24",
+    "legacy_namespace": "K.MPOperadoraIndustrialV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I25",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I25-personagem-15-agricultor-cozy-3d/canal/pecas/MP-COZY-AGRICULTOR-V1.md",
+        "sha256": "bc642aef801e8c9e2ccbbbd46cb5ee3c16584223e7d0f4805f53c944331ae53b"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I25/demo/cena.js",
+        "sha256": "516cbced6af83c6027fb1de805eac8dff3dbdaec6af87b95ca24f033f996355e"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I25/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I25/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-agricultor-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I25-personagem-15-agricultor-cozy-3d/canal/pecas/mp-cozy-agricultor-v1.js",
+        "sha256": "47ee3a103238d10a6b5e2e6f6bd3c656506e6628804fa17e2183513c25673629"
+      },
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I25-personagem-15-agricultor-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 25,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I25-personagem-15-agricultor-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I25-personagem-15-agricultor-cozy-3d/canal/pecas/MP-COZY-AGRICULTOR-V1.md"
+    ],
+    "namespace": "K.MPCozyAgricultorV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i25-agricultor-v1",
+    "package_name": "l01-i25-agricultor-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I25",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I25-personagem-15-agricultor-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 74,
+        "triangles": 14364
+      },
+      {
+        "t": 5,
+        "calls": 74,
+        "triangles": 14364
+      },
+      {
+        "t": 9,
+        "calls": 74,
+        "triangles": 14364
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I25",
+    "legacy_namespace": "K.MPAgricultorV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I26",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I26-personagem-16-geologa-cozy-3d/canal/pecas/MP-COZY-GEOLOGA-V1.md",
+        "sha256": "f909ddefe092548e71655dcc36847d5d8a06af75d3dd8b2667ccb9df4c95eb93"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I26/demo/cena.js",
+        "sha256": "d69e3b8ccc9e121eb336f9d42de176b3974a222e5162d1ad91d166761480316d"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I26/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I26/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I26-personagem-16-geologa-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-geologa-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I26-personagem-16-geologa-cozy-3d/canal/pecas/mp-cozy-geologa-v1.js",
+        "sha256": "2fa17e3ccf1737d6435c33fa82b18647cd5f11c524fc4984ce6b99ed1891f204"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 26,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I26-personagem-16-geologa-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I26-personagem-16-geologa-cozy-3d/canal/pecas/MP-COZY-GEOLOGA-V1.md"
+    ],
+    "namespace": "K.MPCozyGeologaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i26-geologa-v1",
+    "package_name": "l01-i26-geologa-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I26",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I26-personagem-16-geologa-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 73,
+        "triangles": 14148
+      },
+      {
+        "t": 5,
+        "calls": 73,
+        "triangles": 14148
+      },
+      {
+        "t": 9,
+        "calls": 73,
+        "triangles": 14148
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I26",
+    "legacy_namespace": "K.MPGeologaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I27",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I27-personagem-17-profissional-mineracao-cozy-3d/canal/pecas/MP-COZY-PROFISSIONAL-MINERACAO-V1.md",
+        "sha256": "41410d5ddb113d81f25e97cecd5c1ddeb54974e4f26c3c41664e325dc91f6eb1"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I27/demo/cena.js",
+        "sha256": "247859aebec31d0be9a60f5477908e03c0165d0d7f0ce63c848aac6df789a075"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I27/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I27/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I27-personagem-17-profissional-mineracao-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-profissional-mineracao-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I27-personagem-17-profissional-mineracao-cozy-3d/canal/pecas/mp-cozy-profissional-mineracao-v1.js",
+        "sha256": "0daa53cede016902b63f1880c891ce6f40ab4e326296b3bd770098630be15b87"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 27,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I27-personagem-17-profissional-mineracao-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I27-personagem-17-profissional-mineracao-cozy-3d/canal/pecas/MP-COZY-PROFISSIONAL-MINERACAO-V1.md"
+    ],
+    "namespace": "K.MPCozyProfissionalMineracaoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i27-profissional-mineracao-v1",
+    "package_name": "l01-i27-profissional-mineracao-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I27",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I27-personagem-17-profissional-mineracao-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 74,
+        "triangles": 13932
+      },
+      {
+        "t": 5,
+        "calls": 74,
+        "triangles": 13932
+      },
+      {
+        "t": 9,
+        "calls": 74,
+        "triangles": 13932
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I27",
+    "legacy_namespace": "K.MPProfissionalMineracaoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I28",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I28-personagem-18-cozinheira-demonstradora-cozy-3d/canal/pecas/MP-COZY-COZINHEIRA-DEMONSTRADORA-V1.md",
+        "sha256": "2805489d0dbe2c8023837e71e4126a10a3745dd1cf7a76cbf1f6b519e479234a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I28/demo/cena.js",
+        "sha256": "06eb9aff58ab2646d844387bfee2e7e0f1630cb82b744f1796e3f55ced80603a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I28/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I28/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I28-personagem-18-cozinheira-demonstradora-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-cozinheira-demonstradora-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I28-personagem-18-cozinheira-demonstradora-cozy-3d/canal/pecas/mp-cozy-cozinheira-demonstradora-v1.js",
+        "sha256": "64ed064440dd3defa65bc744a70f1f4e4f0a06918b36bb966f988e0f20874436"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 28,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I28-personagem-18-cozinheira-demonstradora-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I28-personagem-18-cozinheira-demonstradora-cozy-3d/canal/pecas/MP-COZY-COZINHEIRA-DEMONSTRADORA-V1.md"
+    ],
+    "namespace": "K.MPCozyCozinheiraDemonstradoraV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i28-cozinheira-demonstradora-v1",
+    "package_name": "l01-i28-cozinheira-demonstradora-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I28",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I28-personagem-18-cozinheira-demonstradora-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 69,
+        "triangles": 13932
+      },
+      {
+        "t": 5,
+        "calls": 69,
+        "triangles": 13932
+      },
+      {
+        "t": 9,
+        "calls": 69,
+        "triangles": 13932
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I28",
+    "legacy_namespace": "K.MPCozinheiraDemonstradoraV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I29",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I29-personagem-19-tecnico-alimentos-cozy-3d/canal/pecas/MP-COZY-TECNICO-ALIMENTOS-V1.md",
+        "sha256": "04444f32b22703b848792d50d244742b23b61626b33bf68351f47d89d8c2e94d"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I29/demo/cena.js",
+        "sha256": "3b05cf079596938a27618edd00f0698fc0eda66d246f27bf12c907ef869ea29c"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I29/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I29/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I29-personagem-19-tecnico-alimentos-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-tecnico-alimentos-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I29-personagem-19-tecnico-alimentos-cozy-3d/canal/pecas/mp-cozy-tecnico-alimentos-v1.js",
+        "sha256": "a8ed384416bda8c2c0c9dbe30dfd2fe04e0f3e37f002d4c48a843b295245930a"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 29,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I29-personagem-19-tecnico-alimentos-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I29-personagem-19-tecnico-alimentos-cozy-3d/canal/pecas/MP-COZY-TECNICO-ALIMENTOS-V1.md"
+    ],
+    "namespace": "K.MPCozyTecnicoAlimentosV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i29-tecnico-alimentos-v1",
+    "package_name": "l01-i29-tecnico-alimentos-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I29",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I29-personagem-19-tecnico-alimentos-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 69,
+        "triangles": 12852
+      },
+      {
+        "t": 5,
+        "calls": 69,
+        "triangles": 12852
+      },
+      {
+        "t": 9,
+        "calls": 69,
+        "triangles": 12852
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I29",
+    "legacy_namespace": "K.MPTecnicoAlimentosV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I30",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I30-personagem-20-pesquisadora-biomecanica-cozy-3d/canal/pecas/MP-COZY-PESQUISADORA-BIOMECANICA-V1.md",
+        "sha256": "8644c4edcc4e04d0517f15ded5815b09605acdae3267764193437849ec9153ba"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I30/demo/cena.js",
+        "sha256": "a47792aa566d0a5ce172f1573971378482af9abfa4ab98995d3bb5c796b238ec"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I30/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I30/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I30-personagem-20-pesquisadora-biomecanica-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-pesquisadora-biomecanica-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I30-personagem-20-pesquisadora-biomecanica-cozy-3d/canal/pecas/mp-cozy-pesquisadora-biomecanica-v1.js",
+        "sha256": "ab0d46b389000907c68859b497ff349cbf3968ed89cfaa6e58c233b94a1ae4ce"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 30,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I30-personagem-20-pesquisadora-biomecanica-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I30-personagem-20-pesquisadora-biomecanica-cozy-3d/canal/pecas/MP-COZY-PESQUISADORA-BIOMECANICA-V1.md"
+    ],
+    "namespace": "K.MPCozyPesquisadoraBiomecanicaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i30-pesquisadora-biomecanica-v1",
+    "package_name": "l01-i30-pesquisadora-biomecanica-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I30",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I30-personagem-20-pesquisadora-biomecanica-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 74,
+        "triangles": 13500
+      },
+      {
+        "t": 5,
+        "calls": 74,
+        "triangles": 13500
+      },
+      {
+        "t": 9,
+        "calls": 74,
+        "triangles": 13500
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I30",
+    "legacy_namespace": "K.MPPesquisadoraBiomecanicaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I31",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I31-personagem-21-atleta-demonstrador-cozy-3d/canal/pecas/MP-COZY-ATLETA-DEMONSTRADOR-V1.md",
+        "sha256": "065e7cd342f922452472e0391de5abc196486e393e3017714c992aea7dfdbef6"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I31/demo/cena.js",
+        "sha256": "ca548d7bf4ef054eae2a0ab7701cb716c0dd4c4eca8f5114add74d082fd0baea"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I31/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I31/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atleta-demonstrador-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I31-personagem-21-atleta-demonstrador-cozy-3d/canal/pecas/mp-cozy-atleta-demonstrador-v1.js",
+        "sha256": "17134728930585dad90788f44b0cef477204826fc2edd6e29a2c033c9e6fa007"
+      },
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I31-personagem-21-atleta-demonstrador-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 31,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I31-personagem-21-atleta-demonstrador-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I31-personagem-21-atleta-demonstrador-cozy-3d/canal/pecas/MP-COZY-ATLETA-DEMONSTRADOR-V1.md"
+    ],
+    "namespace": "K.MPCozyAtletaDemonstradorV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i31-atleta-demonstrador-v1",
+    "package_name": "l01-i31-atleta-demonstrador-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I31",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I31-personagem-21-atleta-demonstrador-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 59,
+        "triangles": 11664
+      },
+      {
+        "t": 5,
+        "calls": 59,
+        "triangles": 11664
+      },
+      {
+        "t": 9,
+        "calls": 59,
+        "triangles": 11664
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I31",
+    "legacy_namespace": "K.MPAtletaDemonstradorV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I32",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I32-personagem-22-relojoeira-inventora-cozy-3d/canal/pecas/MP-COZY-RELOJOEIRA-INVENTORA-V1.md",
+        "sha256": "3dc1500667db18e99a986c3ff30cd9802f253bcc38a1505cac89e41bbfff5161"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I32/demo/cena.js",
+        "sha256": "163a9dfc89a974cf0ecfb34b93f8f73d584b5966503ab037ccb586f207f632fe"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I32/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I32/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I32-personagem-22-relojoeira-inventora-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "name": "mp-cozy-relojoeira-inventora-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I32-personagem-22-relojoeira-inventora-cozy-3d/canal/pecas/mp-cozy-relojoeira-inventora-v1.js",
+        "sha256": "f0627b843bba5493e1db1dad47ae78da28bed773c896cfc2eff4895b9c9229a2"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 32,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I32-personagem-22-relojoeira-inventora-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I32-personagem-22-relojoeira-inventora-cozy-3d/canal/pecas/MP-COZY-RELOJOEIRA-INVENTORA-V1.md"
+    ],
+    "namespace": "K.MPCozyRelojoeiraInventoraV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i32-relojoeira-inventora-v1",
+    "package_name": "l01-i32-relojoeira-inventora-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I32",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I32-personagem-22-relojoeira-inventora-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 71,
+        "triangles": 14580
+      },
+      {
+        "t": 5,
+        "calls": 71,
+        "triangles": 14580
+      },
+      {
+        "t": 9,
+        "calls": 71,
+        "triangles": 14580
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I32",
+    "legacy_namespace": "K.MPRelojoeiraInventoraV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I34",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I34-personagem-23-cachorro-pequeno-cozy-3d/canal/pecas/MP-COZY-CACHORRO-PEQUENO-V1.md",
+        "sha256": "de70c428ada78b223d6f2d5a46d83730d9a3cde191941c8f04ede8919ab91301"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I34/demo/cena.js",
+        "sha256": "dec8f2134a1cd2edf69bc7a4a206f191b37741506e31cd00478acafbb7aa95d6"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I34/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I34/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-cachorro-pequeno-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I34-personagem-23-cachorro-pequeno-cozy-3d/canal/pecas/mp-cozy-cachorro-pequeno-v1.js",
+        "sha256": "553fc6d8bbbf722e8a7c3c09c82cd3a0e2c752b5868b3347c6c80b3f217abbbf"
+      },
+      {
+        "name": "mp-cozy-caninos-pequenos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I34-personagem-23-cachorro-pequeno-cozy-3d/canal/pecas/mp-cozy-caninos-pequenos-nucleo-v1.js",
+        "sha256": "9ad9979c76205b97184e19d781eb86046346bad51ebbd4bb0f92d0d279a5ac5d"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 34,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I34-personagem-23-cachorro-pequeno-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I34-personagem-23-cachorro-pequeno-cozy-3d/canal/pecas/MP-COZY-CACHORRO-PEQUENO-V1.md"
+    ],
+    "namespace": "K.MPCozyCachorroPequenoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i34-cachorro-pequeno-v1",
+    "package_name": "l01-i34-cachorro-pequeno-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I34",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I34-personagem-23-cachorro-pequeno-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 41,
+        "triangles": 6912
+      },
+      {
+        "t": 5,
+        "calls": 41,
+        "triangles": 6912
+      },
+      {
+        "t": 9,
+        "calls": 41,
+        "triangles": 6912
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I34",
+    "legacy_namespace": "K.MPCachorroPequenoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I36",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I36-personagem-24-gato-pelo-longo-cozy-3d/canal/pecas/MP-COZY-GATO-PELO-LONGO-V1.md",
+        "sha256": "ee74ae9b40fc45839d3d5bb6499ec8d84c3abd67dd738ab0fbbbad4dff6fdf19"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I36/demo/cena.js",
+        "sha256": "f4bc3eb6fd4cc61b1d91cb75647b7a8a45dc07c47404691f6820fbe3c0409ebf"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I36/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I36/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPFelinosNucleoV1",
+        "path": "canal/pecas/mp-felinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-felinos-longos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I36-personagem-24-gato-pelo-longo-cozy-3d/canal/pecas/mp-cozy-felinos-longos-nucleo-v1.js",
+        "sha256": "7384a8fd7f649a489a3af26195505248659140b14b04b8a31a7c887b9b65261e"
+      },
+      {
+        "name": "mp-cozy-gato-pelo-longo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I36-personagem-24-gato-pelo-longo-cozy-3d/canal/pecas/mp-cozy-gato-pelo-longo-v1.js",
+        "sha256": "e44f20808e0a3ff4a5bf91327f4774b5193368bcaae8d0ddf43f82859a9b84f6"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 36,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I36-personagem-24-gato-pelo-longo-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I36-personagem-24-gato-pelo-longo-cozy-3d/canal/pecas/MP-COZY-GATO-PELO-LONGO-V1.md"
+    ],
+    "namespace": "K.MPCozyGatoPeloLongoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i36-gato-pelo-longo-v1",
+    "package_name": "l01-i36-gato-pelo-longo-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I36",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I36-personagem-24-gato-pelo-longo-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 86,
+        "triangles": 8744
+      },
+      {
+        "t": 5,
+        "calls": 86,
+        "triangles": 8744
+      },
+      {
+        "t": 9,
+        "calls": 86,
+        "triangles": 8744
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I36",
+    "legacy_namespace": "K.MPGatoPeloLongoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I37",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I37-personagem-25-cavalo-cozy-3d/canal/pecas/MP-COZY-CAVALO-V1.md",
+        "sha256": "0ee2bb20e7a906a2372338e3cf89b35c23807ae1c13771b6af7c07315b58daa7"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I37/demo/cena.js",
+        "sha256": "5e6a40431eb2ebbfef4cf3232cb83d7f8ca89c0195a54856709af87e4d5fbae6"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I37/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I37/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPEquinosNucleoV1",
+        "path": "canal/pecas/mp-equinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-cavalo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I37-personagem-25-cavalo-cozy-3d/canal/pecas/mp-cozy-cavalo-v1.js",
+        "sha256": "f3d50b17f9225c768c64c6b5f8ae5a0caa3de77cd2bf9a088fc1c291f20c9644"
+      },
+      {
+        "name": "mp-cozy-equinos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I37-personagem-25-cavalo-cozy-3d/canal/pecas/mp-cozy-equinos-nucleo-v1.js",
+        "sha256": "563ed89db938b2ba9895f7a060172bdb510554289a422695c81558121f96414f"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 37,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I37-personagem-25-cavalo-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I37-personagem-25-cavalo-cozy-3d/canal/pecas/MP-COZY-CAVALO-V1.md"
+    ],
+    "namespace": "K.MPCozyCavaloV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i37-cavalo-v1",
+    "package_name": "l01-i37-cavalo-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I37",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I37-personagem-25-cavalo-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 64,
+        "triangles": 14676
+      },
+      {
+        "t": 5,
+        "calls": 64,
+        "triangles": 14676
+      },
+      {
+        "t": 9,
+        "calls": 64,
+        "triangles": 14676
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I37",
+    "legacy_namespace": "K.MPCavaloV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I38",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I38-personagem-26-vaca-cozy-3d/canal/pecas/MP-COZY-VACA-V1.md",
+        "sha256": "06dcbbbd63c3f2462b7106c0c5cf390e78b44247dcb1ac444a3df48433f88522"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I38/demo/cena.js",
+        "sha256": "8052b3b7779f84e92c45ef0e9a8e467634be0064d63039857bbaaa79153aa02b"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I38/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I38/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPBovinosNucleoV1",
+        "path": "canal/pecas/mp-bovinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-bovinos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I38-personagem-26-vaca-cozy-3d/canal/pecas/mp-cozy-bovinos-nucleo-v1.js",
+        "sha256": "d5020f4ba4295cc88840230d7fb90734ff9ad51783812ccefeaf1ffa13812fd3"
+      },
+      {
+        "name": "mp-cozy-vaca-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I38-personagem-26-vaca-cozy-3d/canal/pecas/mp-cozy-vaca-v1.js",
+        "sha256": "f4eae96c40a3ab80f68b1bbe4bbaeb7b27de7b5eef81624e96e072eb9d6e753c"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 38,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I38-personagem-26-vaca-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I38-personagem-26-vaca-cozy-3d/canal/pecas/MP-COZY-VACA-V1.md"
+    ],
+    "namespace": "K.MPCozyVacaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i38-vaca-v1",
+    "package_name": "l01-i38-vaca-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I38",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I38-personagem-26-vaca-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 63,
+        "triangles": 13152
+      },
+      {
+        "t": 5,
+        "calls": 63,
+        "triangles": 13152
+      },
+      {
+        "t": 9,
+        "calls": 63,
+        "triangles": 13152
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I38",
+    "legacy_namespace": "K.MPVacaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I39",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I39-personagem-27-porco-cozy-3d/canal/pecas/MP-COZY-PORCO-V1.md",
+        "sha256": "2315ee56b7e2a44e2f445395f01cfd97210a6ba9d78dc986d603d28b2a535c6d"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I39/demo/cena.js",
+        "sha256": "1029cfd97c5d56b81adf4c314be99e3d35c08aa40bf2bc1d997e1042fe47579e"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I39/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I39/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPSuinosNucleoV1",
+        "path": "canal/pecas/mp-suinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-porco-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I39-personagem-27-porco-cozy-3d/canal/pecas/mp-cozy-porco-v1.js",
+        "sha256": "49feb68f54728f6be5eaea0e72c34621acd9ac023391518ad5fce489ec14a81e"
+      },
+      {
+        "name": "mp-cozy-suinos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I39-personagem-27-porco-cozy-3d/canal/pecas/mp-cozy-suinos-nucleo-v1.js",
+        "sha256": "8ac0cc5a71bf121341b4839a2a3bb42d8eac5a6eb9236f67442e902f13ecf170"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 39,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I39-personagem-27-porco-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I39-personagem-27-porco-cozy-3d/canal/pecas/MP-COZY-PORCO-V1.md"
+    ],
+    "namespace": "K.MPCozyPorcoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i39-porco-v1",
+    "package_name": "l01-i39-porco-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I39",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I39-personagem-27-porco-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 62,
+        "triangles": 13960
+      },
+      {
+        "t": 5,
+        "calls": 62,
+        "triangles": 13960
+      },
+      {
+        "t": 9,
+        "calls": 62,
+        "triangles": 13960
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I39",
+    "legacy_namespace": "K.MPPorcoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I40",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I40-personagem-28-ovelha-cozy-3d/canal/pecas/MP-COZY-OVELHA-V1.md",
+        "sha256": "0c9d2217b4cae0adfb26ed0142e3396b71ba249b47f406bca8337f53e72bbc1a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I40/demo/cena.js",
+        "sha256": "18899362393f02c62c64011e4da9e7aa9001b4ad83cc0541ccc92693a228a08a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I40/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I40/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPOvinosNucleoV1",
+        "path": "canal/pecas/mp-ovinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-ovelha-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I40-personagem-28-ovelha-cozy-3d/canal/pecas/mp-cozy-ovelha-v1.js",
+        "sha256": "007a906004079a7c0eaed2d1bc7f00cdb8a48b8ae7610208c1c15040f12ecb08"
+      },
+      {
+        "name": "mp-cozy-ovinos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I40-personagem-28-ovelha-cozy-3d/canal/pecas/mp-cozy-ovinos-nucleo-v1.js",
+        "sha256": "9415557650dc47f81dbcd2bbd9b592d05beedd63a4815d76d292d5eee1f8f5ba"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 40,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I40-personagem-28-ovelha-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I40-personagem-28-ovelha-cozy-3d/canal/pecas/MP-COZY-OVELHA-V1.md"
+    ],
+    "namespace": "K.MPCozyOvelhaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i40-ovelha-v1",
+    "package_name": "l01-i40-ovelha-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I40",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I40-personagem-28-ovelha-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 49,
+        "triangles": 13900
+      },
+      {
+        "t": 5,
+        "calls": 49,
+        "triangles": 13900
+      },
+      {
+        "t": 9,
+        "calls": 49,
+        "triangles": 13900
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I40",
+    "legacy_namespace": "K.MPOvelhaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I41",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I41-personagem-29-cabra-cozy-3d/canal/pecas/MP-COZY-CABRA-V1.md",
+        "sha256": "89e3df84bed5ceb41b4b8c4cdd58b5688136ef7060c1d299e4bd5c47c3699802"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I41/demo/cena.js",
+        "sha256": "55babc9f4820b7f714f825d7e3ce33ff30c9ee35f2957afca8dd15af38ea0120"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I41/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I41/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaprinosNucleoV1",
+        "path": "canal/pecas/mp-caprinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-cabra-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I41-personagem-29-cabra-cozy-3d/canal/pecas/mp-cozy-cabra-v1.js",
+        "sha256": "4ed1e3ce8ee215c9137362467f53f6378a165f015c8a9a69eaf759b295d9c0f8"
+      },
+      {
+        "name": "mp-cozy-caprinos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I41-personagem-29-cabra-cozy-3d/canal/pecas/mp-cozy-caprinos-nucleo-v1.js",
+        "sha256": "706e5aeb9761df7eee24a3234cd340b7fe86b8093f74a137e1e2d473fc320b51"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 41,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I41-personagem-29-cabra-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I41-personagem-29-cabra-cozy-3d/canal/pecas/MP-COZY-CABRA-V1.md"
+    ],
+    "namespace": "K.MPCozyCabraV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i41-cabra-v1",
+    "package_name": "l01-i41-cabra-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I41",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I41-personagem-29-cabra-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 43,
+        "triangles": 9988
+      },
+      {
+        "t": 5,
+        "calls": 43,
+        "triangles": 9988
+      },
+      {
+        "t": 9,
+        "calls": 43,
+        "triangles": 9988
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I41",
+    "legacy_namespace": "K.MPCabraV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I42",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I42-personagem-30-coelho-cozy-3d/canal/pecas/MP-COZY-COELHO-V1.md",
+        "sha256": "b2835bc539b3490b5241e3df972fc0424a713d4169dae39060072bd980d3b89d"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I42/demo/cena.js",
+        "sha256": "18f9c384dc6626fa79e52988a4f3333d63b642a8d6d22083b46d01d1ee1fc1d1"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I42/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I42/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPLagomorfosNucleoV1",
+        "path": "canal/pecas/mp-lagomorfos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-coelho-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I42-personagem-30-coelho-cozy-3d/canal/pecas/mp-cozy-coelho-v1.js",
+        "sha256": "c55197cdd6856142f6c99a8cc70d1d97c7f437de5306af31ae6b02d974797132"
+      },
+      {
+        "name": "mp-cozy-lagomorfos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I42-personagem-30-coelho-cozy-3d/canal/pecas/mp-cozy-lagomorfos-nucleo-v1.js",
+        "sha256": "6d2c4d5a93159933424c53a45b44634b0fb7c5c45f562abf08b062c02c7b1519"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 42,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I42-personagem-30-coelho-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I42-personagem-30-coelho-cozy-3d/canal/pecas/MP-COZY-COELHO-V1.md"
+    ],
+    "namespace": "K.MPCozyCoelhoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i42-coelho-v1",
+    "package_name": "l01-i42-coelho-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I42",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I42-personagem-30-coelho-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 38,
+        "triangles": 11004
+      },
+      {
+        "t": 5,
+        "calls": 38,
+        "triangles": 11004
+      },
+      {
+        "t": 9,
+        "calls": 38,
+        "triangles": 11004
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I42",
+    "legacy_namespace": "K.MPCoelhoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I43",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I43-personagem-31-camundongo-cozy-3d/canal/pecas/MP-COZY-CAMUNDONGO-V1.md",
+        "sha256": "afb1bcb320b0ea36304d12655990ecf2dd57c709270864f04f028925c8f5c56a"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I43/demo/cena.js",
+        "sha256": "5cd1eb648d399dee725e1ea72c16d8cbe333e7732564461ead80660c33ddba9b"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I43/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I43/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPRoedoresNucleoV1",
+        "path": "canal/pecas/mp-roedores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-camundongo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I43-personagem-31-camundongo-cozy-3d/canal/pecas/mp-cozy-camundongo-v1.js",
+        "sha256": "ffcbafb2b7e841594f33d80e8361db5e3c53206188afbe44e92224e03854542a"
+      },
+      {
+        "name": "mp-cozy-roedores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I43-personagem-31-camundongo-cozy-3d/canal/pecas/mp-cozy-roedores-nucleo-v1.js",
+        "sha256": "2f709a6bfc3764ce26c4dc727af78081890db22924d93817a203e1075e8f01c9"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 43,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I43-personagem-31-camundongo-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I43-personagem-31-camundongo-cozy-3d/canal/pecas/MP-COZY-CAMUNDONGO-V1.md"
+    ],
+    "namespace": "K.MPCozyCamundongoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i43-camundongo-v1",
+    "package_name": "l01-i43-camundongo-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I43",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I43-personagem-31-camundongo-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 35,
+        "triangles": 11544
+      },
+      {
+        "t": 5,
+        "calls": 35,
+        "triangles": 11544
+      },
+      {
+        "t": 9,
+        "calls": 35,
+        "triangles": 11544
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I43",
+    "legacy_namespace": "K.MPCamundongoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I44",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I44-personagem-32-esquilo-cozy-3d/canal/pecas/MP-COZY-ESQUILO-V1.md",
+        "sha256": "9e8e9bbe78be149ac8a544ce83c73f518ea276dd2f5831908d1d806df55034c9"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I44/demo/cena.js",
+        "sha256": "bf9f24e3e3127feb8102a6bff8816016bb87b904c3ecda140fcdabe62bd6e3dc"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I44/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I44/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPEsquilosNucleoV1",
+        "path": "canal/pecas/mp-esquilos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-castanha-cenario-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I44-personagem-32-esquilo-cozy-3d/canal/pecas/mp-cozy-castanha-cenario-v1.js",
+        "sha256": "3c63628065b82b7e0997e5abd4a2c4486849df50f6c289909f46319879379ae8"
+      },
+      {
+        "name": "mp-cozy-esquilo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I44-personagem-32-esquilo-cozy-3d/canal/pecas/mp-cozy-esquilo-v1.js",
+        "sha256": "4cf57bc1e1b5749f379eb98502940bb2bd1e45317f7d55e9b420605b8294469e"
+      },
+      {
+        "name": "mp-cozy-esquilos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I44-personagem-32-esquilo-cozy-3d/canal/pecas/mp-cozy-esquilos-nucleo-v1.js",
+        "sha256": "ef42a407404b52e7d44962d576627e015db80e7072018c03a57831db2debdde8"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 44,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I44-personagem-32-esquilo-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I44-personagem-32-esquilo-cozy-3d/canal/pecas/MP-COZY-ESQUILO-V1.md"
+    ],
+    "namespace": "K.MPCozyEsquiloV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i44-esquilo-v1",
+    "package_name": "l01-i44-esquilo-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I44",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I44-personagem-32-esquilo-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 39,
+        "triangles": 14988
+      },
+      {
+        "t": 5,
+        "calls": 39,
+        "triangles": 14988
+      },
+      {
+        "t": 9,
+        "calls": 39,
+        "triangles": 14988
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I44",
+    "legacy_namespace": "K.MPEsquiloV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I45",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I45-personagem-33-raposa-cozy-3d/canal/pecas/MP-COZY-RAPOSA-V1.md",
+        "sha256": "5655754b1e371001f05434b318f49fb28d5dcd3e15a51cbc9073c97384ccc7c3"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I45/demo/cena.js",
+        "sha256": "9b6e77de887f378aee454b8bec6dbb6d4425709abf7f1b3387f1d51a204d551c"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I45/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I45/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPRaposasNucleoV1",
+        "path": "canal/pecas/mp-raposas-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-raposa-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I45-personagem-33-raposa-cozy-3d/canal/pecas/mp-cozy-raposa-v1.js",
+        "sha256": "25b0dcefe8ef58ec5ecb3f63c8602a27eb5f0c956f89d72e9272425c5d1f5e9b"
+      },
+      {
+        "name": "mp-cozy-raposas-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I45-personagem-33-raposa-cozy-3d/canal/pecas/mp-cozy-raposas-nucleo-v1.js",
+        "sha256": "df33bf22a526ef0387719f7cc9663b516b089105698c620bba6a67d825d179ae"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 45,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I45-personagem-33-raposa-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I45-personagem-33-raposa-cozy-3d/canal/pecas/MP-COZY-RAPOSA-V1.md"
+    ],
+    "namespace": "K.MPCozyRaposaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i45-raposa-v1",
+    "package_name": "l01-i45-raposa-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I45",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I45-personagem-33-raposa-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 50,
+        "triangles": 12388
+      },
+      {
+        "t": 5,
+        "calls": 50,
+        "triangles": 12388
+      },
+      {
+        "t": 9,
+        "calls": 50,
+        "triangles": 12388
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I45",
+    "legacy_namespace": "K.MPRaposaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I46",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I46-personagem-34-lobo-cozy-3d/canal/pecas/MP-COZY-LOBO-V1.md",
+        "sha256": "73290d70ea0bcb54a8057762454a9e549e3ac9a3c4b319c994b0e9d4a00e25d8"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I46/demo/cena.js",
+        "sha256": "dc5ebd65efee36b521e7466a7b496ef84d8c68d6249ec6530c149eb156f4e771"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I46/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I46/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPLobosNucleoV1",
+        "path": "canal/pecas/mp-lobos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-lobo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I46-personagem-34-lobo-cozy-3d/canal/pecas/mp-cozy-lobo-v1.js",
+        "sha256": "e0ccc0f990f31722f1a11bf69d2abe26b0db37f27f6a85874cbd93e37e555d23"
+      },
+      {
+        "name": "mp-cozy-lobos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I46-personagem-34-lobo-cozy-3d/canal/pecas/mp-cozy-lobos-nucleo-v1.js",
+        "sha256": "eb02cd445c6b38dc7bd9307bdbe0a28fad5dc727720735917cbec8dcd6203e4e"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 46,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I46-personagem-34-lobo-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I46-personagem-34-lobo-cozy-3d/canal/pecas/MP-COZY-LOBO-V1.md"
+    ],
+    "namespace": "K.MPCozyLoboV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i46-lobo-v1",
+    "package_name": "l01-i46-lobo-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I46",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I46-personagem-34-lobo-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 52,
+        "triangles": 15460
+      },
+      {
+        "t": 5,
+        "calls": 52,
+        "triangles": 15460
+      },
+      {
+        "t": 9,
+        "calls": 52,
+        "triangles": 15460
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I46",
+    "legacy_namespace": "K.MPLoboV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I47",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I47-personagem-35-pardal-cozy-3d/canal/pecas/MP-COZY-PARDAL-V1.md",
+        "sha256": "d3dd128d1984419440755fc6760c457ed99920bf2898841fd07b4eb21bf5eff7"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I47/demo/cena.js",
+        "sha256": "2f8f73ebc04fac7550c789082d6e310d942759b3600e4c1f2392928ef7486082"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I47/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I47/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAvesPequenasNucleoV1",
+        "path": "canal/pecas/mp-aves-pequenas-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-aves-pequenas-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I47-personagem-35-pardal-cozy-3d/canal/pecas/mp-cozy-aves-pequenas-nucleo-v1.js",
+        "sha256": "3a72f496ca01b4f424046ee434c9155a6d738747e3ef5a0a88c9f6a30c04cabf"
+      },
+      {
+        "name": "mp-cozy-pardal-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I47-personagem-35-pardal-cozy-3d/canal/pecas/mp-cozy-pardal-v1.js",
+        "sha256": "6b790b1dd650e1704083ff6f390f2ba3d200d0c4ed9f6c77bb5148bd62272642"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 47,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I47-personagem-35-pardal-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I47-personagem-35-pardal-cozy-3d/canal/pecas/MP-COZY-PARDAL-V1.md"
+    ],
+    "namespace": "K.MPCozyPardalV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i47-pardal-v1",
+    "package_name": "l01-i47-pardal-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I47",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I47-personagem-35-pardal-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 29,
+        "triangles": 10904
+      },
+      {
+        "t": 5,
+        "calls": 29,
+        "triangles": 10904
+      },
+      {
+        "t": 9,
+        "calls": 29,
+        "triangles": 10904
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I47",
+    "legacy_namespace": "K.MPPardalV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I48",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I48-personagem-36-coruja-cozy-3d-(1)/canal/pecas/MP-COZY-CORUJA-V1.md",
+        "sha256": "a69a7271848bc7bd25e00f3a94032d7d48ed1c14ff0c1108037b38e730ee8aaf"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I48/demo/cena.js",
+        "sha256": "8430b35f1a2115f803b20f3f109096f989fc6d8a6836a4c5ad4049bd74a95203"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I48/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I48/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCorujasNucleoV1",
+        "path": "canal/pecas/mp-corujas-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-coruja-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I48-personagem-36-coruja-cozy-3d-(1)/canal/pecas/mp-cozy-coruja-v1.js",
+        "sha256": "c0eb811bbe1ea98556a07fc64ebbfef779378f14ce22abf5ec24e3e2e9699ded"
+      },
+      {
+        "name": "mp-cozy-corujas-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I48-personagem-36-coruja-cozy-3d-(1)/canal/pecas/mp-cozy-corujas-nucleo-v1.js",
+        "sha256": "aa2a4c164bf9b371c1e89c9c7cfb653e2b7db1005bfd58794c92dc47de891793"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 48,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I48-personagem-36-coruja-cozy-3d-(1)/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I48-personagem-36-coruja-cozy-3d-(1)/canal/pecas/MP-COZY-CORUJA-V1.md"
+    ],
+    "namespace": "K.MPCozyCorujaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i48-coruja-v1",
+    "package_name": "l01-i48-coruja-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I48",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I48-personagem-36-coruja-cozy-3d-(1)",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 33,
+        "triangles": 12523
+      },
+      {
+        "t": 5,
+        "calls": 33,
+        "triangles": 12523
+      },
+      {
+        "t": 9,
+        "calls": 33,
+        "triangles": 12523
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I48",
+    "legacy_namespace": "K.MPCorujaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I49",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I49-personagem-37-tilapia-cozy-3d-(1)/canal/pecas/MP-COZY-TILAPIA-V1.md",
+        "sha256": "f526a5b67c5bcec87b6eec576c88ed184dc51f67160e11a47f3ced602ed9180c"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I49/demo/cena.js",
+        "sha256": "a1a43ee18a4fd258c4ff25f75e38d891465f0ab7555ba1d49f8190c0ee2128dd"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I49/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I49/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPPeixesNucleoV1",
+        "path": "canal/pecas/mp-peixes-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-peixes-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I49-personagem-37-tilapia-cozy-3d-(1)/canal/pecas/mp-cozy-peixes-nucleo-v1.js",
+        "sha256": "9a728e37a42d4d9dd65fb333bef38cee19a466b5394b17f864f7427735696fce"
+      },
+      {
+        "name": "mp-cozy-tilapia-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I49-personagem-37-tilapia-cozy-3d-(1)/canal/pecas/mp-cozy-tilapia-v1.js",
+        "sha256": "6ac9f956cca4147227245ef08fd4a262a571d8fd15e479a1707aafaaf582b062"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 49,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I49-personagem-37-tilapia-cozy-3d-(1)/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I49-personagem-37-tilapia-cozy-3d-(1)/canal/pecas/MP-COZY-TILAPIA-V1.md"
+    ],
+    "namespace": "K.MPCozyTilapiaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i49-tilapia-v1",
+    "package_name": "l01-i49-tilapia-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I49",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I49-personagem-37-tilapia-cozy-3d-(1)",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 36,
+        "triangles": 14508
+      },
+      {
+        "t": 5,
+        "calls": 36,
+        "triangles": 14508
+      },
+      {
+        "t": 9,
+        "calls": 36,
+        "triangles": 14508
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I49",
+    "legacy_namespace": "K.MPTilapiaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I50",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I50-personagem-38-tartaruga-aquatica-cozy-facetada-3d-(1)/README.md",
+        "sha256": "064d8c3091e73d2ac4edc5e4b54f1915d627ddf23dd3b718494aed435d8b6219"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I50/demo/cena.js",
+        "sha256": "f774fcfaa39960cd1827ea641cca1f986d4173c033cb98af68063437e802ed83"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I50/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I50/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPQueloniosNucleoV1",
+        "path": "canal/pecas/mp-quelonios-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-quelonios-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I50-personagem-38-tartaruga-aquatica-cozy-facetada-3d-(1)/canal/pecas/mp-cozy-quelonios-nucleo-v1.js",
+        "sha256": "da05dce74e4a21578564721b5251d07c2a2b738ee3d69df8f046acf63b5c41a9"
+      },
+      {
+        "name": "mp-cozy-tartaruga-aquatica-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I50-personagem-38-tartaruga-aquatica-cozy-facetada-3d-(1)/canal/pecas/mp-cozy-tartaruga-aquatica-v1.js",
+        "sha256": "8095b59a2a5177b976a2eccd078bc6b6a802f8b666008825d11654ccd50df679"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 50,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I50-personagem-38-tartaruga-aquatica-cozy-facetada-3d-(1)/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I50-personagem-38-tartaruga-aquatica-cozy-facetada-3d-(1)/README.md"
+    ],
+    "namespace": "K.MPCozyTartarugaAquaticaV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i50-tartaruga-aquatica-v1",
+    "package_name": "l01-i50-tartaruga-aquatica-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I50",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I50-personagem-38-tartaruga-aquatica-cozy-facetada-3d-(1)",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 52,
+        "triangles": 5114
+      },
+      {
+        "t": 5,
+        "calls": 52,
+        "triangles": 5114
+      },
+      {
+        "t": 9,
+        "calls": 52,
+        "triangles": 5114
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I50",
+    "legacy_namespace": "K.MPTartarugaAquaticaV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I14",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I14-piloto-01-apresentador-cozy-3d/canal/pecas/MP-COZY-APRESENTADOR-CURIOSO-V1.md",
+        "sha256": "3ed63bba61ee27384fd0475ef4d84965547be0b9a35a59f9a430a54d1269c8ce"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I14/demo/cena.js",
+        "sha256": "ebafab24a7ceddba5e8048619d335776cd35e378edd4b07b31ecf34985207812"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I14/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I14/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPAtoresNucleoV1",
+        "path": "canal/pecas/mp-atores-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-apresentador-curioso-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I14-piloto-01-apresentador-cozy-3d/canal/pecas/mp-cozy-apresentador-curioso-v1.js",
+        "sha256": "312de788cfb8aafd1758464a9bdc475a87c4458a2ad1c74372d0bf57508c9c38"
+      },
+      {
+        "name": "mp-cozy-atores-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I14-piloto-01-apresentador-cozy-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 14,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I14-piloto-01-apresentador-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I14-piloto-01-apresentador-cozy-3d/canal/pecas/MP-COZY-APRESENTADOR-CURIOSO-V1.md"
+    ],
+    "namespace": "K.MPCozyApresentadorCuriosoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i14-apresentador-curioso-v1",
+    "package_name": "l01-i14-apresentador-curioso-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I14",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I14-piloto-01-apresentador-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 38,
+        "triangles": 10152
+      },
+      {
+        "t": 5,
+        "calls": 38,
+        "triangles": 10152
+      },
+      {
+        "t": 9,
+        "calls": 38,
+        "triangles": 10152
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I14",
+    "legacy_namespace": "K.MPApresentadorCuriosoV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I33",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I33-piloto-02-cachorro-medio-cozy-3d/canal/pecas/MP-COZY-CACHORRO-MEDIO-V1.md",
+        "sha256": "c836ffbde9b420fcb7e35923d8cbd686af997d85a9e5599a0f0d21eba741c311"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I33/demo/cena.js",
+        "sha256": "e7af187a0f1567a3550d79de9c05e12d37cd119520e1e97771272f326e77e879"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I33/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I33/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPCaninosNucleoV1",
+        "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-cachorro-medio-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I33-piloto-02-cachorro-medio-cozy-3d/canal/pecas/mp-cozy-cachorro-medio-v1.js",
+        "sha256": "628d5395af6238e5f6bf3c654eb3f7dab97107de898cb12c6c8e610d9f9ef754"
+      },
+      {
+        "name": "mp-cozy-caninos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I33-piloto-02-cachorro-medio-cozy-3d/canal/pecas/mp-cozy-caninos-nucleo-v1.js",
+        "sha256": "c28b2904974188373ee238e8d71bd0f38cac42ac989fb3d3e94bb9f35f01f9a5"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 33,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I33-piloto-02-cachorro-medio-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I33-piloto-02-cachorro-medio-cozy-3d/canal/pecas/MP-COZY-CACHORRO-MEDIO-V1.md"
+    ],
+    "namespace": "K.MPCozyCachorroMedioV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i33-cachorro-medio-v1",
+    "package_name": "l01-i33-cachorro-medio-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I33",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I33-piloto-02-cachorro-medio-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 41,
+        "triangles": 6804
+      },
+      {
+        "t": 5,
+        "calls": 41,
+        "triangles": 6804
+      },
+      {
+        "t": 9,
+        "calls": 41,
+        "triangles": 6804
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I33",
+    "legacy_namespace": "K.MPCachorroMedioV1",
+    "variant": "cozy-v1"
+  },
+  {
+    "assignment_id": "COZY-L01-I35",
+    "category": "personagens",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I35-piloto-03-gato-pelo-curto-cozy-3d/canal/pecas/MP-COZY-GATO-PELO-CURTO-V1.md",
+        "sha256": "d2213797ac527a7d50d7f7c169ced7fe02e65ef0b3ae2376cf2caa233fa85616"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I35/demo/cena.js",
+        "sha256": "c5d89271e76e2bd474b093054f282572c1d537638aca8e050dbfdb7e1d8a0543"
+      },
+      {
+        "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I35/demo/roteiro.json",
+        "sha256": "86ad15351a36fc010697079613a2d15e8552e86856f6276756314aec895f29e4"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Documents/ChatGPT/Autoshorts/reports/cozy-integration-20261109/COZY-L01-I35/demo/cena.js"
+    ],
+    "dependencies": [
+      {
+        "namespace": "K.MPFelinosNucleoV1",
+        "path": "canal/pecas/mp-felinos-nucleo-v1.js",
+        "version": "1.0.0"
+      }
+    ],
+    "deterministic": true,
+    "errors": [],
+    "extensions": [
+      {
+        "name": "mp-cozy-felinos-nucleo-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I35-piloto-03-gato-pelo-curto-cozy-3d/canal/pecas/mp-cozy-felinos-nucleo-v1.js",
+        "sha256": "b2e32f157487ecd013876f158df064df1821a810d3343d3734e445db664d2c8a"
+      },
+      {
+        "name": "mp-cozy-gato-pelo-curto-v1.js",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I35-piloto-03-gato-pelo-curto-cozy-3d/canal/pecas/mp-cozy-gato-pelo-curto-v1.js",
+        "sha256": "7dd3ead12424fbe23c2518300648097526849d867b39f8fa9109b831cd9d7d21"
+      }
+    ],
+    "group": "Personagens",
+    "hand_adapter_required": false,
+    "item_index": 35,
+    "lot_id": "L01",
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I35-piloto-03-gato-pelo-curto-cozy-3d/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I35-piloto-03-gato-pelo-curto-cozy-3d/canal/pecas/MP-COZY-GATO-PELO-CURTO-V1.md"
+    ],
+    "namespace": "K.MPCozyGatoPeloCurtoV1",
+    "namespaceCount": 265,
+    "package_id": "cozy-l01-i35-gato-pelo-curto-v1",
+    "package_name": "l01-i35-gato-pelo-curto-v1",
+    "preview_folder": "reports/cozy-integration-20261109/COZY-L01-I35",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy/L01-I35-piloto-03-gato-pelo-curto-cozy-3d",
+    "runtime_files": [],
+    "runtime_installed": false,
+    "samples": [
+      {
+        "t": 1,
+        "calls": 59,
+        "triangles": 6628
+      },
+      {
+        "t": 5,
+        "calls": 59,
+        "triangles": 6628
+      },
+      {
+        "t": 9,
+        "calls": 59,
+        "triangles": 6628
+      }
+    ],
+    "static_issues": [],
+    "status": "RUNTIME_PASS",
+    "warnings": [],
+    "legacy_assignment_id": "L01-I35",
+    "legacy_namespace": "K.MPGatoPeloCurtoV1",
+    "variant": "cozy-v1"
+  }
+]

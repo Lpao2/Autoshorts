@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "channels": {
+    "80ccd65e-05e3-5b4d-b9af-52978a32d1d8": {
+      "narrator": "engenharia-expressiva-aprovada-v1",
+      "visual_direction": "Demonstrações 3D de mecanismos, iluminação clara, materiais bem definidos, câmeras variadas e apresentador atuante. Preserve precisão técnica.",
+      "voice": {
+        "motor": "chatterbox",
+        "exaggeration": 0.95,
+        "temperature": 0.65,
+        "cfg_weight": 0.7,
+        "velocidade": 1,
+        "fallback": "none"
+      },
+      "max_speedup": 1.05,
+      "music": {"arquivo": "trilha", "ganho": 0.15}
+    }
+  }
+}

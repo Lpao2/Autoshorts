@@ -1,0 +1,345 @@
+LOTE 1 — 12 PACOTES PENDENTES + 38 PERSONAGENS COM ATUAÇÃO
+
+CONTEXTO E MODO DE EXECUÇÃO
+Você constrói recursos reutilizáveis para a Máquina Preguiça 3D + AutoShorts.
+O destino final é /home/lpao/Desktop/Biblioteca-Visual-3D; o motor instalado fica em
+/home/lpao/Desktop/maquina-preguica-3d, AutoShorts em /home/lpao/Documents/ChatGPT/Autoshorts.
+Esses caminhos NÃO significam que você tem acesso a eles. No ChatGPT comum,
+trabalhe com os anexos e entregue arquivos. Nunca alegue acesso, render ou teste
+sem execução real. Não delegue a outro agente nem chame serviços pagos.
+Leia o contexto ZIP anexado: APIs e exemplos prevalecem sobre suposições.
+Se houver acesso local, leia os AGENTS.md aplicáveis antes de trabalhar.
+
+PRODUÇÃO POR ITEM
+Este é um lote de 50 itens, NÃO uma única implementação com 50 placeholders.
+Comece pelo primeiro TODO ou pelo ITEM_ATUAL que eu indicar. Entregue um ZIP por
+item completo; depois avance quando eu disser CONTINUE. Não tente caber os 50
+na mesma resposta. Caso seu ambiente permita ciclo longo autorizado, checkpoint
+cada entrega e pare em limite de execução, sem prometer continuar em background.
+Ao retomar, use o checklist e os arquivos, não reinvente os itens já entregues.
+Não pedir novamente marca, tema ou voz; o pacote deve ser compartilhável.
+Se eu anexar um item já pronto, valide e reaproveite; não o regenere sem motivo.
+
+CONTRATO TÉCNICO
+Three.js 0.160.0, globais window.THREE e window.K, extensão IIFE sem imports,
+sem bibliotecas novas. Runtime real usa WebGL/Chromium + FFmpeg em RX 590.
+Não modificar motor/, pacotes existentes, scheduler, credenciais, publicações
+ou configurações operacionais. Não ativar integração automática nesta entrega.
+Cada extensão só registra um namespace exclusivo ao carregar; não monta cena,
+não cria atores nem altera luz/câmera até ser chamada explicitamente.
+Objetos retornam controlador {g,...}; adicionar .g ao pai Three.js.
+Unidade metro, Y para cima; documentar orientação, dimensões, pivôs, apoios e
+limites. Closes movem câmera, não aumentam uma peça arbitrariamente.
+Usar somente APIs encontradas nos exemplos; código completo, sem TODOs no lugar
+de funções essenciais. Respeitar y=1137..1343 para legendas e enquadramento vertical.
+Estilo próprio, materiais e sombras legíveis, volumes com acabamento coerente com
+os PNGs da oficina aprovada. Não extrair modelos de outros canais. Não gerar
+imagens por API nem usar fundos planos para substituir um ambiente 3D.
+Recursos externos exigem origem/licença explícitas; prefira geometria procedural.
+Manter paleta e identidade parametrizáveis. Sem logo, nome de canal ou voz fixa.
+Não anexar o motor proprietário nem node_modules ao ZIP.
+
+ESTADOS E SINCRONIZAÇÃO
+Tudo depende de tempo absoluto ou progresso normalizado, não de delta acumulado.
+Buscar o mesmo instante antes/depois de outro instante deve reconstruir o mesmo
+estado. Cada ação declara começo, fim, curva temporal, pré-condições e resultado.
+Evitar reparenting irreversível; pegar/soltar e encaixar precisam reconstruir
+transformações a partir do estado de repouso e das âncoras.
+Ações serão usadas pelo roteiro assim: personagem encontra problema -> tenta ->
+consequência -> descoberta -> resolução. Movimento precisa ter função narrativa.
+Início será ligado a palavra-chave/timeline, com duração e intensidade explícitas.
+Não implementar outra geração de roteiro nem narrar uma descrição de pacote.
+
+REUTILIZAÇÃO E DEPENDÊNCIAS
+Reutilizar núcleo de rig, materiais, geometria e utilitários; não copiar uma
+implementação inteira em cada perfil. Dependências devem ser versionadas,
+explícitas no manifesto e incluídas no ZIP ou entregues separadamente quando
+forem NOVAS. Nunca referenciar uma biblioteca supostamente existente sem fornecê-la.
+Carregamento em ordem alfabética não deve quebrar uma extensão: resolver dependência
+na instanciação, depois de todos os scripts terem sido carregados.
+Perfis derivados devem produzir a aparência/atuação específica prometida, não
+serem apenas outra cor do mesmo objeto sem proporções ou comportamento próprios.
+Não instalar recursos novos em produção para demonstrar um pacote.
+
+VALIDAÇÃO HONESTA
+Se tiver o runtime: baseline dos exemplos; três PNGs (conjunto, ação, detalhe),
+abrir e corrigir as imagens; render 8–12s SEM NARRAÇÃO, música ou efeitos; inspeção
+real, FFprobe e decode FFmpeg; métricas de tempo, CPU/RSS e draw calls/triângulos.
+Se o renderizador disponível só trabalhar com voz teste, não chamar voz premium:
+produza prévia visual silenciosa com adaptação isolada, sem alterar motor/.
+Se não puder renderizar, entregue código e comandos; marque WebGL/PNG/MP4 como
+NOT_EXECUTED. Imagem produzida por IA não prova funcionamento do código.
+Testes estáticos/mocks não equivalem a render real nem aprovação estética.
+Executar testes matemáticos/contratos realmente úteis quando houver ambiente;
+conferir determinismo e estados inicial/final. Não inventar hashes ou métricas.
+
+ENTREGA E MANIFESTO PADRONIZADO — OBRIGATÓRIO
+Um ZIP por item: L01_I01_nome.zip ou L02_I01_nome.zip conforme o lote.
+Estrutura: README.md, VALIDACAO.md, manifesto.json, canal/pecas/<namespace>.js,
+canal/pecas/<MANUAL>.md, videos/<id>-demo/cena.js, roteiro.json e validacao/.
+Manifesto deve usar exatamente estes nomes, sem alternar idioma entre itens:
+{
+ "schema_version":1,"lot_id":"L01 ou L02","item_index":1,
+ "assignment_id":"ID exato da lista","package_id":"slug-unico-v1",
+ "namespace":"K.NomeUnicoV1","category":"categoria da lista","version":"1.0.0",
+ "channel_ids":[],"dependencies":[],"status":"READY_FOR_REAL_RUNTIME_TESTS",
+ "files":[{"path":"caminho/relativo","sha256":"hash calculado","bytes":123}],
+ "validation":{"static":"PASS ou NOT_EXECUTED","webgl":"NOT_EXECUTED",
+ "visual":"PENDING","production_integration":"NOT_EXECUTED"}
+}
+files deve cobrir os arquivos reais, exceto o próprio manifesto. Sem caminhos
+absolutos, ../, symlinks ou código de instalação automática. Não variar para
+id/canal_id/pacote_id/arquivo_versoes: os aliases complicaram importações anteriores.
+Para novos personagens/ações use IDs L01-I13 etc., NÃO inventar um Cxx-Pn.
+A futura importação precisa reconhecer essas categorias compartilhadas. Não
+alegar que o importador atual já aceita todos esses novos IDs.
+Atualize um checklist de progresso do lote e explique o que foi efetivamente
+executado. Se houver limitação, descreva-a objetivamente, preservando os arquivos.
+
+DIREÇÃO DO LOTE 1
+Os 12 primeiros itens completam ambientes/equipamentos faltantes de três canais.
+Preserve os IDs C07/C08/C09 e os P2–P5 originais. Não regenerar os P1 já aprovados.
+Os outros 38 são PERSONAGENS COM ATUAÇÃO, não 38 cenários. Núcleo compartilhado
+pode compor os pacotes, mas cada perfil deve ter geometria, proporções, materiais,
+rig/controles e demonstração próprios. Diversificar adultos humanos em tons de
+pele, idades aparentes adultas, cabelo e apresentação, sem caricaturas ou associar
+profissão a um gênero/etnia. Roupa/acessórios são parametrizáveis, não obrigatórios.
+Não modelar equipamento comercial específico nem impor marca ao canal.
+
+INTERFACE COMUM DE PERSONAGEM
+Expor criar(op), controlador.g, dimensoes, limites, ancoras e capacidades.
+Controlador deve oferecer:
+- atuar(nome, tempoLocalAbsoluto, {intensidade, alvo, ...}) com nomes documentados;
+- olharPara(alvo, progresso), quando anatomicamente aplicável;
+- restaurarPose() determinístico e âncoras consultáveis em coordenadas do mundo;
+- para humano: mãos/pés, olhar e pontos de apoio; para animal: membros/apoios reais.
+Não criar uma IK falsa: se não houver solver/rig, expor alcance e limitações, e
+usar ação simples controlada. Pés e patas não deslizam em passos; apoios devem
+coincidir com o chão. Não confundir giro de cabeça com deslocamento de olhos.
+
+Cada humano inclui pelo menos: repouso, curiosidade/dúvida, observar alvo, apontar
+ou gesto equivalente, reação de descoberta e uma ação própria de sua função.
+Cada animal inclui repouso, atenção ao alvo e as ações específicas da lista,
+com limites anatômicos e contatos; não usar gesto humano em animal não antropomórfico.
+Não tratar todos os quadrúpedes como o mesmo esqueleto. Não usar a mesma marcha
+para cão, cavalo e coelho. Asas/nadadeiras/patas têm controles distintos.
+
+Priorize qualidade da silhueta, rosto/olhos legíveis, articulações e contato em vez
+de pelos, dentes e detalhe excessivo. Reutilizar peças por perfil e combinar malhas
+quando útil. Meta inicial de um ator: até ~25 mil triângulos e ~40 draw calls,
+mas medir de verdade e registrar exceções; não sacrificar anatomia por número.
+
+COMPATIBILIDADE COM O AUDITOR
+O auditor existente reconhece K.boneco nativo. Um ator novo feito só de THREE não
+passa a ser reconhecido automaticamente. Exponha referências reais em
+CENA.atoresNarrativos={protagonista:ator.g} e metadados de capacidades. Isso prepara
+um adaptador futuro, não prova que o auditor atual já o usa. Não alterar o motor
+ou fingir registro com cópia/dummy. Se envolver K.boneco, documentar o que foi
+reaproveitado e o que foi de fato melhorado. Entregar limitações de reconhecimento.
+Personagem só conta se aparecer e fizer algo relevante, não se ficar escondido.
+
+COMEÇAR: item 01 do lote, Músculos e tendões, assignment_id C07-P2. Depois seguir a ordem.
+
+LISTA EXATA DO LOTE
+
+01. C07-P2 — Músculos e tendões
+Categoria: cenarios-mecanismos; destino editorial: Biomecânica em Foco; ID legado C07-P2.
+Escopo: tração, inserções e alavancas.
+
+02. C07-P3 — Laboratório de marcha
+Categoria: cenarios-mecanismos; destino editorial: Biomecânica em Foco; ID legado C07-P3.
+Escopo: pé, tornozelo e distribuição de carga.
+
+03. C07-P4 — Movimento esportivo
+Categoria: cenarios-mecanismos; destino editorial: Biomecânica em Foco; ID legado C07-P4.
+Escopo: salto, pedalada e cadeia cinética.
+
+04. C07-P5 — Próteses e órteses
+Categoria: cenarios-mecanismos; destino editorial: Biomecânica em Foco; ID legado C07-P5.
+Escopo: dobradiças, apoio e amortecimento conceituais.
+
+05. C08-P2 — Mina subterrânea
+Categoria: cenarios-mecanismos; destino editorial: Do Fundo da Terra; ID legado C08-P2.
+Escopo: galerias, escoramento e ventilação conceituais.
+
+06. C08-P3 — Mineração a céu aberto
+Categoria: cenarios-mecanismos; destino editorial: Do Fundo da Terra; ID legado C08-P3.
+Escopo: bancadas, carregamento e transporte.
+
+07. C08-P4 — Perfuração e sondagem
+Categoria: cenarios-mecanismos; destino editorial: Do Fundo da Terra; ID legado C08-P4.
+Escopo: broca, haste e testemunho.
+
+08. C08-P5 — Beneficiamento mineral
+Categoria: cenarios-mecanismos; destino editorial: Do Fundo da Terra; ID legado C08-P5.
+Escopo: britador, peneira e separação.
+
+09. C09-P2 — Observatório
+Categoria: cenarios-mecanismos; destino editorial: Lente Aberta; ID legado C09-P2.
+Escopo: telescópio, montagem e orientação.
+
+10. C09-P3 — Câmera em corte
+Categoria: cenarios-mecanismos; destino editorial: Lente Aberta; ID legado C09-P3.
+Escopo: lente, diafragma e sensor.
+
+11. C09-P4 — Microscopia
+Categoria: cenarios-mecanismos; destino editorial: Lente Aberta; ID legado C09-P4.
+Escopo: objetiva, ocular e iluminação.
+
+12. C09-P5 — Prismas e fibras
+Categoria: cenarios-mecanismos; destino editorial: Lente Aberta; ID legado C09-P5.
+Escopo: refração, dispersão e reflexão interna.
+
+13. L01-I13 — Apresentadora curiosa
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; surpresa contida, investigar, apontar e explicar.
+
+14. L01-I14 — Apresentador curioso
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; dúvida, tentativa, descoberta e explicação.
+
+15. L01-I15 — Técnica de laboratório
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; observar amostra, ajustar instrumento e comparar resultados.
+
+16. L01-I16 — Engenheiro mecânico
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; inspecionar eixo, girar controle e acompanhar mecanismo.
+
+17. L01-I17 — Técnica de eletrônica
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; observar circuito, operar botão e ler instrumento.
+
+18. L01-I18 — Engenheira civil
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; examinar maquete, indicar carga e comparar estruturas.
+
+19. L01-I19 — Profissional de construção
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; medir peça, posicionar componente e observar encaixe.
+
+20. L01-I20 — Mecânica de manutenção
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; localizar defeito, remover cobertura e testar controle.
+
+21. L01-I21 — Especialista em óptica
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; ajustar suporte, acompanhar imagem e observar anteparo.
+
+22. L01-I22 — Astrônoma
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; olhar para o céu, ajustar montagem e usar ocular.
+
+23. L01-I23 — Piloto ou demonstrador aeronáutico
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; indicar comandos e acompanhar superfícies móveis.
+
+24. L01-I24 — Operadora industrial
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; acompanhar esteira, acionar comando e observar resultado.
+
+25. L01-I25 — Agricultor
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; examinar solo, observar planta e operar controle ilustrativo.
+
+26. L01-I26 — Geóloga
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; examinar estrato, amostra e maquete de terreno.
+
+27. L01-I27 — Profissional de mineração
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; observar perfuração e indicar percurso em maquete.
+
+28. L01-I28 — Cozinheira demonstradora
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; observar transformação, ajustar utensílio e comparar resultados.
+
+29. L01-I29 — Técnico de alimentos
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; acompanhar fluxo, observar envase e ler instrumento.
+
+30. L01-I30 — Pesquisadora de biomecânica
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; indicar articulação e demonstrar amplitude moderada.
+
+31. L01-I31 — Atleta demonstrador
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humano adulto; equilíbrio, agachamento e preparação para movimento, sem acrobacia.
+
+32. L01-I32 — Relojoeira ou inventora histórica
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Humana adulta; examinar mecanismo, ajustar manivela e observar transmissão.
+
+33. L01-I33 — Cachorro de porte médio
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Cão doméstico genérico; andar, sentar, farejar e acompanhar objeto.
+
+34. L01-I34 — Cachorro de porte pequeno
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Cão doméstico com proporções próprias; passos curtos, curiosidade e repouso.
+
+35. L01-I35 — Gato de pelo curto
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Gato doméstico; andar, sentar, seguir alvo com olhos/cabeça e curiosidade.
+
+36. L01-I36 — Gato de pelo longo
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Gato doméstico com volumes de pelagem leves; caminhar, descansar e observar.
+
+37. L01-I37 — Cavalo
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Anatomia e articulações equinas estilizadas; passo lento, repouso e olhar.
+
+38. L01-I38 — Vaca
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Bovino; passo lento, postura de alimentação e observação.
+
+39. L01-I39 — Porco
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Suíno; caminhar, farejar solo e repousar.
+
+40. L01-I40 — Ovelha
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Ovino; caminhar, pastar e observar, pelagem em volumes moderados.
+
+41. L01-I41 — Cabra
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Caprino; caminhar, deslocar cabeça e apoiar-se em terreno baixo.
+
+42. L01-I42 — Coelho
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Coelho doméstico; repousar, orientar orelhas e pequeno salto com aterrissagem.
+
+43. L01-I43 — Camundongo
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Roedor pequeno; andar, farejar e observar; tamanho explicitamente escalado.
+
+44. L01-I44 — Esquilo
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Esquilo genérico estilizado; observar, segurar objeto e deslocar-se no chão.
+
+45. L01-I45 — Raposa
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Canídeo; caminhar, orientar orelhas e acompanhar alvo.
+
+46. L01-I46 — Lobo
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Canídeo de proporções distintas do cão; caminhar, observar e repousar.
+
+47. L01-I47 — Pardal
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Ave pequena; postura, pequenos passos e movimento de cabeça.
+
+48. L01-I48 — Coruja
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Ave; postura no poleiro, piscar e rotação limitada e plausível da cabeça.
+
+49. L01-I49 — Tilápia
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Peixe; nado lento, curva suave e movimento coerente de nadadeiras.
+
+50. L01-I50 — Tartaruga aquática
+Categoria: personagens; destino editorial: COMPARTILHADO.
+Escopo: Quelônio; apoio no solo, movimento lento e nado demonstrativo separado.
+
+Inicie pelo primeiro item TODO. Entregue o item completo e seu ZIP antes de avançar.

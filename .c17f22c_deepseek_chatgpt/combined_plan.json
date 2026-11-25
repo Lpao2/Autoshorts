@@ -1,0 +1,716 @@
+{
+  "modeler": "DeepSeek V4.1 Flash",
+  "animator": "ChatGPT local",
+  "scene_text": {
+    "scene_02": "Carcaça do ferro translúcida revelando resistência, contatos e lâmina bimetálica.",
+    "scene_03": "As duas tiras aquecem e a diferença de dilatação fica visível.",
+    "scene_04": "A lâmina se curva e se afasta do contato elétrico."
+  },
+  "narration": {
+    "scene_02": "Dentro do modelo, há uma pequena lâmina feita de duas tiras de metais diferentes, coladas uma na outra.",
+    "scene_03": "Quando o ferro aquece essa lâmina, os dois metais se dilatam, mas um se dilata mais que o outro.",
+    "scene_04": "Isso faz a lâmina envergar para o lado do metal que se dilatou menos."
+  },
+  "objects": [
+    {
+      "id": "iron_shell",
+      "kind": "mesh",
+      "label": "Carcaça translúcida do ferro",
+      "material": "glass_translucent_white",
+      "role": "housing",
+      "position": [
+        0,
+        0.95,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.6,
+        1.5,
+        1.0
+      ],
+      "notes": "Casca externa com alpha em torno de 0.25 para revelar o interior; não recriar a oficina, apenas o corpo do ferro."
+    },
+    {
+      "id": "iron_soleplate",
+      "kind": "mesh",
+      "label": "Base do ferro",
+      "material": "brushed_metal_dark",
+      "role": "structure",
+      "position": [
+        0,
+        0.12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.7,
+        0.18,
+        1.1
+      ],
+      "notes": "Ponto de ancoragem inferior da silhueta, ajuda a leitura imediata de que é um ferro de passar."
+    },
+    {
+      "id": "iron_handle",
+      "kind": "mesh",
+      "label": "Cabo do ferro",
+      "material": "matte_plastic_teal",
+      "role": "structure",
+      "position": [
+        0,
+        1.85,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.2,
+        0.35,
+        0.5
+      ],
+      "notes": "Topo do ferro, completa a silhueta sem competir com o interior."
+    },
+    {
+      "id": "inner_frame",
+      "kind": "mesh",
+      "label": "Chassi interno",
+      "material": "matte_plastic_gray",
+      "role": "structure",
+      "position": [
+        0,
+        0.75,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.2,
+        0.9,
+        0.7
+      ],
+      "notes": "Suporte onde resistência, terminais e lâmina são fixados; fica visível através da carcaça translúcida."
+    },
+    {
+      "id": "heater_core",
+      "kind": "mesh",
+      "label": "Núcleo da resistência",
+      "material": "ceramic_white",
+      "role": "component",
+      "position": [
+        0,
+        0.45,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.1,
+        0.22,
+        0.5
+      ],
+      "notes": "Corpo cerâmico que sustenta o fio resistivo na parte baixa do ferro."
+    },
+    {
+      "id": "heater_coil",
+      "kind": "mesh",
+      "label": "Fio resistivo em espiral",
+      "material": "nichrome_emissive",
+      "role": "component",
+      "position": [
+        0,
+        0.45,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.15,
+        0.26,
+        0.55
+      ],
+      "notes": "Espiral enrolada no núcleo; emissão sobe progressivamente nas cenas 03 e 04."
+    },
+    {
+      "id": "heater_glow",
+      "kind": "light",
+      "label": "Brilho da resistência",
+      "material": "emissive_orange",
+      "role": "effect",
+      "position": [
+        0,
+        0.45,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.3,
+        0.5,
+        0.7
+      ],
+      "notes": "Intensidade zero na cena 02, cresce na cena 03 e permanece alta na cena 04."
+    },
+    {
+      "id": "heat_waves",
+      "kind": "effect",
+      "label": "Ondas de calor",
+      "material": "transparent_heat_shimmer",
+      "role": "effect",
+      "position": [
+        0,
+        0.85,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.0,
+        0.9,
+        0.6
+      ],
+      "notes": "Loop sutil de distorção subindo a partir da resistência, reforça a ideia de aquecimento."
+    },
+    {
+      "id": "wire_live",
+      "kind": "mesh",
+      "label": "Fio fase",
+      "material": "rubber_red",
+      "role": "wiring",
+      "position": [
+        -0.75,
+        0.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.08,
+        0.9,
+        0.08
+      ],
+      "notes": "Entra pela traseira do ferro e chega ao terminal fixo."
+    },
+    {
+      "id": "wire_neutral",
+      "kind": "mesh",
+      "label": "Fio neutro",
+      "material": "rubber_blue",
+      "role": "wiring",
+      "position": [
+        0.75,
+        0.6,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.08,
+        0.9,
+        0.08
+      ],
+      "notes": "Fecha o circuito passando pela lâmina bimetálica."
+    },
+    {
+      "id": "terminal_fixed",
+      "kind": "mesh",
+      "label": "Terminal fixo",
+      "material": "copper_polished",
+      "role": "contact",
+      "position": [
+        -0.35,
+        0.95,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.16,
+        0.16,
+        0.16
+      ],
+      "notes": "Ponto de ancoragem do contato fixo no chassi interno."
+    },
+    {
+      "id": "contact_fixed",
+      "kind": "mesh",
+      "label": "Contato elétrico fixo",
+      "material": "silver_contact",
+      "role": "contact",
+      "position": [
+        -0.18,
+        0.98,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.12,
+        0.08,
+        0.12
+      ],
+      "notes": "Par estacionário do circuito; a lâmina se afasta dele na cena 04."
+    },
+    {
+      "id": "contact_moving",
+      "kind": "mesh",
+      "label": "Contato móvel",
+      "material": "silver_contact",
+      "role": "contact",
+      "position": [
+        0.02,
+        0.98,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.12,
+        0.08,
+        0.12
+      ],
+      "notes": "Preso na ponta livre da lâmina bimetálica e acompanha toda a curvatura."
+    },
+    {
+      "id": "bimetal_blade",
+      "kind": "mesh",
+      "label": "Lâmina bimetálica",
+      "material": "bimetal_dual",
+      "role": "component",
+      "position": [
+        0.35,
+        0.98,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.06,
+        0.22
+      ],
+      "notes": "Conjunto completo das duas tiras coladas; pivô na extremidade direita."
+    },
+    {
+      "id": "bimetal_layer_high",
+      "kind": "mesh",
+      "label": "Tira de metal de alta dilatação",
+      "material": "brass_gold",
+      "role": "component",
+      "position": [
+        0.35,
+        1.01,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.03,
+        0.22
+      ],
+      "notes": "Face superior da lâmina; cresce mais quando aquecida."
+    },
+    {
+      "id": "bimetal_layer_low",
+      "kind": "mesh",
+      "label": "Tira de metal de baixa dilatação",
+      "material": "invar_steel",
+      "role": "component",
+      "position": [
+        0.35,
+        0.95,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.03,
+        0.22
+      ],
+      "notes": "Face inferior da lâmina; cresce menos e define o lado para o qual a peça enverga."
+    },
+    {
+      "id": "bimetal_rivet",
+      "kind": "mesh",
+      "label": "Rebite de união das tiras",
+      "material": "steel_dark",
+      "role": "component",
+      "position": [
+        0.78,
+        0.98,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.1,
+        0.12,
+        0.12
+      ],
+      "notes": "Fixa as duas tiras uma na outra e serve de eixo da curvatura."
+    },
+    {
+      "id": "blade_anchor",
+      "kind": "mesh",
+      "label": "Suporte de ancoragem da lâmina",
+      "material": "matte_plastic_gray",
+      "role": "structure",
+      "position": [
+        0.85,
+        0.85,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.18,
+        0.35,
+        0.25
+      ],
+      "notes": "Mantém a extremidade direita presa ao chassi, garantindo que só a ponta esquerda se mova."
+    },
+    {
+      "id": "expansion_arrow_high",
+      "kind": "arrow",
+      "label": "Seta de dilatação maior",
+      "material": "emissive_orange",
+      "role": "annotation",
+      "position": [
+        0.35,
+        1.22,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.7,
+        0.12,
+        0.12
+      ],
+      "notes": "Aparece na cena 03 apontando para fora, no lado da tira de alta dilatação."
+    },
+    {
+      "id": "expansion_arrow_low",
+      "kind": "arrow",
+      "label": "Seta de dilatação menor",
+      "material": "emissive_cyan",
+      "role": "annotation",
+      "position": [
+        0.35,
+        0.74,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.35,
+        0.1,
+        0.1
+      ],
+      "notes": "Aparece na cena 03, visivelmente mais curta, no lado da tira de baixa dilatação."
+    },
+    {
+      "id": "bend_arrow",
+      "kind": "arrow",
+      "label": "Seta de curvatura",
+      "material": "emissive_yellow",
+      "role": "annotation",
+      "position": [
+        0.1,
+        1.25,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -35
+      ],
+      "scale": [
+        0.5,
+        0.12,
+        0.12
+      ],
+      "notes": "Cena 04: indica o envergar da lâmina para o lado do metal que dilata menos."
+    },
+    {
+      "id": "contact_gap",
+      "kind": "effect",
+      "label": "Vão do contato aberto",
+      "material": "emissive_white",
+      "role": "effect",
+      "position": [
+        -0.08,
+        0.98,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.14,
+        0.1,
+        0.14
+      ],
+      "notes": "Cena 04: destaca o espaço que se abre entre o contato fixo e o contato móvel."
+    },
+    {
+      "id": "spark_arc",
+      "kind": "effect",
+      "label": "Faísca de abertura",
+      "material": "emissive_blue_white",
+      "role": "effect",
+      "position": [
+        -0.08,
+        0.98,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "notes": "Pisca por poucos quadros no instante em que o contato se separa."
+    },
+    {
+      "id": "circuit_flow",
+      "kind": "effect",
+      "label": "Fluxo de corrente",
+      "material": "emissive_cyan",
+      "role": "effect",
+      "position": [
+        0,
+        0.7,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1.6,
+        0.6,
+        0.4
+      ],
+      "notes": "Partículas percorrendo o circuito nas cenas 02 e 03; desaparece na cena 04 quando o contato abre."
+    }
+  ],
+  "shots": [
+    {
+      "scene_id": "scene_02",
+      "duration_sec": 6.0,
+      "camera": {
+        "framing": "medium_close",
+        "angle": "front_left_high",
+        "motion": "dolly_in_soft",
+        "focus": [
+          "iron_shell",
+          "heater_coil",
+          "bimetal_pair",
+          "electrical_contact"
+        ]
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "target": "iron_shell",
+          "action": "fade_shell_to_translucent",
+          "details": "Revelar mecanismo interno sem sumir totalmente a silhueta do ferro."
+        },
+        {
+          "t": 1.5,
+          "target": "heater_coil",
+          "action": "highlight",
+          "details": "Brilho quente suave na resistência para localizar a fonte de calor."
+        },
+        {
+          "t": 3.0,
+          "target": "bimetal_pair",
+          "action": "isolate_focus",
+          "details": "Atenuar levemente o resto e destacar a lâmina bimetálica e o contato."
+        },
+        {
+          "t": 4.2,
+          "target": "electrical_contact",
+          "action": "callout",
+          "details": "Indicar visualmente o ponto onde a lâmina encosta no contato."
+        }
+      ],
+      "fx": [
+        "soft_heat_glow",
+        "subtle_outline_highlight"
+      ],
+      "continuity_notes": "Começar com Cozy fora de foco ou ausente; o foco é o mecanismo."
+    },
+    {
+      "scene_id": "scene_03",
+      "duration_sec": 6.0,
+      "camera": {
+        "framing": "macro",
+        "angle": "side_macro",
+        "motion": "pan_micro_right",
+        "focus": [
+          "strip_steel",
+          "strip_brass"
+        ]
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "target": "strip_steel",
+          "action": "heat_up",
+          "details": "Aquecer as duas tiras em conjunto com gradiente térmico crescente."
+        },
+        {
+          "t": 1.2,
+          "target": "strip_brass",
+          "action": "heat_up",
+          "details": "Brilho térmico um pouco mais intenso na tira que se dilata mais."
+        },
+        {
+          "t": 2.0,
+          "target": "strip_brass",
+          "action": "scale_length_subtle",
+          "details": "Alongamento discreto, porém visível, levemente maior que o do aço."
+        },
+        {
+          "t": 2.0,
+          "target": "strip_steel",
+          "action": "scale_length_subtle",
+          "details": "Alongamento também visível, porém menor."
+        },
+        {
+          "t": 3.8,
+          "target": "bimetal_pair",
+          "action": "overlay_compare",
+          "details": "Sobrepor referência fantasma do estado inicial para evidenciar a diferença de dilatação."
+        }
+      ],
+      "fx": [
+        "heat_gradient_visible",
+        "ghost_initial_position"
+      ],
+      "continuity_notes": "Manter as tiras legíveis, com materiais distintos."
+    },
+    {
+      "scene_id": "scene_04",
+      "duration_sec": 6.23,
+      "camera": {
+        "framing": "macro_close",
+        "angle": "contact_side",
+        "motion": "orbit_small",
+        "focus": [
+          "bimetal_pair",
+          "electrical_contact"
+        ]
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "target": "bimetal_pair",
+          "action": "curve_progressive",
+          "details": "A lâmina começa reta, curva gradualmente e se aproxima do momento de abrir o contato."
+        },
+        {
+          "t": 2.2,
+          "target": "electrical_contact",
+          "action": "separate",
+          "details": "Mostrar claramente o pequeno afastamento entre a lâmina e o contato elétrico."
+        },
+        {
+          "t": 2.4,
+          "target": "current_path",
+          "action": "fade_out",
+          "details": "A corrente visual deixa de fluir quando o contato abre."
+        },
+        {
+          "t": 3.5,
+          "target": "bimetal_pair",
+          "action": "hold_pose",
+          "details": "Segurar a forma curvada por um instante para leitura."
+        },
+        {
+          "t": 4.7,
+          "target": "bimetal_pair",
+          "action": "cool_down_partial",
+          "details": "Iniciar leve retorno, sugerindo o ciclo sem concluir totalmente nesta prévia."
+        }
+      ],
+      "fx": [
+        "current_flow_glow",
+        "contact_ping_subtle"
+      ],
+      "continuity_notes": "Clareza acima de espetáculo; o público precisa entender por que o contato abre."
+    }
+  ]
+}

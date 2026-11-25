@@ -1,0 +1,15 @@
+{
+  "status": "artifact_checks_passed",
+  "human_review": "pendente",
+  "checks": [
+    "five_calls",
+    "four_comparative_wavs",
+    "pcm16_mono",
+    "sha256",
+    "measured_durations",
+    "input_integrity",
+    "blind_html_links",
+    "separate_mapping"
+  ],
+  "note": "Não comprova integridade da fala, naturalidade, ênfase ou qualidade premium."
+}

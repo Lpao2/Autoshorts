@@ -1,0 +1,127 @@
+{
+  "schema_version": "0.4.0",
+  "pause_policy_ms": {
+    "continuidade": [
+      80,
+      180
+    ],
+    "pergunta_resposta": [
+      450,
+      700
+    ],
+    "descoberta": [
+      250,
+      450
+    ],
+    "contraste": [
+      180,
+      350
+    ],
+    "conclusao": [
+      350,
+      600
+    ],
+    "observacao_visual": [
+      600,
+      1000
+    ]
+  },
+  "blocks": [
+    {
+      "id": "enxurrada-pergunta",
+      "original_text": "O que interrompeu a enxurrada?",
+      "original_sha256": "5eebf7f8fc445675702bd8d42899dcd5149d09d202d260619a038f1c34e8d796",
+      "discourse_function": "pergunta",
+      "emphasis": {
+        "text": "interrompeu",
+        "start": 6,
+        "end": 17,
+        "rationale": "Foco na interrupcao do processo, mantendo a interrogacao inteira."
+      },
+      "next_transition": {
+        "type": "continuidade",
+        "pause_rationale": "A proxima fala explica o escoamento, mas nao responde o que o interrompeu; ha uma lacuna editorial a revisar.",
+        "candidate_range_ms": [
+          80,
+          180
+        ],
+        "application": "nao_aplicada",
+        "listening_status": "pendente"
+      },
+      "segmentation": {
+        "strategy": "preservar_bloco",
+        "segments": [
+          "O que interrompeu a enxurrada?"
+        ],
+        "rationale": "Preservar oracoes relacionadas, pontuacao e arco entonacional; revisar limites com audio."
+      },
+      "human_review": {
+        "status": "pendente",
+        "reviewer": null,
+        "notes": "",
+        "audio_evaluation": "pendente"
+      }
+    },
+    {
+      "id": "chuva-explicacao",
+      "original_text": "Quando a chuva chega mais depressa do que o solo consegue absorver, parte dela corre pela superficie.",
+      "original_sha256": "67f270f185fdbd49c2cdb44049c61b3c483397435777b5544418f44cf8e63596",
+      "discourse_function": "explicacao",
+      "emphasis": {
+        "text": "mais depressa do que o solo consegue absorver",
+        "start": 21,
+        "end": 66,
+        "rationale": "Destacar a relacao causal entre chegada da chuva e capacidade de absorcao."
+      },
+      "next_transition": {
+        "type": "contraste",
+        "pause_rationale": "Mudanca de exemplo para uma relacao mecanica contrastiva; sequencia apenas demonstrativa, nao roteiro coerente.",
+        "candidate_range_ms": [
+          180,
+          350
+        ],
+        "application": "nao_aplicada",
+        "listening_status": "pendente"
+      },
+      "segmentation": {
+        "strategy": "preservar_bloco",
+        "segments": [
+          "Quando a chuva chega mais depressa do que o solo consegue absorver, parte dela corre pela superficie."
+        ],
+        "rationale": "Preservar oracoes relacionadas, pontuacao e arco entonacional; revisar limites com audio."
+      },
+      "human_review": {
+        "status": "pendente",
+        "reviewer": null,
+        "notes": "",
+        "audio_evaluation": "pendente"
+      }
+    },
+    {
+      "id": "engrenagem-contraste",
+      "original_text": "A engrenagem maior gira mais devagar, mas transmite mais torque.",
+      "original_sha256": "0a4535c5af130eaaeb5cf1b561fe73247d506ac3e8f4c575fc9c28a9f4b18324",
+      "discourse_function": "contraste",
+      "emphasis": {
+        "text": "mais torque",
+        "start": 52,
+        "end": 63,
+        "rationale": "Evidenciar o ganho de torque sem apagar a reducao da velocidade; manter as duas oracoes juntas."
+      },
+      "next_transition": null,
+      "segmentation": {
+        "strategy": "preservar_bloco",
+        "segments": [
+          "A engrenagem maior gira mais devagar, mas transmite mais torque."
+        ],
+        "rationale": "Preservar oracoes relacionadas, pontuacao e arco entonacional; revisar limites com audio."
+      },
+      "human_review": {
+        "status": "pendente",
+        "reviewer": null,
+        "notes": "",
+        "audio_evaluation": "pendente"
+      }
+    }
+  ]
+}

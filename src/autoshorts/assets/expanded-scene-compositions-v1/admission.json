@@ -1,0 +1,245 @@
+{
+  "excluded": {
+    "armazem_esteira": "Only one camera passed",
+    "rios_turbina": "Scene not visible"
+  },
+  "model_catalog_sha256": "89f608267151ed713619e4133ac283c7d8eddada3f67821c12f91808866d1433",
+  "pairs": {
+    "agua_bomba": {
+      "channel": "canos-e-fluxos",
+      "dependencies": [],
+      "factory": "MPAguaModularV1",
+      "id": "agua_bomba",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 1.124,
+        "detalhe": 1
+      },
+      "model_id": "mp-m02-bombas-centrifugas-v1.js@33d15b8e144a00978f6f32639ead5db0b0f98135386dda131930cf1e246580db",
+      "model_name": "mp-m02-bombas-centrifugas-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-agua-modular-v1.js@4a04453bfb53d0d2a331d9d39049d22ab50f736e1d0d9abd6d18950648c3fe28",
+      "scene_name": "mp-agua-modular-v1.js",
+      "scene_sha": "4a04453bfb53d0d2a331d9d39049d22ab50f736e1d0d9abd6d18950648c3fe28"
+    },
+    "armazem_triagem": {
+      "channel": "fabrica-em-movimento",
+      "dependencies": [
+        [
+          "MPParedesV1",
+          "22f82f37b0db2dfd73d5a410ded65baa478dbbc6de2e35e17c455cfee2bf6bf6"
+        ],
+        [
+          "MPAmbientesInternosV1",
+          "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192"
+        ],
+        [
+          "MPDecoracaoV1",
+          "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3"
+        ]
+      ],
+      "factory": "MPArmazemIndustrialV1",
+      "id": "armazem_triagem",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 0.793,
+        "detalhe": 0.825
+      },
+      "model_id": "mp-m02-triagem-v1.js@773f7d1187d3250cee7ec669da5d651fef92af91e127a6bce15d5d39a6bb757a",
+      "model_name": "mp-m02-triagem-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-armazem-industrial-v1.js@deaa1342ce423d3b05942d32b65d48e071756229a6befc73b2914164b477ba91",
+      "scene_name": "mp-armazem-industrial-v1.js",
+      "scene_sha": "deaa1342ce423d3b05942d32b65d48e071756229a6befc73b2914164b477ba91"
+    },
+    "energia_usina_gerador": {
+      "channel": "energia-em-giro",
+      "dependencies": [
+        [
+          "MPParedesV1",
+          "22f82f37b0db2dfd73d5a410ded65baa478dbbc6de2e35e17c455cfee2bf6bf6"
+        ],
+        [
+          "MPAmbientesInternosV1",
+          "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192"
+        ],
+        [
+          "MPDecoracaoV1",
+          "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3"
+        ]
+      ],
+      "factory": "MPUsinaEnergiaV1",
+      "id": "energia_usina_gerador",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 0.876,
+        "detalhe": 0.65
+      },
+      "model_id": "mp-m02-geradores-v1.js@06a32d870def33d2183642138232dbdc4ef44e05529cfd350b068dea1e5b32a9",
+      "model_name": "mp-m02-geradores-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-usina-energia-v1.js@15ca2f069f936ff25cc8b1f3963c6eb9d05fea5d3294cc78b72559d93751fc1c",
+      "scene_name": "mp-usina-energia-v1.js",
+      "scene_sha": "15ca2f069f936ff25cc8b1f3963c6eb9d05fea5d3294cc78b72559d93751fc1c"
+    },
+    "energia_usina_transformador": {
+      "channel": "energia-em-giro",
+      "dependencies": [
+        [
+          "MPParedesV1",
+          "22f82f37b0db2dfd73d5a410ded65baa478dbbc6de2e35e17c455cfee2bf6bf6"
+        ],
+        [
+          "MPAmbientesInternosV1",
+          "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192"
+        ],
+        [
+          "MPDecoracaoV1",
+          "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3"
+        ]
+      ],
+      "factory": "MPUsinaEnergiaV1",
+      "id": "energia_usina_transformador",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 0.827,
+        "detalhe": 0.812
+      },
+      "model_id": "mp-m02-transformadores-v1.js@dac5d22a0663b0ef3bd7eceb55ca2c3e4b73c5e2e4bfcfd2ef70fd10809a3261",
+      "model_name": "mp-m02-transformadores-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-usina-energia-v1.js@15ca2f069f936ff25cc8b1f3963c6eb9d05fea5d3294cc78b72559d93751fc1c",
+      "scene_name": "mp-usina-energia-v1.js",
+      "scene_sha": "15ca2f069f936ff25cc8b1f3963c6eb9d05fea5d3294cc78b72559d93751fc1c"
+    },
+    "espaco_sistema_solar": {
+      "channel": "energia-em-giro",
+      "dependencies": [],
+      "factory": "MPAmbienteEspacialV1",
+      "id": "espaco_sistema_solar",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 1.003,
+        "detalhe": 1.001
+      },
+      "model_id": "mp-m02135-solar-v1.js@b54e73dc4b2b3766df289d95b2bed995c30de9c57cbf32cdae229c2f09aad239",
+      "model_name": "mp-m02135-solar-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-ambiente-espacial-v1.js@bd105a8ccbd0b64b08eaafb209899d1559b0e1634d71fa75c668e46eb218bc5a",
+      "scene_name": "mp-ambiente-espacial-v1.js",
+      "scene_sha": "bd105a8ccbd0b64b08eaafb209899d1559b0e1634d71fa75c668e46eb218bc5a"
+    },
+    "flora_gotejamento": {
+      "channel": "campo-em-camadas",
+      "dependencies": [],
+      "factory": "MPFloraModularV1",
+      "id": "flora_gotejamento",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 0.919,
+        "detalhe": 0.95
+      },
+      "model_id": "mp-m02-gotejamento-v1.js@e58c5ed0367ff10e36c9a530b7dadaeced97a7fe8922b4d66432b9154287edd4",
+      "model_name": "mp-m02-gotejamento-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-flora-modular-v1.js@c3ec4a52475ec271a539bc501917be10349cd1d8c1f23b8420c43eaec8154918",
+      "scene_name": "mp-flora-modular-v1.js",
+      "scene_sha": "c3ec4a52475ec271a539bc501917be10349cd1d8c1f23b8420c43eaec8154918"
+    },
+    "mobiliario_computador": {
+      "channel": "engenharia-em-3d",
+      "dependencies": [],
+      "factory": "MPMobiliarioModularV1",
+      "id": "mobiliario_computador",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 0.996,
+        "detalhe": 1.003
+      },
+      "model_id": "mp-m02120-computadores-v1.js@499506188ad0fda58ddeee9f550d073438e67a37c32ad42e85d17d496d6272e4",
+      "model_name": "mp-m02120-computadores-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-mobiliario-modular-v1.js@4880a7e17e95fae202c5259f5593c28fbcf52eaa7ef01ab2cf66a77400a87655",
+      "scene_name": "mp-mobiliario-modular-v1.js",
+      "scene_sha": "4880a7e17e95fae202c5259f5593c28fbcf52eaa7ef01ab2cf66a77400a87655"
+    },
+    "oceano_tubulacoes": {
+      "channel": "canos-e-fluxos",
+      "dependencies": [
+        [
+          "MPTerrenoContinuoV1",
+          "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        ]
+      ],
+      "factory": "MPOceanoSubaquaticoV1",
+      "id": "oceano_tubulacoes",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 1,
+        "detalhe": 1
+      },
+      "model_id": "mp-m02-tubulacoes-v1.js@53c77049452f5ea4abe55ff0bf0cd12813913e0ac410003dca5d09dafbe8cf13",
+      "model_name": "mp-m02-tubulacoes-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-oceano-subaquatico-v1.js@95e968a82bc02c5c351ad34b27cb90dd26f6ebc430fa8ac91ec121baf2e0fd4a",
+      "scene_name": "mp-oceano-subaquatico-v1.js",
+      "scene_sha": "95e968a82bc02c5c351ad34b27cb90dd26f6ebc430fa8ac91ec121baf2e0fd4a"
+    },
+    "relevo_fundacao": {
+      "channel": "estrutura-viva",
+      "dependencies": [],
+      "factory": "MPRochasRelevoV1",
+      "id": "relevo_fundacao",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 1,
+        "detalhe": 1
+      },
+      "model_id": "mp-m02123-fundacoes-v1.js@94f46fc43526a6234e3e6f33ea78ecef50f7e00fc6122004720ce7b65626333d",
+      "model_name": "mp-m02123-fundacoes-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-rochas-relevo-v1.js@086e42de6f37e8f4abc99a76cc4965b82a5249f7aede684c6c7a019a078b8446",
+      "scene_name": "mp-rochas-relevo-v1.js",
+      "scene_sha": "086e42de6f37e8f4abc99a76cc4965b82a5249f7aede684c6c7a019a078b8446"
+    },
+    "savana_aspersao": {
+      "channel": "campo-em-camadas",
+      "dependencies": [
+        [
+          "MPTerrenoContinuoV1",
+          "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50"
+        ],
+        [
+          "MPVegetacaoV1",
+          "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6"
+        ],
+        [
+          "MPCaminhosV1",
+          "304059929d79142d47cf48ec22219c35f7a7fa6728ff36286e5289e46d7a0a23"
+        ],
+        [
+          "MPFlorestaTemperadaV1",
+          "64a2b42ecb8b7d832a9bbc3b89f222bc8e3f83a060c4da7fa0130c773133b866"
+        ]
+      ],
+      "factory": "MPSavanaV1",
+      "id": "savana_aspersao",
+      "lab_status": "PASS_TWO_VIEWS_LAB",
+      "measured_retention": {
+        "conjunto": 1.002,
+        "detalhe": 0.999
+      },
+      "model_id": "mp-m02-aspersao-v1.js@221a08a9fbf5155fdb3e439ff218a0a1bafc6286de8a25770cde9fc6db70e597",
+      "model_name": "mp-m02-aspersao-v1.js",
+      "profile": "defaults",
+      "scene_id": "mp-savana-v1.js@b30ac4b4a4669438786c979f152172fbd0249f79ef11f982c267d08ce294a759",
+      "scene_name": "mp-savana-v1.js",
+      "scene_sha": "b30ac4b4a4669438786c979f152172fbd0249f79ef11f982c267d08ce294a759"
+    }
+  },
+  "production_enabled": false,
+  "scene_catalog_sha256": "c84a052222262f8b910080e07276baf105678735a6a65edb64e9f9c46e2e3e5a",
+  "selection_policy": "optional-fresh-plan",
+  "source_step": "029",
+  "version": 1
+}

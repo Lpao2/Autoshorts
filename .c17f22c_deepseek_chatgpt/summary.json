@@ -1,0 +1,21 @@
+{
+  "modeler": "DeepSeek V4.1 Flash",
+  "animator": "ChatGPT local",
+  "usage": {
+    "prompt_tokens": 1486,
+    "completion_tokens": 5842,
+    "total_tokens": 7328,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": 4135,
+      "audio_tokens": 0,
+      "reasoning_tokens": 2775,
+      "rejected_prediction_tokens": 986
+    }
+  },
+  "estimated_cost_usd": 0.007456,
+  "render_requested": true,
+  "note": "Esta etapa gera e salva o plano combinado. Se você gostar do resultado estrutural, seguimos para a versão de renderização reaproveitando estes arquivos."
+}

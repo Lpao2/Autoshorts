@@ -1,0 +1,262 @@
+{
+  "dependency": "c08e9687c5de8876b4884bdc1d59f8e656042efa998be45213e8560234173952",
+  "status": "OK",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f22b-ferro-dual-v1-M1",
+      "state": "SETTLED",
+      "reserved_micro_usd": 40000,
+      "actual_micro_usd": 17930
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-M2",
+      "state": "SETTLED",
+      "reserved_micro_usd": 99996,
+      "actual_micro_usd": 66471
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-A",
+      "state": "SETTLED",
+      "reserved_micro_usd": 39999,
+      "actual_micro_usd": 28848
+    }
+  ],
+  "model": "deepseek-v4-1-flash",
+  "max_output": 30089,
+  "limit_source": "catalogo; saldo livre",
+  "pricing": {
+    "input": "0.3",
+    "output": "1.2"
+  },
+  "schema_adapter": "plain_text_full_contract_v2",
+  "catalog_max_output": 262144,
+  "pending_preserved": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "video_id": "c17f20-bimetal-editorial-v1",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    },
+    {
+      "call_id": "c17f21c-ferro-direcao-v1-W",
+      "video_id": "c17f21c-ferro-direcao-v1",
+      "state": "UNCERTAIN",
+      "reserved_micro_usd": 2613552,
+      "actual_micro_usd": null
+    }
+  ],
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "3.80554285"
+  },
+  "available_after_pending_micro_usd": 621024,
+  "estimated_reservation_micro_usd": 39999,
+  "reservation_mode": "single_benchmark_with_fully_held_known_pending",
+  "elapsed_seconds": 84.08,
+  "finish_reason": "stop",
+  "raw_output": "{\"shots_by_id\":{\"ferro_corte_lamina_duas_tiras\":{\"camera\":{\"from\":[1.35,0.95,1.8],\"to\":[0.95,0.6,1.2],\"look_from\":[-0.05,0.16,0],\"look_to\":[-0.1,0.16,0],\"fov\":40},\"gesture\":\"observar\",\"changes\":[{\"id\":\"ferro_modelo\",\"field\":\"opacity\",\"values\":[0.12]}]},\"aquecimento_dilatacao_diferente\":{\"camera\":{\"from\":[0.95,0.6,1.2],\"to\":[0.62,0.44,1.35],\"look_from\":[-0.1,0.16,0],\"look_to\":[-0.08,0.15,0],\"fov\":45},\"gesture\":\"curiosidade\",\"changes\":[{\"id\":\"luz_indicadora\",\"field\":\"glow\",\"values\":[1]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[1]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.35]},{\"id\":\"tira_latao\",\"field\":\"scale\",\"values\":[1.03,1,1]}]},\"lamina_enverga_para_metal_menor\":{\"camera\":{\"from\":[0.62,0.44,1.35],\"to\":[0.55,0.5,1.75],\"look_from\":[-0.08,0.15,0],\"look_to\":[-0.05,0.18,0],\"fov\":45},\"gesture\":\"inspecionar_eixo\",\"changes\":[{\"id\":\"tira_ferro\",\"field\":\"bend\",\"values\":[0.055]},{\"id\":\"tira_latao\",\"field\":\"bend\",\"values\":[0.055]},{\"id\":\"tira_ferro\",\"field\":\"bend\",\"values\":[0.11]},{\"id\":\"tira_latao\",\"field\":\"bend\",\"values\":[0.11]},{\"id\":\"tira_ferro\",\"field\":\"bend\",\"values\":[0.165]},{\"id\":\"tira_latao\",\"field\":\"bend\",\"values\":[0.165]},{\"id\":\"tira_ferro\",\"field\":\"bend\",\"values\":[0.22]},{\"id\":\"tira_latao\",\"field\":\"bend\",\"values\":[0.22]}]}}}",
+  "usage": {
+    "prompt_tokens": 3758,
+    "completion_tokens": 23100,
+    "total_tokens": 26858
+  },
+  "actual_micro_usd": 28848,
+  "answer": {
+    "data": {
+      "shots_by_id": {
+        "ferro_corte_lamina_duas_tiras": {
+          "camera": {
+            "from": [
+              1.35,
+              0.95,
+              1.8
+            ],
+            "to": [
+              0.95,
+              0.6,
+              1.2
+            ],
+            "look_from": [
+              -0.05,
+              0.16,
+              0
+            ],
+            "look_to": [
+              -0.1,
+              0.16,
+              0
+            ],
+            "fov": 40
+          },
+          "gesture": "observar",
+          "changes": [
+            {
+              "id": "ferro_modelo",
+              "field": "opacity",
+              "values": [
+                0.12
+              ]
+            }
+          ]
+        },
+        "aquecimento_dilatacao_diferente": {
+          "camera": {
+            "from": [
+              0.95,
+              0.6,
+              1.2
+            ],
+            "to": [
+              0.62,
+              0.44,
+              1.35
+            ],
+            "look_from": [
+              -0.1,
+              0.16,
+              0
+            ],
+            "look_to": [
+              -0.08,
+              0.15,
+              0
+            ],
+            "fov": 45
+          },
+          "gesture": "curiosidade",
+          "changes": [
+            {
+              "id": "luz_indicadora",
+              "field": "glow",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.35
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "scale",
+              "values": [
+                1.03,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "lamina_enverga_para_metal_menor": {
+          "camera": {
+            "from": [
+              0.62,
+              0.44,
+              1.35
+            ],
+            "to": [
+              0.55,
+              0.5,
+              1.75
+            ],
+            "look_from": [
+              -0.08,
+              0.15,
+              0
+            ],
+            "look_to": [
+              -0.05,
+              0.18,
+              0
+            ],
+            "fov": 45
+          },
+          "gesture": "inspecionar_eixo",
+          "changes": [
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.055
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.055
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.11
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.11
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.165
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.165
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.22
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.22
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "model": "deepseek-v4-1-flash",
+    "provider_id": "chatcmpl-4478fd24dfd9451a8d62c049fc401bdb",
+    "prompt_tokens": 3758,
+    "completion_tokens": 23100,
+    "cost_micro_usd": 28848,
+    "reserved_micro_usd": 39999,
+    "payload_sha256": "1ddb2333962a63d44be0420d6873779244b10829c544680ae36bf40783cb45bd"
+  },
+  "metrics": {
+    "objects": 12,
+    "shots": 3
+  }
+}

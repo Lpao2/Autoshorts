@@ -4,9 +4,10 @@ import json
 import sqlite3
 import subprocess
 from datetime import UTC, datetime, timedelta
+from pathlib import Path
 
 
-def collect(connection, youtube, now):
+def collect(connection, youtube, now, config=None):
     connection.row_factory = sqlite3.Row
     videos = []
     rows = connection.execute(
@@ -45,7 +46,8 @@ def collect(connection, youtube, now):
     jobs = [
         dict(r)
         for r in connection.execute(
-            "SELECT j.id,b.youtube_channel_title AS channel,j.resolved_publish_at "
+            "SELECT j.id,j.publishing_channel_id AS channel_id,"
+            "b.youtube_channel_title AS channel,j.resolved_publish_at "
             "AS scheduled,j.state,p.title,p.privacy_status AS privacy "
             "FROM publication_jobs j JOIN publications p ON p.id=j.publication_id "
             "LEFT JOIN channel_bindings b "
@@ -61,7 +63,7 @@ def collect(connection, youtube, now):
             "SELECT state,count(*) FROM publication_jobs GROUP BY state"
         ).fetchall()
     )
-    return {
+    result = {
         "updated": now.isoformat(),
         "videos": videos,
         "jobs": jobs,
@@ -69,13 +71,155 @@ def collect(connection, youtube, now):
         "accounts": collect_accounts(connection),
         "health": collect_pipeline_health(connection, now),
     }
+    if config is not None:
+        apply_catalog(result, connection, config)
+    return result
+
+
+def apply_catalog(result, connection, config):
+    """Operational projection only: preserve all history, bindings and jobs."""
+    channels = {
+        c["channel_id"]: c for t in config["themes"] for c in t.get("channels", [])
+    }
+    originals = {
+        key
+        for key, c in channels.items()
+        if "original-3d" in c.get("production_profile", {}).get("recipes", [])
+        or key == "80ccd65e-05e3-5b4d-b9af-52978a32d1d8"
+    }
+    publications = {
+        r["id"]: dict(r)
+        for r in connection.execute(
+            "SELECT id,publishing_channel_id,video_path,video_checksum,"
+            "status,title FROM publications"
+        )
+    }
+    three_d = set()
+    for key, p in publications.items():
+        if p["publishing_channel_id"] not in originals:
+            continue
+        try:
+            manifest = json.loads(
+                (Path(p["video_path"]).parent / "manifest.json").read_text()
+            )
+            if (
+                manifest.get("pipeline") == "maquina-preguica-3d"
+                and manifest.get("channel_id") == p["publishing_channel_id"]
+                and manifest.get("checksums", {}).get("video") == p["video_checksum"]
+            ):
+                three_d.add(key)
+        except (OSError, ValueError, TypeError):
+            pass
+    archived = []
+    superseded = set()
+    if connection.execute(
+        "SELECT 1 FROM sqlite_master WHERE name='production_supersessions'"
+    ).fetchone():
+        superseded = {
+            r[0]
+            for r in connection.execute(
+                "SELECT old_publication_id FROM production_supersessions"
+            )
+        }
+    legacy_publications = set()
+    for pid, p in publications.items():
+        if (
+            p["publishing_channel_id"] in originals
+            and pid not in three_d
+            and p["status"] in {"READY_FOR_REVIEW", "APPROVED_FOR_PUBLISH"}
+        ):
+            legacy_publications.add(pid)
+            archived.append(
+                dict(
+                    channel=channels[p["publishing_channel_id"]]["name"],
+                    kind="Corte legado",
+                    source="publication",
+                    detail=f"#{pid} · {p['title']} · {p['status']}",
+                )
+            )
+    for field in ("accounts", "jobs", "health"):
+        visible = []
+        for item in result[field]:
+            key = item.get("channel_id")
+            channel = channels.get(key)
+            publication = None
+            if field == "jobs":
+                row = connection.execute(
+                    "SELECT publication_id FROM publication_jobs WHERE id=?",
+                    (item["id"],),
+                ).fetchone()
+                publication = row[0] if row else None
+            if field == "health":
+                import re
+
+                match = re.search(r"Publication (\d+):", item["detail"])
+                publication = int(match[1]) if match else None
+            if publication in superseded:
+                continue
+            legacy = key in originals and (
+                (publication is not None and publication not in three_d)
+                or (field == "health" and item["kind"] == "SOURCE_ACCESS_BLOCKED")
+            )
+            if channel is None or not channel.get("enabled", True) or legacy:
+                if legacy and publication in legacy_publications:
+                    continue
+                archived.append(
+                    dict(
+                        channel=channel["name"] if channel else item["channel"],
+                        kind="Corte legado" if legacy else "Reserva/inativo",
+                        source=field,
+                        detail=item.get(
+                            "detail", item.get("title", item.get("action", ""))
+                        ),
+                    )
+                )
+            else:
+                item["channel"] = channel["name"]
+                visible.append(item)
+        result[field] = visible
+    result["archived"] = archived
+    result["originals"] = []
+    for key in originals:
+        c = channels[key]
+        pending = [
+            p
+            for pid, p in publications.items()
+            if pid in three_d
+            and pid not in superseded
+            and p["publishing_channel_id"] == key
+            and p["status"] in {"READY_FOR_REVIEW", "APPROVED_FOR_PUBLISH"}
+        ]
+        result["originals"].append(
+            dict(
+                channel_id=key,
+                channel=c["name"],
+                production_enabled=c.get("production_profile", {}).get(
+                    "enabled", False
+                ),
+                posting_enabled=c.get("posting_policy", {}).get("enabled", False),
+                times=c.get("posting_policy", {}).get("posting_windows", []),
+                publications=[
+                    dict(id=p["id"], title=p["title"], status=p["status"])
+                    for p in pending
+                ],
+            )
+        )
+    result["originals"].sort(key=lambda r: r["channel"])
+    result["catalog_summary"] = dict(
+        active=sum(c.get("enabled", True) for c in channels.values()),
+        inactive=sum(not c.get("enabled", True) for c in channels.values()),
+        originals=len(originals),
+    )
 
 
 def collect_accounts(connection):
     """Report persisted binding health without refreshing or exposing credentials."""
     accounts = []
+    columns = {r[1] for r in connection.execute("PRAGMA table_info(channel_bindings)")}
+    identity = "publishing_channel_id" if "publishing_channel_id" in columns else "NULL"
     for row in connection.execute(
-        "SELECT youtube_channel_title,google_identity_id,status,last_verified_at "
+        f"SELECT {identity} AS channel_id,youtube_channel_title,"
+        "google_identity_id,status,last_verified_at "
         "FROM channel_bindings ORDER BY status='CONNECTED',youtube_channel_title"
     ):
         status = row["status"]
@@ -86,6 +230,7 @@ def collect_accounts(connection):
         }.get(status, "Verificar o binding e conectar o canal pelo OAuth.")
         accounts.append(
             {
+                "channel_id": row["channel_id"],
                 "channel": row["youtube_channel_title"],
                 "identity": row["google_identity_id"],
                 "status": status,
@@ -106,7 +251,8 @@ def collect_pipeline_health(connection, now):
         return []  # Older snapshots may not provide pipeline health.
     issues = []
     for row in connection.execute(
-        "SELECT p.id,p.status,p.updated_at,b.youtube_channel_title channel "
+        "SELECT p.id,p.publishing_channel_id AS channel_id,p.status,p.updated_at,"
+        "b.youtube_channel_title channel "
         "FROM publications p JOIN channel_bindings b USING(publishing_channel_id) "
         "WHERE p.status IN ('READY_FOR_REVIEW','APPROVED_FOR_PUBLISH') "
         "AND p.remote_video_id IS NULL "
@@ -114,14 +260,24 @@ def collect_pipeline_health(connection, now):
         "AND NOT EXISTS (SELECT 1 FROM publication_jobs j WHERE j.publication_id=p.id)",
         ((now - timedelta(minutes=30)).isoformat(),),
     ):
+        reviewing = row["status"] == "READY_FOR_REVIEW"
         issues.append(
             {
                 "channel": row["channel"],
-                "kind": "UNSCHEDULED_PUBLICATION",
+                "channel_id": row["channel_id"],
+                "kind": "AWAITING_REVIEW" if reviewing else "UNSCHEDULED_PUBLICATION",
+                "severity": "info" if reviewing else "error",
                 "detail": f"Publication {row['id']}: {row['status']}, sem job. "
-                "Pode estar impedindo a reposição de estoque.",
-                "action": "Validar OAuth/mídia, aprovar e agendar "
-                "a Publication existente.",
+                + (
+                    "Aguardando revisão; sem agendamento automático."
+                    if reviewing
+                    else "Pode estar impedindo a reposição de estoque."
+                ),
+                "action": (
+                    "Revisar o vídeo; aprovar e agendar somente se desejado."
+                    if reviewing
+                    else "Validar OAuth/mídia e agendar a Publication já aprovada."
+                ),
                 "observed": row["updated_at"],
             }
         )
@@ -141,7 +297,8 @@ def collect_pipeline_health(connection, now):
             "AND julianday(v.updated_at)>julianday(d.finished_at))"
         )
     for row in connection.execute(
-        "SELECT b.youtube_channel_title channel,d.error,d.finished_at "
+        "SELECT d.publishing_channel_id AS channel_id,b.youtube_channel_title channel,"
+        "d.error,d.finished_at "
         "FROM orchestrator_decisions d JOIN channel_bindings b "
         "USING(publishing_channel_id) "
         "WHERE d.id=(SELECT max(latest.id) FROM orchestrator_decisions latest "
@@ -167,6 +324,7 @@ def collect_pipeline_health(connection, now):
             issues.append(
                 {
                     "channel": row["channel"],
+                    "channel_id": row["channel_id"],
                     "kind": "SOURCE_ACCESS_BLOCKED",
                     "detail": "A última tentativa de produção falhou "
                     "por verificação de acesso à fonte.",
@@ -223,10 +381,13 @@ def main():
             break
         except Exception:
             continue
+    config = json.loads(
+        Path("/srv/autoshorts/config/automation.local.json").read_text()
+    )
     try:
-        result = collect(connection, youtube, datetime.now(UTC))
+        result = collect(connection, youtube, datetime.now(UTC), config)
     except Exception:
-        result = collect(connection, None, datetime.now(UTC))
+        result = collect(connection, None, datetime.now(UTC), config)
         warning = "YouTube indisponível: métricas não puderam ser atualizadas."
     if youtube is None:
         warning = "Não foi possível autorizar a consulta das métricas."

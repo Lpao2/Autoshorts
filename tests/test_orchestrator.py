@@ -526,3 +526,24 @@ def test_pipeline_producer_respects_review_policy(
     result = producer.produce(ChannelContext(theme, channel))
     assert result.result == expected
     assert len(approval_calls) == approvals
+
+
+def test_original_3d_channel_is_never_replenished_by_legacy_cut_producer(tmp_path):
+    from dataclasses import replace
+
+    from autoshorts.channel_production import ChannelProduction
+
+    state, runner, worker = setup_orchestrator(tmp_path, channels=2)
+    theme = runner.config.themes[0]
+    original = replace(
+        theme.channels[0],
+        production_profile=ChannelProduction(recipes=("original-3d",)),
+    )
+    runner.config = replace(
+        runner.config, themes=(replace(theme, channels=(original, theme.channels[1])),)
+    )
+    assert [p.channel.channel_id for p in runner.active_channels()] == ["channel-2"]
+    result = runner.run_cycle(dry_run=True, max_productions=0)
+    assert [p.context.channel.channel_id for p in result.plans] == ["channel-2"]
+    assert worker.calls == []
+    state.close()

@@ -1,0 +1,58 @@
+{
+  "version": "Voice Director PT-BR v0.5 — integracao inicial",
+  "status": "BLOQUEADO_CONFIRMAR_RUNTIME",
+  "code_integrated": true,
+  "config_enabled": true,
+  "production_route_tested": true,
+  "runtime_verified": false,
+  "runtime_reason": "Sandbox denied local HTTP /health: Operation not permitted; no service restart authorized/performed.",
+  "model_identity": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff",
+  "winner": "experiments/voice-director-v04/listening-v04/refinada.wav",
+  "winner_sha256": "6a25f31a2412774188bbfef1225f12959a1567e87f4a8f91d6b815ae5b0dd5ea",
+  "source_winner": "experiments/voice-director-v04/listening-v03/A.wav",
+  "weights_and_reference_match": true,
+  "modified_files": [
+    "src/autoshorts/ptbr_v03.py",
+    "src/autoshorts/assets/ptbr-v03-render.cjs",
+    "src/autoshorts/creative_episode.py",
+    "config/production/tts-ptbr-v03.json",
+    "tests/test_ptbr_v03.py",
+    "tests/js/ptbr-v03-render.cjs"
+  ],
+  "new_files": [
+    "src/autoshorts/voice_director_v05.py",
+    "tests/test_voice_director_v05.py",
+    "docs/voice-director-ptbr-v05.md"
+  ],
+  "sha256": {
+    "src/autoshorts/ptbr_v03.py": "c10f8f052dcd86d3c44fe345ede1bfb7f8ea66426bc35c946d27d97d06d21f9d",
+    "src/autoshorts/assets/ptbr-v03-render.cjs": "22757908255ab4b7e39a372b8204010c4d651d9bce5cbc3696394496affe7025",
+    "src/autoshorts/creative_episode.py": "cfd499cfbf6179e947ec002150a1f2f9c4eee10c0f6a8f2ad12774010595ec1d",
+    "config/production/tts-ptbr-v03.json": "fc2a7b0f556debc22186e98da23f38eb94be246390b9f1bdc5b81504a8d683bc",
+    "tests/test_ptbr_v03.py": "ae977dddc0ad34a657f231d46ad3294ab7ac65abe08835ac78beb0bc3e448e9a",
+    "tests/js/ptbr-v03-render.cjs": "17d0bc60c56bb77bb2689dab0a0b7f33d916108558734d8cbe806b58e2a39158",
+    "src/autoshorts/voice_director_v05.py": "01ac8c983eed9f9c66fa73e0e1d655c3ad9f81ce87dffab3a326ed46742cd66a",
+    "tests/test_voice_director_v05.py": "54781c3b9e7af76c39f0724000e86b089be1f5941c3768b07908c8ae76ab69ca",
+    "docs/voice-director-ptbr-v05.md": "a29ff4d809bb0880b1d9d3c2552159ab0292b20bebb41bd57871182be6915460"
+  },
+  "backup": "backups/voice-director-v05/20261110-132819-876210",
+  "tests": {
+    "passed": 122,
+    "failed": 0,
+    "seconds": 4.51,
+    "ruff": "passed"
+  },
+  "tts_inferences": 0,
+  "asr_inferences": 0,
+  "external_api_calls": 0,
+  "local_health_attempt": "read-only; blocked",
+  "restarts": 0,
+  "internal_pause_edits": false,
+  "limitations": [
+    "No automatic intra-block pause edits without verified alignment.",
+    "No audio equivalence claimed.",
+    "Scene boundaries remain editorial; no cross-scene synthesis regrouping.",
+    "Resident worker version unverified; manual version check/restart may be needed."
+  ],
+  "rollback": "Set only voice_director.enabled=false; keep root enabled=true; use new episode snapshots; no automated restarts."
+}

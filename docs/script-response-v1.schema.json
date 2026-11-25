@@ -1,0 +1,73 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "title",
+    "description",
+    "tags",
+    "cover_text",
+    "scenes"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "enum": [
+        1
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "cover_text": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 10
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 14,
+      "maxItems": 14,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "slot",
+          "caption"
+        ],
+        "properties": {
+          "slot": {
+            "type": "string",
+            "enum": [
+              "gancho",
+              "dentes",
+              "motor",
+              "contato",
+              "mudanca",
+              "igual",
+              "reducao",
+              "torque",
+              "conceito",
+              "carga",
+              "inversao",
+              "aplicacoes",
+              "conclusao",
+              "seguir"
+            ]
+          },
+          "caption": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

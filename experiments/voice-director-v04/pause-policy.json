@@ -1,0 +1,8 @@
+{
+  "continuidade": [80, 180],
+  "pergunta_resposta": [450, 700],
+  "descoberta": [250, 450],
+  "contraste": [180, 350],
+  "conclusao": [350, 600],
+  "observacao_visual": [600, 1000]
+}

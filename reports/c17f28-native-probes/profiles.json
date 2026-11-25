@@ -1,0 +1,3705 @@
+[
+  {
+    "slug": "grana-clara",
+    "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+    "name": "Grana Clara",
+    "namespace": "K.MPCaixaEletronicoV1",
+    "assignment_id": "C05-P1",
+    "actor_namespace": "K.MPCozyApresentadorCuriosoV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C05-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C05-grana-clara/P01-caixa-eletronico-em-corte/canal/pecas/MP-CAIXA-ELETRONICO-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-caixa-eletronico-v1.js",
+        "sha256": "1fe7ab4e85248b3419a836a5cfe8e2dfad3f0a7129b4e37f2c91d5abe4501261"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-apresentador-curioso-v1.js",
+        "sha256": "312de788cfb8aafd1758464a9bdc475a87c4458a2ad1c74372d0bf57508c9c38"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "gabinete",
+        "keys": [
+          "pecas",
+          "gabinete"
+        ],
+        "bounds": {
+          "min": [
+            -0.775000000745058,
+            0.01000000178813934,
+            -0.6125000010430813
+          ],
+          "max": [
+            0.775000000745058,
+            2.4249999986588957,
+            0.6365000004470348
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "cassetes",
+        "keys": [
+          "pecas",
+          "cassetes"
+        ],
+        "bounds": {
+          "min": [
+            -0.6209999984502792,
+            0.28000001192092894,
+            -0.6250000119209289
+          ],
+          "max": [
+            0.6209999984502792,
+            0.929999988079071,
+            0.22500001192092894
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "transporte",
+        "keys": [
+          "pecas",
+          "transporte"
+        ],
+        "bounds": {
+          "min": [
+            -0.6300000035762787,
+            0.8194999999254942,
+            -0.3950000065565109
+          ],
+          "max": [
+            0.4399999976158142,
+            1.5583710670471191,
+            0.7900005578994751
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "sensores",
+        "keys": [
+          "pecas",
+          "sensores"
+        ],
+        "bounds": {
+          "min": [
+            -0.40499999865889547,
+            1.1525000016391278,
+            -0.20500000029802323
+          ],
+          "max": [
+            0.44499999910593036,
+            1.320000000372529,
+            -0.025499999813735484
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "dispensador",
+        "keys": [
+          "pecas",
+          "dispensador"
+        ],
+        "bounds": {
+          "min": [
+            -0.43599999994039534,
+            1.3709999995678663,
+            0.5420000065565109
+          ],
+          "max": [
+            0.43599999994039534,
+            1.6080000003799797,
+            0.9639999934434891
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "limites",
+      "dimensoes",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "estado",
+      "indicadores",
+      "atualizar",
+      "aplicarIluminacao",
+      "camera",
+      "dispose"
+    ],
+    "actor_position": [
+      1.575000000745058,
+      -0.023499998807907103,
+      0.9639999934434891
+    ],
+    "width": 1.550000001490116,
+    "height": 2.4149999968707565,
+    "depth": 1.589000005364418,
+    "floor_coverage": [
+      {
+        "point": [
+          -1.4754388991933136,
+          -0.022999999701976748,
+          1.5044131519652293
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.930052281031263,
+          -0.022999999701976304,
+          0.653040356909127
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          -0.026455353812414373,
+          -0.022999999701976748,
+          4.734791739984832
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.171715547116155,
+          -0.022999999701976748,
+          4.185249014752688
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "eureca-rapida",
+    "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+    "name": "Eureca Rápida",
+    "namespace": "K.MPEscritaV1",
+    "assignment_id": "C17-P1",
+    "actor_namespace": "K.MPCozyApresentadoraCuriosaV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C17-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C17-eureca-rapida/P01-objetos-de-escrita/canal/pecas/MP-ESCRITA-V1.md",
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C17-eureca-rapida/P01-objetos-de-escrita/canal/pecas/MP-OBJETOS-DE-ESCRITA-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-escrita-v1.js",
+        "sha256": "08ae3c066c20c13423a21d2686c1b470ef62d84ba2cc8bb1d819c37af0f55277"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-objetos-de-escrita-v1.js",
+        "sha256": "d3cdc94d146d7ba43ede5def074a30511a93b665f46811154787ca190a0642ae"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-apresentadora-curiosa-v1.js",
+        "sha256": "6becc153c4730e1c9e0c34352795d4bbe6163b834161f4d017eebe37063be7f2"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "caneta",
+        "keys": [
+          "pecas",
+          "caneta"
+        ],
+        "bounds": {
+          "min": [
+            -1.8350000023841857,
+            1.0569999999552966,
+            -0.05999999642372131
+          ],
+          "max": [
+            -1.4609999984800814,
+            3.0650000023245814,
+            0.2919999992847443
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "lapiseira",
+        "keys": [
+          "pecas",
+          "lapiseira"
+        ],
+        "bounds": {
+          "min": [
+            -0.1850000023841858,
+            -0.16999999865889548,
+            -0.05999999642372131
+          ],
+          "max": [
+            0.1886083318878157,
+            3.067000000745058,
+            0.2919999992847443
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "apontador",
+        "keys": [
+          "pecas",
+          "apontador"
+        ],
+        "bounds": {
+          "min": [
+            1.1800000011920928,
+            1.0500000008940698,
+            -0.25500000834465025
+          ],
+          "max": [
+            2.140218999999165,
+            1.814000000026077,
+            1.5974999998509885
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "aplicarIluminacao",
+      "atualizar",
+      "camera",
+      "indicadores",
+      "dispose"
+    ],
+    "actor_position": [
+      2.940218999999165,
+      0,
+      1.5974999998509885
+    ],
+    "width": 3.975219002383351,
+    "height": 3.2369999994039533,
+    "depth": 1.8525000081956386,
+    "floor_coverage": [
+      {
+        "point": [
+          -1.6074592134989363,
+          -0.002999999701977174,
+          3.049716328405262
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.8248895779729555,
+          -0.002999999701977174,
+          1.9416291305372884
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.2784362789122672,
+          -0.002999999701977174,
+          7.254150835165876
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.139421558438658,
+          -0.002999999701977174,
+          6.538904515284278
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "lente-aberta",
+    "channel_id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+    "name": "Lente Aberta",
+    "namespace": "K.MPOpticaV1",
+    "assignment_id": "C09-P1",
+    "actor_namespace": "K.MPCozyEspecialistaOpticaV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C09-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P01-bancada-optica/canal/pecas/MP-OPTICA-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-optica-v1.js",
+        "sha256": "36de9317213f6c794a68188af63ca867d5a4cdeac7796ee8b3ae8d6fc2c169ae"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-especialista-optica-v1.js",
+        "sha256": "2813a7f1750879c18b2c910e7f6a72271a01cbe22a5ff782531f8798b062ee64"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "mesa",
+        "keys": [
+          "pecas",
+          "mesa"
+        ],
+        "bounds": {
+          "min": [
+            -1.434999942779541,
+            0.01199999995529652,
+            -0.5849999785423279
+          ],
+          "max": [
+            1.434999942779541,
+            0.8910000001490116,
+            0.5849999785423279
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "fonte",
+        "keys": [
+          "pecas",
+          "fonte"
+        ],
+        "bounds": {
+          "min": [
+            -1.2375000017881395,
+            0.8329999992996454,
+            -0.1264999955892563
+          ],
+          "max": [
+            -0.9439999999525026,
+            1.5455000000223518,
+            0.1264999955892563
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "objeto",
+        "keys": [
+          "pecas",
+          "objeto"
+        ],
+        "bounds": {
+          "min": [
+            -0.9974999964237213,
+            0.8329999992996454,
+            -0.12150000035762787
+          ],
+          "max": [
+            -0.8020000006705523,
+            1.7500000018179416,
+            0.12150000035762787
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "lente",
+        "keys": [
+          "pecas",
+          "lente"
+        ],
+        "bounds": {
+          "min": [
+            -0.13249999284744263,
+            0.8329999992996454,
+            -0.23800000548362732
+          ],
+          "max": [
+            0.13249999284744263,
+            1.6875973463058471,
+            0.23800000548362732
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "anteparo",
+        "keys": [
+          "pecas",
+          "anteparo"
+        ],
+        "bounds": {
+          "min": [
+            0.32250000238418575,
+            0.8329999992996454,
+            -0.3030000003799796
+          ],
+          "max": [
+            0.5774999976158142,
+            1.8310000003799796,
+            0.3030000003799796
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "focos",
+        "keys": [
+          "pecas",
+          "focos"
+        ],
+        "bounds": {
+          "min": [
+            -0.625000000372529,
+            0.8490000000596046,
+            -0.22500000014901161
+          ],
+          "max": [
+            0.625000000372529,
+            0.9519999994337559,
+            -0.1549999998509884
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "pecas",
+      "unidade",
+      "versao",
+      "cameras",
+      "limites",
+      "dimensoes",
+      "ancoras",
+      "fisica",
+      "configurar",
+      "atualizar",
+      "aplicarIluminacao",
+      "camera",
+      "dispose"
+    ],
+    "actor_position": [
+      2.234999942779541,
+      -0.08347999839663504,
+      0.7
+    ],
+    "width": 2.869999885559082,
+    "height": 1.8190000004246831,
+    "depth": 1.1699999570846558,
+    "floor_coverage": [
+      {
+        "point": [
+          -1.2203407578607033,
+          -0.08299999925494195,
+          1.7017299107916424
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.8775853326025609,
+          -0.0829999992549415,
+          0.9272483881758262
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.09777862414028915,
+          -0.08299999925494195,
+          4.640358607883065
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.097422911821187,
+          -0.08299999925494195,
+          4.140447535962838
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "motor-aberto",
+    "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+    "name": "Motor Aberto",
+    "namespace": "K.MPMotorV1",
+    "assignment_id": "C10-P1",
+    "actor_namespace": "K.MPCozyMecanicaManutencaoV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C10-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C10-motor-aberto/P01-motor-de-combustao-em-corte/canal/pecas/MP-MOTOR-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-motor-v1.js",
+        "sha256": "83d391c24a6e27dbbc8d848ffc8c0b5fd4123b2e167d0174b7f18463f94d416b"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-mecanica-manutencao-v1.js",
+        "sha256": "602e6cb70fe3e139e68192902ff6119a75f2ee3e73e51f8855ccfe445230c03d"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "motor",
+        "keys": [
+          "pecas",
+          "motor"
+        ],
+        "bounds": {
+          "min": [
+            -1.3392449712753296,
+            1.0600000013411046,
+            -0.35999998688697815
+          ],
+          "max": [
+            0.8188780450820923,
+            2.940000001490116,
+            0.5999999995529651
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "base",
+        "keys": [
+          "pecas",
+          "base"
+        ],
+        "bounds": {
+          "min": [
+            -1.3392449712753296,
+            1.0600000013411046,
+            -0.35999998688697815
+          ],
+          "max": [
+            0.8188780450820923,
+            2.940000001490116,
+            0.5999999995529651
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "pistao",
+        "keys": [
+          "pecas",
+          "pistao"
+        ],
+        "bounds": {
+          "min": [
+            -0.5840000009536743,
+            2.2375000029802323,
+            -0.0540000009536743
+          ],
+          "max": [
+            0.06400000095367431,
+            2.4865000001862647,
+            0.5940000009536743
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "biela",
+        "keys": [
+          "pecas",
+          "biela"
+        ],
+        "bounds": {
+          "min": [
+            -0.36000000149011613,
+            1.669999998509884,
+            0.23999999850988385
+          ],
+          "max": [
+            -0.1599999985098839,
+            2.436999997496605,
+            0.4400000014901161
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "virabrequim",
+        "keys": [
+          "pecas",
+          "virabrequim"
+        ],
+        "bounds": {
+          "min": [
+            -0.6359999871253967,
+            1.2040000128746033,
+            -0.2259999984502793
+          ],
+          "max": [
+            0.11599998712539672,
+            1.9559999871253968,
+            0.597000002861023
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "admissao",
+        "keys": [
+          "pecas",
+          "admissao"
+        ],
+        "bounds": {
+          "min": [
+            -0.5670000028610229,
+            2.584000000059605,
+            0.09799999713897706
+          ],
+          "max": [
+            -0.372999997138977,
+            2.860000005364418,
+            0.29200000286102296
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "escape",
+        "keys": [
+          "pecas",
+          "escape"
+        ],
+        "bounds": {
+          "min": [
+            -0.14700000286102297,
+            2.584000000059605,
+            0.09799999713897706
+          ],
+          "max": [
+            0.04700000286102293,
+            2.860000005364418,
+            0.29200000286102296
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "camara",
+        "keys": [
+          "pecas",
+          "camara"
+        ],
+        "bounds": {
+          "min": [
+            -0.3559999978542328,
+            2.434000002145767,
+            0.17400000214576722
+          ],
+          "max": [
+            -0.1640000021457672,
+            2.6259999978542328,
+            0.3659999978542328
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "gases",
+        "keys": [
+          "pecas",
+          "gases"
+        ],
+        "bounds": {
+          "min": [
+            -1.3070000007003546,
+            2.5719999991357327,
+            0.3133704179525375
+          ],
+          "max": [
+            0.6880000008642674,
+            2.8670000007003544,
+            0.36662958204746243
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "unidade",
+      "versao",
+      "limites",
+      "dimensoes",
+      "pecas",
+      "ancoras",
+      "cameras",
+      "estado",
+      "indicadores",
+      "atualizar",
+      "aplicarIluminacao",
+      "camera",
+      "dispose"
+    ],
+    "actor_position": [
+      1.6188780450820923,
+      -0.023445000545382504,
+      0.8200000063329934
+    ],
+    "width": 2.158123016357422,
+    "height": 1.8800000001490114,
+    "depth": 0.9599999864399433,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.521642322018551,
+          -0.023000001341104692,
+          -1.2116259395702613
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.1085739084682609,
+          -0.023000001341104692,
+          -2.1191799971919636
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          -0.9770417619891538,
+          -0.023000001341104692,
+          2.2319221890942256
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.366184298402081,
+          -0.023000001341104692,
+          1.646115673996417
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "energia-em-giro",
+    "channel_id": "8da4d031-8e02-5c10-a725-381290b6b16a",
+    "name": "Energia em Giro",
+    "namespace": "K.MPHidreletricaV1",
+    "assignment_id": "C06-P1",
+    "actor_namespace": "K.MPCozyEngenheiroMecanicoV1",
+    "environment_mode": "outdoor",
+    "registry_resource": "C06-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C06-energia-em-giro/P01-hidreletrica-seccionada/canal/pecas/MP-HIDRELETRICA-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-hidreletrica-v1.js",
+        "sha256": "ca1e1f957a5c14bd961f3d0428d142f2d222a41b55d8221e05f85ed9e41db932"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-engenheiro-mecanico-v1.js",
+        "sha256": "a12856dd29830e9e7d53583c63477978a7cab49ae1fbff4cdaca878b69cf7491"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "fundacao",
+        "keys": [
+          "pecas",
+          "fundacao"
+        ],
+        "bounds": {
+          "min": [
+            -4.300000190734863,
+            -0.05499998807907103,
+            -1.169999976158142
+          ],
+          "max": [
+            4.300000190734863,
+            1.4200000059604645,
+            1.0500000238418579
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "reservatorio",
+        "keys": [
+          "pecas",
+          "reservatorio"
+        ],
+        "bounds": {
+          "min": [
+            -4.17,
+            0.6749999713897705,
+            -1.025000011920929
+          ],
+          "max": [
+            -1.7819999998509883,
+            3.37999999961257,
+            0.8435000003501772
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "conduto",
+        "keys": [
+          "pecas",
+          "conduto"
+        ],
+        "bounds": {
+          "min": [
+            -2.3549697399139404,
+            0.7200000011920928,
+            0.45999999821186066
+          ],
+          "max": [
+            0.060000005364418046,
+            2.8249999928474425,
+            0.8277265387028456
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "turbina",
+        "keys": [
+          "pecas",
+          "turbina"
+        ],
+        "bounds": {
+          "min": [
+            -0.12,
+            0.7299999999999999,
+            0.13499998688697812
+          ],
+          "max": [
+            1.3199999999999998,
+            2.074823956489563,
+            1.117315738797188
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "gerador",
+        "keys": [
+          "pecas",
+          "gerador"
+        ],
+        "bounds": {
+          "min": [
+            0.09999999999999998,
+            0.7200000017881394,
+            -0.8749999940395355
+          ],
+          "max": [
+            1.1,
+            1.9147212423590287,
+            0.6350000190734864
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "fuga",
+        "keys": [
+          "pecas",
+          "fuga"
+        ],
+        "bounds": {
+          "min": [
+            0.10999999046325692,
+            0.5099999994039536,
+            -0.05999997615814212
+          ],
+          "max": [
+            2.5900000095367433,
+            1.0500000029802323,
+            1.239999976158142
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "fluxo",
+        "keys": [
+          "pecas",
+          "fluxo"
+        ],
+        "bounds": {
+          "min": [
+            -2.382999999821186,
+            1.003930947967144,
+            0.5970000001788139
+          ],
+          "max": [
+            -0.25532129824271865,
+            2.679751111179333,
+            0.6629999998211861
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "jato",
+        "keys": [
+          "pecas",
+          "jato"
+        ],
+        "bounds": {
+          "min": [
+            -0.1273000005632639,
+            0.9980000257492065,
+            0.5879999995231628
+          ],
+          "max": [
+            0.6000000238418579,
+            1.0820000171661377,
+            0.671999990940094
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "fios",
+        "keys": [
+          "pecas",
+          "fios"
+        ],
+        "bounds": {
+          "min": [
+            0.8667827844619751,
+            1.135777473449707,
+            -0.8985924124717712
+          ],
+          "max": [
+            2.7905540466308594,
+            1.8588745594024658,
+            0.26049157977104187
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "camera",
+      "atualizar",
+      "aplicarIluminacao",
+      "dispose",
+      "leituras",
+      "estado",
+      "cameras"
+    ],
+    "actor_position": [
+      5.160000228881836,
+      -0.013487498830258852,
+      1.239999976158142
+    ],
+    "width": 8.600000381469727,
+    "height": 3.434999987691641,
+    "depth": 2.409999952316284,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.2241469061333268,
+          -0.01299999970197696,
+          7.447847220225675
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.450881256106219,
+          -0.01299999970197696,
+          5.529090179665886
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.0414582382871425,
+          -0.01299999970197696,
+          14.728220395677855
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.995522917124412,
+          -0.01299999970197696,
+          13.489704225968477
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "voo-por-dentro",
+    "channel_id": "6b731389-e4fc-5751-a4b8-6031a2e91878",
+    "name": "Voo por Dentro",
+    "namespace": "K.MPAviacaoV1",
+    "assignment_id": "C12-P1",
+    "actor_namespace": "K.MPCozyPilotoAeronauticoV1",
+    "environment_mode": "outdoor",
+    "registry_resource": "C12-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C12-voo-por-dentro/P01-hangar-e-aviao-seccionado/canal/pecas/MP-AVIACAO-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-aviacao-v1.js",
+        "sha256": "35e11569c5195f3ee9992d8c6ec029664519a998c3d823f428252c48c9a2c617"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-piloto-aeronautico-v1.js",
+        "sha256": "9a8b6cc1dfc40ddd51045180ad2fbec894a0738b03b2979a740450678a15e413"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "hangar",
+        "keys": [
+          "pecas",
+          "hangar"
+        ],
+        "bounds": {
+          "min": [
+            -3.1500000953674316,
+            -0.14000000029802323,
+            -2.950000047683716
+          ],
+          "max": [
+            3.1500000953674316,
+            3.950000000298023,
+            2.950000047683716
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "aviao",
+        "keys": [
+          "pecas",
+          "aviao"
+        ],
+        "bounds": {
+          "min": [
+            -1.7929999986588954,
+            0.002999994754791402,
+            -1.7599999904632568
+          ],
+          "max": [
+            1.924999998807907,
+            2.107500000447035,
+            1.7599999904632568
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "fuselagem",
+        "keys": [
+          "pecas",
+          "fuselagem"
+        ],
+        "bounds": {
+          "min": [
+            -1.6299999713897706,
+            0.9650000107288361,
+            -0.3651999980211258
+          ],
+          "max": [
+            1.5899999982118607,
+            1.7809999978542328,
+            0.3651999980211258
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "cabine",
+        "keys": [
+          "pecas",
+          "cabine"
+        ],
+        "bounds": {
+          "min": [
+            -0.4900000017881393,
+            1.077500001192093,
+            -0.25
+          ],
+          "max": [
+            0.7060000003725291,
+            1.5199999928474426,
+            0.25
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "asas",
+        "keys": [
+          "pecas",
+          "asas"
+        ],
+        "bounds": {
+          "min": [
+            -0.7950000014901161,
+            1.172700774750206,
+            -1.7599999904632568
+          ],
+          "max": [
+            0.25999999046325684,
+            1.4790000000521542,
+            1.7599999904632568
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "cauda",
+        "keys": [
+          "pecas",
+          "cauda"
+        ],
+        "bounds": {
+          "min": [
+            -1.7929999986588954,
+            1.3674999994039536,
+            -0.8199999928474426
+          ],
+          "max": [
+            -1.2000000476837158,
+            2.050000023841858,
+            0.8199999928474426
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "leme",
+        "keys": [
+          "pecas",
+          "leme"
+        ],
+        "bounds": {
+          "min": [
+            -1.7929999986588954,
+            1.519999997019768,
+            -0.02500000037252903
+          ],
+          "max": [
+            -1.6730000013411044,
+            1.9200000029802324,
+            0.02500000037252903
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "trem",
+        "keys": [
+          "pecas",
+          "trem"
+        ],
+        "bounds": {
+          "min": [
+            -0.6254019600152969,
+            0.002999994754791402,
+            -0.8160000017285347
+          ],
+          "max": [
+            1.115401960015297,
+            1.0060982486273664,
+            0.830322040043854
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "helice",
+        "keys": [
+          "pecas",
+          "helice"
+        ],
+        "bounds": {
+          "min": [
+            1.545,
+            0.5324999995529652,
+            -0.12999999523162842
+          ],
+          "max": [
+            1.924999998807907,
+            2.107500000447035,
+            0.12999999523162842
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "indicadores",
+      "atualizar",
+      "camera",
+      "aplicarIluminacao",
+      "dispose"
+    ],
+    "actor_position": [
+      3.9500000953674315,
+      0,
+      2.950000047683716
+    ],
+    "width": 6.300000190734863,
+    "height": 4.090000000596047,
+    "depth": 5.900000095367432,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.433427220652656,
+          -0.002999999701977174,
+          6.032088164399319
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.985771389704985,
+          -0.002999999701976286,
+          4.177288511810001
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.7233264273224478,
+          -0.002999999701977174,
+          13.069786711480491
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.512258663647441,
+          -0.002999999701977174,
+          11.872553652399183
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "casa-em-corte",
+    "channel_id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+    "name": "Casa em Corte",
+    "namespace": "K.MPCasaModularV1",
+    "assignment_id": "C04-P1",
+    "actor_namespace": "K.MPCozyEngenheiraCivilV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C04-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C04-casa-em-corte/P01-casa-modular-seccionada/canal/pecas/MP-CASA-MODULAR-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-casa-modular-v1.js",
+        "sha256": "71f312ddfc700a70b18700dd2d008be85848dd837531e9dd98b2a78a623aff3b"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-engenheira-civil-v1.js",
+        "sha256": "408cf0ff38ab3f5186755a4fffa0e582f605fab2c1e543aa35ef48227560cb43"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "fundacoes",
+        "keys": [
+          "pecas",
+          "fundacoes"
+        ],
+        "bounds": {
+          "min": [
+            -3.515000104904175,
+            -0.8549999976158142,
+            -3.0299999713897705
+          ],
+          "max": [
+            3.515000104904175,
+            0.05999999940395355,
+            3.0299999713897705
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "laje",
+        "keys": [
+          "pecas",
+          "laje"
+        ],
+        "bounds": {
+          "min": [
+            -2.7699999809265137,
+            -0.20000000149011612,
+            -2.2300000190734863
+          ],
+          "max": [
+            2.7699999809265137,
+            0.1785000000130385,
+            2.2300000190734863
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "paredes",
+        "keys": [
+          "pecas",
+          "paredes"
+        ],
+        "bounds": {
+          "min": [
+            -2.8149999967217445,
+            0.13999994754791256,
+            -2.3200000014901163
+          ],
+          "max": [
+            2.83550000089407,
+            2.890000001490116,
+            2.319999997317791
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "cobertura",
+        "keys": [
+          "pecas",
+          "cobertura"
+        ],
+        "bounds": {
+          "min": [
+            -2.9629549606895513,
+            2.784735292705368,
+            -2.4649999141693115
+          ],
+          "max": [
+            2.9629549606895513,
+            4.1301602673700115,
+            2.4649999141693115
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "mobiliario",
+        "keys": [
+          "pecas",
+          "mobiliario"
+        ],
+        "bounds": {
+          "min": [
+            -2.0700000214576724,
+            0.15000000357627874,
+            -2.007000000923872
+          ],
+          "max": [
+            -0.4899999785423279,
+            1.8150000017881394,
+            -0.9550000131130219
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "cameras",
+      "ancoras",
+      "pecas",
+      "estado",
+      "indicadores",
+      "atualizar",
+      "camera",
+      "aplicarIluminacao",
+      "dispose"
+    ],
+    "actor_position": [
+      4.315000104904175,
+      -0.36344749562352896,
+      3.0299999713897705
+    ],
+    "width": 7.03000020980835,
+    "height": 4.985160264985826,
+    "depth": 6.059999942779541,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.5704770539391095,
+          -0.3629999964237207,
+          6.784938191044265
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.460980078673011,
+          -0.3629999964237207,
+          4.777073907891332
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.846783075279447,
+          -0.3629999964237207,
+          14.40341252521554
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          6.030914945443051,
+          -0.3629999964237207,
+          13.107379557674575
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "campo-em-camadas",
+    "channel_id": "d67bbadd-70d0-59ef-ad44-dace633f1d99",
+    "name": "Campo em Camadas",
+    "namespace": "K.MPSoloAgricolaV1",
+    "assignment_id": "C18-P1",
+    "actor_namespace": "K.MPCozyAgricultorV1",
+    "environment_mode": "outdoor",
+    "registry_resource": "C18-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C18-campo-em-camadas/P01-solo-agricola-em-corte/canal/pecas/MP-SOLO-AGRICOLA-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-solo-agricola-v1.js",
+        "sha256": "1a4cf174336313a25f798f8d90554c71b558f74a936c86746a2ce25fbeea8407"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-agricultor-v1.js",
+        "sha256": "47ee3a103238d10a6b5e2e6f6bd3c656506e6628804fa17e2183513c25673629"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "solo",
+        "keys": [
+          "pecas",
+          "solo"
+        ],
+        "bounds": {
+          "min": [
+            -1.7439850675346527,
+            0.6463195942952337,
+            -0.6000000071525574
+          ],
+          "max": [
+            1.7883087900608365,
+            2.9833101349328373,
+            0.5563999980688095
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "raizes",
+        "keys": [
+          "pecas",
+          "raizes"
+        ],
+        "bounds": {
+          "min": [
+            -1.5053938809106648,
+            1.3980059623718262,
+            0.3836000019311905
+          ],
+          "max": [
+            1.5511037111282349,
+            2.9833101349328373,
+            0.5563999980688095
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "agua",
+        "keys": [
+          "pecas",
+          "agua"
+        ],
+        "bounds": {
+          "min": [
+            -1.684999942779541,
+            1.0000000059604646,
+            -0.0799999986588955
+          ],
+          "max": [
+            2.2700000023841858,
+            3.2485000000149014,
+            0.7174305903632117
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "atualizar",
+      "indicadores",
+      "camera",
+      "aplicarIluminacao",
+      "dispose"
+    ],
+    "actor_position": [
+      3.0700000023841856,
+      0,
+      0.758715291605327
+    ],
+    "width": 4.013985069918839,
+    "height": 2.602180405719668,
+    "depth": 1.3174305975157692,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.006809431802415,
+          0.001999997615814486,
+          1.084293420475685
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.7484120862112578,
+          0.001999997615814486,
+          -0.10451195902773236
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.01646338542113801,
+          0.001999997615814486,
+          5.5949983262121314
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.085856026654691,
+          0.001999997615814486,
+          4.8276501659037425
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "fabrica-aberta",
+    "channel_id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+    "name": "Fábrica Aberta",
+    "namespace": "K.MPUsinagemV1",
+    "assignment_id": "C15-P1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C15-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C15-fabrica-aberta/P01-maquinas-ferramenta/canal/pecas/MP-MAQUINAS-FERRAMENTA-V1.md",
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C15-fabrica-aberta/P01-maquinas-ferramenta/canal/pecas/MP-USINAGEM-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-maquinas-ferramenta-v1.js",
+        "sha256": "9c86cc10e9dcb543691ec4adad2b6ed7e881ee4f223183fb21f8f2827111e2bc"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-usinagem-v1.js",
+        "sha256": "390e054c281cdffdf88175723edf1737ab9243961c909d281116f47770778d53"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-operadora-industrial-v1.js",
+        "sha256": "0129c944a7daf7ae019b920379ea4fd7c3f7f28ed9744b050643dd33b40096ff"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "torno",
+        "keys": [
+          "pecas",
+          "torno"
+        ],
+        "bounds": {
+          "min": [
+            -3.8599999523162842,
+            0.8399999976158141,
+            -0.39499999046325684
+          ],
+          "max": [
+            -0.2600000476837159,
+            2.7399999928474426,
+            0.9509999997168779
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "fresadora",
+        "keys": [
+          "pecas",
+          "fresadora"
+        ],
+        "bounds": {
+          "min": [
+            0.3019999980926513,
+            0.8499999856948852,
+            -0.5750000071525574
+          ],
+          "max": [
+            3.4249999475479127,
+            3.3099999982118606,
+            1.0350000071525574
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "aplicarIluminacao",
+      "atualizar",
+      "camera",
+      "indicadores",
+      "dispose"
+    ],
+    "actor_position": [
+      4.2249999475479125,
+      0,
+      1.0350000071525574
+    ],
+    "width": 7.2849998998641965,
+    "height": 2.4700000005960465,
+    "depth": 1.6100000143051147,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.7889994143411583,
+          -0.0030000023841862955,
+          4.889948344735952
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.244386935100669,
+          -0.0030000023841854073,
+          3.1316017573755808
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.2035971155889813,
+          -0.0030000023841854073,
+          11.561673350644693
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.743495882060536,
+          -0.0030000023841854073,
+          10.42669865902686
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "colheita-3d",
+    "channel_id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+    "name": "Colheita 3D",
+    "namespace": "K.MPTalhaoV1",
+    "assignment_id": "C03-P1",
+    "actor_namespace": "K.MPCozyAgricultorV1",
+    "environment_mode": "outdoor",
+    "registry_resource": "C03-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C03-colheita-3d/P01-talhao-mecanizado/canal/pecas/MP-TALHAO-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-talhao-v1.js",
+        "sha256": "dd0e0fd8a900f92e3effe8e8e651fa2227e91b759f3150fb56d78b1351cf5070"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-agricultor-v1.js",
+        "sha256": "47ee3a103238d10a6b5e2e6f6bd3c656506e6628804fa17e2183513c25673629"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "status": "BLOCKED",
+    "error": "page.evaluate: Error: Ambiguous floor levels; pass one floor mesh explicitly\n    at floorInfo (<anonymous>:9978:10)\n    at Object.create (<anonymous>:10024:18)\n    at eval (eval at evaluate (:370:30), <anonymous>:20:36)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)",
+    "errors": []
+  },
+  {
+    "slug": "prato-limpo",
+    "channel_id": "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0",
+    "name": "Prato Limpo",
+    "namespace": "K.MPLeiteV1",
+    "assignment_id": "C14-P1",
+    "actor_namespace": "K.MPCozyTecnicoAlimentosV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C14-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C14-prato-limpo/P01-processamento-de-leite/canal/pecas/MP-LEITE-V1.md",
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C14-prato-limpo/P01-processamento-de-leite/canal/pecas/MP-PROCESSAMENTO-LEITE-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-leite-v1.js",
+        "sha256": "e43d4e869dd762c57eb0501dd017dfb6167a1dee2034ac1d990b795bc7fc1e63"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-processamento-leite-v1.js",
+        "sha256": "e698bff362ce3a2710051ff078059c134af87b82ba1f67ebfff91da54a4201ad"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-tecnico-alimentos-v1.js",
+        "sha256": "a8ed384416bda8c2c0c9dbe30dfd2fe04e0f3e37f002d4c48a843b295245930a"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "tanqueEntrada",
+        "keys": [
+          "pecas",
+          "tanqueEntrada"
+        ],
+        "bounds": {
+          "min": [
+            -3.357000014781952,
+            0.8919999982118607,
+            -0.6370000147819519
+          ],
+          "max": [
+            -2.460000002682209,
+            2.3819999998807906,
+            0.1990000003799796
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "bomba",
+        "keys": [
+          "pecas",
+          "bomba"
+        ],
+        "bounds": {
+          "min": [
+            -2.239999998807907,
+            0.9144999985098838,
+            -0.059999993443489
+          ],
+          "max": [
+            -1.5469999980926512,
+            1.6350000019073487,
+            0.5149999994039536
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "homogeneizador",
+        "keys": [
+          "pecas",
+          "homogeneizador"
+        ],
+        "bounds": {
+          "min": [
+            -1.4250000131130218,
+            0.8894999985098839,
+            -0.14499998807907105
+          ],
+          "max": [
+            -0.5149999868869781,
+            1.8620000014901161,
+            0.6207975431084634
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "aquecedor",
+        "keys": [
+          "pecas",
+          "aquecedor"
+        ],
+        "bounds": {
+          "min": [
+            -0.00999998569488525,
+            0.8955000005364419,
+            -0.325
+          ],
+          "max": [
+            0.7699999856948853,
+            2.0594999998509884,
+            0.425
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "retencao",
+        "keys": [
+          "pecas",
+          "retencao"
+        ],
+        "bounds": {
+          "min": [
+            0.9049999916553497,
+            1.485000010728836,
+            -1.1449999988079071
+          ],
+          "max": [
+            1.5750000083446503,
+            2.2799999952316283,
+            -0.45500000119209294
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "resfriador",
+        "keys": [
+          "pecas",
+          "resfriador"
+        ],
+        "bounds": {
+          "min": [
+            1.5800000143051147,
+            0.8955000005364419,
+            -0.325
+          ],
+          "max": [
+            2.359999985694885,
+            2.0594999998509884,
+            0.425
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "tanqueSaida",
+        "keys": [
+          "pecas",
+          "tanqueSaida"
+        ],
+        "bounds": {
+          "min": [
+            2.460000002682209,
+            0.8919999982118607,
+            -0.6370000147819519
+          ],
+          "max": [
+            3.357000014781952,
+            2.3819999998807906,
+            0.1990000003799796
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "tubulacoes",
+        "keys": [
+          "pecas",
+          "tubulacoes"
+        ],
+        "bounds": {
+          "min": [
+            -2.51799999833107,
+            1.3140000016689302,
+            -0.8551612786948681
+          ],
+          "max": [
+            2.51799999833107,
+            2.21799999833107,
+            0.4151612786948681
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "indicadores",
+        "keys": [
+          "pecas",
+          "indicadores"
+        ],
+        "bounds": {
+          "min": [
+            -3.260000001192093,
+            1.1099999985098838,
+            1.3675000011920928
+          ],
+          "max": [
+            3.2400000011920924,
+            1.310000001490116,
+            1.4656407074332238
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "modelo",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "aplicarIluminacao",
+      "atualizar",
+      "camera",
+      "indicadores",
+      "dispose"
+    ],
+    "actor_position": [
+      4.157000014781952,
+      0,
+      1.4656407074332238
+    ],
+    "width": 6.714000029563904,
+    "height": 1.4925000013709067,
+    "depth": 2.610640706241131,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.0965823650712414,
+          -0.002999999254940988,
+          5.50006338029284
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.362745863759436,
+          -0.0029999992549418764,
+          3.8852313230852467
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.6517613605386163,
+          -0.0029999992549418764,
+          11.627248711023588
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.821118026212259,
+          -0.0029999992549418764,
+          10.58490954460523
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "do-fundo-da-terra",
+    "channel_id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+    "name": "Do Fundo da Terra",
+    "namespace": "K.MPGeologiaV1",
+    "assignment_id": "C08-P1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "environment_mode": "outdoor",
+    "registry_resource": "C08-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P01-terreno-geologico-em-corte/canal/pecas/MP-GEOLOGIA-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-geologia-v1.js",
+        "sha256": "0ec62e92801b4e5eed088e3142ddc8666df6ba54d3cc1b5f38f9cd00fa77bc7c"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-geologa-v1.js",
+        "sha256": "2fa17e3ccf1737d6435c33fa82b18647cd5f11c524fc4984ce6b99ed1891f204"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "terreno",
+        "keys": [
+          "pecas",
+          "terreno"
+        ],
+        "bounds": {
+          "min": [
+            -1.5508408546447754,
+            0.4750000000000001,
+            -0.7599999904632568
+          ],
+          "max": [
+            1.5523346662521362,
+            2.296520168955528,
+            0.8330427980422974
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "falha",
+        "keys": [
+          "pecas",
+          "falha"
+        ],
+        "bounds": {
+          "min": [
+            0.10799999848008157,
+            0.4750000000000001,
+            -0.7599999904632568
+          ],
+          "max": [
+            0.17200000151991846,
+            2.225,
+            0.8330427980422974
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "indicadores",
+      "atualizar",
+      "camera",
+      "aplicarIluminacao",
+      "dispose"
+    ],
+    "actor_position": [
+      2.352334666252136,
+      -0.013465000956654545,
+      0.8330427980422974
+    ],
+    "width": 3.1031755208969116,
+    "height": 1.8215201689555278,
+    "depth": 1.5930427885055543,
+    "floor_coverage": [
+      {
+        "point": [
+          -1.6543370360906775,
+          -0.01300000178813887,
+          1.3334717676847898
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.071444672837663,
+          -0.013000001788139315,
+          0.40202634045274976
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          -0.06907485092704446,
+          -0.013000001788139759,
+          4.8676713351502645
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.335836658853494,
+          -0.013000001788139315,
+          4.266443457705129
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "estrutura-viva",
+    "channel_id": "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91",
+    "name": "Estrutura Viva",
+    "namespace": "K.MPEstruturasV1",
+    "assignment_id": "C13-P1",
+    "actor_namespace": "K.MPCozyProfissionalConstrucaoV1",
+    "environment_mode": "outdoor",
+    "registry_resource": "C13-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C13-estrutura-viva/P01-laboratorio-de-cargas/canal/pecas/MP-ESTRUTURAS-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-estruturas-v1.js",
+        "sha256": "fec16669a6e963ca9274f6f9bfa93a01707f1f932993ee5e0f2b22d93ac00456"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-profissional-construcao-v1.js",
+        "sha256": "5a4ed9834623bc6f7c779e044a59ae1da7cceeba0c3503a9adad5e1bb967e219"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "laboratorio",
+        "keys": [
+          "pecas",
+          "laboratorio"
+        ],
+        "bounds": {
+          "min": [
+            -3.25,
+            -0.11999999865889549,
+            -2.3499999046325684
+          ],
+          "max": [
+            3.25,
+            3.5,
+            2.3499999046325684
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "viga",
+        "keys": [
+          "pecas",
+          "viga"
+        ],
+        "bounds": {
+          "min": [
+            -1.5399999618530273,
+            1.699999999254942,
+            0.32000000067055223
+          ],
+          "max": [
+            1.5399999618530273,
+            1.800000000745058,
+            0.38299999982118604
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "apoioEsquerdo",
+        "keys": [
+          "pecas",
+          "apoioEsquerdo"
+        ],
+        "bounds": {
+          "min": [
+            -1.609999993443489,
+            0.8344999991059303,
+            0.1349999964237213
+          ],
+          "max": [
+            -1.1900000065565108,
+            1.7390000008940696,
+            0.5650000035762787
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "apoioDireito",
+        "keys": [
+          "pecas",
+          "apoioDireito"
+        ],
+        "bounds": {
+          "min": [
+            1.1900000065565108,
+            0.8344999991059303,
+            0.1349999964237213
+          ],
+          "max": [
+            1.609999993443489,
+            1.7000000001899898,
+            0.5650000035762787
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "prensa",
+        "keys": [
+          "pecas",
+          "prensa"
+        ],
+        "bounds": {
+          "min": [
+            -2.3299999237060547,
+            0.8264999999254942,
+            0.14999999701976774
+          ],
+          "max": [
+            2.3299999237060547,
+            2.6750000014901163,
+            0.8050000008940696
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "pilar",
+        "keys": [
+          "pecas",
+          "pilar"
+        ],
+        "bounds": {
+          "min": [
+            1.8350000035762788,
+            0.847999999627471,
+            -0.9349999994039535
+          ],
+          "max": [
+            2.5365739551186564,
+            1.9829999976158144,
+            -0.40999999970197676
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "indicadores",
+        "keys": [
+          "pecas",
+          "indicadores"
+        ],
+        "bounds": {
+          "min": [
+            -1.4750000029802321,
+            0.93730615395301,
+            -1.2650000017881393
+          ],
+          "max": [
+            2.380000004172325,
+            2.060000004172325,
+            0.8909999999403954
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "modelo",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "atualizar",
+      "camera",
+      "aplicarIluminacao",
+      "indicadores",
+      "dispose"
+    ],
+    "actor_position": [
+      4.05,
+      0,
+      2.3499999046325684
+    ],
+    "width": 6.5,
+    "height": 3.6199999986588955,
+    "depth": 4.699999809265137,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.1909747178037415,
+          -0.0030000013411051185,
+          6.122449928243892
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.814365893706329,
+          -0.0030000013411042303,
+          4.371114775366461
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.7896887867181519,
+          -0.0030000013411042303,
+          12.767571326477464
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.311484635943979,
+          -0.0030000013411042303,
+          11.637122364171061
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "canos-e-fluxos",
+    "channel_id": "dbe07196-ee08-5f21-ba55-54912b12a32e",
+    "name": "Canos e Fluxos",
+    "namespace": "K.MPFluxosV1",
+    "assignment_id": "C02-P1",
+    "actor_namespace": "K.MPCozyEngenheiraCivilV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C02-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C02-canos-e-fluxos/P01-circuito-hidraulico-transparente/canal/pecas/MP-FLUXOS-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-fluxos-v1.js",
+        "sha256": "03fa18592daafa0414fc777c2a38b97263e817decf756839f467a2559a99cecb"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-engenheira-civil-v1.js",
+        "sha256": "408cf0ff38ab3f5186755a4fffa0e582f605fab2c1e543aa35ef48227560cb43"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "bomba",
+        "keys": [
+          "pecas",
+          "bomba"
+        ],
+        "bounds": {
+          "min": [
+            -1.840000001192093,
+            0.9849999998509884,
+            -0.5424999998509884
+          ],
+          "max": [
+            -1.2799999988079072,
+            1.5650000047683716,
+            0.3150000001490116
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "valvula",
+        "keys": [
+          "pecas",
+          "valvula"
+        ],
+        "bounds": {
+          "min": [
+            0.29150000080466265,
+            1.5100000023841857,
+            -0.039999997615814215
+          ],
+          "max": [
+            0.7540000014007091,
+            2.124000001400709,
+            0.3559999957084656
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "valvulaDesvio",
+        "keys": [
+          "pecas",
+          "valvulaDesvio"
+        ],
+        "bounds": {
+          "min": [
+            0.18452742486861373,
+            2.1500000023841856,
+            -0.039999997615814215
+          ],
+          "max": [
+            0.6154725751313863,
+            2.975472575131386,
+            0.3559999957084656
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "manometro",
+        "keys": [
+          "pecas",
+          "manometro"
+        ],
+        "bounds": {
+          "min": [
+            -1.0269999998807906,
+            1.9830000001192092,
+            0.35000000089406963
+          ],
+          "max": [
+            -0.7330000001192093,
+            2.2769999998807906,
+            0.4975487026572228
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "manometroSaida",
+        "keys": [
+          "pecas",
+          "manometroSaida"
+        ],
+        "bounds": {
+          "min": [
+            1.3430000001192093,
+            1.9730000001192094,
+            0.35000000089406963
+          ],
+          "max": [
+            1.6369999998807907,
+            2.266999999880791,
+            0.4975487026572228
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "fonte",
+        "keys": [
+          "pecas",
+          "fonte"
+        ],
+        "bounds": {
+          "min": [
+            -2.452499989271164,
+            1.0189999994635581,
+            -0.14499998688697815
+          ],
+          "max": [
+            -1.8675000107288362,
+            1.692000000104308,
+            0.44499998688697817
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "destino",
+        "keys": [
+          "pecas",
+          "destino"
+        ],
+        "bounds": {
+          "min": [
+            1.9324999964237213,
+            0.9939999994635582,
+            -0.1300000011920929
+          ],
+          "max": [
+            2.4875000035762787,
+            1.6370000001043081,
+            0.4300000011920929
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "unidade",
+      "versao",
+      "cameras",
+      "limites",
+      "dimensoes",
+      "pecas",
+      "ancoras",
+      "indices",
+      "estado",
+      "atualizar",
+      "aplicarIluminacao",
+      "camera",
+      "dispose"
+    ],
+    "actor_position": [
+      3.2875000035762785,
+      -0.058447498454749586,
+      0.6775243514031172
+    ],
+    "width": 4.939999992847443,
+    "height": 1.9904725752803976,
+    "depth": 1.0400487025082112,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.389474942511871,
+          -0.05799999925494159,
+          1.7517361204802029
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.976224618775078,
+          -0.05799999925494159,
+          0.4103112301584648
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          -0.1064532101667699,
+          -0.05799999925494159,
+          6.841527887723662
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.35698980423222,
+          -0.05799999925494159,
+          5.975667134123912
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "cidade-por-dentro",
+    "channel_id": "cd5b8926-7f43-5477-901c-ce538e964a71",
+    "name": "Cidade por Dentro",
+    "namespace": "K.MPRuaCorteV1",
+    "assignment_id": "C20-P1",
+    "actor_namespace": "K.MPCozyEngenheiraCivilV1",
+    "environment_mode": "outdoor",
+    "registry_resource": "C20-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C20-cidade-por-dentro/P01-rua-em-corte/canal/pecas/MP-RUA-CORTE-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-rua-corte-v1.js",
+        "sha256": "68fabea0fc2421a8962610d929dc2a10d1a788d6c926541ac45282630c619435"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-engenheira-civil-v1.js",
+        "sha256": "408cf0ff38ab3f5186755a4fffa0e582f605fab2c1e543aa35ef48227560cb43"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "solo",
+        "keys": [
+          "pecas",
+          "solo"
+        ],
+        "bounds": {
+          "min": [
+            -3.365000009536743,
+            1.7881393449270533e-9,
+            -1.7099999761581421
+          ],
+          "max": [
+            3.365000009536743,
+            2.624999976158142,
+            1.089999976158142
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "rua",
+        "keys": [
+          "pecas",
+          "rua"
+        ],
+        "bounds": {
+          "min": [
+            -3.375,
+            2.395000001192093,
+            -1.7999999523162842
+          ],
+          "max": [
+            3.375,
+            3.9374999998509885,
+            1.7999999523162842
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "agua",
+        "keys": [
+          "pecas",
+          "agua"
+        ],
+        "bounds": {
+          "min": [
+            -2.859000001847744,
+            0.729999999254942,
+            0.0679999941587448
+          ],
+          "max": [
+            2.825000047683716,
+            2.5800000059604646,
+            0.4120000058412552
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "energia",
+        "keys": [
+          "pecas",
+          "energia"
+        ],
+        "bounds": {
+          "min": [
+            -2.8559999994933607,
+            1.4799999928474425,
+            0.11999999701976777
+          ],
+          "max": [
+            2.825000047683716,
+            1.8400000071525573,
+            0.5705000001862646
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "comunicacao",
+        "keys": [
+          "pecas",
+          "comunicacao"
+        ],
+        "bounds": {
+          "min": [
+            -2.8490000002086164,
+            1.9200000035762788,
+            0.1149999934434891
+          ],
+          "max": [
+            2.825000047683716,
+            2.2399999964237214,
+            0.4735000003501773
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "caixas",
+        "keys": [
+          "pecas",
+          "caixas"
+        ],
+        "bounds": {
+          "min": [
+            -2.3650000001490117,
+            1.0849999998509885,
+            0.5449999940395355
+          ],
+          "max": [
+            2.1650000001490115,
+            2.6199999993294476,
+            1.0950000059604643
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "atualizar",
+      "aplicarIluminacao",
+      "camera",
+      "indicadores",
+      "dispose"
+    ],
+    "actor_position": [
+      4.175,
+      0.15655249901205304,
+      1.7999999523162842
+    ],
+    "width": 6.75,
+    "height": 3.937499998062849,
+    "depth": 3.5999999046325684,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.306317437563532,
+          0.15699999821186061,
+          5.622198955812543
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.680726659409039,
+          0.15699999821186061,
+          3.87543793156949
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.6665611845142045,
+          0.15699999821186061,
+          12.249964658297863
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.176547029333533,
+          0.15699999821186061,
+          11.122468197093086
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "cronosfera",
+    "channel_id": "29a3bbf5-e958-5913-bb1c-111080a0638b",
+    "name": "Cronosfera",
+    "namespace": "K.MPRelojoariaV1",
+    "assignment_id": "C16-P1",
+    "actor_namespace": "K.MPCozyRelojoeiraInventoraV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C16-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C16-cronosfera/P01-relojoaria-historica/canal/pecas/MP-RELOJOARIA-HISTORICA-V1.md",
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C16-cronosfera/P01-relojoaria-historica/canal/pecas/MP-RELOJOARIA-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-relojoaria-historica-v1.js",
+        "sha256": "88ac6a34d6c81228c5c0a9c168308205f63e079f6af2f369a4edb49fd76e2ab2"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-relojoaria-v1.js",
+        "sha256": "5599e93d566938b150fec303552152c8ab5b9e185f6580b519f2da72ec84f8e0"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-relojoeira-inventora-v1.js",
+        "sha256": "f0627b843bba5493e1db1dad47ae78da28bed773c896cfc2eff4895b9c9229a2"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "mecanismo",
+        "keys": [
+          "pecas",
+          "mecanismo"
+        ],
+        "bounds": {
+          "min": [
+            -2.1155000011622906,
+            0.9405000005960464,
+            -0.5300000095367432
+          ],
+          "max": [
+            1.2350000476837157,
+            2.971999999433756,
+            1.2825622415542604
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "mola",
+        "keys": [
+          "pecas",
+          "mola"
+        ],
+        "bounds": {
+          "min": [
+            -2.0870000290870667,
+            1.5929999709129334,
+            0.013676946014165886
+          ],
+          "max": [
+            -1.0729999709129334,
+            2.6070000290870667,
+            0.23499999880790712
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "chave",
+        "keys": [
+          "pecas",
+          "chave"
+        ],
+        "bounds": {
+          "min": [
+            -1.7870000004768372,
+            1.918000003695488,
+            0.45499999642372135
+          ],
+          "max": [
+            -1.372999999523163,
+            2.281999996304512,
+            0.9160723324120045
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "ancora",
+        "keys": [
+          "pecas",
+          "ancora"
+        ],
+        "bounds": {
+          "min": [
+            -0.006912301672019387,
+            0.9429999989271165,
+            0.9374377584457398
+          ],
+          "max": [
+            0.6269123016720193,
+            2.62700000166893,
+            1.2825622415542604
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "escapamento",
+        "keys": [
+          "pecas",
+          "escapamento"
+        ],
+        "bounds": {
+          "min": [
+            -0.015500001162290562,
+            1.7744737158008583,
+            0.8403008655160665
+          ],
+          "max": [
+            0.6355000011622906,
+            2.4255262841991416,
+            0.9796991344839335
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "mostrador",
+        "keys": [
+          "pecas",
+          "mostrador"
+        ],
+        "bounds": {
+          "min": [
+            1.140000009536743,
+            0.9299999833106996,
+            -0.2750000065565109
+          ],
+          "max": [
+            2.1599999904632567,
+            3.009999990463257,
+            0.2786210350692272
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "aplicarIluminacao",
+      "atualizar",
+      "camera",
+      "indicadores",
+      "dispose"
+    ],
+    "actor_position": [
+      2.959999990463257,
+      0,
+      1.2825622415542604
+    ],
+    "width": 4.275499991625548,
+    "height": 2.0800000071525573,
+    "depth": 1.8125622510910036,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.297607334485542,
+          -0.002999999701977174,
+          1.8492716086520744
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.7623549286614635,
+          -0.002999999701977174,
+          0.5842810428653227
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          -0.14467206860569215,
+          -0.002999999701977174,
+          6.649047290343642
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.1214241325047003,
+          -0.002999999701977174,
+          5.832523240066042
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "fabrica-em-movimento",
+    "channel_id": "c54d4cd9-7c5a-503a-ac06-eb2b018a776d",
+    "name": "Fábrica em Movimento",
+    "namespace": "K.MPLinhaMontagemV1",
+    "assignment_id": "C11-P1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C11-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C11-fabrica-em-movimento/P01-linha-de-montagem/canal/pecas/MP-LINHA-MONTAGEM-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-linha-montagem-v1.js",
+        "sha256": "946fa42367b2a7954ad39043a7b875c02a02970fdfd0e9bd90b711d4c34715a9"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-operadora-industrial-v1.js",
+        "sha256": "0129c944a7daf7ae019b920379ea4fd7c3f7f28ed9744b050643dd33b40096ff"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "esteira",
+        "keys": [
+          "pecas",
+          "esteira"
+        ],
+        "bounds": {
+          "min": [
+            -1.9936275941021986,
+            1.0299999982118606,
+            -1.070499999858439
+          ],
+          "max": [
+            1.9936275941021984,
+            1.4950000023841858,
+            0.48750000149011613
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "motor",
+        "keys": [
+          "pecas",
+          "motor"
+        ],
+        "bounds": {
+          "min": [
+            -1.8079999977350234,
+            1.1120000022649765,
+            -1.070499999858439
+          ],
+          "max": [
+            -1.4720000022649764,
+            1.4479999977350235,
+            -0.374999994635582
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "sensor",
+        "keys": [
+          "pecas",
+          "sensor"
+        ],
+        "bounds": {
+          "min": [
+            -0.9249999958276749,
+            1.345,
+            -0.574999988079071
+          ],
+          "max": [
+            -0.6350000041723252,
+            2.2250000017881395,
+            0.574999988079071
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "desvio",
+        "keys": [
+          "pecas",
+          "desvio"
+        ],
+        "bounds": {
+          "min": [
+            0.12749999910593035,
+            1.0100000023841857,
+            -1.0199999976158143
+          ],
+          "max": [
+            1.6699999809265136,
+            1.6299999982118607,
+            1.5025000008940697
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "bandejaRejeitos",
+        "keys": [
+          "pecas",
+          "bandejaRejeitos"
+        ],
+        "bounds": {
+          "min": [
+            0.12749999910593035,
+            1.0100000023841857,
+            0.325000011920929
+          ],
+          "max": [
+            1.6699999809265136,
+            1.5599999982118606,
+            1.5025000008940697
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "etiquetadora",
+        "keys": [
+          "pecas",
+          "etiquetadora"
+        ],
+        "bounds": {
+          "min": [
+            0.960000005364418,
+            1.3900000023841859,
+            -0.7000000035762787
+          ],
+          "max": [
+            1.439999994635582,
+            2.355000001192093,
+            0.13500000536441803
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "limites",
+      "dimensoes",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "estado",
+      "indicadores",
+      "atualizar",
+      "aplicarIluminacao",
+      "camera",
+      "dispose"
+    ],
+    "actor_position": [
+      2.7936275941021984,
+      -0.02848000048279763,
+      1.5025000008940697
+    ],
+    "width": 3.987255188204397,
+    "height": 1.3449999988079073,
+    "depth": 2.5730000007525087,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.0434549861070033,
+          -0.028000001341104586,
+          2.275005674839205
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.7719923638927293,
+          -0.028000001341104586,
+          1.0711438373393314
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.0054429861783082956,
+          -0.028000001341104586,
+          6.842839560742559
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.1137100993601954,
+          -0.028000001341104586,
+          6.065772782447085
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "biomecanica-em-foco",
+    "channel_id": "2db803c6-840a-5604-ab7e-a37c1e08bcf1",
+    "name": "Biomecânica em Foco",
+    "namespace": "K.MPArticulacoesV1",
+    "assignment_id": "C07-P1",
+    "actor_namespace": "K.MPCozyPesquisadoraBiomecanicaV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C07-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P01-articulacoes-em-corte/canal/pecas/MP-ARTICULACOES-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-articulacoes-v1.js",
+        "sha256": "6eba7cc8c62ec91709cbd91b2a484b7f6907835479e43a03186133935a0b3c48"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-pesquisadora-biomecanica-v1.js",
+        "sha256": "ab0d46b389000907c68859b497ff349cbf3968ed89cfaa6e58c233b94a1ae4ce"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "joelho",
+        "keys": [
+          "pecas",
+          "joelho"
+        ],
+        "bounds": {
+          "min": [
+            -1.1830000000447034,
+            0.46364999763667575,
+            -0.41978957619968105
+          ],
+          "max": [
+            -0.5369999999552966,
+            2.5830000000447035,
+            0.2829881804810566
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "ombro",
+        "keys": [
+          "pecas",
+          "ombro"
+        ],
+        "bounds": {
+          "min": [
+            0.26700936317443846,
+            0.7862499980628492,
+            -0.19482020616531373
+          ],
+          "max": [
+            1.3277413799229,
+            2.5830000000447035,
+            0.2346376073360443
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "geometria",
+      "limites",
+      "dimensoes",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "estado",
+      "atualizar",
+      "aplicarIluminacao",
+      "camera",
+      "indicadores",
+      "dispose"
+    ],
+    "actor_position": [
+      2.1277413799229,
+      -0.008439998319149017,
+      0.6315993021406877
+    ],
+    "width": 2.5107413799676035,
+    "height": 2.119350002408028,
+    "depth": 0.7027777566807376,
+    "floor_coverage": [
+      {
+        "point": [
+          -1.680199048324714,
+          -0.0079999991059303,
+          -0.08836060762183084
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.6093628544012777,
+          -0.0079999991059303,
+          -0.9107510833033281
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          -0.2805416079411791,
+          -0.0079999991059303,
+          3.0320498624561543
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.8427994517466186,
+          -0.0079999991059303,
+          2.5012145975342035
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  },
+  {
+    "slug": "tropa-pixel",
+    "channel_id": "45e8c122-7235-5822-ac9e-dd22b730a1fb",
+    "name": "Tropa Pixel",
+    "namespace": "K.MPVoxelOficinaV1",
+    "assignment_id": "C19-P1",
+    "actor_namespace": "K.MPCozyMecanicaManutencaoV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C19-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C19-tropa-pixel/P01-oficina-voxel/canal/pecas/MP-OFICINA-VOXEL-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-oficina-voxel-v1.js",
+        "sha256": "c5ad73ec92b0c209b12bc3dc49e2f0952317446b63323e798a65648d4b44e352"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-mecanica-manutencao-v1.js",
+        "sha256": "602e6cb70fe3e139e68192902ff6119a75f2ee3e73e51f8855ccfe445230c03d"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "transmissao",
+        "keys": [
+          "pecas",
+          "transmissao"
+        ],
+        "bounds": {
+          "min": [
+            -1.3350000381469727,
+            1.1750000002980232,
+            -1.0250000017881393
+          ],
+          "max": [
+            1.1690116948130873,
+            3.295,
+            0.42999999642372133
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "engrenagemA",
+        "keys": [
+          "pecas",
+          "engrenagemA"
+        ],
+        "bounds": {
+          "min": [
+            -1.3042499887943269,
+            1.7757500112056732,
+            0.002499999403953554
+          ],
+          "max": [
+            -0.3557500112056732,
+            2.724249988794327,
+            0.42999999642372133
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "engrenagemB",
+        "keys": [
+          "pecas",
+          "engrenagemB"
+        ],
+        "bounds": {
+          "min": [
+            -0.5090116948130874,
+            1.4109883051869128,
+            0.002499999403953554
+          ],
+          "max": [
+            1.1690116948130873,
+            3.0890116948130872,
+            0.42999999642372133
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "bielaManivela",
+        "keys": [
+          "pecas",
+          "bielaManivela"
+        ],
+        "bounds": {
+          "min": [
+            -1.5999999986588955,
+            1.2225000005960465,
+            0.15000000834465027
+          ],
+          "max": [
+            0.0899999737739563,
+            2.037500000074506,
+            0.8249999976158142
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "cremalheira",
+        "keys": [
+          "pecas",
+          "cremalheira"
+        ],
+        "bounds": {
+          "min": [
+            0.5849999856948853,
+            1.209999999254942,
+            0.07999999850988387
+          ],
+          "max": [
+            2.055000014305115,
+            2.0470050062984226,
+            0.8699999964237213
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "atualizar",
+      "indicadores",
+      "camera",
+      "aplicarIluminacao",
+      "dispose"
+    ],
+    "actor_position": [
+      2.855000014305115,
+      0.17655500437200067,
+      0.8699999964237213
+    ],
+    "width": 3.6550000129640106,
+    "height": 2.1199999997019767,
+    "depth": 1.8949999982118606,
+    "floor_coverage": [
+      {
+        "point": [
+          -2.154615707512063,
+          0.17700000357627843,
+          0.5450538089050028
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.6223333150422308,
+          0.17700000357627843,
+          -0.6491834467335718
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          -0.12209817494628838,
+          0.17700000357627843,
+          5.076368976634428
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.9613191005333492,
+          0.17700000357627843,
+          4.305514657764516
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  }
+]

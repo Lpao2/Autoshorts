@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AutoShorts guided assembly candidate v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "goal",
+    "reward",
+    "components"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 10
+    },
+    "reward": {
+      "type": "string",
+      "minLength": 10
+    },
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "need",
+          "name",
+          "function",
+          "object_id",
+          "cue",
+          "installation",
+          "dependencies",
+          "visual_proof"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "need": {
+            "type": "string",
+            "minLength": 10
+          },
+          "name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "function": {
+            "type": "string",
+            "minLength": 10
+          },
+          "object_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cue": {
+            "type": "object",
+            "required": [
+              "plan",
+              "word"
+            ],
+            "properties": {
+              "plan": {
+                "type": "string"
+              },
+              "word": {
+                "type": "string"
+              },
+              "occurrence": {
+                "type": "integer",
+                "minimum": 0
+              }
+            },
+            "additionalProperties": false
+          },
+          "installation": {
+            "type": "object",
+            "required": [
+              "duration",
+              "from",
+              "to",
+              "support_id",
+              "camera_target_ids"
+            ],
+            "properties": {
+              "duration": {
+                "type": "number",
+                "exclusiveMinimum": 0,
+                "maximum": 3
+              },
+              "from": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": {
+                  "type": "number"
+                }
+              },
+              "to": {
+                "type": "array",
+                "minItems": 3,
+                "maxItems": 3,
+                "items": {
+                  "type": "number"
+                }
+              },
+              "support_id": {
+                "type": "string"
+              },
+              "camera_target_ids": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "additionalProperties": false
+          },
+          "dependencies": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {
+              "type": "string"
+            }
+          },
+          "visual_proof": {
+            "type": "string",
+            "minLength": 15
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_sha256": "51a5bb1522e6d5cc1063cb3454b35a040da942500d13387fa79fce0237aab168",
+  "member": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C38-GESTO-APRESENTACAO.zip",
+  "tests": [
+    "MP-COZY-C38-GESTO-APRESENTACAO/testes/c38.test.cjs"
+  ],
+  "returncode": 1,
+  "status": "FUNCTIONAL_FAILED_OR_FIXTURE_MISSING",
+  "production_approved": false,
+  "network": "unshared",
+  "credentials": "not mounted"
+}

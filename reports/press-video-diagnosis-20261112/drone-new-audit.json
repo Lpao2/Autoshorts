@@ -1,0 +1,834 @@
+{
+  "schema_version": 1,
+  "assembly": {
+    "required": true,
+    "passed": true,
+    "issues": [],
+    "records": [
+      {
+        "part": "camada_reacoes",
+        "time": 20.238937,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "camada_reacoes",
+        "time": 20.708937,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "camada_reacoes",
+        "time": 21.178936999999998,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "camada_saldo",
+        "time": 39.681166999999995,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "camada_saldo",
+        "time": 40.151167,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "camada_saldo",
+        "time": 40.621167,
+        "visible": true,
+        "position_error": 0
+      }
+    ]
+  },
+  "camera_editing": {
+    "version": 1,
+    "plans": {
+      "gancho": {
+        "hold": false,
+        "shot": "anchor_0",
+        "intent": "manter",
+        "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+      },
+      "diagonais": {
+        "hold": false,
+        "shot": "anchor_1",
+        "intent": "aproximar",
+        "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+      },
+      "acao_oposta": {
+        "hold": false,
+        "shot": "anchor_1",
+        "intent": "manter",
+        "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+      },
+      "torque_reacao": {
+        "hold": false,
+        "shot": "anchor_1",
+        "intent": "manter",
+        "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+      },
+      "equilibrio": {
+        "hold": true,
+        "shot": "anchor_1",
+        "intent": "manter",
+        "reason": "Comparar os sentidos opostos enquanto o corpo conserva a orientação."
+      },
+      "desequilibrio": {
+        "hold": false,
+        "shot": "anchor_2",
+        "intent": "aproximar",
+        "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+      },
+      "saldo_reacoes": {
+        "hold": false,
+        "shot": "anchor_2",
+        "intent": "manter",
+        "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+      },
+      "guinada_freio": {
+        "hold": false,
+        "shot": "anchor_2",
+        "intent": "manter",
+        "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+      },
+      "equilibrar_nao_freia": {
+        "hold": false,
+        "shot": "anchor_2",
+        "intent": "manter",
+        "reason": "Observar giro residual com saldo nulo e depois a frenagem adicional."
+      },
+      "conclusao": {
+        "hold": false,
+        "shot": "anchor_3",
+        "intent": "continuar",
+        "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+      }
+    },
+    "cuts": []
+  },
+  "camera_continuity": {
+    "version": 1,
+    "anchored": true,
+    "groups": [
+      {
+        "shot": "resultado_inicial",
+        "start": 0.15,
+        "end": 5.887583,
+        "from": {
+          "position": [
+            1.4386012975020914,
+            9.327238540229674,
+            18.198960332468005
+          ],
+          "quaternion": [
+            -0.2242948817711238,
+            0.07721248646960237,
+            0.017830198395665565,
+            0.9712940450603155
+          ],
+          "fov": 55.951558729645775,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            1.4386012975020914,
+            9.327238540229674,
+            18.198960332468005
+          ],
+          "quaternion": [
+            -0.2242948817711238,
+            0.07721248646960237,
+            0.017830198395665565,
+            0.9712940450603155
+          ],
+          "fov": 55.951558729645775,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "pares_e_reacao",
+        "start": 5.887583,
+        "end": 30.305228999999997,
+        "from": {
+          "position": [
+            1.6627223791736283,
+            15.775118295690753,
+            9.97633427504177
+          ],
+          "quaternion": [
+            -0.4693214015273638,
+            0.07276207465338186,
+            0.03884222671351136,
+            0.8791668692486443
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            1.6627223791736283,
+            15.775118295690753,
+            9.97633427504177
+          ],
+          "quaternion": [
+            -0.4693214015273638,
+            0.07276207465338186,
+            0.03884222671351136,
+            0.8791668692486443
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "diferencial_e_freio",
+        "start": 30.305228999999997,
+        "end": 55.32729199999999,
+        "from": {
+          "position": [
+            1.389199468627034,
+            17.157196230148884,
+            8.335196811762202
+          ],
+          "quaternion": [
+            -0.5254280452003884,
+            0.07008585619500286,
+            0.043485754510431504,
+            0.84683075713685
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            1.389199468627034,
+            17.157196230148884,
+            8.335196811762202
+          ],
+          "quaternion": [
+            -0.5254280452003884,
+            0.07008585619500286,
+            0.043485754510431504,
+            0.84683075713685
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "resultado_final",
+        "start": 55.32729199999999,
+        "end": 68.983542,
+        "from": {
+          "position": [
+            1.8638170576946458,
+            11.711615430873051,
+            20.85655883367147
+          ],
+          "quaternion": [
+            -0.22429488177112378,
+            0.07721248646960234,
+            0.01783019839566556,
+            0.9712940450603155
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            1.8638170576946458,
+            11.711615430873051,
+            20.85655883367147
+          ],
+          "quaternion": [
+            -0.22429488177112378,
+            0.07721248646960234,
+            0.01783019839566556,
+            0.9712940450603155
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        }
+      }
+    ],
+    "segments": [
+      {
+        "at": 5.887583,
+        "mode": "smooth",
+        "start": 4.687583,
+        "end": 7.087583,
+        "from": {
+          "position": [
+            1.4386012975020914,
+            9.327238540229674,
+            18.198960332468005
+          ],
+          "quaternion": [
+            -0.2242948817711238,
+            0.07721248646960238,
+            0.017830198395665565,
+            0.9712940450603155
+          ],
+          "fov": 55.951558729645775,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            1.6627223791736283,
+            15.775118295690753,
+            9.97633427504177
+          ],
+          "quaternion": [
+            -0.4693214015273638,
+            0.07276207465338186,
+            0.03884222671351136,
+            0.8791668692486443
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "at": 30.305228999999997,
+        "mode": "smooth",
+        "start": 29.105228999999998,
+        "end": 31.505228999999996,
+        "from": {
+          "position": [
+            1.6627223791736283,
+            15.775118295690753,
+            9.97633427504177
+          ],
+          "quaternion": [
+            -0.4693214015273638,
+            0.07276207465338186,
+            0.03884222671351136,
+            0.8791668692486443
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            1.389199468627034,
+            17.157196230148884,
+            8.335196811762202
+          ],
+          "quaternion": [
+            -0.5254280452003884,
+            0.07008585619500286,
+            0.043485754510431504,
+            0.84683075713685
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "at": 55.32729199999999,
+        "mode": "smooth",
+        "start": 54.12729199999999,
+        "end": 56.527291999999996,
+        "from": {
+          "position": [
+            1.389199468627034,
+            17.157196230148884,
+            8.335196811762202
+          ],
+          "quaternion": [
+            -0.5254280452003884,
+            0.07008585619500286,
+            0.043485754510431504,
+            0.84683075713685
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            1.8638170576946458,
+            11.711615430873051,
+            20.85655883367147
+          ],
+          "quaternion": [
+            -0.22429488177112378,
+            0.07721248646960234,
+            0.01783019839566556,
+            0.9712940450603155
+          ],
+          "fov": 55.38671713759632,
+          "near": 0.1,
+          "far": 400
+        }
+      }
+    ],
+    "approved_cuts": [],
+    "converted_cuts": [],
+    "issues": [],
+    "effective_editing": {
+      "version": 1,
+      "plans": {
+        "gancho": {
+          "hold": false,
+          "shot": "anchor_0",
+          "intent": "manter",
+          "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+        },
+        "diagonais": {
+          "hold": false,
+          "shot": "anchor_1",
+          "intent": "aproximar",
+          "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+        },
+        "acao_oposta": {
+          "hold": false,
+          "shot": "anchor_1",
+          "intent": "manter",
+          "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+        },
+        "torque_reacao": {
+          "hold": false,
+          "shot": "anchor_1",
+          "intent": "manter",
+          "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+        },
+        "equilibrio": {
+          "hold": true,
+          "shot": "anchor_1",
+          "intent": "manter",
+          "reason": "Comparar os sentidos opostos enquanto o corpo conserva a orientação."
+        },
+        "desequilibrio": {
+          "hold": false,
+          "shot": "anchor_2",
+          "intent": "aproximar",
+          "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+        },
+        "saldo_reacoes": {
+          "hold": false,
+          "shot": "anchor_2",
+          "intent": "manter",
+          "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+        },
+        "guinada_freio": {
+          "hold": false,
+          "shot": "anchor_2",
+          "intent": "manter",
+          "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+        },
+        "equilibrar_nao_freia": {
+          "hold": false,
+          "shot": "anchor_2",
+          "intent": "manter",
+          "reason": "Observar giro residual com saldo nulo e depois a frenagem adicional."
+        },
+        "conclusao": {
+          "hold": false,
+          "shot": "anchor_3",
+          "intent": "continuar",
+          "reason": "Preservar a identidade das diagonais e acompanhar a mudança causal do mecanismo."
+        }
+      },
+      "cuts": []
+    }
+  },
+  "transition_checks": [
+    {
+      "at": 5.887583,
+      "position_delta": 0.06804404170708821,
+      "angle_delta": 0.003429844060037323,
+      "passed": true
+    },
+    {
+      "at": 30.305228999999997,
+      "position_delta": 0.014081492722488953,
+      "angle_delta": 0.0008462262212919719,
+      "passed": true
+    },
+    {
+      "at": 55.32729199999999,
+      "position_delta": 0.08894790346687609,
+      "angle_delta": 0.004276017209119626,
+      "passed": true
+    }
+  ],
+  "timeline_plans": [
+    {
+      "plan": "gancho",
+      "tail": false,
+      "required_actor": true
+    },
+    {
+      "plan": "diagonais",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "acao_oposta",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "torque_reacao",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "equilibrio",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "desequilibrio",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "saldo_reacoes",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "guinada_freio",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "equilibrar_nao_freia",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "conclusao",
+      "tail": false,
+      "required_actor": true
+    }
+  ],
+  "acting": [
+    {
+      "plan": "gancho",
+      "required": true,
+      "measured_joints": 7,
+      "max_angle_radians": 0.20719999999999797,
+      "passed": true
+    },
+    {
+      "plan": "diagonais",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "acao_oposta",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "torque_reacao",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "equilibrio",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "desequilibrio",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "saldo_reacoes",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "guinada_freio",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "equilibrar_nao_freia",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "conclusao",
+      "required": true,
+      "measured_joints": 7,
+      "max_angle_radians": 0.5898256317707314,
+      "passed": true
+    }
+  ],
+  "closing_card": {
+    "required": true,
+    "passed": true,
+    "time": 64.287292,
+    "handle": "@voopordentro"
+  },
+  "object_motion": [
+    {
+      "plan": "gancho",
+      "targets": {
+        "estrutura": {
+          "distinct_transforms": 15
+        },
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "diagonais",
+      "targets": {
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "acao_oposta",
+      "targets": {
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "torque_reacao",
+      "targets": {
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "equilibrio",
+      "targets": {
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "desequilibrio",
+      "targets": {
+        "estrutura": {
+          "distinct_transforms": 15
+        },
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "saldo_reacoes",
+      "targets": {
+        "estrutura": {
+          "distinct_transforms": 15
+        },
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "guinada_freio",
+      "targets": {
+        "estrutura": {
+          "distinct_transforms": 15
+        },
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "equilibrar_nao_freia",
+      "targets": {
+        "estrutura": {
+          "distinct_transforms": 15
+        },
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    },
+    {
+      "plan": "conclusao",
+      "targets": {
+        "rotores": {
+          "distinct_transforms": 15
+        }
+      }
+    }
+  ],
+  "object_visibility": [
+    {
+      "plan": "gancho",
+      "objects": [
+        "estrutura",
+        "rotores",
+        "personagem"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "diagonais",
+      "objects": [
+        "rotores",
+        "sentidos"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "acao_oposta",
+      "objects": [
+        "rotores",
+        "estrutura",
+        "sentidos"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "torque_reacao",
+      "objects": [
+        "estrutura",
+        "rotores",
+        "reacoes"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "equilibrio",
+      "objects": [
+        "estrutura",
+        "rotores",
+        "reacoes"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "desequilibrio",
+      "objects": [
+        "estrutura",
+        "rotores",
+        "reacoes"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "saldo_reacoes",
+      "objects": [
+        "estrutura",
+        "rotores",
+        "reacoes",
+        "saldo"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "guinada_freio",
+      "objects": [
+        "estrutura",
+        "rotores",
+        "reacoes",
+        "saldo"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "equilibrar_nao_freia",
+      "objects": [
+        "estrutura",
+        "rotores",
+        "reacoes"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "conclusao",
+      "objects": [
+        "estrutura",
+        "rotores",
+        "personagem"
+      ],
+      "samples": 12,
+      "all_visible": true
+    }
+  ],
+  "contract_adjustments": [],
+  "passed": false,
+  "frames": 150,
+  "failures": [
+    {
+      "plan": "guinada_freio",
+      "time": 46.1465525,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "saldo",
+          "visible_pixels": 0,
+          "projected_pixels": 0,
+          "visible_fraction": 0,
+          "subject_luminance": 0,
+          "reason": "too_small_or_outside",
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "deterministic": true,
+  "bounded_camera_drift": false,
+  "warnings": [],
+  "determinism_differences": [],
+  "layout_stats": {
+    "version": 1,
+    "movedText": 19,
+    "unresolved": [],
+    "cameras": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "blocks": [
+    {
+      "id": "enxurrada-pergunta",
+      "text": "O que interrompeu a enxurrada?",
+      "function": "pergunta",
+      "emphasis": "interrompeu",
+      "emphasis_rationale": "Foco na interrupcao do processo, mantendo a interrogacao inteira.",
+      "transition": "continuidade",
+      "pause_rationale": "A proxima fala explica o escoamento, mas nao responde o que o interrompeu; ha uma lacuna editorial a revisar."
+    },
+    {
+      "id": "chuva-explicacao",
+      "text": "Quando a chuva chega mais depressa do que o solo consegue absorver, parte dela corre pela superficie.",
+      "function": "explicacao",
+      "emphasis": "mais depressa do que o solo consegue absorver",
+      "emphasis_rationale": "Destacar a relacao causal entre chegada da chuva e capacidade de absorcao.",
+      "transition": "contraste",
+      "pause_rationale": "Mudanca de exemplo para uma relacao mecanica contrastiva; sequencia apenas demonstrativa, nao roteiro coerente."
+    },
+    {
+      "id": "engrenagem-contraste",
+      "text": "A engrenagem maior gira mais devagar, mas transmite mais torque.",
+      "function": "contraste",
+      "emphasis": "mais torque",
+      "emphasis_rationale": "Evidenciar o ganho de torque sem apagar a reducao da velocidade; manter as duas oracoes juntas.",
+      "transition": null,
+      "pause_rationale": null
+    }
+  ]
+}

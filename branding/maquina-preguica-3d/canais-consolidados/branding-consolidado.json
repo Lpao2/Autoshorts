@@ -1,0 +1,271 @@
+{
+  "versao": 1,
+  "canais": [
+    {
+      "lote": "01",
+      "slug": "grana-clara",
+      "canal_existente": "Grana Clara",
+      "canal_novo": "Grana Clara",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/grana-clara/logo.png",
+      "banner": "canais/grana-clara/banner.png",
+      "sha256": {
+        "logo": "c678a2fcb78223ff512bd3997bf0bac0397978e2b1d389f97db9c4735bbb0e1b",
+        "banner": "32943a41967564894b3de51b105c9bc885431ea527f156b02c1cdc38df1a225c"
+      }
+    },
+    {
+      "lote": "01",
+      "slug": "eureca-rapida",
+      "canal_existente": "Eureca Rápida",
+      "canal_novo": "Eureca Rápida",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/eureca-rapida/logo.png",
+      "banner": "canais/eureca-rapida/banner.png",
+      "sha256": {
+        "logo": "bf6feb8f18c6a244c7673245edae61c6d7712fefbd9b62a97e44e65727c96ec0",
+        "banner": "0092679b662e14be0610de0dcbcf2cfc58d9b1bd16e924724b74f4574b5bb5f5"
+      }
+    },
+    {
+      "lote": "01",
+      "slug": "lente-aberta",
+      "canal_existente": "Olho no Olho",
+      "canal_novo": "Lente Aberta",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/lente-aberta/logo.png",
+      "banner": "canais/lente-aberta/banner.png",
+      "sha256": {
+        "logo": "90107a0fab21d7c52532ad9c7c4d02d74f48d3217d3b2611c5036d14b8cf9185",
+        "banner": "7ed1c5eecc680128fef1ee69394ee7644d9b39140d69bb81ea51dc4905b5426d"
+      }
+    },
+    {
+      "lote": "02",
+      "slug": "motor-aberto",
+      "canal_existente": "Raio-X do Combate",
+      "canal_novo": "Motor Aberto",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/motor-aberto/logo.png",
+      "banner": "canais/motor-aberto/banner.png",
+      "sha256": {
+        "logo": "a85bbd63e9f8f3cb37668545bf89d00a203b98c48cb76d76b74c2aef586d5b7e",
+        "banner": "3d024a8ed060c54817a4401825fbfc16d8ddb038f33e117c990bf99fa926985c"
+      }
+    },
+    {
+      "lote": "02",
+      "slug": "energia-em-giro",
+      "canal_existente": "Rota de Renda",
+      "canal_novo": "Energia em Giro",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/energia-em-giro/logo.png",
+      "banner": "canais/energia-em-giro/banner.png",
+      "sha256": {
+        "logo": "258a8f738d76b020d00286ddc73d101b7d5d7c6e756c52d22dcc61c53dd666b2",
+        "banner": "81bce059f88d730a137ac207539976251216316cbcb135cdddec9ef00ad0c5ba"
+      }
+    },
+    {
+      "lote": "02",
+      "slug": "voo-por-dentro",
+      "canal_existente": "Escalei",
+      "canal_novo": "Voo por Dentro",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/voo-por-dentro/logo.png",
+      "banner": "canais/voo-por-dentro/banner.png",
+      "sha256": {
+        "logo": "c4ad6bd33517101bad3c5881d87105bf1fab1dd1f7dd14b2b7164f2709a44da7",
+        "banner": "d5b89bad441aa3982552d3c6ca5161be325660ce2115b2b76ca9c4ec80a5d06f"
+      }
+    },
+    {
+      "lote": "03",
+      "slug": "casa-em-corte",
+      "canal_existente": null,
+      "canal_novo": "Casa em Corte",
+      "status": "PENDENTE_DEFINIR_CONTA",
+      "youtube_channel_id": null,
+      "logo": "canais/casa-em-corte/logo.png",
+      "banner": "canais/casa-em-corte/banner.png",
+      "sha256": {
+        "logo": "4f2dba8feed87734aac7f996e52a02873708fac6791903b30f12eba671218c60",
+        "banner": "20d1c747dd39e8af048e9104b9d61958fad2b416645408175b58bac526ce23db"
+      }
+    },
+    {
+      "lote": "03",
+      "slug": "campo-em-camadas",
+      "canal_existente": null,
+      "canal_novo": "Campo em Camadas",
+      "status": "PENDENTE_DEFINIR_CONTA",
+      "youtube_channel_id": null,
+      "logo": "canais/campo-em-camadas/logo.png",
+      "banner": "canais/campo-em-camadas/banner.png",
+      "sha256": {
+        "logo": "129815a74db5599bde05c7e6a9f3c82ed5f7c0cb975ef83c412c2e14fd3b7a7a",
+        "banner": "04b50f1edef860f6c7a1f4c5d02452d29828657c413a4622c8b81603ad39a008"
+      }
+    },
+    {
+      "lote": "03",
+      "slug": "fabrica-aberta",
+      "canal_existente": null,
+      "canal_novo": "Fábrica Aberta",
+      "status": "PENDENTE_DEFINIR_CONTA",
+      "youtube_channel_id": null,
+      "logo": "canais/fabrica-aberta/logo.png",
+      "banner": "canais/fabrica-aberta/banner.png",
+      "sha256": {
+        "logo": "eaf348901654adc0380b783d63c2478f3bfebf86dfe28b97e75e438937d05941",
+        "banner": "385df64f401f636e26ab270cf91a09030d910b15afc31ad57bb8b52c8ee873fa"
+      }
+    },
+    {
+      "lote": "04",
+      "slug": "colheita-3d",
+      "canal_existente": "Busca Sagrada",
+      "canal_novo": "Colheita 3D",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/colheita-3d/logo.png",
+      "banner": "canais/colheita-3d/banner.png",
+      "sha256": {
+        "logo": "faad3139e5e6db478d9a054a6f59b4849fbbf6c14005b948aff46795f8c354e2",
+        "banner": "77416d7f5291400e59ad9461e96bac6df79a46ff1e8fb5ffcbb10a4c172efaae"
+      }
+    },
+    {
+      "lote": "04",
+      "slug": "prato-limpo",
+      "canal_existente": "Prato Limpo",
+      "canal_novo": "Prato Limpo",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/prato-limpo/logo.png",
+      "banner": "canais/prato-limpo/banner.png",
+      "sha256": {
+        "logo": "6efa1f50aeb649b1bdb86e9e1452eea02cbbced7f4090e43de22aa05eb0fa05c",
+        "banner": "e136bc118a3ea8908c93c02ddbb5bec8118b9c86e11263cff7c6d01cff37c87f"
+      }
+    },
+    {
+      "lote": "04",
+      "slug": "do-fundo-da-terra",
+      "canal_existente": "Pataço",
+      "canal_novo": "Do Fundo da Terra",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/do-fundo-da-terra/logo.png",
+      "banner": "canais/do-fundo-da-terra/banner.png",
+      "sha256": {
+        "logo": "6ae72d8a9aff603e7eb587b86f2a2c9b622071c4acf9ad7b4097f55f20977172",
+        "banner": "b062d5ff0b370c4c75a4f7e5dd0850815ca8c6bd8b3d040f82f0dc06b754049c"
+      }
+    },
+    {
+      "lote": "05",
+      "slug": "estrutura-viva",
+      "canal_existente": "Ironia Fina",
+      "canal_novo": "Estrutura Viva",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/estrutura-viva/logo.png",
+      "banner": "canais/estrutura-viva/banner.png",
+      "sha256": {
+        "logo": "94c8b06acb9b96520e98204ef72bc75ed58cf2ed3aa7f8fd140cadcb09de7a61",
+        "banner": "b6c88b8839cc45cc1b4a6a8b76f840df5fe16e3e7b8563c8b7290397adb78a0b"
+      }
+    },
+    {
+      "lote": "05",
+      "slug": "canos-e-fluxos",
+      "canal_existente": "Sopro Leve",
+      "canal_novo": "Canos e Fluxos",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/canos-e-fluxos/logo.png",
+      "banner": "canais/canos-e-fluxos/banner.png",
+      "sha256": {
+        "logo": "2cee704288b7b9b3af6c21783818e0d3713b787f34abf9b53f36a0d8d1119c26",
+        "banner": "d09f1bfe229f3dc130a0b348c593bd1f713e657cf7dea0d9bf8e1446db252015"
+      }
+    },
+    {
+      "lote": "05",
+      "slug": "cidade-por-dentro",
+      "canal_existente": "Código Social",
+      "canal_novo": "Cidade por Dentro",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/cidade-por-dentro/logo.png",
+      "banner": "canais/cidade-por-dentro/banner.png",
+      "sha256": {
+        "logo": "4f5bf39fde4d68e56c161409b4b88f0fc80cdc91ca7f93b34c3fd20b5ff00043",
+        "banner": "7a410d662d55ea09997d92a8494dd0e96d089a0823606121a35da2d9c276819a"
+      }
+    },
+    {
+      "lote": "06",
+      "slug": "cronosfera",
+      "canal_existente": "Cronosfera",
+      "canal_novo": "Cronosfera",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/cronosfera/logo.png",
+      "banner": "canais/cronosfera/banner.png",
+      "sha256": {
+        "logo": "c66bc1179e11f59db68764061c726cadbcf518f7892414e84f6df9bdbf09d3df",
+        "banner": "26774aa365676fe19a2930dac863a4f16caaf7fc85653a6f88aec7c5fd31cad8"
+      }
+    },
+    {
+      "lote": "06",
+      "slug": "fabrica-em-movimento",
+      "canal_existente": "Gatilho Cômico",
+      "canal_novo": "Fábrica em Movimento",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/fabrica-em-movimento/logo.png",
+      "banner": "canais/fabrica-em-movimento/banner.png",
+      "sha256": {
+        "logo": "e75b11cdb5469c4eb30108f914cd74b7340a36508109e9b9f93316a881c37cd1",
+        "banner": "bcf600f7135495b66913885eb98d224851fc3d4783ef60c13468d14d7f72bdc0"
+      }
+    },
+    {
+      "lote": "06",
+      "slug": "biomecanica-em-foco",
+      "canal_existente": "Biomecânica em Foco",
+      "canal_novo": "Biomecânica em Foco",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/biomecanica-em-foco/logo.png",
+      "banner": "canais/biomecanica-em-foco/banner.png",
+      "sha256": {
+        "logo": "7a5d8a0b4dfc793e0508433f7e1ed224a6a803988a91071be4e9bbb0c1246324",
+        "banner": "7bc30e2c51bbb2d9ae07463f06cb6524ca3d5fdd238de68257e802fbf8f8ab55"
+      }
+    },
+    {
+      "lote": "07",
+      "slug": "tropa-pixel",
+      "canal_existente": "Tropa Pixel",
+      "canal_novo": "Tropa Pixel",
+      "status": "PENDENTE_CONFIRMAR_ID_YOUTUBE",
+      "youtube_channel_id": null,
+      "logo": "canais/tropa-pixel/logo.png",
+      "banner": "canais/tropa-pixel/banner.png",
+      "sha256": {
+        "logo": "0d1dec719b3c1b2529313d587aa6aed9aa42e82231625d8263434ddb13dbb068",
+        "banner": "c030ec956daf5d145688b432742c8ff45bdd2e67c5e728db4472c78d9c7c5a77"
+      }
+    }
+  ]
+}

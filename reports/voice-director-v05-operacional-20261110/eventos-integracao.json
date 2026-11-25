@@ -1,0 +1,61 @@
+[
+  {
+    "time": 1794329461.385937,
+    "event": "generation_start",
+    "request_id": "3b558e0da55e43b3b3d4218f57953ca6",
+    "pid": 1422177,
+    "characters": 42
+  },
+  {
+    "time": 1794329507.5565114,
+    "event": "generation_complete",
+    "request_id": "3b558e0da55e43b3b3d4218f57953ca6",
+    "elapsed": 65.96445409300213,
+    "engine": "chatterbox",
+    "generation_seconds": 46.16999358100293,
+    "cpu_seconds": 180.969029567,
+    "max_rss_kb": 6885872,
+    "model_version": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff",
+    "segments": [
+      {
+        "text": "A voz está pronta?",
+        "intent": "explicacao",
+        "params": {
+          "exaggeration": 0.56,
+          "temperature": 0.8,
+          "cfg_weight": 0.45,
+          "repetition_penalty": 1.2,
+          "min_p": 0.05,
+          "top_p": 1.0
+        },
+        "cache": false,
+        "sha256": "149e0dc8c470ea14980f5a99312625e516fbd28b199c6687052d554167265fac"
+      },
+      {
+        "text": "Sim, podemos continuar.",
+        "intent": "explicacao",
+        "params": {
+          "exaggeration": 0.56,
+          "temperature": 0.8,
+          "cfg_weight": 0.45,
+          "repetition_penalty": 1.2,
+          "min_p": 0.05,
+          "top_p": 1.0
+        },
+        "cache": false,
+        "sha256": "6116ce3d3ba2696e5eb9104d57b0f965f97efd46cb3c3999f43570a9eed40c75"
+      }
+    ],
+    "pause_targets_ms": [
+      710
+    ],
+    "inserted_silence_ms": [
+      5.0
+    ],
+    "voice_director": "voice-director-ptbr-v0.5",
+    "transitions": [
+      "resposta"
+    ],
+    "internal_pause_edits": false
+  }
+]

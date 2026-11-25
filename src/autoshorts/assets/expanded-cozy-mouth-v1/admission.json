@@ -1,0 +1,269 @@
+{
+  "audio_generated": false,
+  "audit_sha256": "2ad4b2edca2f11fc3d0330a2d970f76690ba3a76b2b24fed8983aaffe82d9ace",
+  "automatic": false,
+  "families": {
+    "MPCozyAgricultorV1": {
+      "factory": "MPCozyAgricultorV1",
+      "figurino": "campo",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02-aspersao-v1.js@221a08a9fbf5155fdb3e439ff218a0a1bafc6286de8a25770cde9fc6db70e597",
+        "mp-m02-bombeamento-rural-v1.js@1d74bbc5fff3788afa2b81783346907b866d49f1e53b0736a9df988989c298b4",
+        "mp-m02-colheitadeiras-v1.js@07047c906633abcb8d4277ff1bc04ba6f2e020c62987e8c37d90fc1e16336ee9",
+        "mp-m02-gotejamento-v1.js@e58c5ed0367ff10e36c9a530b7dadaeced97a7fe8922b4d66432b9154287edd4",
+        "mp-m02-pivo-v1.js@77a9755ae060da84b1e3628cb97ccbf20058b8b8a3c5efeff0b2608a3677654d",
+        "mp-m02-plantadeiras-v1.js@73c0d790a95743ddf78bd6f7cf628bfbd0b2a03d4130762445d7ce2c52674a34"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyApresentadoraCuriosaV1": {
+      "factory": "MPCozyApresentadoraCuriosaV1",
+      "figurino": "jornalista",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02099-escrita-v1.js@764ae5f8ba03c3c0bcf7f6534949bda0a0efdc6a2410e9ac1d3a3cfc03cc1d1d",
+        "mp-m02102-geladeiras-v1.js@6d7f85f145d1cc5569a14ba43c41e55d50a9c993cba5790e02259acea62dcec6",
+        "mp-m02104-lavadoras-v1.js@187b714584f84a7971a9d19cb19ae36343aeadb58baedfc588df21a98b2eea12",
+        "mp-m02105-ventiladores-v1.js@3e87f5644442ad52a3293e09929f3262eabb13810f17768b24bc60a503006442",
+        "mp-m02106-chuveiros-v1.js@a4bed9d9e75c15c60b317852a5d41a6b93c955f9e44096ac5d6fd4f2e8d7c56f",
+        "mp-m02108-liquidificadores-v1.js@81d14c11be1c67155ed498f491a2828323e22d5dcd2f5495791642ca0f924b4b",
+        "mp-m02109-cafeteiras-v1.js@a1573eaea0982007c495ae75b7c0e9fac5abbb4cb963433f9b27dd82e078747a",
+        "mp-m02111-microondas-v1.js@c8d8e386d6c5e77f81582945c660ad532d7d3cc43270963d4c0606cc0f09124e",
+        "mp-m02112-aspiradores-v1.js@94ea5c4354fd94b1451af89989be4092021ffa8abeb44a04de814d14d5d1ef5e",
+        "mp-m02113-bicicletas-v1.js@5e8af8a4357e86ac4e721d1aaf38bf772b48f54dfcf8b6473ab78dca1aadfe1d"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyEngenheiraCivilV1": {
+      "factory": "MPCozyEngenheiraCivilV1",
+      "figurino": "obra",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02-bombas-centrifugas-v1.js@33d15b8e144a00978f6f32639ead5db0b0f98135386dda131930cf1e246580db",
+        "mp-m02-drenagem-v1.js@ff29aea6b94c2786f92aa178ab0e7f7d201297012ada9cb39a366d82ffa9e841",
+        "mp-m02-filtragem-v1.js@dfbfdbb8e545c300647160f94d7dc8b1df9a866337e66d7b7bd9153bd088feb1",
+        "mp-m02-fluxo-transparente-v1.js@9f52262bee85d95180fd3d6dcf5985f18ac8f81653d59fab87da8a7b54208d1f",
+        "mp-m02-reservatorios-v1.js@d17437e822db5700c69d1ca1e92d1d104e9d2276d45150ff370d93cff2355a50",
+        "mp-m02-tubulacoes-v1.js@53c77049452f5ea4abe55ff0bf0cd12813913e0ac410003dca5d09dafbe8cf13",
+        "mp-m02-turbinas-hidraulicas-v1.js@dc9f51e3fe3233a5bdf6a8e9ccf7b1166c7213c2fff1ec587f0388b65d241442",
+        "mp-m02-valvulas-v1.js@42ea00dedae6cc7e56d28fef0391f4bcd164424b113846644486cecb080fbf58",
+        "mp-m02100-torneiras-v1.js@48cb3f636dd43e9c75bac0f2dd1e0f92b74fa84576edcc0d520a3da965953a51"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyEngenheiroMecanicoV1": {
+      "factory": "MPCozyEngenheiroMecanicoV1",
+      "figurino": "oficina",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02-geradores-v1.js@06a32d870def33d2183642138232dbdc4ef44e05529cfd350b068dea1e5b32a9",
+        "mp-m02-solar-v1.js@bcaad60d1a109f25f1c405b6293caa87ee9fe262f04369e181b87439dd8d44ae",
+        "mp-m02-transformadores-v1.js@dac5d22a0663b0ef3bd7eceb55ca2c3e4b73c5e2e4bfcfd2ef70fd10809a3261",
+        "mp-m02-turbina-gas-v1.js@59b3faad4f84c892b2f8ec3075824d2141da42cce76602df1125d0237afedccf",
+        "mp-m02-vapor-v1.js@9b136fd66326ca50cd34d561931b44c8b2d7045e956d968ebd523ba5dcb60d36",
+        "mp-m02135-solar-v1.js@b54e73dc4b2b3766df289d95b2bed995c30de9c57cbf32cdae229c2f09aad239"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyEspecialistaOpticaV1": {
+      "factory": "MPCozyEspecialistaOpticaV1",
+      "figurino": "bancada",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02117-cameras-v1.js@14a6d13cde83db33efcb14cacfb497dded74c9a26c19e884d3f03fa64c0f496f",
+        "mp-m02118-telescopios-v1.js@c16bee7329d6cee8180efe640aae049065c1df2f5c94a1f42f7fb46cfa7bd791",
+        "mp-m02119-microscopios-v1.js@d3f65f1cdd15dd0669326ee8175bf576ab6be15d050ada4866135046566294fe",
+        "mp-m02125-optica-v1.js@5375e757147230ccd8c01b60f72460fb7f451f45109a4b83eb31ae2022f23f56"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyMecanicaManutencaoV1": {
+      "factory": "MPCozyMecanicaManutencaoV1",
+      "figurino": "oficina",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02-alavancas-v1.js@aee59dd2ce483eb0b770cb6fae94d19080c00f1de2b1fd68f4fa2332b033dbcc",
+        "mp-m02-atuadores-pneumaticos-v1.js@3a0bcd0d069b908beea2a9ffc9f55b5a9f488019c154ff1ba969f8e3cc93fec0",
+        "mp-m02-baterias-v1.js@53ce23dfc04510009321514c89189c7b7ce3957209ea4000dda03e25d3f086ba",
+        "mp-m02-biela-manivela-v1.js@688445680612ae2ff3d9d914974d089a0f609a0bcbe88bbc88bd7b3bbf25df55",
+        "mp-m02-bracos-v1.js@040705361189d4263b2b26c182d41914a409c397116bcfde6e6b40ab37d4b120",
+        "mp-m02-cambio-v1.js@55f2850e4358d6e2539e0d69f1d15fde33ef269551d3e06f76cd3d1bd1e48c9a",
+        "mp-m02-cames-v1.js@99b4b0e3c662ced424a9c1d4ac28cfb4900452ec9b43e879878944a95896fe13",
+        "mp-m02-capacitores-v1.js@60f99bdec54f47c60e0527965ceedf2f3f0af06cf6369044aa81b32e08770338",
+        "mp-m02-cardan-v1.js@0ebe06546f5423356ccd7dc9b2b3b712f6e69f857bf5952309eed69380131d7d",
+        "mp-m02-catracas-v1.js@949e7d98974d568420499fca25f394ffa359e3ea43da9b438766e67b3c604e2f",
+        "mp-m02-cilindros-v1.js@fd639d54cafa87d3540da1d61a01bd4cd96cae3a19a0be26ec821c19511c1724",
+        "mp-m02-combustao-v1.js@57552aecbba1328d9e8f069c8e732b26aed7efefbd847ff61506c4d257bc2568",
+        "mp-m02-compressores-v1.js@053f05cae2f3355e27e0f78d70781c5c138b1fc2dda0f15c2a769588a9908504",
+        "mp-m02-diferenciais-v1.js@bb9d46bf50496a5117baf1e7b1833f19323cc73e92f64c9514f6a0af5a8c1453",
+        "mp-m02-diodos-v1.js@e9aad3928b8b8ca569cddb803e6a227b28572fe191b96caa720df3632ddf17e7",
+        "mp-m02-direcao-v1.js@4da02a927ac8e3d179a9dac7222750b844dc0d8d3fb02268db0b07e51a1a7dab",
+        "mp-m02-distribuicao-v1.js@e63e04fa403ad4939982b3ac69b0761e592700fa2160b2addf947a8316129116",
+        "mp-m02-embreagens-v1.js@baf01cd6a436476c4daea200ade1c7d763393362ee6c55ee81747355032561f0",
+        "mp-m02-fios-v1.js@c079d9fb424ac281f476616ae3cf6ff97b64353ed95502d492d3ab925c664eeb",
+        "mp-m02-fontes-v1.js@b72c31c5a3b438b74cb657d4ad89cd69a95556382dd897017cdcae305323a372",
+        "mp-m02-freios-v1.js@b14d0a440b0dec0ce75aa54bc29f40976b5a93c29a9c547de8e588fd1ceb765c",
+        "mp-m02-frenagem-v1.js@4c245be1499e3ba8736f6ce1e9453c600a12711fec28eef6c395175377b64430",
+        "mp-m02-fusiveis-v1.js@a7ca753d544b4aa31acf425797f5157d0c987f7d07a2b998081fd024f8b31bdf",
+        "mp-m02-impressoras-v1.js@f2974ad4473bd8ae114e6f0f05104729f8e245d3defb25d04542caa0bb14f9aa",
+        "mp-m02-indutores-v1.js@1ac450f0a710d51d891d88270d1371dbe9a8ecb00e1e2321aaf7f2048da1481d",
+        "mp-m02-interruptores-v1.js@d72e1ac68f7fbf58f159d2a0770c521e4a497ce942a0ebe1724f4f2ee111e9a2",
+        "mp-m02-inversores-v1.js@718d3bd201727fb0030b21b771a695a5224b4270f755bdbde9634194a24675de",
+        "mp-m02-lubrificacao-v1.js@7f7b878b4ab3795ce6b40e167ee3d2beaa72f992bbc0c6f2d0ad919b70d40430",
+        "mp-m02-microcontroladores-v1.js@cf890894100874e98dbf0e11a67c956d6e66b19c8925bc529648054483dc54c2",
+        "mp-m02-motores-ca-v1.js@6272bd74220a0962511463586e345d61c20519bff8582988b46f47aa0d3cbfe0",
+        "mp-m02-motores-cc-v1.js@2544f3fc56c2052440a95b4f9e4cd0af8a3fa46b77180b1ca7d5bbd84289b23c",
+        "mp-m02-pcbs-v1.js@d26a23694a70f7e8c7fd9a682c7ae3fa3309c81c1dc87d7a37c953ff43c9174c",
+        "mp-m02-planetarios-v1.js@90189cd45d6405ff571dfca1c4b78dde431206a13471b6b345c46bdd102d0edd",
+        "mp-m02-refrigeracao-v1.js@bc7c3508d3849488e04e170d948e93443aaba1d89ef9c44e16e455f37c7e7131",
+        "mp-m02-reles-v1.js@0487a6d64504f692e118dceb71c678bc55caf16c24acf8321ca5c4ba174d4edb",
+        "mp-m02-residencial-v1.js@6811cf9405e84d2805e82f5bc8cb80d2dcd10d8b4262d71240168a5ef625fda8",
+        "mp-m02-resistores-v1.js@1740356d264c85a3956a568e567c1c5dfe11dac672e8b7c9383fd6a223a6b26c",
+        "mp-m02-sensores-atuadores-v1.js@068567456cfc8055c55d7b2deb926ca5358cccc5b9a1c7958d4eaa337f04ba20",
+        "mp-m02-suspensao-v1.js@b665ac217c806e17860a69a067d66417d51dc2b251195982026a609cd28981db",
+        "mp-m02-transistores-v1.js@20f7537bb7c0f05f6c19cb2ae12bfeef72a5467649c4e59e7b5a237041378196",
+        "mp-m02-turbocompressor-v1.js@cfe3d76d8d44a5720840ee3fda03a1a5546935bb79408253a9a0c74aea64c302",
+        "mp-m02-volantes-v1.js@1b6e95dcfc71b82b52dd518f6e4c9732e2e7be027b2cba7481b32cafdd0d71e0",
+        "mp-m02096-fechaduras-v1.js@7b47b7dc5dba2ac92c75da5909afa0de37b95e0f24a3798a5133601cd52a64e7",
+        "mp-m02097-cofres-v1.js@31689796bb7ba4f2f33c0409ac7647a35f23400aef8ca62ed08ae41e2fa16137",
+        "mp-m02098-relogios-v1.js@aaaf4a6d45a90b04ea290e4bd3039d87ffb09dc8ef8ece0a9264445ca2c61a8d",
+        "mp-m02101-caixas-v1.js@98d087318e18e2c2a959257f42695b9e8c85347e733fffd7dde1cea213a59a3a",
+        "mp-m02103-ar-condicionado-v1.js@c312d97e7b6690d457a7773c395b6bfb8f434f641531c707d5ce81481073d8e6",
+        "mp-m02107-ferros-v1.js@841a05dedcd965a38de4a7afa1414b52a345d40f73374508cd773bbf5a453265",
+        "mp-m02110-fogoes-v1.js@651f949c8a015d0a015834be0f129bd8a394c2c72874eaa0b399c26e7f3aeae5",
+        "mp-m02114-ferramentas-v1.js@3ec4bf1fdca2d9b3cf24ba3ad3c77c94a4ab7899a085d619917b206bd800fc4a",
+        "mp-m02115-ferramentas-eletricas-v1.js@0ffd8aa295f54ef7e3ed1c7875d09c0080f332fd192c754f5132196660eccd36",
+        "mp-m02116-instrumentos-v1.js@785fdb0381eeb15990d40dee708b02b7150a9a44a50f52a754c6a348b98900e9",
+        "mp-m02120-computadores-v1.js@499506188ad0fda58ddeee9f550d073438e67a37c32ad42e85d17d496d6272e4",
+        "mp-m02126-ondas-v1.js@8fe097be7bf78792fc97d6a21488a3d52e73c59b383554f920b8c3a88b3242a3",
+        "mp-m02127-magnetismo-v1.js@6d88fb777923819056f16e80bbb7cd695875e240ba2eec31f42e1d875d26d0bf",
+        "mp-m02128-termica-v1.js@06c7eda2ba30b4b002e8f7350cdeff4de780d1e3c7c56436697f2a9cf4e2ab66"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyOperadoraIndustrialV1": {
+      "factory": "MPCozyOperadoraIndustrialV1",
+      "figurino": "linha",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02-elevadores-v1.js@d560d37562de5577ca12c2ae62b2b817e725b703363c1e24fc61ccc231d889b5",
+        "mp-m02-envase-v1.js@19080677a5e85c2d55ed9d7852a7cd688a69ebd682267428a8294c8d4f272047",
+        "mp-m02-escadas-rolantes-v1.js@0d1abfd27902b70da85bf7cbaadf2f780a6466f1e0feb3de22dcf39c43e277d6",
+        "mp-m02-esteiras-v1.js@619261584ef49fc361228cce2c668e22f97ab742c6f6355f36f1599c35e997e4",
+        "mp-m02-guindastes-v1.js@1e6493db56326d31d27b633e1de6bbac4477f9494a11a9b75c13b669d4ed7c86",
+        "mp-m02-macacos-prensas-v1.js@2bec618eadaea4c91154f5d884a0cb3a2a084859f85548403a2fdfb245bbe1e7",
+        "mp-m02-prensas-v1.js@d4c273575b032fb75942b0556d558c696179aa5b5fdb1f0e1374250d11bca853",
+        "mp-m02-redutores-v1.js@48b675741fb651c8d8cfeca6e2d69ddf21129a1d1b2aa48ff00ce1c135bc2322",
+        "mp-m02-triagem-v1.js@773f7d1187d3250cee7ec669da5d651fef92af91e127a6bce15d5d39a6bb757a",
+        "mp-m02-usinagem-v1.js@3390af18ce870713f78890c9511d07a35ac87824871450e57794862428bab4fe"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyPesquisadoraBiomecanicaV1": {
+      "factory": "MPCozyPesquisadoraBiomecanicaV1",
+      "figurino": "laboratorio",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02-articulacoes-v1.js@159923cd3cefa092a1a175f9c905b05987e91248f96c5939791668758ee5b780",
+        "mp-m02129-esqueleto-v1.js@8803edb869a1756bb9eee7809d02aac4783a0add19ec92313daf9380bd8eaaa7",
+        "mp-m02130-musculos-v1.js@aeb4c0425f484a75e6c7084edee3496e92e7b5ba9762549fc2a23ab277ffcf22",
+        "mp-m02131-circulatorio-v1.js@768ed612476232cda81ab8a26abe172e7344fff99c72964cd6770969d6166b98",
+        "mp-m02132-respiratorio-v1.js@3196d8772d4fce8e137300d4cdb6eaddc4530d28dfb0eebf8b6b738df5985dd5",
+        "mp-m02133-digestivo-v1.js@22c0b620b67d79c5fafdf84ab3646ec8a91214cfce6f2bae8156a2a9ff8f33e6",
+        "mp-m02134-celulas-v1.js@198ed327246b9ab2a998cd965177a2dd642aed7419789e4543fdb28c52ffdcaf"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyPilotoAeronauticoV1": {
+      "factory": "MPCozyPilotoAeronauticoV1",
+      "figurino": "voo",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02-asas-v1.js@ee8d3d91cb30fd72925c3e613ec925ad81e95bf39ef5146eca3ab6afc6607052",
+        "mp-m02-motores-aeronauticos-v1.js@01003ffb2137488488a5f8e58010b35b5342b7cfbb4d5367671cdb0f918c780a",
+        "mp-m02-trem-pouso-v1.js@4ce9c43ab687426a74e4b45400a2eae426e8f4bb2dd5cd6d309413eed559f94c"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    },
+    "MPCozyProfissionalConstrucaoV1": {
+      "factory": "MPCozyProfissionalConstrucaoV1",
+      "figurino": "obra",
+      "mesh": "lote-rigido-rig-boca",
+      "models": [
+        "mp-m02121-pontes-v1.js@08badf2c8454dc462ab7ccf830b111c0b2949e8a5cd8a2e89f8e52c6c671ac5b",
+        "mp-m02122-edificios-v1.js@5601ab8d7ed530ef004083651cb4eff466b88a4983bc7c60602a8d5b536b3107",
+        "mp-m02123-fundacoes-v1.js@94f46fc43526a6234e3e6f33ea78ecef50f7e00fc6122004720ce7b65626333d",
+        "mp-m02124-vigas-v1.js@6360e4ce0bc02bd3c6ec24f3b35a9148712a23e660bc257f33cb2502d83ad0e9"
+      ],
+      "shapes": [
+        "REST",
+        "A",
+        "E",
+        "O",
+        "MBP"
+      ]
+    }
+  },
+  "mode": "illustrative",
+  "model_catalog_sha256": "89f608267151ed713619e4133ac283c7d8eddada3f67821c12f91808866d1433",
+  "phonetic_alignment": false,
+  "policy": "explicit-fresh-plan",
+  "production_enabled": false,
+  "source_step": "049",
+  "version": 1
+}

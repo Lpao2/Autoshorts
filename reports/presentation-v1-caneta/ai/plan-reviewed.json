@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "title": "Como o botão trava e recolhe a ponta da caneta?",
+  "cover": "Botão, came e mola",
+  "shots": [
+    {
+      "id": "cena_01",
+      "text": "Um botão trava a ponta e depois a recolhe. Você já reparou nesse movimento curto, quase invisível, que acontece de repente?",
+      "camera": "ator",
+      "action": "default",
+      "gesture": "curiosidade",
+      "target": "corpo",
+      "events": [
+        {
+          "word": "botão",
+          "label": "Acionador"
+        },
+        {
+          "word": "recolhe",
+          "label": "Retorno"
+        }
+      ]
+    },
+    {
+      "id": "cena_02",
+      "text": "Ao ser pressionado, o botão começa um curso pequeno e transfere esse movimento ao came, que fica logo atrás dele no corpo.",
+      "camera": "detalhe",
+      "action": "default",
+      "gesture": "apontar",
+      "target": "botao",
+      "events": [
+        {
+          "word": "curso",
+          "label": "Curso curto"
+        },
+        {
+          "word": "came",
+          "label": "Peça de comando"
+        }
+      ]
+    },
+    {
+      "id": "cena_03",
+      "text": "O came funciona como comando: ele altera a retenção que segurava o refil e muda ao mesmo tempo a posição da ponta.",
+      "camera": "detalhe",
+      "action": "default",
+      "gesture": "explicar",
+      "target": "came",
+      "events": [
+        {
+          "word": "retenção",
+          "label": "Retenção"
+        },
+        {
+          "word": "refil",
+          "label": "Refil"
+        }
+      ]
+    },
+    {
+      "id": "cena_04",
+      "text": "Enquanto o botão se move, a mola mantém pressão sobre o conjunto e ajuda a preparar o retorno quando o clique termina.",
+      "camera": "conjunto",
+      "action": "default",
+      "gesture": "explicar",
+      "target": "mola",
+      "events": [
+        {
+          "word": "mola",
+          "label": "Mola de retorno"
+        },
+        {
+          "word": "pressão",
+          "label": "Pressão"
+        }
+      ]
+    },
+    {
+      "id": "cena_05",
+      "text": "Com a retenção vencida, o refil avança para fora do corpo e fica disponível para tocar a superfície durante a escrita normal.",
+      "camera": "detalhe",
+      "action": "default",
+      "gesture": "apontar",
+      "target": "refil",
+      "events": [
+        {
+          "word": "avança",
+          "label": "Avanço"
+        },
+        {
+          "word": "superfície",
+          "label": "Contato"
+        }
+      ]
+    },
+    {
+      "id": "cena_06",
+      "text": "Na extremidade, a esfera acompanha o traço deixado pela ponta ao deslizar durante o movimento manual de escrita, sem separar o refil.",
+      "camera": "detalhe",
+      "action": "default",
+      "gesture": "descoberta",
+      "target": "esfera",
+      "events": [
+        {
+          "word": "esfera",
+          "label": "Ponta esférica"
+        },
+        {
+          "word": "traço",
+          "label": "Traço"
+        }
+      ]
+    },
+    {
+      "id": "cena_07",
+      "text": "Esse traço funciona como indicador: ele apenas mostra que a ponta está firme e continua unida ao corpo durante o uso cotidiano.",
+      "camera": "conjunto",
+      "action": "default",
+      "gesture": "explicar",
+      "target": "escrita",
+      "events": [
+        {
+          "word": "indicador",
+          "label": "Indicador"
+        },
+        {
+          "word": "cotidiano",
+          "label": "Uso cotidiano"
+        }
+      ]
+    },
+    {
+      "id": "cena_08",
+      "text": "No segundo clique, o botão desfaz a retenção que segurava o refil e libera imediatamente o movimento de retorno dentro do corpo.",
+      "camera": "detalhe",
+      "action": "default",
+      "gesture": "apontar",
+      "target": "botao",
+      "events": [
+        {
+          "word": "segundo",
+          "label": "Segundo clique"
+        },
+        {
+          "word": "retorno",
+          "label": "Liberação"
+        }
+      ]
+    },
+    {
+      "id": "cena_09",
+      "text": "O came volta à condição anterior e deixa de segurar o refil, permitindo que a mola atua sem obstruir o curso livre.",
+      "camera": "detalhe",
+      "action": "default",
+      "gesture": "apontar",
+      "target": "came",
+      "events": [
+        {
+          "word": "condição",
+          "label": "Posição anterior"
+        },
+        {
+          "word": "livre",
+          "label": "Curso livre"
+        }
+      ]
+    },
+    {
+      "id": "cena_10",
+      "text": "A mola participa do retorno do refil para dentro quando a ponta é liberada, completando o estado recolhido da caneta de forma simples.",
+      "camera": "conjunto",
+      "action": "default",
+      "gesture": "descoberta",
+      "target": "mola",
+      "events": [
+        {
+          "word": "participa",
+          "label": "Mola participa"
+        },
+        {
+          "word": "liberada",
+          "label": "Ponta liberada"
+        }
+      ]
+    },
+    {
+      "id": "cena_11",
+      "text": "Assim, dois cliques sempre alternam a trava: um expõe a ponta para escrever e outro devolve o refil ao corpo com segurança.",
+      "camera": "conjunto",
+      "action": "default",
+      "gesture": "explicar",
+      "target": "corpo",
+      "events": [
+        {
+          "word": "cliques",
+          "label": "Dois cliques"
+        },
+        {
+          "word": "trava",
+          "label": "Alternância"
+        }
+      ]
+    },
+    {
+      "id": "cena_12",
+      "text": "Agora siga o canal e descubra mais engenharia escondida nos objetos simples do dia a dia, com explicações curtas, visuais e diretas.",
+      "camera": "cta",
+      "action": "default",
+      "gesture": "descoberta",
+      "target": "corpo",
+      "events": []
+    }
+  ]
+}

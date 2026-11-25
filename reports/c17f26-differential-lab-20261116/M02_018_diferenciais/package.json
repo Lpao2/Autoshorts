@@ -1,0 +1,1 @@
+{"name":"mp-m02-018-diferenciais","version":"1.0.0","private":true,"scripts":{"test":"node --test tests/kinematics.test.cjs","test:runtime":"node --test tests/runtime.test.cjs","serve":"python3 -m http.server 8765"},"devDependencies":{"three":"0.160.0"}}

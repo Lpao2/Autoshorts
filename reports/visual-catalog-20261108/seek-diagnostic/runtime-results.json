@@ -1,0 +1,252 @@
+[
+  {
+    "assignment_id": "C08-P4",
+    "category": "cenarios-mecanismos",
+    "channel_id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+    "channel_slug": "do-fundo-da-terra",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem/canal/pecas/MP-PERFURACAO-SONDAGEM-V1.md",
+        "sha256": "18afe1f4a2e5154969c89c5a2de6b000473320c8e7d1dca2c08647ea8ecda705"
+      },
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem/videos/c08-p4-demo/cena.js",
+        "sha256": "865b4ab212eb863cf0dac1623849752c4cf07358c1e2d961381d103994cb4710"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem/videos/c08-p4-demo/cena.js"
+    ],
+    "dependencies": [],
+    "extensions": [
+      {
+        "name": "mp-perfuracao-sondagem-v1.js",
+        "sha256": "c97b23467b43ff2456a64a402a5f2e0d398b87b07566feca092b702222806c31",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem/canal/pecas/mp-perfuracao-sondagem-v1.js"
+      }
+    ],
+    "group": "Canais",
+    "hand_adapter_required": false,
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem/canal/pecas/MP-PERFURACAO-SONDAGEM-V1.md"
+    ],
+    "namespace": "K.MPPerfuracaoSondagemV1",
+    "package_id": "c08-p4-perfuracao-sondagem-v1",
+    "package_name": "perfuracao-e-sondagem",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem",
+    "static_issues": [],
+    "status": "RUNTIME_FAILED",
+    "warnings": [],
+    "errors": [],
+    "deterministic": {
+      "same": false,
+      "differences": [
+        {
+          "key": "world",
+          "index": 101,
+          "before": [
+            false,
+            1.728048,
+            3.01,
+            0.22,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "after": [
+            false,
+            0.568528,
+            3.01,
+            0.048562,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "key": "world",
+          "index": 105,
+          "before": [
+            false,
+            1.728048,
+            2.02015,
+            0.22,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1.759699,
+            1
+          ],
+          "after": [
+            false,
+            0.568528,
+            2.38,
+            0.048562,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1.04,
+            1
+          ]
+        },
+        {
+          "key": "world",
+          "index": 106,
+          "before": [
+            false,
+            1.728048,
+            1.140301,
+            0.22,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ],
+          "after": [
+            false,
+            0.568528,
+            1.86,
+            0.048562,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    "samples": [
+      {
+        "t": 1,
+        "calls": 136,
+        "triangles": 9499
+      },
+      {
+        "t": 5,
+        "calls": 72,
+        "triangles": 6388
+      },
+      {
+        "t": 9,
+        "calls": 63,
+        "triangles": 3727
+      }
+    ],
+    "namespaceCount": 207,
+    "preview_folder": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/visual-catalog-20261108/seek-diagnostic/C08-P4"
+  },
+  {
+    "assignment_id": "C09-P5",
+    "category": "cenarios-mecanismos",
+    "channel_id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+    "channel_slug": "lente-aberta",
+    "contract_files": [
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras/canal/pecas/MP-PRISMAS-FIBRAS-V1.md",
+        "sha256": "be981303602ba6a069a7dcaacc125bff089dbf640bf25c85e5c62f290768395c"
+      },
+      {
+        "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras/videos/c09-p5-demo/cena.js",
+        "sha256": "08a8eba30dba89a51a31c546bcd7bb628d8ef41595c5ea9782b40573a76ff378"
+      }
+    ],
+    "demos": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras/videos/c09-p5-demo/cena.js"
+    ],
+    "dependencies": [],
+    "extensions": [
+      {
+        "name": "mp-prismas-fibras-v1.js",
+        "sha256": "1daf525c797adbed0e3ca183fe6b2fc65e09848ea21edb92654526c237aa5b10",
+        "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras/canal/pecas/mp-prismas-fibras-v1.js"
+      }
+    ],
+    "group": "Canais",
+    "hand_adapter_required": false,
+    "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras/manifesto.json",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras/canal/pecas/MP-PRISMAS-FIBRAS-V1.md"
+    ],
+    "namespace": "K.MPPrismasFibrasV1",
+    "package_id": "c09-p5-prismas-fibras-v1",
+    "package_name": "prismas-e-fibras",
+    "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras",
+    "static_issues": [],
+    "status": "RUNTIME_FAILED",
+    "warnings": [],
+    "errors": [],
+    "deterministic": {
+      "same": false,
+      "differences": [
+        {
+          "key": "world",
+          "index": 94,
+          "before": [
+            false,
+            -0.997403,
+            0.226469,
+            0.205,
+            0,
+            0,
+            -0.567964,
+            0.823053,
+            0.011,
+            0.487377,
+            0.011
+          ],
+          "after": [
+            false,
+            -1.210047,
+            0.145764,
+            0.205,
+            0,
+            0,
+            -0.567964,
+            0.823053,
+            0.011,
+            0.032489,
+            0.011
+          ]
+        }
+      ]
+    },
+    "samples": [
+      {
+        "t": 1,
+        "calls": 14,
+        "triangles": 1248
+      },
+      {
+        "t": 5,
+        "calls": 23,
+        "triangles": 1224
+      },
+      {
+        "t": 9,
+        "calls": 66,
+        "triangles": 2464
+      }
+    ],
+    "namespaceCount": 207,
+    "preview_folder": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/visual-catalog-20261108/seek-diagnostic/C09-P5"
+  }
+]

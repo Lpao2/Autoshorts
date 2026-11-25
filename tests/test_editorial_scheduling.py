@@ -30,6 +30,31 @@ def seeded_store(tmp_path):
     return store
 
 
+def test_original_daily_window_isolated_from_legacy_theme(tmp_path):
+    from autoshorts.automation_config import PostingPolicy
+    from autoshorts.channel_production import ChannelProduction
+
+    with seeded_store(tmp_path) as store:
+        original = PublishingChannel(
+            "original",
+            "Original",
+            1,
+            production_profile=ChannelProduction(recipes=("original-3d",)),
+            posting_policy=PostingPolicy(posting_windows=("12:15",)),
+        )
+        legacy = PublishingChannel("legacy", "Legacy", 2)
+        config = AutomationConfig(
+            (ThemeProfile("LoL", "", (), "lol", channels=(original, legacy)),)
+        )
+        old = resolve_channel_posting_schedule(config, store, legacy.channel_id)
+        own = resolve_channel_posting_schedule(config, store, original.channel_id)
+        assert own.windows[0].start_local_time == "12:15"
+        assert own.windows[0].end_local_time == "12:45"
+        assert len(own.windows[0].days_of_week) == 7
+        assert own.inherited is False
+        assert resolve_channel_posting_schedule(config, store, legacy.channel_id) == old
+
+
 def test_seed_has_twenty_profiles_and_two_windows_each(tmp_path):
     with seeded_store(tmp_path) as store:
         profiles = store.theme_posting_profiles()

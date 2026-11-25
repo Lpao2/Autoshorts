@@ -1,0 +1,34 @@
+REVISÃO DAS CENAS: ../../Documents/ChatGPT/Autoshorts/reports/c17f28-first-native-provisional-review (12 frases)
+
+1. cena_01 (0,0 a 9,2 s) "Esta lapiseira comum esconde uma engenharia c…"
+   tem: câmera mexendo · personagem atuando · 1 som · texto: etiqueta · mostra personagem
+2. cena_02 (9,2 a 18,3 s) "Por dentro, o corpo translúcido mostra o rese…"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra lapiseira
+3. cena_03 (18,3 a 27,5 s) "Perto da saída, três garras envolvem a haste …"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra lapiseira
+   [conferir] o personagem fica quase todo fora da tela (se não foi de propósito, afaste a câmera ou mude ele de lugar)
+4. cena_04 (27,5 a 36,7 s) "Quando o botão é pressionado, ele empurra o c…"
+   tem: câmera mexendo · personagem atuando · 1 som · texto: etiqueta · mostra lapiseira
+5. cena_05 (36,7 a 45,8 s) "Esse afastamento abre um espaço temporário, e…"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra lapiseira
+   [conferir] o personagem fica quase todo fora da tela (se não foi de propósito, afaste a câmera ou mude ele de lugar)
+6. cena_06 (45,8 a 55,0 s) "Ao soltar o botão, a mola empurra as garras d…"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra lapiseira
+7. cena_07 (55,0 a 64,2 s) "No ciclo demonstrativo, cada clique concluído…"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra lapiseira
+8. cena_08 (64,2 a 73,3 s) "Ao lado, a caneta resolve outro problema: bot…"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra caneta
+9. cena_09 (73,3 a 82,5 s) "No apontador, a lógica muda outra vez: o lápi…"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra apontador
+10. cena_10 (82,5 a 91,7 s) "O avanço lento mantém o contato, e os cavacos…"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra apontador
+11. cena_11 (91,7 a 100,8 s) "Juntando as três peças, vemos que mandril, tr…"
+   tem: câmera mexendo · personagem atuando · 2 sons · texto: etiqueta · mostra lapiseira
+12. cta (100,8 a 110,0 s) "Se você gosta de descobrir a engenharia das p…"
+   tem: câmera mexendo · personagem atuando · texto: cartão de seguir · mostra personagem
+   [conferir] frase longa (9,2 s) sem nada novo na 2ª metade: ponha outra coisa acontecendo na palavra certa (K.quando)
+
+NO VÍDEO TODO:
+   [conferir] nenhum momento de videogame (jogo: "falha" na frase do problema e "corrige" na da solução)
+
+RESULTADO: APROVADO (4 coisas pra conferir na folha: veja se foram de propósito).

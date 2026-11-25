@@ -1,0 +1,12 @@
+[Unit]
+Description=AutoShorts original 3D publisher (existing central queue)
+After=network-online.target
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/projects/autoshorts
+EnvironmentFile=/srv/autoshorts/run/runtime.env
+EnvironmentFile=/srv/autoshorts/run/secrets.env
+Environment=AUTOSHORTS_CREDENTIALS_DIR=/srv/autoshorts/credentials
+ExecStart=/srv/projects/autoshorts/.venv/bin/python -m autoshorts.original_publisher
+TimeoutStartSec=1800
+UMask=0077

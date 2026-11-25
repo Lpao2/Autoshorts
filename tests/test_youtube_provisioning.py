@@ -607,3 +607,17 @@ def test_upload_button_falls_back_to_text(tmp_path):
     adapter = LogoFlowAdapter(upload_as_text=True)
     adapter._upload_logo(logo_file(tmp_path))
     assert adapter.text_locator("Carregar a partir do computador").clicked
+
+
+def test_account_links_may_mount_after_initial_navigation_wait():
+    adapter = PlaywrightYouTubeAdapter(headless=True)
+    adapter.page = FakePage([True])
+    checks = []
+
+    def mounted():
+        checks.append(True)
+        return len(checks) >= 3
+
+    adapter.navigate_youtube("url", usable=mounted)
+    assert len(checks) == 3
+    assert adapter.page.waits == [1500, 500, 500]

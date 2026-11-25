@@ -161,7 +161,7 @@ class PlaywrightOAuthBrowser:
             "A automação vai selecionar esta conta.\n"
             "Confira o navegador e pressione ENTER para continuar..."
         )
-        match.click()
+        match.evaluate("element => element.click()")
         self.page.wait_for_timeout(750)
         self.status = "ACCOUNT_SELECTED"
         return True
@@ -186,7 +186,7 @@ class PlaywrightOAuthBrowser:
             "Confira visualmente se este é o canal correto.\n"
             "Pressione ENTER para selecionar..."
         )
-        match.click()
+        match.evaluate("element => element.click()")
         self.page.wait_for_timeout(750)
         self.status = "CHANNEL_SELECTED"
         return True
@@ -200,7 +200,7 @@ class PlaywrightOAuthBrowser:
             'Próxima ação: clicar em "Avançado".\n\n'
             "Pressione ENTER para continuar..."
         )
-        match.click()
+        match.evaluate("element => element.click()")
         self.page.wait_for_timeout(500)
         self.status = "ADVANCED_OPENED"
         return True
@@ -214,7 +214,7 @@ class PlaywrightOAuthBrowser:
             f'[OAUTH] Link detectado:\n"{label}"\n\n'
             "Pressione ENTER para continuar..."
         )
-        match.click()
+        match.evaluate("element => element.click()")
         self.page.wait_for_timeout(750)
         self.status = "UNVERIFIED_APP_ACCEPTED"
         return True
@@ -243,7 +243,7 @@ class PlaywrightOAuthBrowser:
             f"Botão: {label}\n\n"
             f'Pressione ENTER para clicar em "{label}"...'
         )
-        match.click()
+        match.evaluate("element => element.click()")
         self.page.wait_for_timeout(750)
         return action
 

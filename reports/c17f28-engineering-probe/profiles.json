@@ -1,0 +1,160 @@
+[
+  {
+    "slug": "engenharia-em-3d",
+    "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+    "name": "Engenharia em 3D",
+    "namespace": "K.MPOficinaV1",
+    "assignment_id": "C01-P1",
+    "actor_namespace": "K.MPCozyMecanicaManutencaoV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C01-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C01-engenharia-em-3d/P01-oficina-tecnica/canal/pecas/MP-OFICINA-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-oficina-v1.js",
+        "sha256": "66ab2053721bf466e4be16b3d060b11d78be477561c6215cc7b6bb1f0695d380"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-mecanica-manutencao-v1.js",
+        "sha256": "602e6cb70fe3e139e68192902ff6119a75f2ee3e73e51f8855ccfe445230c03d"
+      }
+    ],
+    "floor_keys": [
+      "cenario",
+      "grupo"
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "armario",
+        "keys": [
+          "armario"
+        ],
+        "bounds": {
+          "min": [
+            1.5750000119209289,
+            -3.5762787037318944e-9,
+            -1.9999999940395354
+          ],
+          "max": [
+            2.724999988079071,
+            1.2599999993294477,
+            -1.262499999925494
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "luminaria",
+        "keys": [
+          "luminaria"
+        ],
+        "bounds": {
+          "min": [
+            -1.4900000005960465,
+            1.2000000001490116,
+            -0.5699999976158142
+          ],
+          "max": [
+            -0.6400000023841859,
+            2.244999997615814,
+            -0.1900000023841858
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "mecanismo",
+        "keys": [
+          "mecanismo"
+        ],
+        "bounds": {
+          "min": [
+            -0.949999988079071,
+            1.2179999995529651,
+            -0.36000001430511475
+          ],
+          "max": [
+            0.949999988079071,
+            2.124196177005768,
+            0.35999998450279236
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "luzes",
+      "cenario",
+      "bancada",
+      "armario",
+      "luminaria",
+      "mecanismo",
+      "atualizar",
+      "camera",
+      "dispose",
+      "unidade",
+      "versao",
+      "apoio",
+      "cameras"
+    ],
+    "actor_position": [
+      3.5249999880790712,
+      0,
+      0.35999998450279236
+    ],
+    "gestures": [
+      "explicar",
+      "apontar",
+      "curiosidade",
+      "descoberta"
+    ],
+    "width": 4.2149999886751175,
+    "height": 2.2450000011920928,
+    "depth": 2.359999978542328,
+    "floor_coverage": [
+      {
+        "point": [
+          -0.8182668841595166,
+          -0.0029999992549418764,
+          2.74612791338596
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.5625309651385626,
+          -0.0029999992549418764,
+          1.6509284510614357
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.045694483919652,
+          -0.002999999254940988,
+          6.901662261262766
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.873404745246033,
+          -0.002999999254940988,
+          6.194734695931167
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  }
+]

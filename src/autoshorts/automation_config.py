@@ -9,6 +9,12 @@ from pathlib import Path, PurePath
 from urllib.parse import urlparse
 from uuid import NAMESPACE_URL, uuid5
 
+from autoshorts.channel_production import (
+    ChannelProduction,
+    production_from_dict,
+    production_to_dict,
+)
+
 
 @dataclass(frozen=True, slots=True)
 class Creator:
@@ -20,6 +26,7 @@ class Creator:
 @dataclass(frozen=True, slots=True)
 class AccountProfile:
     """Deprecated compatibility model; use PublishingChannel."""
+
     name: str
     email: str
     slot: int
@@ -107,6 +114,7 @@ class PublishingChannel:
     visual_profile: VisualProfile = field(default_factory=VisualProfile)
     posting_policy: PostingPolicy = field(default_factory=PostingPolicy)
     brand_plan_id: str | None = None
+    production_profile: ChannelProduction = field(default_factory=ChannelProduction)
 
     def __post_init__(self) -> None:
         if not self.channel_id.strip() or not self.name.strip():
@@ -357,8 +365,12 @@ def automation_config_from_dict(data: object) -> AutomationConfig:
                 policy=policy,
                 theme_id=theme_id,
                 channels=channels,
-                youtube_category_id=_optional_text(raw_theme.get("youtube_category_id")),
-                youtube_category_name=_optional_text(raw_theme.get("youtube_category_name")),
+                youtube_category_id=_optional_text(
+                    raw_theme.get("youtube_category_id")
+                ),
+                youtube_category_name=_optional_text(
+                    raw_theme.get("youtube_category_name")
+                ),
                 visual_profile=_load_visual_profile(
                     raw_theme.get("visual_profile"), "theme visual_profile"
                 ),
@@ -404,7 +416,7 @@ def automation_config_to_dict(config: AutomationConfig) -> dict[str, object]:
                 },
             }
             for theme in config.themes
-        ]
+        ],
     }
 
 
@@ -418,6 +430,7 @@ def _channel_to_dict(channel: PublishingChannel) -> dict[str, object]:
         "youtube_channel_id": channel.youtube_channel_id,
         "youtube_channel_title": channel.youtube_channel_title,
         "brand_plan_id": channel.brand_plan_id,
+        "production_profile": production_to_dict(channel.production_profile),
         "editorial_profile": {
             "prompt_append": channel.editorial_profile.prompt_append,
             "headline_style": channel.editorial_profile.headline_style,
@@ -471,9 +484,7 @@ def _required_text(data: dict[str, object], key: str, context: str) -> str:
     return value.strip()
 
 
-def _boolean(
-    data: dict[str, object], key: str, default: bool, context: str
-) -> bool:
+def _boolean(data: dict[str, object], key: str, default: bool, context: str) -> bool:
     value = data.get(key, default)
     if not isinstance(value, bool):
         raise ValueError(f"{context} field '{key}' must be boolean.")
@@ -493,9 +504,7 @@ def _load_creator(data: object, theme_name: str) -> Creator:
     )
 
 
-def _load_account(
-    data: object, theme_name: str, *, legacy_slot: int
-) -> AccountProfile:
+def _load_account(data: object, theme_name: str, *, legacy_slot: int) -> AccountProfile:
     if not isinstance(data, dict):
         raise ValueError(f"Accounts in theme '{theme_name}' must be objects.")
     name = _required_text(data, "name", "account")
@@ -575,6 +584,7 @@ def _load_channel(data: object, theme_name: str) -> PublishingChannel:
             tuple(windows),
         ),
         brand_plan_id=_optional_text(data.get("brand_plan_id")),
+        production_profile=production_from_dict(data.get("production_profile")),
     )
 
 

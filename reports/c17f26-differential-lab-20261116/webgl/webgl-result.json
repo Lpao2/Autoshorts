@@ -1,0 +1,12 @@
+{
+  "errors": [],
+  "evidence": {
+    "stats": "Porta: 40.00 RPM\nEsquerda: 22.00 RPM\nDireita: 58.00 RPM\nSatélites (relativo): -25.20 RPM\nEstado: normal",
+    "error": "",
+    "renderer": "WebKit WebGL",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  },
+  "hardwareGPU": false,
+  "network": "unshared",
+  "approval": "NOT_GRANTED"
+}

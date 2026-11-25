@@ -1,0 +1,7 @@
+{
+  "src/autoshorts/ptbr_v03.py": "e905efd600aa0899d2dca44959350e8042e3f762eea62a9bcd291ffe5bbd81db",
+  "src/autoshorts/assets/ptbr-v03-render.cjs": "5d1d31c95be02d52e12a7d0143551246bc14bf1f1f6bfeef24a4a7827efbebbd",
+  "src/autoshorts/creative_episode.py": "3947149cd94f0ea356e5d00ddcdc36cd88fe425ef7b77980fbf5246848dfd06c",
+  "config/production/tts-ptbr-v03.json": "63dbc16f07b53d3bdef433c081b517a24f128f5e034dd79ee73aff13e2f2f3cd",
+  "tests/test_ptbr_v03.py": "77be21b25908d39a7a2766a49cbf71fc10c5e31d49a2a26e642151ee1a6fb4d1"
+}

@@ -1,0 +1,251 @@
+Você vai criar um pacote visual 3D reutilizável para a Máquina Preguiça 3D + AutoShorts.
+
+ESTE É UM TESTE DE CONSTRUÇÃO, NÃO UM PEDIDO PARA GERAR TODA A LISTA.
+Pacote-alvo inicial: Lente Aberta — P1 Bancada óptica.
+Aplicações: lentes convergentes/divergentes, foco e formação de imagem.
+Construa somente esse pacote, usando a lista abaixo como contexto da biblioteca futura.
+
+AMBIENTE E ACESSO
+Este prompt pode ser usado no ChatGPT comum. Os caminhos abaixo descrevem o
+ambiente final, não significam que você tem acesso a ele:
+Máquina: /home/lpao/Desktop/maquina-preguica-3d
+AutoShorts: /home/lpao/Documents/ChatGPT/Autoshorts
+O ZIP inclui duas imagens da oficina aprovada e uma do laboratório em revisão;
+use-as como referência de acabamento. Se não puder ler imagens no ZIP, peça
+apenas que sejam anexadas separadamente.
+Receba o ZIP CONTEXTO-PARA-CHAT anexado, examine os arquivos e declare quais
+conseguiu ler. Se algum arquivo essencial não estiver disponível, peça apenas esse
+arquivo. Nunca alegue ter lido caminhos locais ou executado comandos sem acesso real.
+Se tiver acesso local, leia os AGENTS.md aplicáveis e faça os comandos autorizados.
+Se só puder gerar arquivos, entregue o código completo e marque testes não executados.
+Não trocar para Codex, delegar a outro agente ou chamar APIs pagas automaticamente.
+
+BASE TÉCNICA REAL
+- Three.js 0.160.0, variável global THREE; sem ES modules/imports na extensão.
+- Variável global window.K é o kit da Máquina.
+- Render via Chromium/WebGL + captura de quadros + FFmpeg, vertical 1080×1920.
+- GPU final Radeon RX 590. Priorize acabamento com complexidade moderada.
+- Extensões .js em canal/pecas são carregadas após o kit. Nenhum efeito ao carregar:
+  o pacote só monta objetos/altera iluminação quando for chamado explicitamente.
+- Exemplo de formato:
+  (function(){ const K=window.K, T=window.THREE;
+    K.MPOpticaV1={criar:function(op={}) { /* implementação completa */ }};
+  })();
+- Episódio próprio: window.CENA={montar(timeline),cena(tc,t,plano),capa()}.
+- Ler os exemplos anexados para APIs de cenário, materiais, câmera, componentes,
+  timeline e nomes de mostra. Não inventar métodos nem versões de Three.js.
+- Reutilizar os construtores individuais MPOficinaV1 se adequado; documentar dependência.
+  NÃO instanciar dois cenários completos. Não alterar motor/ ou os pacotes existentes.
+- Não escrever TODOs no lugar da implementação final, nem só uma proposta textual.
+
+QUALIDADE E INTERFACE
+Crie uma bancada óptica estilizada, com profundidade, trilho graduado, suportes
+ajustáveis, fonte luminosa, lentes e anteparo. Incluir cenário coerente, materiais,
+volumes, bordas, apoios e sombras de contato; iluminação principal/preenchimento/
+recorte controlável. Não adicionar personagem nesta versão.
+Objeto principal legível, fundo secundário, luz sem estouros ou sombras negras.
+Preservar y=1137..1343 para legendas; título/etiqueta pode ficar em [540,300].
+Objetos devem ter unidade (metro), dimensões, pivôs, pontos de encaixe e limites.
+Closes mudam câmera, não a escala arbitrária de uma peça. Uma peça por controlador
+{g,...}; permitir cores, posição e parâmetros documentados. Não depender de marca,
+texto ou identidade de um canal específico para funcionar.
+
+FÍSICA DO TESTE ÓPTICO
+Representar raios como guias didáticos, não feixes sólidos que se comportam como
+objetos. Declarar hipótese de lente fina e aproximação paraxial. Foco e imagem
+precisam corresponder ao cenário ilustrado; não alegar simulação validada.
+Escolher distância do objeto maior que duas vezes a distância focal para uma
+lente convergente e mostrar imagem real invertida entre f e 2f. Documentar valores
+ilustrativos e limitações; não desenhar um resultado incompatível com as distâncias.
+Lente transparente não deve ocultar a geometria com sobreposição confusa.
+
+ARQUITETURA E SEGURANÇA OPERACIONAL
+Usar um namespace novo K.MPOpticaV1; não sobrescrever K.MPOficinaV1/MPEletronicaV1.
+Implementar arquivo principal, manual e cena de demonstração independentes.
+Não modificar arquivos operacionais, publicar, fazer upload, acessar OAuth,
+ativar scheduler, instalar bibliotecas ou baixar assets sem necessidade/autorização.
+Não gerar novas imagens por API. Texturas procedurais são permitidas, mas não
+usar uma imagem plana como substituto de um mecanismo/cenário tridimensional.
+Movimento determinístico por tempo absoluto; nunca somar rotação por quadro.
+Aplicar iluminação após resets do kit; consultar exemplo oficina/eletrônica.
+Animações de ajuste e câmera devem manter contatos e encaixes corretos.
+
+VALIDAÇÃO E ENTREGA
+Se o ambiente permitir execução real:
+1. Conferir versão/APIs e baseline do exemplo antes de alterações.
+2. Implementar o pacote e cena de demonstração separada.
+3. Gerar três imagens: conjunto, bancada e detalhe. Abrir, examinar e corrigir.
+4. Renderizar 8–12 segundos com câmera suave, sem voz ou voz local de TESTE.
+5. Rodar revisão básica e auditoria densa anexadas quando compatíveis; repetir após
+   correções. Conferir MP4 com FFprobe e decodificação FFmpeg.
+6. Medir tempo, CPU/RSS quando disponíveis, triângulos e draw calls por quadro.
+7. Verificar exemplo e pacotes existentes continuam funcionando.
+Se não puder executar, entregar código pronto e comandos de validação, com status
+NOT_EXECUTED. Não fabricar imagens de render, vídeo, métricas ou testes aprovados.
+Um render artístico por imagem IA não comprova que o código funciona.
+
+Entregue arquivos completos, separados:
+- canal/pecas/mp-optica-v1.js
+- canal/pecas/MP-OPTICA-V1.md (API, exemplo, dimensões, dependências, limitações)
+- videos/optica-pacote-v1-demo/cena.js
+- videos/optica-pacote-v1-demo/roteiro.json (voz teste, efeitos ganho 0, sem música)
+- manual de validação e, se executados, três PNGs/MP4/relatórios.
+- manifesto JSON schema_version=1, package_id, namespace, dependências, arquivos
+  e hashes SHA256 calculados somente para arquivos realmente produzidos.
+Empacotar ZIP se houver ferramenta de arquivos. Não incluir credenciais, .env,
+node_modules, motor proprietário nem mídia de episódios existentes.
+Não ativar uso automático; entregar para revisão/integração posterior.
+
+ECONOMIA E EXPANSÃO
+Construir só o pacote-alvo. Não tentar os 100 em uma resposta. Compartilhar
+mobiliário, materiais e geometria base; manter cinco opções temáticas úteis por
+canal. O futuro seletor receberá manifestos/interfaces relevantes, não todas as
+implementações no prompt. A tabela é planejamento, não prova de recursos prontos.
+Oficina técnica já aprovada; laboratório de eletrônica construído, aguardando
+avaliação estética. O 21º canal não está identificado: não inventar nome ou nicho.
+
+CATÁLOGO CONFIRMADO E CINCO PACOTES POR CANAL
+
+Engenharia em 3D — Explicações visuais de mecanismos e princípios de engenharia usando animações 3D.
+P1. Oficina técnica: polias, engrenagens e rolamentos.
+P2. Laboratório de eletrônica: resistor e LED; fontes e sinais.
+P3. Bancada de fluidos: bombas, válvulas e pressão.
+P4. Mesa de estruturas: treliças, alavancas e distribuição de forças.
+P5. Bancada de instrumentação: sensores, medição e controle.
+
+Canos e Fluxos — Canos e Fluxos é um canal de explicações visuais sobre hidráulica e circulação de fluidos. Em animações 3D, mostramos como funcionam bombas, válvulas, tubulações e sistemas de abastecimento, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Circuito hidráulico transparente: vazão, perdas de carga e ramificações.
+P2. Sala de bombas: bomba centrífuga, sucção e recalque.
+P3. Bancada de válvulas: retenção, esfera e alívio em corte.
+P4. Central pneumática: compressor, reservatório e cilindro.
+P5. Hidráulica de potência: bomba, distribuidor e atuador.
+
+Colheita 3D — Colheita 3D é um canal de explicações visuais sobre mecanização agrícola. Em animações 3D, mostramos como funcionam colheitadeiras, plantadeiras, tratores, estufas e silos, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Talhão mecanizado: tratores, implementos e tração.
+P2. Colheitadeira em corte: corte, trilha e separação de grãos.
+P3. Plantio de precisão: dosador, semente e sulcador.
+P4. Silo e secagem: aeração, elevador e transporte de grãos.
+P5. Estufa agrícola: ventilação, estrutura e controle ambiental.
+
+Casa em Corte — Casa em Corte é um canal de explicações visuais sobre funcionamento interno das residências. Em animações 3D, mostramos como funcionam instalações elétricas, paredes, isolamento e redes hidráulicas domésticas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Casa modular seccionada: paredes, lajes e camadas construtivas.
+P2. Cozinha e área de serviço: geladeira, máquina de lavar e exaustão.
+P3. Banheiro hidráulico: sifão, caixa de descarga e ralos.
+P4. Conforto térmico: isolamento, janela e ar-condicionado.
+P5. Instalações residenciais: percursos conceituais de água e eletricidade.
+
+Grana Clara — Grana Clara é um canal de explicações visuais sobre máquinas e sistemas financeiros. Em animações 3D, mostramos como funcionam caixas eletrônicos, cofres, terminais de pagamento e contadoras de dinheiro, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Caixa eletrônico em corte: transporte de cédulas e sensores.
+P2. Contagem e triagem: roletes, separação e detecção de espessura.
+P3. Cofres e fechaduras: travas e mecanismos genéricos em corte.
+P4. Terminal de pagamento: teclas, chip e comunicação conceitual.
+P5. Produção de cédulas e moedas: impressão, cunhagem e inspeção genéricas.
+
+Energia em Giro — Energia em Giro é um canal de explicações visuais sobre produção e transformação de energia. Em animações 3D, mostramos como funcionam geradores, turbinas, usinas eólicas e sistemas hidrelétricos, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Hidrelétrica seccionada: conduto, turbina e gerador.
+P2. Parque eólico: pás, nacele e transmissão.
+P3. Gerador eletromagnético: rotor, estator e indução.
+P4. Usina térmica: caldeira, turbina e condensador.
+P5. Sistema fotovoltaico: células, inversor e armazenamento.
+
+Biomecânica em Foco — Biomecânica em Foco é um canal de explicações visuais sobre mecânica do corpo humano. Em animações 3D, mostramos como funcionam joelhos, ombros, articulações, músculos e alavancas corporais, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Articulações em corte: joelho, ombro e amplitude.
+P2. Músculos e tendões: tração, inserções e alavancas.
+P3. Laboratório de marcha: pé, tornozelo e distribuição de carga.
+P4. Movimento esportivo: salto, pedalada e cadeia cinética.
+P5. Próteses e órteses: dobradiças, apoio e amortecimento conceituais.
+
+Do Fundo da Terra — Do Fundo da Terra é um canal de explicações visuais sobre mineração e geologia. Em animações 3D, mostramos como funcionam minas, perfuratrizes, escavadeiras e camadas minerais, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Terreno geológico em corte: estratos, falhas e minerais.
+P2. Mina subterrânea: galerias, escoramento e ventilação conceituais.
+P3. Mineração a céu aberto: bancadas, carregamento e transporte.
+P4. Perfuração e sondagem: broca, haste e testemunho.
+P5. Beneficiamento mineral: britador, peneira e separação.
+
+Lente Aberta — Lente Aberta é um canal de explicações visuais sobre óptica e instrumentos científicos. Em animações 3D, mostramos como funcionam lentes, telescópios, câmeras, microscópios e prismas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Bancada óptica: lentes, foco e formação de imagem.
+P2. Observatório: telescópio, montagem e orientação.
+P3. Câmera em corte: lente, diafragma e sensor.
+P4. Microscopia: objetiva, ocular e iluminação.
+P5. Prismas e fibras: refração, dispersão e reflexão interna.
+
+Motor Aberto — Motor Aberto é um canal de explicações visuais sobre motores e transmissões. Em animações 3D, mostramos como funcionam pistões, virabrequins, turbinas e caixas de câmbio, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Motor de combustão em corte: pistão, válvulas e virabrequim.
+P2. Transmissão e diferencial: marchas, embreagem e curvas.
+P3. Motor elétrico seccionado: rotor, estator e campo.
+P4. Turbo e admissão: compressor, turbina e intercooler.
+P5. Lubrificação e arrefecimento: bomba de óleo, galerias e radiador.
+
+Fábrica em Movimento — Fábrica em Movimento é um canal de explicações visuais sobre automação e linhas de montagem. Em animações 3D, mostramos como funcionam braços robóticos, esteiras transportadoras e células de fabricação, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Linha de montagem: estações, esteiras e sequência.
+P2. Célula robótica: garra, alcance e montagem.
+P3. Triagem automatizada: sensor, desvio e separação.
+P4. Logística intrafabril: transportador, pallet e armazém.
+P5. Controle de processo: sensores, atuadores e sincronização.
+
+Voo por Dentro — Voo por Dentro é um canal de explicações visuais sobre engenharia aeronáutica. Em animações 3D, mostramos como funcionam aviões, helicópteros, asas, drones e turbinas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Hangar e avião seccionado: estrutura, comandos e sistemas.
+P2. Aerodinâmica de asas: perfil, sustentação e estol conceituais.
+P3. Helicóptero: rotor, prato oscilante e controle.
+P4. Propulsão aeronáutica: hélice, compressor e turbina.
+P5. Drones e controle: rotores, atitude e estabilização.
+
+Estrutura Viva — Estrutura Viva é um canal de explicações visuais sobre engenharia civil e estruturas. Em animações 3D, mostramos como funcionam pontes, fundações, vigas, treliças e guindastes, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Laboratório de cargas: viga, pilar e flexão.
+P2. Pontes e cabos: treliça, arco e suspensão.
+P3. Fundações em corte: sapata, estaca e solo.
+P4. Estrutura de edifício: pórtico, laje e contraventamento.
+P5. Canteiro e içamento: grua, polias e equilíbrio.
+
+Prato Limpo — Prato Limpo é um canal de explicações visuais sobre engenharia de produção alimentícia. Em animações 3D, mostramos como funcionam moinhos, fornos industriais, pasteurizadores e linhas de envase, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Processamento de leite: pasteurização e homogeneização.
+P2. Moagem e panificação: moinho, misturador e forno.
+P3. Envase e embalagem: dosagem, selagem e transporte.
+P4. Refrigeração industrial: trocador, evaporador e túnel.
+P5. Separação e processamento: centrífuga, filtro e extrusora.
+
+Fábrica Aberta — Fábrica Aberta é um canal de explicações visuais sobre funcionamento interno das máquinas industriais. Em animações 3D, mostramos como funcionam máquinas em corte, engrenagens, prensas e equipamentos de produção, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível
+P1. Máquinas-ferramenta: torno, fresa e cavaco conceituais.
+P2. Prensas e conformação: matriz, punção e força.
+P3. Injeção e extrusão: rosca, aquecimento e molde.
+P4. Redutores industriais: engrenagens, eixo e mancais.
+P5. União e corte: soldagem, corte e fixação conceituais.
+
+Cronosfera — Cronosfera é um canal de explicações visuais sobre máquinas e invenções históricas. Em animações 3D, mostramos como funcionam relógios mecânicos, máquinas a vapor e prensas antigas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Relojoaria histórica: escapamento, pêndulo e corda.
+P2. Máquina a vapor: caldeira, cilindro e volante.
+P3. Oficina de impressão: prensa, tipos e rolos.
+P4. Moinhos históricos: vento, água e transmissão.
+P5. Instrumentos antigos: autômatos, navegação e medição.
+
+Eureca Rápida — Eureca Rápida é um canal de explicações visuais sobre mecanismos dos objetos cotidianos. Em animações 3D, mostramos como funcionam cadeados, canetas, zíperes e fechaduras, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Objetos de escrita: caneta, lapiseira e apontador.
+P2. Travas do cotidiano: cadeado, zíper e fecho.
+P3. Bombeamento doméstico: borrifador, dispenser e válvula.
+P4. Cozinha mecânica: abridor, saca-rolhas e moedor.
+P5. Pequenos mecanismos: guarda-chuva, trena e grampeador.
+
+Campo em Camadas — Campo em Camadas é um canal de explicações visuais sobre sistemas físicos das fazendas e do solo. Em animações 3D, mostramos como funcionam camadas do solo, irrigação, drenagem e infraestrutura agrícola, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Solo agrícola em corte: poros, raízes e infiltração.
+P2. Irrigação: gotejo, aspersão e distribuição.
+P3. Drenagem rural: tubos, lençol e escoamento.
+P4. Água na propriedade: captação, reservatório e bombeamento.
+P5. Terreno e conservação: curvas de nível, terraços e erosão.
+
+Tropa Pixel — Tropa Pixel é um canal de explicações visuais sobre mecanismos e construções voxel. Em animações 3D, mostramos como funcionam elevadores, guindastes, fazendas automáticas e sistemas de transporte em blocos, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Oficina voxel: engrenagens e mecanismos em blocos.
+P2. Construção vertical voxel: elevadores, guinchos e contrapesos.
+P3. Fazenda automatizada voxel: plantio, coleta e transporte conceituais.
+P4. Fábrica voxel: esteiras, separadores e pistões.
+P5. Infraestrutura voxel: pontes, água e transporte em blocos.
+
+Cidade por Dentro — Cidade por Dentro é um canal de explicações visuais sobre infraestrutura urbana. Em animações 3D, mostramos como funcionam metrôs, túneis, saneamento e redes elétricas subterrâneas, revelando mecanismos, estruturas e processos de maneira clara, interessante e acessível.
+P1. Rua em corte: redes de água, energia e comunicação.
+P2. Saneamento urbano: reservatório, elevatória e tratamento.
+P3. Metrô e ferrovia: via, estação e mudança de trilho.
+P4. Túneis e escavação: tuneladora, revestimento e ventilação.
+P5. Drenagem e mobilidade: galerias, reservatórios e tráfego conceitual.
+
+21º canal: PENDENTE. Identidade, tema e cinco pacotes só após confirmação.
+
+Comece lendo os anexos e implementando o pacote-alvo de bancada óptica, respeitando as limitações reais do seu ambiente.

@@ -1,0 +1,33 @@
+{
+  "status": "PENDING_RECONCILIATION",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f21c-ferro-direcao-v1-W",
+      "state": "UNCERTAIN",
+      "reserved_micro_usd": 2613552,
+      "actual_micro_usd": null
+    }
+  ],
+  "model": "claude-opus-5-5",
+  "max_output": 128000,
+  "limit_source": "catalogo",
+  "pricing": {
+    "input": "4",
+    "output": "20"
+  },
+  "wire_schema_sha256": "6227a92c8aaea096dbaceab8bf5c322e315b2c2bf77b78e1396714bd3d0b2b54",
+  "schema_adapter": "claude_constraints_as_descriptions_v1",
+  "estimated_reservation_micro_usd": 2613552,
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "4.18129813"
+  },
+  "available_after_pending_micro_usd": 3610332,
+  "http_status": 400,
+  "http_message": "The compiled grammar is too large, which would cause performance issues. Simplify your tool schemas or reduce the number of strict tools.",
+  "error_type": "HTTPError",
+  "error": "HTTP Error 400: Bad Request"
+}

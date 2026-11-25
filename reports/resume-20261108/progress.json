@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "grana-clara",
+    "state": "PRODUCING",
+    "plan": {
+      "plan_id": "daily-2026-11-08-grana-clara",
+      "state": "READY",
+      "topic": "Mecanismo térmico de impressão de comprovantes em maquininhas e caixas eletrônicos sem uso de tinta"
+    },
+    "detail": null,
+    "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-70aca390ae3abe2a1813ebe3",
+    "stage": null,
+    "status": "RUNNING",
+    "authoring_started": 1794127340.9285367
+  }
+]

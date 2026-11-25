@@ -1,0 +1,20 @@
+{
+  "schema": "autoshorts.library-archive.v1",
+  "kind": "NON_EXECUTABLE_CANDIDATE_STAGING",
+  "archive_sha256": "6c6dbad4ebbe0ac89bcc95f2b04488dd18f997ace86870efe75fd8ad78844e9d",
+  "resources": [
+    {
+      "id": "mp-oficina-automotiva-v1.js@39892056010635f1e179eaf1b8c8690b5f44d8829b1621e171a64d1c329027ce",
+      "filename": "mp-oficina-automotiva-v1.js",
+      "sha256": "39892056010635f1e179eaf1b8c8690b5f44d8829b1621e171a64d1c329027ce"
+    },
+    {
+      "id": "mp-m02-diferenciais-v1.js@bb9d46bf50496a5117baf1e7b1833f19323cc73e92f64c9514f6a0af5a8c1453",
+      "filename": "mp-m02-diferenciais-v1.js",
+      "sha256": "bb9d46bf50496a5117baf1e7b1833f19323cc73e92f64c9514f6a0af5a8c1453"
+    }
+  ],
+  "load_order": null,
+  "dependencies_validated": false,
+  "rollback": "Remove this isolated staging directory; production unchanged."
+}

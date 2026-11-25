@@ -1,0 +1,853 @@
+{
+  "status": "pending_human_listening",
+  "approved": false,
+  "tts_inferences": 0,
+  "asr_inferences": 1,
+  "source_winner": {
+    "stage10_label": "Y",
+    "file": "listening-v03/A.wav",
+    "sha256": "4618604b436e5e6c3dda352c660d15449558cbb7ed458176754ad38f4aaa0db5",
+    "strategy": {
+      "segments": [
+        "Olha para esta encosta. Quando a chuva fica forte, a água escorre morro abaixo e pode arrastar a terra.",
+        "Então, por que algumas plantações resistem melhor à enxurrada?",
+        "Uma parte da resposta está no terraço agrícola. Em vez de deixar a encosta como uma rampa longa, o agricultor organiza o terreno em faixas quase planas, separadas por desníveis.",
+        "Isso diminui a velocidade da água e oferece mais tempo para ela se infiltrar no solo.",
+        "Mas presta atenção: o terraço não faz a água desaparecer. Ele ajuda a controlar o escoamento e pode reduzir a perda de solo, desde que seja bem projetado e mantido.",
+        "Sem esse cuidado, a chuva continua causando erosão. No fim, o segredo não é parar a água: é controlar por onde ela passa."
+      ],
+      "gaps": [
+        180,
+        710,
+        160,
+        300,
+        440
+      ],
+      "transitions": [
+        "entrada_pergunta",
+        "pergunta_resposta_Y",
+        "continuidade",
+        "contraste_Y",
+        "conclusao"
+      ]
+    },
+    "seed": 42,
+    "params": {
+      "exaggeration": 0.56,
+      "temperature": 0.8,
+      "cfg_weight": 0.45,
+      "repetition_penalty": 1.2,
+      "min_p": 0.05,
+      "top_p": 1.0
+    },
+    "resources_sha256": {
+      "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/ve.pt": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1",
+      "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/t3_pt_br.safetensors": "074aaf65255eb9cb960288f7cc72e09d3b5008f6e0b14868c0d4e5b0bd7cbb6c",
+      "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/s3gen.pt": "f7abce4b196dae2d08d9296cbebc6521b046079577643b42a19a03499d08721e",
+      "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/grapheme_mtl_merged_expanded_v1.json": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf",
+      "/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e"
+    },
+    "engine": "Chatterbox PT-BR",
+    "checkpoint": "t3_pt_br.safetensors",
+    "reference": "engenharia-alex-sintetica-v1",
+    "note": "Todos os parâmetros e a pronúncia herdados por reutilização integral do PCM, sem nova inferência."
+  },
+  "text": "Olha para esta encosta. Quando a chuva fica forte, a água escorre morro abaixo e pode arrastar a terra. Então, por que algumas plantações resistem melhor à enxurrada? Uma parte da resposta está no terraço agrícola. Em vez de deixar a encosta como uma rampa longa, o agricultor organiza o terreno em faixas quase planas, separadas por desníveis. Isso diminui a velocidade da água e oferece mais tempo para ela se infiltrar no solo. Mas presta atenção: o terraço não faz a água desaparecer. Ele ajuda a controlar o escoamento e pode reduzir a perda de solo, desde que seja bem projetado e mantido. Sem esse cuidado, a chuva continua causando erosão. No fim, o segredo não é parar a água: é controlar por onde ela passa.",
+  "caption_text": "Olha para esta encosta. Quando a chuva fica forte, a água escorre morro abaixo e pode arrastar a terra. Então, por que algumas plantações resistem melhor à enxurrada? Uma parte da resposta está no terraço agrícola. Em vez de deixar a encosta como uma rampa longa, o agricultor organiza o terreno em faixas quase planas, separadas por desníveis. Isso diminui a velocidade da água e oferece mais tempo para ela se infiltrar no solo. Mas presta atenção: o terraço não faz a água desaparecer. Ele ajuda a controlar o escoamento e pode reduzir a perda de solo, desde que seja bem projetado e mantido. Sem esse cuidado, a chuva continua causando erosão. No fim, o segredo não é parar a água: é controlar por onde ela passa.",
+  "text_sha256": "ef3cd2ffa5b56dbaaa4f1574d26384d0df5a1c6fc8456f21caa5a0d4d3e70f60",
+  "caption_text_sha256": "ef3cd2ffa5b56dbaaa4f1574d26384d0df5a1c6fc8456f21caa5a0d4d3e70f60",
+  "textual_integrity": "Roteiro exato herdado; todos os frames originais preservados em ordem. Legendas existentes não editadas. ASR é auxiliar e não prova fidelidade verbal absoluta.",
+  "metrics": {
+    "referencia.wav": {
+      "duration_s": 48.56,
+      "estimated_speech_s": 34.01,
+      "acoustic_silence_s": 14.55,
+      "frames": 1165440,
+      "sample_rate": 24000,
+      "peak_dbfs": -4.124488919498343,
+      "clipped_samples": 0,
+      "max_adjacent_step": 10550,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.105,
+          "duration_ms": 105.0
+        },
+        {
+          "start_s": 0.315,
+          "end_s": 0.365,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 0.79,
+          "end_s": 0.855,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 1.235,
+          "end_s": 1.71,
+          "duration_ms": 475.0
+        },
+        {
+          "start_s": 2.725,
+          "end_s": 2.785,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 2.935,
+          "end_s": 3.255,
+          "duration_ms": 320.0
+        },
+        {
+          "start_s": 3.695,
+          "end_s": 3.745,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 4.75,
+          "end_s": 5.01,
+          "duration_ms": 260.0
+        },
+        {
+          "start_s": 5.07,
+          "end_s": 5.13,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 5.805,
+          "end_s": 5.895,
+          "duration_ms": 90.0
+        },
+        {
+          "start_s": 6.185,
+          "end_s": 7.155,
+          "duration_ms": 970.0
+        },
+        {
+          "start_s": 7.29,
+          "end_s": 7.35,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 7.625,
+          "end_s": 7.985,
+          "duration_ms": 360.0
+        },
+        {
+          "start_s": 8.09,
+          "end_s": 8.155,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 8.575,
+          "end_s": 8.645,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 10.815,
+          "end_s": 10.865,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 10.955,
+          "end_s": 12.445,
+          "duration_ms": 1490.0
+        },
+        {
+          "start_s": 12.635,
+          "end_s": 12.715,
+          "duration_ms": 80.0
+        },
+        {
+          "start_s": 13.315,
+          "end_s": 13.385,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 14.025,
+          "end_s": 14.085,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 14.76,
+          "end_s": 14.83,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 15.06,
+          "end_s": 15.605,
+          "duration_ms": 545.0
+        },
+        {
+          "start_s": 16.45,
+          "end_s": 16.5,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 16.84,
+          "end_s": 16.905,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 18.025,
+          "end_s": 18.285,
+          "duration_ms": 260.0
+        },
+        {
+          "start_s": 18.745,
+          "end_s": 18.805,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 19.495,
+          "end_s": 19.545,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 20.42,
+          "end_s": 20.47,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 20.76,
+          "end_s": 20.865,
+          "duration_ms": 105.0
+        },
+        {
+          "start_s": 21.32,
+          "end_s": 21.53,
+          "duration_ms": 210.0
+        },
+        {
+          "start_s": 21.685,
+          "end_s": 21.76,
+          "duration_ms": 75.0
+        },
+        {
+          "start_s": 22.165,
+          "end_s": 22.24,
+          "duration_ms": 75.0
+        },
+        {
+          "start_s": 23.155,
+          "end_s": 24.075,
+          "duration_ms": 920.0
+        },
+        {
+          "start_s": 26.885,
+          "end_s": 26.94,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 27.155,
+          "end_s": 27.21,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 27.8,
+          "end_s": 27.85,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 27.99,
+          "end_s": 28.045,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 28.795,
+          "end_s": 29.615,
+          "duration_ms": 820.0
+        },
+        {
+          "start_s": 29.78,
+          "end_s": 29.845,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 30.695,
+          "end_s": 30.91,
+          "duration_ms": 215.0
+        },
+        {
+          "start_s": 32.94,
+          "end_s": 33.35,
+          "duration_ms": 410.0
+        },
+        {
+          "start_s": 33.875,
+          "end_s": 33.93,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 34.555,
+          "end_s": 34.61,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 34.985,
+          "end_s": 35.045,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 35.125,
+          "end_s": 35.385,
+          "duration_ms": 260.0
+        },
+        {
+          "start_s": 35.46,
+          "end_s": 35.53,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 36.275,
+          "end_s": 36.375,
+          "duration_ms": 100.0
+        },
+        {
+          "start_s": 37.135,
+          "end_s": 37.385,
+          "duration_ms": 250.0
+        },
+        {
+          "start_s": 37.7,
+          "end_s": 37.75,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 38.55,
+          "end_s": 38.62,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 39.26,
+          "end_s": 39.31,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 39.375,
+          "end_s": 40.065,
+          "duration_ms": 690.0
+        },
+        {
+          "start_s": 40.545,
+          "end_s": 40.64,
+          "duration_ms": 95.0
+        },
+        {
+          "start_s": 41.145,
+          "end_s": 41.52,
+          "duration_ms": 375.0
+        },
+        {
+          "start_s": 41.91,
+          "end_s": 41.975,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 42.385,
+          "end_s": 42.44,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 43.275,
+          "end_s": 43.95,
+          "duration_ms": 675.0
+        },
+        {
+          "start_s": 44.405,
+          "end_s": 44.65,
+          "duration_ms": 245.0
+        },
+        {
+          "start_s": 45.485,
+          "end_s": 45.54,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 46.25,
+          "end_s": 46.515,
+          "duration_ms": 265.0
+        },
+        {
+          "start_s": 46.59,
+          "end_s": 46.66,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 47.12,
+          "end_s": 47.21,
+          "duration_ms": 90.0
+        },
+        {
+          "start_s": 47.665,
+          "end_s": 47.74,
+          "duration_ms": 75.0
+        },
+        {
+          "start_s": 48.07,
+          "end_s": 48.56,
+          "duration_ms": 490.0
+        }
+      ],
+      "sha256": "4618604b436e5e6c3dda352c660d15449558cbb7ed458176754ad38f4aaa0db5"
+    },
+    "refinada.wav": {
+      "duration_s": 48.775,
+      "estimated_speech_s": 34.01,
+      "acoustic_silence_s": 14.765,
+      "frames": 1170600,
+      "sample_rate": 24000,
+      "peak_dbfs": -4.124488919498343,
+      "clipped_samples": 0,
+      "max_adjacent_step": 10550,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.105,
+          "duration_ms": 105.0
+        },
+        {
+          "start_s": 0.315,
+          "end_s": 0.365,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 0.79,
+          "end_s": 0.855,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 1.235,
+          "end_s": 1.71,
+          "duration_ms": 475.0
+        },
+        {
+          "start_s": 2.725,
+          "end_s": 2.785,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 2.935,
+          "end_s": 3.255,
+          "duration_ms": 320.0
+        },
+        {
+          "start_s": 3.695,
+          "end_s": 3.745,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 4.75,
+          "end_s": 5.01,
+          "duration_ms": 260.0
+        },
+        {
+          "start_s": 5.07,
+          "end_s": 5.13,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 5.805,
+          "end_s": 5.895,
+          "duration_ms": 90.0
+        },
+        {
+          "start_s": 6.185,
+          "end_s": 7.155,
+          "duration_ms": 970.0
+        },
+        {
+          "start_s": 7.29,
+          "end_s": 7.35,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 7.625,
+          "end_s": 7.985,
+          "duration_ms": 360.0
+        },
+        {
+          "start_s": 8.09,
+          "end_s": 8.155,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 8.575,
+          "end_s": 8.645,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 10.815,
+          "end_s": 10.865,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 10.955,
+          "end_s": 12.445,
+          "duration_ms": 1490.0
+        },
+        {
+          "start_s": 12.635,
+          "end_s": 12.715,
+          "duration_ms": 80.0
+        },
+        {
+          "start_s": 13.315,
+          "end_s": 13.385,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 14.025,
+          "end_s": 14.085,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 14.76,
+          "end_s": 14.83,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 15.06,
+          "end_s": 15.605,
+          "duration_ms": 545.0
+        },
+        {
+          "start_s": 16.45,
+          "end_s": 16.5,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 16.84,
+          "end_s": 16.905,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 18.025,
+          "end_s": 18.285,
+          "duration_ms": 260.0
+        },
+        {
+          "start_s": 18.745,
+          "end_s": 18.805,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 19.495,
+          "end_s": 19.545,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 20.42,
+          "end_s": 20.47,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 20.76,
+          "end_s": 20.865,
+          "duration_ms": 105.0
+        },
+        {
+          "start_s": 21.32,
+          "end_s": 21.53,
+          "duration_ms": 210.0
+        },
+        {
+          "start_s": 21.685,
+          "end_s": 21.76,
+          "duration_ms": 75.0
+        },
+        {
+          "start_s": 22.165,
+          "end_s": 22.24,
+          "duration_ms": 75.0
+        },
+        {
+          "start_s": 23.155,
+          "end_s": 24.075,
+          "duration_ms": 920.0
+        },
+        {
+          "start_s": 26.885,
+          "end_s": 26.94,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 27.155,
+          "end_s": 27.21,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 27.8,
+          "end_s": 27.85,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 27.99,
+          "end_s": 28.045,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 28.795,
+          "end_s": 29.615,
+          "duration_ms": 820.0
+        },
+        {
+          "start_s": 29.78,
+          "end_s": 29.845,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 30.695,
+          "end_s": 30.91,
+          "duration_ms": 215.0
+        },
+        {
+          "start_s": 32.94,
+          "end_s": 33.47,
+          "duration_ms": 530.0
+        },
+        {
+          "start_s": 33.995,
+          "end_s": 34.05,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 34.675,
+          "end_s": 34.73,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 35.105,
+          "end_s": 35.165,
+          "duration_ms": 60.0
+        },
+        {
+          "start_s": 35.245,
+          "end_s": 35.505,
+          "duration_ms": 260.0
+        },
+        {
+          "start_s": 35.58,
+          "end_s": 35.65,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 36.395,
+          "end_s": 36.495,
+          "duration_ms": 100.0
+        },
+        {
+          "start_s": 37.255,
+          "end_s": 37.505,
+          "duration_ms": 250.0
+        },
+        {
+          "start_s": 37.82,
+          "end_s": 37.87,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 38.67,
+          "end_s": 38.74,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 39.38,
+          "end_s": 39.43,
+          "duration_ms": 50.0
+        },
+        {
+          "start_s": 39.495,
+          "end_s": 40.185,
+          "duration_ms": 690.0
+        },
+        {
+          "start_s": 40.665,
+          "end_s": 40.76,
+          "duration_ms": 95.0
+        },
+        {
+          "start_s": 41.265,
+          "end_s": 41.64,
+          "duration_ms": 375.0
+        },
+        {
+          "start_s": 42.03,
+          "end_s": 42.095,
+          "duration_ms": 65.0
+        },
+        {
+          "start_s": 42.505,
+          "end_s": 42.56,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 43.395,
+          "end_s": 44.07,
+          "duration_ms": 675.0
+        },
+        {
+          "start_s": 44.525,
+          "end_s": 44.865,
+          "duration_ms": 340.0
+        },
+        {
+          "start_s": 45.7,
+          "end_s": 45.755,
+          "duration_ms": 55.0
+        },
+        {
+          "start_s": 46.465,
+          "end_s": 46.73,
+          "duration_ms": 265.0
+        },
+        {
+          "start_s": 46.805,
+          "end_s": 46.875,
+          "duration_ms": 70.0
+        },
+        {
+          "start_s": 47.335,
+          "end_s": 47.425,
+          "duration_ms": 90.0
+        },
+        {
+          "start_s": 47.88,
+          "end_s": 47.955,
+          "duration_ms": 75.0
+        },
+        {
+          "start_s": 48.285,
+          "end_s": 48.775,
+          "duration_ms": 490.0
+        }
+      ],
+      "sha256": "6a25f31a2412774188bbfef1225f12959a1567e87f4a8f91d6b815ae5b0dd5ea"
+    }
+  },
+  "edits": [
+    {
+      "after": "desaparecer.",
+      "before": "Ele",
+      "reason": "Entre períodos: ressalva → explicação do efeito.",
+      "original_start_s": 32.94,
+      "original_end_s": 33.35,
+      "before_ms": 410.0,
+      "added_ms": 120,
+      "after_ms": 530.0,
+      "insertion_frame_original": 795329,
+      "insertion_s_original": 33.138708333333334,
+      "inserted_frames": 2880,
+      "local_10ms_rms_dbfs": -73.2071196237558,
+      "asr_left": {
+        "word": " desaparecer.",
+        "start": 32.16,
+        "end": 32.9,
+        "probability": 0.9935507476329803
+      },
+      "asr_right": {
+        "word": " Ele",
+        "start": 33.34,
+        "end": 33.48,
+        "probability": 0.993739128112793
+      },
+      "insertion_frame_refined": 795329
+    },
+    {
+      "after": "fim,",
+      "before": "o",
+      "reason": "Conectivo introdutório da conclusão: No fim,",
+      "original_start_s": 44.405,
+      "original_end_s": 44.65,
+      "before_ms": 245.0,
+      "added_ms": 95,
+      "after_ms": 340.0,
+      "insertion_frame_original": 1068260,
+      "insertion_s_original": 44.51083333333333,
+      "inserted_frames": 2280,
+      "local_10ms_rms_dbfs": -61.657884892281906,
+      "asr_left": {
+        "word": " fim,",
+        "start": 44.04,
+        "end": 44.3,
+        "probability": 0.9968552589416504
+      },
+      "asr_right": {
+        "word": " o",
+        "start": 44.7,
+        "end": 44.74,
+        "probability": 0.9975811243057251
+      },
+      "insertion_frame_refined": 1071140
+    }
+  ],
+  "protected_long_pauses": [
+    {
+      "start_s": 1.235,
+      "end_s": 1.71,
+      "duration_ms": 475.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    },
+    {
+      "start_s": 6.185,
+      "end_s": 7.155,
+      "duration_ms": 970.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    },
+    {
+      "start_s": 10.955,
+      "end_s": 12.445,
+      "duration_ms": 1490.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    },
+    {
+      "start_s": 15.06,
+      "end_s": 15.605,
+      "duration_ms": 545.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    },
+    {
+      "start_s": 23.155,
+      "end_s": 24.075,
+      "duration_ms": 920.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    },
+    {
+      "start_s": 28.795,
+      "end_s": 29.615,
+      "duration_ms": 820.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    },
+    {
+      "start_s": 39.375,
+      "end_s": 40.065,
+      "duration_ms": 690.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    },
+    {
+      "start_s": 43.275,
+      "end_s": 43.95,
+      "duration_ms": 675.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    },
+    {
+      "start_s": 48.07,
+      "end_s": 48.56,
+      "duration_ms": 490.0,
+      "decision": "preservada: pausa entre períodos já longa (>=450 ms)"
+    }
+  ],
+  "pause_policy": {
+    "sentence_long_ms": 450,
+    "introductory_long_ms": 350,
+    "scope": "Limiares conservadores escolhidos para este benchmark, não configuração de produção.",
+    "question_answer": "1490 ms preservados; não se acrescentou silêncio entre pergunta e resposta.",
+    "other_commas": "Preservadas; somente No fim recebe alteração."
+  },
+  "speech_estimate_method": "Janelas 5 ms com pico > -42 dBFS, como Etapa 10; inclui possível respiração e exclui fonemas fracos. Não é VAD linguístico.",
+  "limitations": [
+    "Sem escuta humana nesta execução. A refinada permanece candidata.",
+    "ASR indicativo apresentou divergências em outras palavras (ex.: Em vez de deixar a encosta); não se corrigiu o áudio aprovado nem as legendas. A preservação textual relativa à vencedora é garantida pelo PCM.",
+    "Nenhuma síntese localizada necessária: as duas fronteiras tinham silêncio real e inserção segura em zeros."
+  ]
+}

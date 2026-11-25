@@ -1,0 +1,211 @@
+[
+  {
+    "channel": "grana-clara",
+    "topic": "Mecanismo térmico de impressão de comprovantes em maquininhas e caixas eletrônicos sem uso de tinta",
+    "selected": {
+      "version": 1,
+      "scenario": "escritorio",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 152092
+  },
+  {
+    "channel": "eureca-rapida",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "estudio",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 154355
+  },
+  {
+    "channel": "lente-aberta",
+    "topic": "Como a reflexão interna total mantém a luz presa dentro de uma fibra óptica",
+    "selected": {
+      "version": 1,
+      "scenario": "estudio",
+      "package": "optica",
+      "reason": "subject_context"
+    },
+    "context_bytes": 158062
+  },
+  {
+    "channel": "motor-aberto",
+    "topic": "Como o conversor de torque transmite força sem contato mecânico direto",
+    "selected": {
+      "version": 1,
+      "scenario": "oficina",
+      "package": "oficina",
+      "reason": "subject_context"
+    },
+    "context_bytes": 161383
+  },
+  {
+    "channel": "energia-em-giro",
+    "topic": "Conversão de energia cinética de jatos de alta velocidade em energia mecânica rotativa na turbina Pelton através do impacto e deflexão em conchas de dupla cuba",
+    "selected": {
+      "version": 1,
+      "scenario": "natureza",
+      "package": null,
+      "reason": "subject_context"
+    },
+    "context_bytes": 162032
+  },
+  {
+    "channel": "voo-por-dentro",
+    "topic": "Como os ailerons controlam a rolagem e fazem o avião fazer curvas",
+    "selected": {
+      "version": 1,
+      "scenario": "estudio",
+      "package": null,
+      "reason": "subject_context"
+    },
+    "context_bytes": 164599
+  },
+  {
+    "channel": "casa-em-corte",
+    "topic": "Como a água ganha pressão da caixa-d'água até a torneira pela diferença de altura e gravidade",
+    "selected": {
+      "version": 1,
+      "scenario": "casa",
+      "package": null,
+      "reason": "subject_context"
+    },
+    "context_bytes": 162886
+  },
+  {
+    "channel": "campo-em-camadas",
+    "topic": "Formação do bulbo úmido na irrigação por gotejamento",
+    "selected": {
+      "version": 1,
+      "scenario": "fazenda",
+      "package": null,
+      "reason": "subject_context"
+    },
+    "context_bytes": 163032
+  },
+  {
+    "channel": "fabrica-aberta",
+    "topic": "Funcionamento interno de uma máquina injetora de plástico",
+    "selected": {
+      "version": 1,
+      "scenario": "estudio",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 163703
+  },
+  {
+    "channel": "colheita-3d",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "fazenda",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 164170
+  },
+  {
+    "channel": "prato-limpo",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "cozinha",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 168162
+  },
+  {
+    "channel": "do-fundo-da-terra",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "natureza",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 169161
+  },
+  {
+    "channel": "estrutura-viva",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "construcao",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 164725
+  },
+  {
+    "channel": "canos-e-fluxos",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "casa",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 169812
+  },
+  {
+    "channel": "cidade-por-dentro",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "cidade",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 168421
+  },
+  {
+    "channel": "cronosfera",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "estudio",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 167698
+  },
+  {
+    "channel": "fabrica-em-movimento",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "estudio",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 170378
+  },
+  {
+    "channel": "biomecanica-em-foco",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "consultorio",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 169153
+  },
+  {
+    "channel": "tropa-pixel",
+    "topic": "Como funciona o mecanismo principal deste canal?",
+    "selected": {
+      "version": 1,
+      "scenario": "estudio",
+      "package": null,
+      "reason": "channel_context"
+    },
+    "context_bytes": 141014
+  }
+]

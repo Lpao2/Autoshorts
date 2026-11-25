@@ -1,0 +1,13 @@
+{
+  "status": "running",
+  "current": {
+    "channel": "Lente Aberta",
+    "topic": "Como um microscópio óptico composto combina objetiva e ocular para ampliar imagens minúsculas",
+    "stage": "Gerando narração local",
+    "started_at": 1794316840.521667,
+    "finished_at": null,
+    "outcome": "PRODUCING",
+    "reason": null
+  },
+  "circuit_reason": null
+}

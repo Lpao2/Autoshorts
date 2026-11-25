@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "title": "Como funciona o diferencial automotivo",
+  "cover": "Diferencial em corte",
+  "shots": [
+    {
+      "id": "c1",
+      "text": "Numa reta, as duas rodas podem girar juntas. Na curva, a de fora percorre um arco maior. Como o carro resolve isso sem travar as rodas?",
+      "camera": "ator",
+      "action": "curva",
+      "gesture": "curiosidade",
+      "events": [
+        {
+          "word": "curva",
+          "label": "problema"
+        }
+      ]
+    },
+    {
+      "id": "c2",
+      "text": "A caixa do diferencial recebe o movimento e o leva ao porta-satélites, que fica no centro do conjunto. Essa chegada organiza o giro antes de dividir.",
+      "camera": "conjunto",
+      "action": "reta",
+      "gesture": "apontar",
+      "events": [
+        {
+          "word": "caixa",
+          "label": "entrada"
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "text": "No corte, engrenagens laterais aparecem ligadas aos semieixos, levando giro até cada roda. Essa ligação é a ponte entre a caixa e os pneus.",
+      "camera": "diferencial",
+      "action": "corte",
+      "gesture": "explicar",
+      "events": [
+        {
+          "word": "laterais",
+          "label": "engrenagens"
+        }
+      ]
+    },
+    {
+      "id": "c4",
+      "text": "Na reta, os satélites acompanham a caixa sem precisar deslizar sozinhos, pois os semieixos exigem giro parecido e o conjunto segue em sintonia.",
+      "camera": "interior",
+      "action": "reta",
+      "gesture": "explicar",
+      "events": [
+        {
+          "word": "satélites",
+          "label": "satélites"
+        }
+      ]
+    },
+    {
+      "id": "c5",
+      "text": "Na curva, a roda externa precisa de mais giro. Engrenagens pequenas giram no próprio eixo e permitem essa diferença. Assim, nenhuma roda fica presa ao ritmo da outra.",
+      "camera": "interior",
+      "action": "curva",
+      "gesture": "descoberta",
+      "events": [
+        {
+          "word": "próprio",
+          "label": "autogiro"
+        }
+      ]
+    },
+    {
+      "id": "c6",
+      "text": "Uma saída ganha rotação enquanto a outra perde em relação à média, e o carro continua avançando pela curva. Sem trancos, a manobra fica mais natural.",
+      "camera": "diferencial",
+      "action": "curva",
+      "gesture": "apontar",
+      "events": [
+        {
+          "word": "saída",
+          "label": "saída"
+        }
+      ]
+    },
+    {
+      "id": "c7",
+      "text": "Essa média não é só conta: ela equilibra o giro pedido pela curva, mantendo as rodas em compromisso com o piso. Esse ajuste evita esforço desnecessário no asfalto.",
+      "camera": "rodas",
+      "action": "curva",
+      "gesture": "apontar",
+      "events": [
+        {
+          "word": "média",
+          "label": "média"
+        }
+      ]
+    },
+    {
+      "id": "c8",
+      "text": "Com as rodas em velocidades distintas, o diferencial deixa a curva acontecer sem ranger, patinar ou travar. O motor segue alimentando o movimento com regularidade.",
+      "camera": "conjunto",
+      "action": "curva",
+      "gesture": "explicar",
+      "events": [
+        {
+          "word": "diferencial",
+          "label": "solução"
+        }
+      ]
+    },
+    {
+      "id": "c9",
+      "text": "Se a estrada vira à esquerda ou à direita, o mecanismo responde do mesmo modo, apenas invertendo qual lado precisa de mais volta. Sem exigir que o piloto faça nada além de esterçar.",
+      "camera": "rodas",
+      "action": "curva",
+      "gesture": "apontar",
+      "events": []
+    },
+    {
+      "id": "c10",
+      "text": "Se quiser mais detalhes, siga o Motor Aberto para os próximos vídeos.",
+      "camera": "cta",
+      "action": "reta",
+      "gesture": "explicar",
+      "events": []
+    }
+  ]
+}

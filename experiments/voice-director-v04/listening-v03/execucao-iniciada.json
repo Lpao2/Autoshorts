@@ -1,0 +1,20 @@
+{
+  "max_tts_calls": 11,
+  "max_complete_samples": 2,
+  "previous_wavs_sha256": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v02/amostra-K.wav": "53267337bbfa80370c312bb761bd7a7cfd6ae7abe349582a568b948cfefecbda",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v02/resposta-44.wav": "3281ab02adcfc1acc371587784132bfa4d01b6dc3f6ca74e9de74c9323f4954d",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v02/amostra-M.wav": "492f3f67cf26c6cd25c0450707257684a6f8e469c461d69c55620d39aa9733a5",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v02/amostra-R.wav": "f386536a2d0f58fbdc300f40c0ea48add25b8b7695724cb6f55c64b1d7f96ebd",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v02/resposta-43.wav": "68c7bf6ad5ee4fae0fecb199473aaa96b72ebb5757a6d3ac41374c81c19dcbbb",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/raw-1.wav": "b3fcf39bafd21ff6240113da9616222134458e93f2eb9ff4805e41f8f984d68f",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/raw-4.wav": "c1074ee2b8343d2ad45ea2402da6e63e255ffcaf520d0c8fc762b3577828e502",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/raw-5.wav": "d3fd9aad874d595e6e14ec0fdeba71684ebcd325308105cc3d6e7c99fd3c9677",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/teste2-Y.wav": "d3fd9aad874d595e6e14ec0fdeba71684ebcd325308105cc3d6e7c99fd3c9677",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/teste1-Y.wav": "492f3f67cf26c6cd25c0450707257684a6f8e469c461d69c55620d39aa9733a5",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/raw-2.wav": "2f9ca4034c74d34cd77740ec7a4f8d47d5ecfe2cd7d3ed57a6a40c57ab4bbfa7",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/teste2-X.wav": "c1074ee2b8343d2ad45ea2402da6e63e255ffcaf520d0c8fc762b3577828e502",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/raw-3.wav": "04d1a6a47b4b013063697f36d80521f6dc92a703dcafad8ac1a70b3b7dc2355c",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/experiments/voice-director-v04/listening-v01/run-02/teste1-X.wav": "04d1a6a47b4b013063697f36d80521f6dc92a703dcafad8ac1a70b3b7dc2355c"
+  }
+}

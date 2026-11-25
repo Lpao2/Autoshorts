@@ -1,0 +1,123 @@
+{
+  "additional_model_calls_for_recovery": 0,
+  "at": 1794166690.1861756,
+  "automated_tests": 131,
+  "cases": [
+    {
+      "boundaries": 10,
+      "completed": [
+        "authoring",
+        "syntax",
+        "visual_review"
+      ],
+      "deterministic": true,
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-b59612865179e4a0dc0c56b6",
+      "frames": 165,
+      "name": "Casa",
+      "pending_production_state": "FAILED",
+      "scene_sha256": "b0a1109c0b5b87a1e92747715eab3ebb822994990ebac92c38fc02ae9b889c20",
+      "visual_passed": true,
+      "resumable_without_new_authoring": true
+    },
+    {
+      "boundaries": 10,
+      "completed": [
+        "authoring",
+        "syntax",
+        "visual_review"
+      ],
+      "deterministic": true,
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-96264c510676ba5ccb90dcbb",
+      "frames": 165,
+      "name": "Irrigação",
+      "pending_production_state": "FAILED",
+      "scene_sha256": "3565aeb4321d4c6a66384baf3886558cc21913d225b26186e776e111447688fa",
+      "visual_passed": true,
+      "resumable_without_new_authoring": true
+    },
+    {
+      "boundaries": 9,
+      "completed": [
+        "authoring",
+        "syntax",
+        "visual_review"
+      ],
+      "deterministic": true,
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-7bba3a45a695b1657d63096b",
+      "frames": 165,
+      "name": "Injetora",
+      "pending_production_state": "FAILED",
+      "scene_sha256": "f61d8174390809a03b007f44e19f1497324b8bad4c087e5e3df72ee1bdfa5c91",
+      "visual_passed": true,
+      "resumable_without_new_authoring": true
+    },
+    {
+      "boundaries": 0,
+      "completed": [
+        "authoring",
+        "syntax",
+        "visual_review"
+      ],
+      "deterministic": true,
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1f438911f58113580de81581",
+      "frames": 180,
+      "name": "Energia",
+      "pending_production_state": "FAILED",
+      "scene_sha256": "bab48557e06321647751598f54d4a68f98586978b2b5069077d51bf7472fc3a5",
+      "visual_passed": true,
+      "resumable_without_new_authoring": true
+    },
+    {
+      "boundaries": 10,
+      "completed": [
+        "authoring",
+        "syntax",
+        "visual_review"
+      ],
+      "deterministic": true,
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0d70834e80ee488378cfdc84",
+      "frames": 165,
+      "name": "Prato Limpo",
+      "pending_production_state": "FAILED",
+      "scene_sha256": "9f82d68adae9a1832d4bf95304c934cb310d53271c2c61725c65a15ccbfbec1e",
+      "visual_passed": true,
+      "resumable_without_new_authoring": true
+    },
+    {
+      "boundaries": 10,
+      "completed": [
+        "authoring",
+        "syntax",
+        "visual_review"
+      ],
+      "deterministic": true,
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-877fe6489381e60deb0b6a7a",
+      "frames": 165,
+      "name": "Colheita",
+      "pending_production_state": "FAILED",
+      "scene_sha256": "f508cc730077982666ec561a48028fde155cb95eb06efab6770e781224e8a51b",
+      "visual_passed": true,
+      "resumable_without_new_authoring": true
+    }
+  ],
+  "preview": {
+    "duration": "10.000000",
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/regressao-contratos-irrigacao-20261108/testes/posicionamento.mp4",
+    "production_elapsed_seconds": 21.8,
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "width": 1080
+      }
+    ]
+  },
+  "production_circuit": "PAUSED_CODEX_USAGE_LIMIT",
+  "protected_videos": {
+    "original-4ab968830ab7bb3755000c34": "6d8a959936cff843ad4d9520446b46a90589aaec3e4c15b21a9117225a41715b",
+    "original-70aca390ae3abe2a1813ebe3": "e3b0ceea31be173653ddb6535e4808cca7cce0776f6ee89ad88ed4639c8615e2"
+  },
+  "test_seconds": 1.97
+}

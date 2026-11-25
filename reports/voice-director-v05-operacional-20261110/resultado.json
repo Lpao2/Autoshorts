@@ -1,0 +1,119 @@
+{
+  "timestamp": "2026-11-10T16:51:47.558369+00:00",
+  "status": "ATIVO",
+  "before": {
+    "status": "cold",
+    "engine": "chatterbox",
+    "backend": "ptbr-v03",
+    "device": "cpu",
+    "worker_pid": null,
+    "restarts": 0,
+    "generation_timeout": 300.0,
+    "threads": 4,
+    "identity": null
+  },
+  "after": {
+    "status": "ready",
+    "engine": "chatterbox",
+    "backend": "ptbr-v03",
+    "device": "cpu",
+    "worker_pid": 1422177,
+    "restarts": 0,
+    "generation_timeout": 300.0,
+    "threads": 4,
+    "identity": {
+      "status": "ready",
+      "engine": "chatterbox",
+      "pid": 1422177,
+      "model_version": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff",
+      "load_seconds": 19.702272808994167
+    }
+  },
+  "voice_snapshot": {
+    "motor": "chatterbox",
+    "modelo": "chatterbox-ptbr-v03",
+    "versaoModelo": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff",
+    "id": "engenharia-alex-sintetica-v1",
+    "referencia": "engenharia-alex-sintetica-v1",
+    "acelerar": 1,
+    "limiteAceleracao": 1,
+    "velocidade": 1,
+    "voiceDirector": "voice-director-ptbr-v0.5"
+  },
+  "voice_director": {
+    "enabled": true,
+    "version": "voice-director-ptbr-v0.5",
+    "short_lead_words": 18,
+    "params": {
+      "exaggeration": 0.56,
+      "temperature": 0.8,
+      "cfg_weight": 0.45,
+      "repetition_penalty": 1.2,
+      "min_p": 0.05,
+      "top_p": 1.0
+    },
+    "pause_targets_ms": {
+      "pergunta": 180,
+      "resposta": 710,
+      "periodo": 160,
+      "contraste": 300,
+      "conclusao": 440,
+      "conectivo_introdutorio": 0,
+      "continuidade": 0
+    },
+    "internal_pause_edits": false
+  },
+  "http_status": 200,
+  "headers": {
+    "Server": "BaseHTTP/0.6 Python/3.12.3",
+    "Date": "Tue, 10 Nov 2026 16:51:47 GMT",
+    "Content-Type": "audio/wav",
+    "Content-Length": "184604",
+    "Connection": "close",
+    "X-TTS-Engine": "chatterbox",
+    "X-TTS-Request-Id": "3b558e0da55e43b3b3d4218f57953ca6",
+    "X-TTS-Generation-Seconds": "46.16999358100293",
+    "X-TTS-Model-Version": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff"
+  },
+  "wav": {
+    "frames": 92280,
+    "sample_rate": 24000,
+    "channels": 1,
+    "duration": 3.845
+  },
+  "audio_sha256": "ed078307ab2fbe571e952dea992777aa4d78ef22fe0a19b0c2a75deed35ae378",
+  "restart": {
+    "old_supervisor_pid": 528056,
+    "old_worker_pid": 528110,
+    "new_supervisor_pid": 1421881,
+    "controller": "python3 ~/tts-lab/ttsctl.py restart --engine chatterbox --backend ptbr-v03"
+  },
+  "tests": "122 passed in 4.29s",
+  "pre_restart_checks": {
+    "health": "ready",
+    "cpu_lock": "free",
+    "original_cycle_lock": "free",
+    "production_service": "inactive/dead, MainPID=0",
+    "render_or_synthesis_processes": "none besides idle TTS supervisor/worker",
+    "publication_jobs": {
+      "CANCELLED": 1,
+      "COMPLETED": 4,
+      "SCHEDULED": 2
+    },
+    "mp_jobs": 0,
+    "installed_controller_service_worker_equal_repository": true,
+    "existing_timer": "active/waiting; unchanged",
+    "old_loaded_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913"
+  },
+  "integration_verified": {
+    "voice_director": "voice-director-ptbr-v0.5",
+    "segments_cache": [
+      false,
+      false
+    ],
+    "transition": "resposta",
+    "target_ms": 710,
+    "inserted_ms": 5,
+    "scope": "production voice selector + local production HTTP service + resident worker + real inference; no full episode/render or perceptual review"
+  }
+}

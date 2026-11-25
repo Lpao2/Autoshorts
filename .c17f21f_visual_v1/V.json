@@ -1,0 +1,445 @@
+{
+  "status": "OK",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f21f-ferro-direcao-v1-V",
+      "state": "SETTLED",
+      "reserved_micro_usd": 136558,
+      "actual_micro_usd": 16263
+    }
+  ],
+  "model": "qwen-3-7-plus",
+  "max_output": 65536,
+  "limit_source": "catalogo",
+  "pricing": {
+    "input": "0.5",
+    "output": "2"
+  },
+  "schema_adapter": "plain_text_full_contract_v2",
+  "catalog_max_output": 65536,
+  "pending_preserved": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "video_id": "c17f20-bimetal-editorial-v1",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    },
+    {
+      "call_id": "c17f21c-ferro-direcao-v1-W",
+      "video_id": "c17f21c-ferro-direcao-v1",
+      "state": "UNCERTAIN",
+      "reserved_micro_usd": 2613552,
+      "actual_micro_usd": null
+    }
+  ],
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "3.97187013"
+  },
+  "available_after_pending_micro_usd": 787352,
+  "estimated_reservation_micro_usd": 136558,
+  "reservation_mode": "single_benchmark_with_fully_held_known_pending",
+  "elapsed_seconds": 125.38,
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"objects\": [\n    {\n      \"id\": \"ferro_modelo\",\n      \"shape\": \"iron\",\n      \"size\": [0.5, 0.2, 0.25],\n      \"color\": \"#2C3E50\",\n      \"metalness\": 0.6,\n      \"initial\": {\n        \"position\": [0, 0, 0],\n        \"rotation\": [0, 0, 0],\n        \"scale\": [1, 1, 1],\n        \"visible\": true,\n        \"bend\": 0,\n        \"glow\": 0,\n        \"opacity\": 1\n      }\n    },\n    {\n      \"id\": \"ferro_cabos\",\n      \"shape\": \"box\",\n      \"size\": [0.3, 0.08, 0.06],\n      \"color\": \"#1A252F\",\n      \"metalness\": 0.2,\n      \"initial\": {\n        \"position\": [0, 0.22, 0],\n        \"rotation\": [0, 0, 0],\n        \"scale\": [1, 1, 1],\n        \"visible\": true,\n        \"bend\": 0,\n        \"glow\": 0,\n        \"opacity\": 1\n      }\n    },\n    {\n      \"id\": \"ferro_base_placa\",\n      \"shape\": \"box\",\n      \"size\": [0.4, 0.02, 0.22],\n      \"color\": \"#BDC3C7\",\n      \"metalness\": 0.9,\n      \"initial\": {\n        \"position\": [0.05, 0.01, 0],\n        \"rotation\": [0, 0, 0],\n        \"scale\": [1, 1, 1],\n        \"visible\": true,\n        \"bend\": 0,\n        \"glow\": 0,\n        \"opacity\": 1\n      }\n    },\n    {\n      \"id\": \"tira_ferro\",\n      \"shape\": \"strip\",\n      \"size\": [0.25, 0.005, 0.03],\n      \"color\": \"#7F8C8D\",\n      \"metalness\": 0.9,\n      \"initial\": {\n        \"position\": [0.05, 0.1, 0],\n        \"rotation\": [0, 0, 0],\n        \"scale\": [1, 1, 1],\n        \"visible\": true,\n        \"bend\": 0,\n        \"glow\": 0,\n        \"opacity\": 0\n      }\n    },\n    {\n      \"id\": \"tira_latao\",\n      \"shape\": \"strip\",\n      \"size\": [0.25, 0.005, 0.03],\n      \"color\": \"#F1C40F\",\n      \"metalness\": 0.9,\n      \"initial\": {\n        \"position\": [0.05, 0.105, 0],\n        \"rotation\": [0, 0, 0],\n        \"scale\": [1, 1, 1],\n        \"visible\": true,\n        \"bend\": 0,\n        \"glow\": 0,\n        \"opacity\": 0\n      }\n    },\n    {\n      \"id\": \"seta_dourada\",\n      \"shape\": \"box\",\n      \"size\": [0.15, 0.005, 0.01],\n      \"color\": \"#F39C12\",\n      \"metalness\": 0.5,\n      \"initial\": {\n        \"position\": [0.05, 0.01, 0.06],\n        \"rotation\": [0, 0, 0],\n        \"scale\": [1, 1, 1],\n        \"visible\": true,\n        \"bend\": 0,\n        \"glow\": 0,\n        \"opacity\": 0\n      }\n    },\n    {\n      \"id\": \"seta_cinza\",\n      \"shape\": \"box\",\n      \"size\": [0.05, 0.005, 0.01],\n      \"color\": \"#95A5A6\",\n      \"metalness\": 0.5,\n      \"initial\": {\n        \"position\": [0.05, 0.01, -0.06],\n        \"rotation\": [0, 0, 0],\n        \"scale\": [1, 1, 1],\n        \"visible\": true,\n        \"bend\": 0,\n        \"glow\": 0,\n        \"opacity\": 0\n      }\n    }\n  ],\n  \"shots_by_id\": {\n    \"ferro_corte_lamina_duas_tiras\": {\n      \"camera\": {\n        \"from\": [0, 0.8, 1.5],\n        \"to\": [0, 0.4, 0.8],\n        \"look_from\": [0, 0.3, 0],\n        \"look_to\": [0.1, 0.1, 0],\n        \"fov\": 45\n      },\n      \"gesture\": \"observar\",\n      \"changes\": [\n        {\n          \"id\": \"ferro_modelo\",\n          \"field\": \"opacity\",\n          \"values\": [0.12]\n        },\n        {\n          \"id\": \"tira_ferro\",\n          \"field\": \"opacity\",\n          \"values\": [1]\n        },\n        {\n          \"id\": \"tira_latao\",\n          \"field\": \"opacity\",\n          \"values\": [1]\n        }\n      ]\n    },\n    \"aquecimento_dilatacao_diferente\": {\n      \"camera\": {\n        \"from\": [0.3, 0.2, 0.6],\n        \"to\": [0.3, 0.2, 0.6],\n        \"look_from\": [0.1, 0.1, 0],\n        \"look_to\": [0.15, 0.1, 0],\n        \"fov\": 35\n      },\n      \"gesture\": \"inspecionar_eixo\",\n      \"changes\": [\n        {\n          \"id\": \"tira_latao\",\n          \"field\": \"glow\",\n          \"values\": [0.8]\n        },\n        {\n          \"id\": \"tira_ferro\",\n          \"field\": \"glow\",\n          \"values\": [0.3]\n        },\n        {\n          \"id\": \"seta_dourada\",\n          \"field\": \"opacity\",\n          \"values\": [1]\n        },\n        {\n          \"id\": \"seta_cinza\",\n          \"field\": \"opacity\",\n          \"values\": [1]\n        }\n      ]\n    },\n    \"lamina_enverga_para_metal_menor\": {\n      \"camera\": {\n        \"from\": [0.1, 0.2, 0.5],\n        \"to\": [0.1, 0.25, 0.4],\n        \"look_from\": [0.15, 0.1, 0],\n        \"look_to\": [0.15, 0.12, 0],\n        \"fov\": 35\n      },\n      \"gesture\": \"curiosidade\",\n      \"changes\": [\n        {\n          \"id\": \"tira_ferro\",\n          \"field\": \"bend\",\n          \"values\": [0.6]\n        },\n        {\n          \"id\": \"tira_latao\",\n          \"field\": \"bend\",\n          \"values\": [0.6]\n        }\n      ]\n    }\n  }\n}",
+  "usage": {
+    "prompt_tokens": 2629,
+    "completion_tokens": 7470,
+    "total_tokens": 10099
+  },
+  "actual_micro_usd": 16263,
+  "answer": {
+    "data": {
+      "objects": [
+        {
+          "id": "ferro_modelo",
+          "shape": "iron",
+          "size": [
+            0.5,
+            0.2,
+            0.25
+          ],
+          "color": "#2C3E50",
+          "metalness": 0.6,
+          "initial": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "ferro_cabos",
+          "shape": "box",
+          "size": [
+            0.3,
+            0.08,
+            0.06
+          ],
+          "color": "#1A252F",
+          "metalness": 0.2,
+          "initial": {
+            "position": [
+              0,
+              0.22,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "ferro_base_placa",
+          "shape": "box",
+          "size": [
+            0.4,
+            0.02,
+            0.22
+          ],
+          "color": "#BDC3C7",
+          "metalness": 0.9,
+          "initial": {
+            "position": [
+              0.05,
+              0.01,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "tira_ferro",
+          "shape": "strip",
+          "size": [
+            0.25,
+            0.005,
+            0.03
+          ],
+          "color": "#7F8C8D",
+          "metalness": 0.9,
+          "initial": {
+            "position": [
+              0.05,
+              0.1,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 0
+          }
+        },
+        {
+          "id": "tira_latao",
+          "shape": "strip",
+          "size": [
+            0.25,
+            0.005,
+            0.03
+          ],
+          "color": "#F1C40F",
+          "metalness": 0.9,
+          "initial": {
+            "position": [
+              0.05,
+              0.105,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 0
+          }
+        },
+        {
+          "id": "seta_dourada",
+          "shape": "box",
+          "size": [
+            0.15,
+            0.005,
+            0.01
+          ],
+          "color": "#F39C12",
+          "metalness": 0.5,
+          "initial": {
+            "position": [
+              0.05,
+              0.01,
+              0.06
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 0
+          }
+        },
+        {
+          "id": "seta_cinza",
+          "shape": "box",
+          "size": [
+            0.05,
+            0.005,
+            0.01
+          ],
+          "color": "#95A5A6",
+          "metalness": 0.5,
+          "initial": {
+            "position": [
+              0.05,
+              0.01,
+              -0.06
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 0
+          }
+        }
+      ],
+      "shots_by_id": {
+        "ferro_corte_lamina_duas_tiras": {
+          "camera": {
+            "from": [
+              0,
+              0.8,
+              1.5
+            ],
+            "to": [
+              0,
+              0.4,
+              0.8
+            ],
+            "look_from": [
+              0,
+              0.3,
+              0
+            ],
+            "look_to": [
+              0.1,
+              0.1,
+              0
+            ],
+            "fov": 45
+          },
+          "gesture": "observar",
+          "changes": [
+            {
+              "id": "ferro_modelo",
+              "field": "opacity",
+              "values": [
+                0.12
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "opacity",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "opacity",
+              "values": [
+                1
+              ]
+            }
+          ]
+        },
+        "aquecimento_dilatacao_diferente": {
+          "camera": {
+            "from": [
+              0.3,
+              0.2,
+              0.6
+            ],
+            "to": [
+              0.3,
+              0.2,
+              0.6
+            ],
+            "look_from": [
+              0.1,
+              0.1,
+              0
+            ],
+            "look_to": [
+              0.15,
+              0.1,
+              0
+            ],
+            "fov": 35
+          },
+          "gesture": "inspecionar_eixo",
+          "changes": [
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.8
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.3
+              ]
+            },
+            {
+              "id": "seta_dourada",
+              "field": "opacity",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "seta_cinza",
+              "field": "opacity",
+              "values": [
+                1
+              ]
+            }
+          ]
+        },
+        "lamina_enverga_para_metal_menor": {
+          "camera": {
+            "from": [
+              0.1,
+              0.2,
+              0.5
+            ],
+            "to": [
+              0.1,
+              0.25,
+              0.4
+            ],
+            "look_from": [
+              0.15,
+              0.1,
+              0
+            ],
+            "look_to": [
+              0.15,
+              0.12,
+              0
+            ],
+            "fov": 35
+          },
+          "gesture": "curiosidade",
+          "changes": [
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.6
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.6
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "model": "qwen-3-7-plus",
+    "provider_id": "chatcmpl-85e369b6-37ae-9a03-95c0-934a8800b1d8",
+    "prompt_tokens": 2629,
+    "completion_tokens": 7470,
+    "cost_micro_usd": 16263,
+    "reserved_micro_usd": 136558,
+    "payload_sha256": "1767bd0deb3b2b2bbd9675c86300ffccea1d86aa43ba149681306fa8f5c6c406"
+  },
+  "metrics": {
+    "objects": 7,
+    "shots": 3
+  }
+}

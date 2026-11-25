@@ -1,0 +1,16 @@
+{
+  "scope": "Local consolidation; no remote service deployment",
+  "remote_client_sha256": "57dce79bd3545b5ba1b3d9a456209da258c3c6cabe579cc13cab344b5c272a95",
+  "local_files": {
+    "src/autoshorts/ai_openrouter.py": "57dce79bd3545b5ba1b3d9a456209da258c3c6cabe579cc13cab344b5c272a95",
+    "src/autoshorts/recipe_compiler.py": "6da52419fdb726601f687a6ba997a9bc03e5307ea677d4dd3611ffbadd0d526a",
+    "src/autoshorts/creative_art_catalog.py": "01729a70566a39f921a2139c0ff49f6fe9b61ad070dbbd712c170c698fb93b65",
+    "src/autoshorts/library_production.py": "682066e07f1b026c6ff5c1e5faa57840b6749245952c97ce4a41267dc29f26f0",
+    "src/autoshorts/library_batch.py": "02fdd4b567653f48c4290ac1d84e5f3af7a75fda4fb14ee38201317152d95121",
+    "src/autoshorts/mixed_speech_qa.py": "b926fc5e24c970d5e0cb01790af8798778c5e75478e913392b418c52f7added9",
+    "src/autoshorts/speech_validation.py": "918f31fc2edbb6f06447627862ee48d48d23cd6d1063d218c02976ea1834b5c5",
+    "src/autoshorts/creative_speech.py": "50dadb7b867486ddf2a0ce37dc61b7a9d8016d2839de674208c73a0603940ce1"
+  },
+  "preserved_backups": "/home/lpao/Documents/ChatGPT/Autoshorts/.autoshorts-backups/c17f27",
+  "source_of_truth": "Local renderer/catalog and original remote free-only transport; remote key remains on server"
+}

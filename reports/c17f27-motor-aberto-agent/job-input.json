@@ -1,0 +1,7 @@
+{
+  "channel": "motor-aberto",
+  "topic": "Como funciona o diferencial automotivo",
+  "target_seconds": 110,
+  "mode": "exploration",
+  "writer_model": "nvidia/nemotron-3.5-lightning:free"
+}

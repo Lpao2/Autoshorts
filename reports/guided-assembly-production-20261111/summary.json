@@ -1,0 +1,12 @@
+{
+  "direction_version": "editorial-guided-assembly-v5",
+  "unit_regression_tests": 123,
+  "browser_passed": true,
+  "dense_frames": 45,
+  "dense_passed": true,
+  "new_model_calls": 0,
+  "new_tts_calls": 0,
+  "new_complete_episode_generated": false,
+  "production_restarted": false,
+  "scope": "new original-3d creations across channel profiles"
+}

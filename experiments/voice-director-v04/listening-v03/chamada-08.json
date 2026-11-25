@@ -1,0 +1,14 @@
+{
+  "version": "B",
+  "segment": 2,
+  "text": "Uma parte da resposta está no terraço agrícola. Em vez de deixar a encosta como uma rampa longa, o agricultor organiza o terreno em faixas quase planas, separadas por desníveis.",
+  "seed": 42,
+  "params": {
+    "exaggeration": 0.56,
+    "temperature": 0.8,
+    "cfg_weight": 0.45,
+    "repetition_penalty": 1.2,
+    "min_p": 0.05,
+    "top_p": 1.0
+  }
+}

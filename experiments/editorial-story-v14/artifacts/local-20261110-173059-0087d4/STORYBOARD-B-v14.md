@@ -1,0 +1,18 @@
+# Storyboard B — ensaio editorial, não vídeo renderizado
+
+As marcações de tempo abaixo são **aproximadas**. Antes de qualquer render, medir durações reais da voz local, reajustar cortes e ajustar as ações por palavra.
+
+| Bloco / tempo estimado | Narração | Visual + ação | Nova descoberta / teste |
+|---|---|---|---|
+| 01 (0–5 s) | Olha o que acontece nessa saída: a massa atravessa um furinho e cresce na mesma hora. Como? | Abrir DIRETO no close do furo, acompanhando uma porção estreita que expande ao sair. Fundo simples; o furo permanece imóvel. | Existe uma transformação visível que precisa de explicação. **Critério:** A expansão ocupa parte grande e nítida do quadro nos primeiros 2 s. |
+| 02 (5–10 s) | Parece que o bico infla tudo, né? Só que ele continua exatamente do mesmo tamanho. | Mostrar contorno fixo da matriz; porção cresce do lado de fora. Evitar personagem cobrindo a saída. | O orifício não se alarga: hipótese inicial descartada. **Critério:** É possível distinguir o tamanho do furo do volume do produto. |
+| 03 (10–16 s) | O segredo começa antes: a rosca empurra a mistura pelo cilindro enquanto ela é trabalhada e aquecida. | Recuar pela MESMA máquina até o corte didático; revelar rosca girando e marcadores avançando, sem perder orientação espacial. | Há transformação no interior antes do efeito externo. **Critério:** Movimento da rosca e avanço de material visíveis simultaneamente. |
+| 04 (16–22 s) | Nesse tipo de snack, a massa chega quente e sob pressão perto da matriz, com água ainda presente. | Close da parte final do cilindro e matriz; material permanece estreito; contraste entre “antes” e “depois” sem números fictícios. | Pressão/temperatura/água importam para o resultado. **Critério:** Não mostrar bolhas de vapor crescendo dentro do cilindro. |
+| 05 (22–30 s) | Ao sair, a pressão despenca. Parte dessa água vira vapor, e as bolhas fazem a massa expandir. | Manter close e seguir a porção pela passagem; crescer radialmente APÓS cruzar a matriz; contornos dos vazios só quando visíveis. | A mudança de pressão explica o crescimento rápido. **Critério:** A expansão começa fora da matriz e acompanha a frase “ao sair”. |
+| 06 (30–35 s) | Repara de novo: antes do furo, compacta; logo depois, cheia de espaços. | Se houver ganho real: rewind didático de até 1,5 s com ícone, estática e scratch aprovado apenas durante a VOLTA; depois close que compara estados. Se não couber, usar corte explicativo sem rewind. | O espectador vê com clareza ONDE ocorre a mudança. **Critério:** Replay revela o antes/depois melhor que a primeira passagem; áudio não encobre TTS. |
+| 07 (35–43 s) | E o macarrão? Ele também pode passar por uma matriz, mas é produzido em outras condições, para manter seu desenho. | Mostrar amostras lado a lado, rótulos “snack diretamente expandido” e “macarrão”; deixar evidente que são processos distintos. | Não é comparação da mesma massa submetida à mesma máquina. **Critério:** Sem simular que a extrusora do snack se transforma instantaneamente numa fábrica de macarrão. |
+| 08 (43–51 s) | Então não é o furo que decide tudo. É o estado da massa e o que acontece com a pressão na saída. | Comparação rápida da expansão junto à matriz com as duas amostras estáveis; resposta visível antes de qualquer CTA. | Resposta completa à pergunta da abertura. **Critério:** Terminar com demonstração conclusiva, não tela genérica. |
+
+## Regras de continuidade
+
+Matriz/furo imóveis, escala constante, close obtido por câmera. A porção acompanhada atravessa o furo antes de expandir. O personagem guia pode estar fora do close, mas não deve desaparecer do mundo. Legendas não podem cobrir a saída. Scratch e ícone só durante o retorno, caso o replay realmente revele informação nova.

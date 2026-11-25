@@ -1,0 +1,180 @@
+MISSÃO — RECONSTRUIR A BIBLIOTECA DE PERSONAGENS EM UM ESTILO COZY DE BLOCOS
+
+Você recebeu um ZIP de referência para a Máquina Preguiça 3D + AutoShorts.
+Abra conceito-humano-v1.png, este prompt e inventario-personagens.json primeiro.
+O objetivo é IMPLEMENTAR modelos 3D articulados reutilizáveis, com previews reais,
+não apenas gerar imagens, prompts, documentação ou uma biblioteca de poses estáticas.
+
+O inventário conferido contém 38 personagens: 20 humanos e 18 animais, itens
+L01-I13 a L01-I50. Os primeiros 12 itens do lote antigo eram cenários. Reconstrua
+os 38 personagens existentes; não invente outros 12 para completar 50.
+Se aparecer um inventário mais recente, relatar a diferença antes de ampliar escopo.
+
+AMBIENTE E REFERÊNCIAS TÉCNICAS
+
+- Three.js instalado: 0.160.0 / r160, window.THREE e window.K.
+- Extensões oficiais são arquivos JavaScript IIFE em canal/pecas/, sem imports.
+- referencia-tecnica/vendor/ inclui a cópia instalada de Three.js r160 com licença
+  MIT, para uma prévia isolada sem instalar dependências. Isso não inclui o motor
+  completo; identifique separadamente teste Three.js isolado e teste na Máquina.
+- referencia-tecnica/ contém implementações ATUALMENTE instaladas, seus manuais,
+  exemplos, manifestos originais e três extensões de integração. Leia os arquivos
+  pertinentes ao item atual; não carregue 1,2 MB inteiro como contexto de uma vez.
+- Manuais/manifestos antigos descrevem os modelos antigos; não comprovam que o
+  modelo novo esteja validado. Resultados antigos de teste não valem para o novo.
+- Os exemplos antigos servem para entender contrato e semântica; não reproduza
+  o visual arredondado, os braços finos ou proporções desagradáveis antigas.
+- Se tiver acesso ao computador: Máquina em
+  /home/lpao/Desktop/maquina-preguica-3d; AutoShorts em
+  /home/lpao/Documents/ChatGPT/Autoshorts; biblioteca original em
+  /home/lpao/Desktop/Biblioteca-Visual-3D. Leia AGENTS.md aplicáveis primeiro.
+- Se não tiver acesso a esses caminhos, use os arquivos incluídos. Não finja ter
+  usado o motor, a GPU ou testes locais que você não executou.
+
+DIREÇÃO DE ARTE COMUM
+
+Use a imagem anexada como alvo de linguagem visual, preservando identidade própria:
+pequeno adulto carismático, cabeça aproximadamente cúbica levemente maior, cabelo
+em degraus, torso compacto, braços/pernas de blocos, mãos simples legíveis, botas
+quadradas, cores acolhedoras e materiais foscos. A expressão deve continuar
+legível em vídeo vertical no celular. Inspiração voxel/cozy, sem copiar personagens,
+texturas, marcas ou arquivos de Minecraft ou de qualquer outro jogo.
+
+Humanos: aproximadamente 3,4–3,8 cabeças de altura, membros robustos e curtos,
+cotovelos e joelhos em posição coerente, leve chanfro nas arestas para captar luz.
+Cabeça expressiva com sobrancelhas, olhos simples e boca discreta; sem realismo
+estranho. Jaqueta, gola, punhos, bolsos e sapatos devem ter espessura e geometria
+simples bem construída. Cabelo por volumes em degraus, sem milhares de voxels.
+Roupa específica de cada profissão; não vestir todos como o personagem da imagem.
+Variar pele, cabelo, idade adulta, silhueta e acessórios de forma respeitosa.
+
+Não confunda aparência compacta com miniaturizar a escala do mundo. Humanos adultos
+devem manter escala plausível ao lado das máquinas, aproximadamente 1,60–1,85 m
+em escala nominal, com alturas reais de cada variante documentadas. Uma altura
+base próxima de 1,70 m pode ser usada. Medir o volume real incluindo cabelo/botas.
+
+Animais: mesma linguagem de blocos e chanfros, mas anatomia e identidade de espécie
+claras. Cachorro não é humano fantasiado, gato não é cachorro com outra textura.
+Modelar focinho, orelhas, patas, cauda, peito, pescoço, bico/asas/nadadeiras conforme
+a espécie. Nada de mãos humanas em quadrúpedes, pernas em peixes ou apoio terrestre
+falso em animais nadando/voando. Manter proporções relativas de porte pequeno/médio.
+
+Evitar: braços de cápsulas/cilindros, juntas de bolinhas expostas, mãos flutuantes,
+corpo de boneco articulado industrial, dedos excessivos, membros longos e finos,
+acabamento plástico brilhante, ruído pixelado denso, acessórios atravessando membros.
+O resultado deve parecer um conjunto artístico único, não 38 estilos diferentes.
+
+ARQUITETURA E COMPATIBILIDADE
+
+1. Entregar arquivos novos, isolados dos V1 ativos. Não modificar motor/, não
+   sobrescrever fontes da biblioteca ou extensões operacionais, não alterar registro,
+   scheduler, voz, credenciais ou publicador. Não importar/agendar/publicar vídeos.
+2. Usar um núcleo compartilhado próprio, por exemplo K.MPCozyAtoresNucleoV1, e
+   namespaces novos por personagem, por exemplo K.MPCozyApresentadorCuriosoV1.
+   Registrar no manifesto a correspondência com assignment_id e namespace antigos.
+   O mapa explícito permitirá uma migração posterior; não redirecionar APIs V1 agora.
+3. Não substituir globalmente K.MPAtoresNucleoV1. Os modelos já entregues e seus
+   snapshots precisam continuar reproduzíveis.
+4. Preservar a interface observável relevante dos controladores: g, versao,
+   dimensoes, limites, juntas, ancoras, capacidades, atuar, olharPara, restaurarPose,
+   ancorasMundo, estado e descartar. Conferir o manual específico de cada espécie:
+   nem todos têm os mesmos gestos ou juntas. Não inventar um contrato uniforme falso.
+5. A extensão actor-direction.js mostra o consumidor humano real: g Object3D,
+   atuar/restaurarPose, capacidades, juntas articuladas e ancora ombroD real para
+   apontar. Preservar nomes/tipos necessários, incluindo maoE/maoD quando existentes.
+6. Âncoras devem acompanhar a geometria verdadeira de mãos, pés, olhos, ombros e
+   pontos de interação. Recalcular posições, alcances e limites para o novo rig.
+   Não reaproveitar coordenadas antigas incompatíveis nem deslocar âncoras para
+   enganar testes. Não declarar manipulação/contato quando só houver gesto de indicar.
+7. Proporções novas exigem reconstruir e adaptar o rig e os acessórios; não basta
+   trocar SphereGeometry por BoxGeometry no núcleo antigo.
+8. Unidades em metros, +Y para cima e +Z à frente. Pés/patas na superfície física
+   neutra y=0 para personagens terrestres. Declarar apoio/envelope/raiz de cada
+   espécie. Aquáticos e aves em voo exigem habitat explícito na demo, sem desativar
+   validações de apoio da integração comum ou usar uma exceção global permanente.
+9. Movimentos devem depender do tempo absoluto, sem acumular deltaTime ou usar
+   Math.random por frame. A mesma consulta t deve reconstruir a mesma pose depois
+   de qualquer ordem de consultas. Restaurar pose não deve apagar placement externo.
+10. Não registrar K.lugar dentro do factory; o chamador resolve apoio e orientação
+    antes do registro. g deve nascer sem pai. Liberação idempotente, sem destruir
+    geometrias/materiais compartilhados que ainda estejam em uso por outras instâncias.
+11. Sem novas dependências, downloads de assets ou serviços pagos. Construir formas
+    3D reais e reutilizáveis; nenhuma imagem plana substituindo rosto/corpo multivista.
+    Three.js r160 core é a referência. Não presumir RoundedBoxGeometry ou addons
+    disponíveis no global; se necessário, implementar/cachear chanfros modestos.
+12. Meshes, materiais e geometrias devem ser criados no factory, não a cada frame.
+    Compartilhar recursos com gestão de vida útil. Mesclar partes rígidas compatíveis
+    se isso reduzir draw calls sem destruir articulações ou controles de cores.
+
+MOVIMENTO E PERSONALIDADE
+
+Humanos precisam de repouso natural discreto, observar, curiosidade/dúvida,
+explicar, apontar e descoberta, conforme o contrato original. Gestos legíveis com
+início, intenção e retorno; variar braços, olhar e sobrancelhas sem balançar o corpo
+inteiro sem motivo. Não sacudir câmera ou personagem como substituto de atuação.
+Sem girar de costas abruptamente, braço atravessando torso ou mão além do alcance.
+Pés estáveis em gestos parados; caminhada só se implementada e testada de verdade.
+Animais preservam ações semanticamente corretas de seus manuais. Não atribuir
+repouso/gestos humanos a todas as espécies apenas para satisfazer o avaliador.
+
+CONTROLES DO PACOTE
+
+Documentar por modelo: posição, rotação Y, escala uniforme, paleta de pele/pelo,
+cabelo, roupa, olhos e acessórios pertinentes; alcance e limites dos gestos,
+apoios, ancoras, altura e envelope. O estilo comum deve sobreviver à mudança de cor.
+Oferecer presets de figurino e expressões reutilizando a malha/rig comum quando
+apropriado. Opções inválidas precisam dar erros claros, sem valores NaN no render.
+Não embutir cenários, câmeras, luzes, textos, música, marca ou voz dentro do ator.
+
+EXECUÇÃO EM ETAPAS — QUALIDADE ANTES DE MULTIPLICAR
+
+FASE A: construir o núcleo e TRÊS modelos piloto: apresentador L01-I14, cachorro
+médio L01-I33 e gato de pelo curto L01-I35. Renderizar frente, 3/4 e perfil em pose
+neutra; depois uma curta demonstração articulada de cada um. Usar iluminação
+neutra além da apresentação bonita: luz não pode esconder problemas de geometria.
+Mostrar também o humano em pé ao lado de uma bancada simples de altura conhecida.
+Abrir/examinar imagens reais e corrigir mãos, juntas, contato e silhueta visíveis.
+Entregar esses pilotos para aprovação do estilo. Não executar os outros 35 antes
+de essa primeira implementação visual passar pela revisão humana.
+
+FASE B, após aprovação: reconstruir os outros modelos do inventário em lotes
+pequenos de 5–8, sempre com o mesmo núcleo e estilo. Manter um checkpoint para
+retomar sem regenerar modelos concluídos. Não produzir 38 cópias com só outra cor.
+No fim, entregar uma biblioteca consolidada, com uma cópia de cada núcleo, sem
+duplicatas incompatíveis nos diretórios de carregamento automático.
+
+VALIDAÇÃO REAL E ORÇAMENTO VISUAL
+
+- node --check em cada extensão; testar com Three.js 0.160.0 real.
+- Testar factory, opções, namespaces sem colisão e carregamento antes de criar.
+- Conferir ancoras com a posição real das respectivas partes nas poses de teste.
+- Consultar t=0,0.4,1.2,2.0,0.4 em gestos, inclusive limites e intensidades extremas.
+  Comparar transformações na consulta repetida e verificar valores finitos.
+- Mostrar apontar/explicar/dúvida, contatos e limites que o modelo declara suportar.
+  Caminhada: medir deslizamento de patas/pés durante apoio; não comprovar só por texto.
+- Testar sombra/contato com piso ou habitat apropriado, acessórios em todas as poses,
+  dois atores na mesma cena e descartar um sem quebrar o outro.
+- Para humanos, alvo inicial de até 15 mil triângulos e aproximadamente 50 draw calls
+  por personagem, incluindo roupa/acessórios comuns. Não é uma dispensa de medir:
+  informar resultados e justificar excessos. Reutilizar geometria e materiais.
+- Renderizar um trecho real de 8–12 s e registrar resolução, fps, tempo de render,
+  contagem de meshes, triângulos e draw calls. A referência de produção é RX 590;
+  se usar outro hardware ou software renderer, identificar e não comparar como igual.
+- Não inventar passed=true ou testes que só conferem constantes do próprio código.
+  Se não conseguir executar render/teste, entregar como NÃO VALIDADO, com comando
+  exato de reprodução e explicar a limitação. A imagem de conceito não é prova
+  de que o modelo Three.js reproduz o acabamento.
+
+ENTREGA
+
+ZIP com canal/pecas/ (núcleo, extensões e manuais), episódios separados em videos/
+(cena.js e roteiro sem TTS premium), previews PNG, trecho MP4 quando executável,
+manifesto.json com schema_version/package_id/version/namespace/dependências,
+mapa old_assignment_id/old_namespace -> new_namespace, arquivos/SHA256,
+dimensões/apoios/ancoras, README, VALIDACAO.md e status de cada item.
+Registrar origem: geometria procedural original; conceito visual anexado gerado
+por IA. Não atribuir licença de terceiros inexistente. Quaisquer recursos externos
+exigiriam origem/licença, mas esta tarefa deve evitá-los.
+
+Não ativar a troca na produção. Entregar para nossa importação e homologação
+posteriores. Primeira resposta: diga o que auditou e comece a IMPLEMENTAR a FASE A.

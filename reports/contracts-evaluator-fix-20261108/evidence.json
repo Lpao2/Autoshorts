@@ -1,0 +1,167 @@
+{
+  "unit_tests": 80,
+  "ruff": "passed",
+  "thermal": {
+    "frames": 195,
+    "passed": true,
+    "contract_adjustments": [
+      {
+        "beat": "procurar_tinta",
+        "kind": "gaze_target_mode",
+        "from": "direction",
+        "to": "actual"
+      },
+      {
+        "beat": "inspecionar_rolo",
+        "kind": "gaze_target_mode",
+        "from": "direction",
+        "to": "actual"
+      },
+      {
+        "beat": "reagir_resultado",
+        "kind": "gaze_target_mode",
+        "from": "direction",
+        "to": "actual"
+      },
+      {
+        "beat": "apresentar_resultado",
+        "kind": "gaze_target_mode",
+        "from": "direction",
+        "to": "actual"
+      }
+    ],
+    "acting": [
+      {
+        "plan": "gancho",
+        "required": true,
+        "measured_joints": 7,
+        "max_angle_radians": 0.28080000000000016,
+        "passed": true
+      },
+      {
+        "plan": "tampa",
+        "required": true,
+        "measured_joints": 7,
+        "max_angle_radians": 0.4290898287425109,
+        "passed": true
+      },
+      {
+        "plan": "papel_comum",
+        "required": false,
+        "measured_joints": 7,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "revestimento",
+        "required": false,
+        "measured_joints": 7,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "resistores",
+        "required": false,
+        "measured_joints": 0,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "cabeca",
+        "required": false,
+        "measured_joints": 0,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "escurece",
+        "required": false,
+        "measured_joints": 0,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "uma_linha",
+        "required": false,
+        "measured_joints": 0,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "rolete",
+        "required": false,
+        "measured_joints": 7,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "linhas",
+        "required": false,
+        "measured_joints": 7,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "sem_calor",
+        "required": false,
+        "measured_joints": 7,
+        "max_angle_radians": 0,
+        "passed": false
+      },
+      {
+        "plan": "resposta",
+        "required": true,
+        "measured_joints": 7,
+        "max_angle_radians": 0.5140296379553351,
+        "passed": true
+      },
+      {
+        "plan": "cartao",
+        "required": false,
+        "measured_joints": 7,
+        "max_angle_radians": 0,
+        "passed": false
+      }
+    ],
+    "hold_visibility": [
+      {
+        "plan": "uma_linha",
+        "objects": [
+          "marca_inicial",
+          "cabeca"
+        ],
+        "samples": 9,
+        "all_visible": true
+      }
+    ]
+  },
+  "approved_baseline": {
+    "frames": 165,
+    "passed": true
+  },
+  "real_collision_negative": {
+    "episode": "original-cb35ce86765d0f71296f8616",
+    "passed": false,
+    "collision_samples": 600
+  },
+  "motor_files_modified": false,
+  "production_resumed": true,
+  "completed_video_pending": false,
+  "completed_video": {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-70aca390ae3abe2a1813ebe3/video.mp4",
+    "duration": 63.332,
+    "resolution": "1080x1920",
+    "fps": 60,
+    "audio_engine": "chatterbox",
+    "speech_phrases": 12,
+    "speech_qa": "APPROVED",
+    "video_qa": true,
+    "publication_id": 425,
+    "scheduler_job_id": 432,
+    "scheduled_at": "2026-11-08T15:00:00+00:00",
+    "registered_codex_tokens": 237655,
+    "registered_calls": 3,
+    "extra_codex_calls_for_recovery": 0,
+    "local_remote_sha256_match": true
+  }
+}

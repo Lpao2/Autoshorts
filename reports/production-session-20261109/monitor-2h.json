@@ -1,0 +1,152 @@
+{
+  "baseline": [
+    "original-9a7228d04f31e27e1c23b18c+bbe84410338ab13a17f6df35fa9da1d1481f967123e84b5b413e42dfc1da0f73",
+    "original-498dc6b1aab4a41840824b0a+50713423d9001440c57b9fa4e4c9b5b5fd329796e470a33924b09e3d51917373",
+    "original-26f7c9bf9cba8e132cfe1c94+a5c6a386919fb960fa8d50b9b7a7636db3c9be09bb400c84855b6d7f356a0999",
+    "original-8344ce5de4bcf072f0146794+db3ac115b6e941351abb71f0e1d188565c8a26d56ce7539b446b284739337d97",
+    "original-0d70834e80ee488378cfdc84+a678e222a0c9c64733a20aa70e56a60e69b3dc532a578a44827d1cb6090f6d2a",
+    "original-4d21b58798a203ec2ee0d1aa+3ec5fb96a922f38f459ae47440911b491ac8514d2e744ed541508f7206311e0c",
+    "original-954ca05ce00e35ed7e2240f6+932943fa62bf397c3001ba1e1a31c06726f32de3adb8f947892b9e6a98cfc040",
+    "original-c501dd5c7818f5fb30abc508+3a45261527a07508a3b0fbdd0a7f9f979b4bf1271cc3b397d7fe9d45f10ce4e8",
+    "original-b067f4f9082897c8b16cad07+165144f6cf00a650d338b2fbfeb304eb7caa3c0d6ee0a2bcb523b0f3ce58c960",
+    "original-94f7482ca8c100fe8eaffa4b+8817c9371a735f6f4212da3719b5768967eab4b8539f36d6d3b12f259e01b994",
+    "original-4ab968830ab7bb3755000c34+6d8a959936cff843ad4d9520446b46a90589aaec3e4c15b21a9117225a41715b",
+    "original-210a0aea0f94ed829e0f3fa8+eb99b74d033ce411294baba4e3e589d090bdce4a166483349cde7bba68d036ba",
+    "original-70aca390ae3abe2a1813ebe3+e3b0ceea31be173653ddb6535e4808cca7cce0776f6ee89ad88ed4639c8615e2",
+    "original-272cd002b14646cb4ca4cb04+03b9fa27e728f461ddffeb3e30c42a480efa420f505a593d56e31507fcfa1e9d",
+    "original-3065e8951275fc60cbc01d86+141de15f370901b40178398a98a83a9f6a710f98a73a2e108378c9cb111be969"
+  ],
+  "notified": [
+    "original-e5a239280b0786d7b57a52cf+9b43f45f73398f5b1d9a8c893d52405f15122783ac4d3a52e1301981f02d0a42"
+  ],
+  "last_failure": {
+    "global": null,
+    "jobs": {
+      "eureca-rapida": "visual_review: bounded repairs exhausted",
+      "motor-aberto": "visual_review: bounded repairs exhausted",
+      "lente-aberta": "NEEDS_RECONCILIATION",
+      "energia-em-giro": "speech_qa: bounded local repairs exhausted"
+    },
+    "notified_at": "2026-11-09T16:14:05Z"
+  },
+  "expires_at": "2026-11-09T16:34:13Z",
+  "checked_at": "2026-11-09T16:14:22.614059+00:00",
+  "usage": {
+    "original-e5a239280b0786d7b57a52cf": {
+      "input": 55762,
+      "cached_input": 0,
+      "output": 23464,
+      "total": 79226,
+      "records": [
+        {
+          "file": "testes/model-usage.json",
+          "input": 55762,
+          "cached_input": 0,
+          "output": 23464
+        }
+      ],
+      "coverage": "recorded usage only; may omit unrecorded calls"
+    },
+    "original-a443bb1dd0f727485c94b15a": {
+      "input": 242675,
+      "cached_input": 110080,
+      "output": 26687,
+      "total": 269362,
+      "records": [
+        {
+          "file": "testes/model-usage.json",
+          "input": 57852,
+          "cached_input": 0,
+          "output": 26005
+        },
+        {
+          "file": "testes/codex-repair/1/usage.json",
+          "input": 110620,
+          "cached_input": 73344,
+          "output": 386
+        },
+        {
+          "file": "testes/codex-repair/2/usage.json",
+          "input": 74203,
+          "cached_input": 36736,
+          "output": 296
+        }
+      ],
+      "coverage": "recorded usage only; may omit unrecorded calls"
+    },
+    "original-7bab11bfb6debcd4f4a43d07": {
+      "input": 202479,
+      "cached_input": 70272,
+      "output": 21480,
+      "total": 223959,
+      "records": [
+        {
+          "file": "testes/model-usage.json",
+          "input": 60519,
+          "cached_input": 0,
+          "output": 14429
+        },
+        {
+          "file": "testes/codex-repair/1/usage.json",
+          "input": 69664,
+          "cached_input": 34432,
+          "output": 4960
+        },
+        {
+          "file": "testes/codex-repair/2/usage.json",
+          "input": 72296,
+          "cached_input": 35840,
+          "output": 2091
+        }
+      ],
+      "coverage": "recorded usage only; may omit unrecorded calls"
+    },
+    "original-272463ada7e44422af172496": {
+      "input": 0,
+      "cached_input": 0,
+      "output": 0,
+      "total": 0,
+      "records": [],
+      "coverage": "recorded usage only; may omit unrecorded calls"
+    },
+    "original-850b93b1ad9190223094ba61": {
+      "input": 173850,
+      "cached_input": 74624,
+      "output": 21646,
+      "total": 195496,
+      "records": [
+        {
+          "file": "testes/model-usage.json",
+          "input": 60995,
+          "cached_input": 0,
+          "output": 16921
+        },
+        {
+          "file": "testes/codex-repair/1/usage.json",
+          "input": 112855,
+          "cached_input": 74624,
+          "output": 4725
+        }
+      ],
+      "coverage": "recorded usage only; may omit unrecorded calls"
+    },
+    "original-979ef1efee7f811b60d47a80": {
+      "input": 60309,
+      "cached_input": 60160,
+      "output": 20085,
+      "total": 80394,
+      "records": [
+        {
+          "file": "testes/model-usage.json",
+          "input": 60309,
+          "cached_input": 60160,
+          "output": 20085
+        }
+      ],
+      "coverage": "recorded usage only; may omit unrecorded calls"
+    }
+  },
+  "rate_limits": "not available from inspected job records",
+  "status": "EXPIRED",
+  "closed_at": "2026-11-09T16:53:56.494914+00:00"
+}

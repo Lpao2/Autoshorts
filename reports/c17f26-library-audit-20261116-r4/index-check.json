@@ -1,0 +1,2552 @@
+[
+  {
+    "path": "01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A08-ambientes-internos-v1.zip",
+    "expected": "c1ec777e95eab40fed4ec0615715d64df56888e3c08c67f508ef0ccebbc8e02b",
+    "actual": "c1ec777e95eab40fed4ec0615715d64df56888e3c08c67f508ef0ccebbc8e02b",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A09-clima-atmosfera-v1.zip",
+    "expected": "0b6a670d6db0bce00879a958e754ee02061c173ca69761278a4fa742b78f10b1",
+    "actual": "0b6a670d6db0bce00879a958e754ee02061c173ca69761278a4fa742b78f10b1",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A10-decoracao-contextual-v1.zip",
+    "expected": "a94d61f0b41eb2bc7b92d4a5599f5888bdeade856bb37a92bc5af2cb779cf2cd",
+    "actual": "a94d61f0b41eb2bc7b92d4a5599f5888bdeade856bb37a92bc5af2cb779cf2cd",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B11-oficina-mecanica-v2.zip",
+    "expected": "068ac9e72a1c08f0d7e12c27025f5289ec0dabf6606cac83945f000740b2f13b",
+    "actual": "068ac9e72a1c08f0d7e12c27025f5289ec0dabf6606cac83945f000740b2f13b",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B12-oficina-automotiva-v1.zip",
+    "expected": "a739afa0355f6f1f6ed5ba8c9b7cbe94ad2f968daaa252056ca63e0e8bedf6e6",
+    "actual": "a739afa0355f6f1f6ed5ba8c9b7cbe94ad2f968daaa252056ca63e0e8bedf6e6",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B13-oficina-eletronica-v1.zip",
+    "expected": "138b9484852242153cebfed322c0a6f093482452c07eac3420862f4d1db37af0",
+    "actual": "138b9484852242153cebfed322c0a6f093482452c07eac3420862f4d1db37af0",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B14-laboratorio-pesquisa-v1.zip",
+    "expected": "9db8e5683b775485a65995e01d88032092ee805a77ba4e80fd4405eb969edda4",
+    "actual": "9db8e5683b775485a65995e01d88032092ee805a77ba4e80fd4405eb969edda4",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B15-laboratorio-fisica-optica-v1.zip",
+    "expected": "9035ff2ff0cd0990126944dce67f6441f98c5ca4292b18a57e1b6c7b79875b2b",
+    "actual": "9035ff2ff0cd0990126944dce67f6441f98c5ca4292b18a57e1b6c7b79875b2b",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B16-laboratorio-quimica-v1.zip",
+    "expected": "7ef3bff98a5a1e9e353cf198c2a31e93fb4ecbab2266a35023aee74ef9676532",
+    "actual": "7ef3bff98a5a1e9e353cf198c2a31e93fb4ecbab2266a35023aee74ef9676532",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B17-laboratorio-robotica-v1.zip",
+    "expected": "91d356a9c9c57fe2f41fe924e0807642c2e85093ec84154a23c345fea3f4362e",
+    "actual": "91d356a9c9c57fe2f41fe924e0807642c2e85093ec84154a23c345fea3f4362e",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B18-linha-producao-v1.zip",
+    "expected": "1176d614842f65577b4eb7fe67be7601c460d4557f91a10c70654297225ee905",
+    "actual": "1176d614842f65577b4eb7fe67be7601c460d4557f91a10c70654297225ee905",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B19-armazem-industrial-v1.zip",
+    "expected": "c4d0ad474ce07aada68b1bd8a4197f6b5d46a4b549bdf8f99e4c586efc930035",
+    "actual": "c4d0ad474ce07aada68b1bd8a4197f6b5d46a4b549bdf8f99e4c586efc930035",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B20-usina-energia-v1.zip",
+    "expected": "3c97e2ad741862fcd23ba769960b9ebc87924fbdd60a438d6f4e3385183e1471",
+    "actual": "3c97e2ad741862fcd23ba769960b9ebc87924fbdd60a438d6f4e3385183e1471",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B21-tratamento-agua-v1.zip",
+    "expected": "bcac5195e26c0647264290b42a61b2e86c255dc170d55d26a41c31a3090dcc21",
+    "actual": "bcac5195e26c0647264290b42a61b2e86c255dc170d55d26a41c31a3090dcc21",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B22-mina-subterranea-v1.zip",
+    "expected": "a27732f9ba3fdfaa40e1f415cd6efdec04bdd08f1bb846d1564803d1110b10eb",
+    "actual": "a27732f9ba3fdfaa40e1f415cd6efdec04bdd08f1bb846d1564803d1110b10eb",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B23-mina-ceu-aberto-v1.zip",
+    "expected": "12028d24ddcc38c53907eeb446759ce6ddd5677c10d4ddc00f501f23036ce212",
+    "actual": "12028d24ddcc38c53907eeb446759ce6ddd5677c10d4ddc00f501f23036ce212",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B24-canteiro-obras-v1.zip",
+    "expected": "5d17d9a8991ea1d997f4396710917f86875d72b10dc158903c694c5f6b5ead4f",
+    "actual": "5d17d9a8991ea1d997f4396710917f86875d72b10dc158903c694c5f6b5ead4f",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B25-hangar-aeronautico-v1.zip",
+    "expected": "24640ae0bbbf1eeef0da3ad0425f25dbd707a3e77ce8eb6eb8c9453d11bf39ac",
+    "actual": "24640ae0bbbf1eeef0da3ad0425f25dbd707a3e77ce8eb6eb8c9453d11bf39ac",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B26-centro-logistica-v1.zip",
+    "expected": "b5504ab514bd8fce985b53e306f78bd2043fa5581f53e4714c100763ed43496c",
+    "actual": "b5504ab514bd8fce985b53e306f78bd2043fa5581f53e4714c100763ed43496c",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B27-datacenter-v1.zip",
+    "expected": "5ea01360b0c603ac3b4e3b8e768908698f8038080feea933ace3719dfaa6de46",
+    "actual": "5ea01360b0c603ac3b4e3b8e768908698f8038080feea933ace3719dfaa6de46",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C28-fazenda-completa-v1.zip",
+    "expected": "5b7bf67d7ad5356f24c74c049555ce6dc8f71fbb3c7ccb67e1abfca94d323ac4",
+    "actual": "5b7bf67d7ad5356f24c74c049555ce6dc8f71fbb3c7ccb67e1abfca94d323ac4",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C29-cultivo-irrigacao-v1.zip",
+    "expected": "4ed174925dd9aaf750bed1a3cd063d775332e3b5a9cf0e92d500300383d6c6e0",
+    "actual": "4ed174925dd9aaf750bed1a3cd063d775332e3b5a9cf0e92d500300383d6c6e0",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C30-estufa-agricola-v1.zip",
+    "expected": "38884ae9d70dfa3d631960977e008cd187c4f6212fd12603d5338fad1bf80065",
+    "actual": "38884ae9d70dfa3d631960977e008cd187c4f6212fd12603d5338fad1bf80065",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C31-pomar-v1.zip",
+    "expected": "2cd47883e3bcc3ea68b1c79ea72cd92c22c80fa2f5ec5c47f899dff71a0c4653",
+    "actual": "2cd47883e3bcc3ea68b1c79ea72cd92c22c80fa2f5ec5c47f899dff71a0c4653",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C32-pastagem-v1.zip",
+    "expected": "0f671909b5c1439f122d276e62a14276ed64c21d157da404fdcc0e1fb6379ae9",
+    "actual": "0f671909b5c1439f122d276e62a14276ed64c21d157da404fdcc0e1fb6379ae9",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C33-curral-estabulo-v1.zip",
+    "expected": "d0bc05fe78457c51cbd2466a8e306afbceee82a10285e53c296581e8f541d3f8",
+    "actual": "d0bc05fe78457c51cbd2466a8e306afbceee82a10285e53c296581e8f541d3f8",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C34-galinheiro-v1.zip",
+    "expected": "03b88e9846a41b301f8029146bc2b73a6ee7bc752e8bb9a81781c8e52567cbfc",
+    "actual": "03b88e9846a41b301f8029146bc2b73a6ee7bc752e8bb9a81781c8e52567cbfc",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C35-floresta-temperada-v1.zip",
+    "expected": "1dfb6da6a41dc6672d3198614d8473638e24633b303d544e8400e544212ddff1",
+    "actual": "1dfb6da6a41dc6672d3198614d8473638e24633b303d544e8400e544212ddff1",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C36-floresta-tropical-v1.zip",
+    "expected": "231b97e4ba414b3ee0ff301256a17a0e1b62e2c6d28072c978ad7d26ce02d0a6",
+    "actual": "231b97e4ba414b3ee0ff301256a17a0e1b62e2c6d28072c978ad7d26ce02d0a6",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C37-savana-v1.zip",
+    "expected": "1923e9b26152f0cce3a7ed1968f6894849b87d02259f6d56df3c27bb46308c22",
+    "actual": "1923e9b26152f0cce3a7ed1968f6894849b87d02259f6d56df3c27bb46308c22",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C38-deserto-v1.zip",
+    "expected": "e01ece21ab2017e86c5e5f7e0ad550cd47470d42d867584951ca09d2b8e52bc3",
+    "actual": "e01ece21ab2017e86c5e5f7e0ad550cd47470d42d867584951ca09d2b8e52bc3",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C39-montanhas-vales-v1.zip",
+    "expected": "2360fe22e9d1fe592efc4d7e11713bf3ec63a025b363ed619db2bc668e4022db",
+    "actual": "2360fe22e9d1fe592efc4d7e11713bf3ec63a025b363ed619db2bc668e4022db",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C40-rios-lagos-v1.zip",
+    "expected": "30f68cf91ee0bb1a1b1ede70285c16b195a80600a9863fff84a0aefb5b0b2d7f",
+    "actual": "30f68cf91ee0bb1a1b1ede70285c16b195a80600a9863fff84a0aefb5b0b2d7f",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C41-praia-litoral-v1.zip",
+    "expected": "5f550389fa4185d2f4cacd5821a901d76e504f079a688f706a5ac052816bb97b",
+    "actual": "5f550389fa4185d2f4cacd5821a901d76e504f079a688f706a5ac052816bb97b",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C42-oceano-subaquatico-v1.zip",
+    "expected": "dd7d69530e4ad924f1ef56dc02cb59607c4d3404534ada6992c97d7c450c6acb",
+    "actual": "dd7d69530e4ad924f1ef56dc02cb59607c4d3404534ada6992c97d7c450c6acb",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C43-regioes-polares-v1.zip",
+    "expected": "04d2eec8cd4afd625c69ba77fe85e64bbb39e22a967a3661f84c81aa88b608bd",
+    "actual": "04d2eec8cd4afd625c69ba77fe85e64bbb39e22a967a3661f84c81aa88b608bd",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/C-Agricultura-e-natureza/C44-cavernas-rochas-v1.zip",
+    "expected": "d6e554de70395e5f44af5fd11340ab113a8c43f2a384796d722bac696437b370",
+    "actual": "d6e554de70395e5f44af5fd11340ab113a8c43f2a384796d722bac696437b370",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D45-casa-modular-v1.zip",
+    "expected": "e4924c271077083a4a7971c3d5b444ace3f46140e07e49e235515254b4fbb09e",
+    "actual": "e4924c271077083a4a7971c3d5b444ace3f46140e07e49e235515254b4fbb09e",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D46-cozinha-v1.zip",
+    "expected": "81b308c362556f3b211eea44800c8748d23968bb2e48c2f5ffa604f328949867",
+    "actual": "81b308c362556f3b211eea44800c8748d23968bb2e48c2f5ffa604f328949867",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D47-banheiro-v1.zip",
+    "expected": "4a35829f4b761cbf44294a508f8fa37deec933a642f678e91dc8a12e08d253c3",
+    "actual": "4a35829f4b761cbf44294a508f8fa37deec933a642f678e91dc8a12e08d253c3",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D48-quarto-sala-v1.zip",
+    "expected": "c2a11fdf85012489ff90065743e152ab37b7b7fa55d577c80dcb42f7e0b832b7",
+    "actual": "c2a11fdf85012489ff90065743e152ab37b7b7fa55d577c80dcb42f7e0b832b7",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D49-escritorio-v1.zip",
+    "expected": "075a3114b76b94a37a85fbf8cbbcbb84668b68fb8eb268395953e709390a2294",
+    "actual": "075a3114b76b94a37a85fbf8cbbcbb84668b68fb8eb268395953e709390a2294",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D50-sala-aula-v1.zip",
+    "expected": "b9aa3f6651c8ea68065904232e9dbaf2d27f67e63a2507ea74fc9cf102fff4b8",
+    "actual": "b9aa3f6651c8ea68065904232e9dbaf2d27f67e63a2507ea74fc9cf102fff4b8",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D51-hospital-v1.zip",
+    "expected": "f84412153aca8efc948b0ae3ff11a157bc48614b2c5131a5dbd7977d07930ec1",
+    "actual": "f84412153aca8efc948b0ae3ff11a157bc48614b2c5131a5dbd7977d07930ec1",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D52-academia-v1.zip",
+    "expected": "350e9a2cf7baaa372b848139aa0a0e94d2aa3a2156553232c89e8df0d532371a",
+    "actual": "350e9a2cf7baaa372b848139aa0a0e94d2aa3a2156553232c89e8df0d532371a",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D53-mercado-v1.zip",
+    "expected": "2b89757214968456b3f7595d5cd1d8a8bc8496df13f2d6c4cda170062b11dcd8",
+    "actual": "2b89757214968456b3f7595d5cd1d8a8bc8496df13f2d6c4cda170062b11dcd8",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D54-rua-v1.zip",
+    "expected": "e86a4e588590c23e81a7c0a88addee647c39005909356fda1e20ae76b81b57c4",
+    "actual": "e86a4e588590c23e81a7c0a88addee647c39005909356fda1e20ae76b81b57c4",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D55-parque-v1.zip",
+    "expected": "28bb24a77c42845f52fadb7c240f44c83a9e9a41c9c06ceeb733c7c84272e198",
+    "actual": "28bb24a77c42845f52fadb7c240f44c83a9e9a41c9c06ceeb733c7c84272e198",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D56-cidade-v1.zip",
+    "expected": "c349165affe0d5ade6b55dda4c79608ad312c3f61607c5d0a3c4446b4d600c20",
+    "actual": "c349165affe0d5ade6b55dda4c79608ad312c3f61607c5d0a3c4446b4d600c20",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D57-estacao-ferroviaria-v1.zip",
+    "expected": "5672a89331c92b201ba80ebe8a5c1f297d6e1fd647a0aea871d6860a178786af",
+    "actual": "5672a89331c92b201ba80ebe8a5c1f297d6e1fd647a0aea871d6860a178786af",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D58-aeroporto-v1.zip",
+    "expected": "091eaf36fb06575e0d713cf005bb66cef4235b0243464f54b5f3851d63bb621e",
+    "actual": "091eaf36fb06575e0d713cf005bb66cef4235b0243464f54b5f3851d63bb621e",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D59-porto-maritimo-v1.zip",
+    "expected": "d3385e36cf732b3a90b212428144b547ddf600d0813c56d28a97d69396db653e",
+    "actual": "d3385e36cf732b3a90b212428144b547ddf600d0813c56d28a97d69396db653e",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D60-observatorio-astronomico-v1.zip",
+    "expected": "eab4e6d7795405c6fce80e9c9ac5eaf604af1203194603436c4c95326f693985",
+    "actual": "eab4e6d7795405c6fce80e9c9ac5eaf604af1203194603436c4c95326f693985",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/D-Espacos-e-infraestrutura/D61-ambiente-espacial-v1.zip",
+    "expected": "114f7b6f3478e55512c12d23fa52eca1b0d8fa52abea514cf2284cd06ba0ff8d",
+    "actual": "114f7b6f3478e55512c12d23fa52eca1b0d8fa52abea514cf2284cd06ba0ff8d",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E62-flora-modular-v1.zip",
+    "expected": "fb3135b93a13a51653a8b64ef19910715bdf29add021115f9393a1d58ec9f975",
+    "actual": "fb3135b93a13a51653a8b64ef19910715bdf29add021115f9393a1d58ec9f975",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E63-cercas-portoes-muros-v1.zip",
+    "expected": "399c488f965969bb1abfe95b6bc65f20940a601c4a6b8910851246fcaa5ff1a7",
+    "actual": "399c488f965969bb1abfe95b6bc65f20940a601c4a6b8910851246fcaa5ff1a7",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E64-mobiliario-modular-v1.zip",
+    "expected": "e3cfbf7e7beb494306b1ddbe3253d47aaa130f4c2a1bd4a03427b342bc2a0fc5",
+    "actual": "e3cfbf7e7beb494306b1ddbe3253d47aaa130f4c2a1bd4a03427b342bc2a0fc5",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E65-armazenamento-modular-v1.zip",
+    "expected": "f4238d9c9f91e9302c2eaf326c83706aa5f289e084c181ad87665f55c852f7f8",
+    "actual": "f4238d9c9f91e9302c2eaf326c83706aa5f289e084c181ad87665f55c852f7f8",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E66-ferramentas-oficina-v1.zip",
+    "expected": "1249b407cbadf1a657a2e2c664cf2d9e7b0cee187eb4094dcb282cc67a2efe46",
+    "actual": "1249b407cbadf1a657a2e2c664cf2d9e7b0cee187eb4094dcb282cc67a2efe46",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E67-decoracao-rural-v1.zip",
+    "expected": "7d7a6b2df9f5659907c038dd013c5514ab72e83fce0fc66f1ebd713676669598",
+    "actual": "7d7a6b2df9f5659907c038dd013c5514ab72e83fce0fc66f1ebd713676669598",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E68-decoracao-industrial-v1.zip",
+    "expected": "0400a75c3096d82d097efc77add6c84542e32b4b3721fef93ea3ce07c2f6f635",
+    "actual": "0400a75c3096d82d097efc77add6c84542e32b4b3721fef93ea3ce07c2f6f635",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E69-decoracao-residencial-v1.zip",
+    "expected": "7a85c2b1f44b7ad50f31aa302b1f086194cbcd9ceb33924a8ea45ccdeca0140a",
+    "actual": "7a85c2b1f44b7ad50f31aa302b1f086194cbcd9ceb33924a8ea45ccdeca0140a",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E70-decoracao-urbana-v1.zip",
+    "expected": "bf5c3f5525b1dd3315ee0f07b731dd5ace0cc9690be6df44aaf3b00c2ac60609",
+    "actual": "bf5c3f5525b1dd3315ee0f07b731dd5ace0cc9690be6df44aaf3b00c2ac60609",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E71-rochas-relevo-v1.zip",
+    "expected": "91180b8594e4b723770feb98b45c555b8258f5148d80ceb3ca9308968fe21f79",
+    "actual": "91180b8594e4b723770feb98b45c555b8258f5148d80ceb3ca9308968fe21f79",
+    "valid": true
+  },
+  {
+    "path": "01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E72-agua-modular-v1.zip",
+    "expected": "d48a77736d786c94e50b6383452403ae6ac3da60a6de073896f8064141e4ccae",
+    "actual": "d48a77736d786c94e50b6383452403ae6ac3da60a6de073896f8064141e4ccae",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.090-silos-e-secadores-v1.zip",
+    "expected": "9c5611274ece74da10fba0f2f25b4bed9ea948586788029b86e0610ad1088a7f",
+    "actual": "9c5611274ece74da10fba0f2f25b4bed9ea948586788029b86e0610ad1088a7f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.091-sistemas-de-ordenha-v1.zip",
+    "expected": "342bbdd898b71c9252f633fb0799aee04bd08e31c7fe7b69722c45dfd3d177cc",
+    "actual": "342bbdd898b71c9252f633fb0799aee04bd08e31c7fe7b69722c45dfd3d177cc",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.092-sistemas-de-beneficiamento-agricola-v1.zip",
+    "expected": "d6a1140fd0ae69e6fb4d11aad222a151a6eb75846b9677f77ba6092b08171dcd",
+    "actual": "d6a1140fd0ae69e6fb4d11aad222a151a6eb75846b9677f77ba6092b08171dcd",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.093-sistemas-de-compostagem-v1.zip",
+    "expected": "28a9bcc8a27718219189af3adebcab653c7a0bffad1c3844d7fecdbf1e1682fd",
+    "actual": "28a9bcc8a27718219189af3adebcab653c7a0bffad1c3844d7fecdbf1e1682fd",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.094-camadas-do-solo-raizes-infiltracao-v1.zip",
+    "expected": "444531851950f0a619680bcf00fdb585bfd7bf9dcd366bcb90bd30da1a21f6e6",
+    "actual": "444531851950f0a619680bcf00fdb585bfd7bf9dcd366bcb90bd30da1a21f6e6",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.095-desenvolvimento-e-crescimento-de-plantas-v1.zip",
+    "expected": "0bb19706dfa297ebed6bcbb201d565623561aa6f3323a64aa9d0258a6282ff35",
+    "actual": "0bb19706dfa297ebed6bcbb201d565623561aa6f3323a64aa9d0258a6282ff35",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.096-fechaduras-e-chaves-v1.zip",
+    "expected": "3bef6090d2c3ed230b517fedb82963c4ed85b6aaae8cc1967c4e4b374892daa4",
+    "actual": "3bef6090d2c3ed230b517fedb82963c4ed85b6aaae8cc1967c4e4b374892daa4",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.097-cofres-v1.zip",
+    "expected": "ba1e4c9bbe5511cf20628a39117e17a6e5034890ef9e8f76b1f51932f7518d96",
+    "actual": "ba1e4c9bbe5511cf20628a39117e17a6e5034890ef9e8f76b1f51932f7518d96",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.098-relogios-mecanicos-v1.zip",
+    "expected": "56cac9a97a781332d9977dba68758b0330b2a52718afb9568ee3a69c1450730b",
+    "actual": "56cac9a97a781332d9977dba68758b0330b2a52718afb9568ee3a69c1450730b",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.099-canetas-e-lapiseiras-v1.zip",
+    "expected": "72b8cfd7dbdd4162b78185b92ca2c083618e55fcff0fa4f3697ad42f104491a8",
+    "actual": "72b8cfd7dbdd4162b78185b92ca2c083618e55fcff0fa4f3697ad42f104491a8",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.100-torneiras-e-registros-v1.zip",
+    "expected": "293ac7ed9bcdb1aa908c6fe51ed29a7eda2aee8b5902316efa2c5fd357ad632b",
+    "actual": "293ac7ed9bcdb1aa908c6fe51ed29a7eda2aee8b5902316efa2c5fd357ad632b",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.101-caixas-de-descarga-v1.zip",
+    "expected": "e266a4ba9b04013dac8b0cedf14df61337ec6c24082564eed0dfc61e76a09419",
+    "actual": "e266a4ba9b04013dac8b0cedf14df61337ec6c24082564eed0dfc61e76a09419",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.102-geladeiras-v1.zip",
+    "expected": "d6f65a7e01d9d3ce492c12e349055ec28ef81509e81fdad1e0fe9de75d5dafe7",
+    "actual": "d6f65a7e01d9d3ce492c12e349055ec28ef81509e81fdad1e0fe9de75d5dafe7",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.103-aparelhos-de-ar-condicionado-v1.zip",
+    "expected": "57c297eaf3e32cba8b1fe38708a70e7216a8e18366cd031f74beada2b9f643a5",
+    "actual": "57c297eaf3e32cba8b1fe38708a70e7216a8e18366cd031f74beada2b9f643a5",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.104-maquinas-de-lavar-v1.zip",
+    "expected": "b96b6ad3ed1eed0ee84f9e5bbfd3fdae551b842780852cb7d4160e1560d62fb7",
+    "actual": "b96b6ad3ed1eed0ee84f9e5bbfd3fdae551b842780852cb7d4160e1560d62fb7",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.105-ventiladores-v1.zip",
+    "expected": "4f79e2a30bb55da664120e6d24c58d1b7f32bd9bd97252d6602a3b8eb27dfb3f",
+    "actual": "4f79e2a30bb55da664120e6d24c58d1b7f32bd9bd97252d6602a3b8eb27dfb3f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.106-chuveiros-eletricos-v1.zip",
+    "expected": "791e79d81bb5a4c5103a694d75f87f992a9f21b22ef731585ae6c62361522059",
+    "actual": "791e79d81bb5a4c5103a694d75f87f992a9f21b22ef731585ae6c62361522059",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.107-ferros-de-passar-roupa-v1.zip",
+    "expected": "952138a6d1e1fefe4058ff31555e3e93b07aaf633344d4faee51ddb7e6925067",
+    "actual": "952138a6d1e1fefe4058ff31555e3e93b07aaf633344d4faee51ddb7e6925067",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.108-liquidificadores-v1.zip",
+    "expected": "97fbe51d7b589a2a784026091626256244d5afc18c2781faf5ca53df2136f656",
+    "actual": "97fbe51d7b589a2a784026091626256244d5afc18c2781faf5ca53df2136f656",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.109-cafeteiras-v1.zip",
+    "expected": "0c6a14f0075191c91e5f16f92aee4bbdbd8414796577b17e22e7e212a83c893e",
+    "actual": "0c6a14f0075191c91e5f16f92aee4bbdbd8414796577b17e22e7e212a83c893e",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.110-fogoes-v1.zip",
+    "expected": "02e87d3a52418ea857f6c93984e10b67a1be37df3acbd47db6ecfa702973ec63",
+    "actual": "02e87d3a52418ea857f6c93984e10b67a1be37df3acbd47db6ecfa702973ec63",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.111-fornos-de-micro-ondas-v1.zip",
+    "expected": "e98fadc16145cc781b0dd531f566ce6391f145f276b51a269494591a4fb0bb5b",
+    "actual": "e98fadc16145cc781b0dd531f566ce6391f145f276b51a269494591a4fb0bb5b",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.112-aspiradores-v1.zip",
+    "expected": "b7869cf3599f86e206066afbd86892738ead7318363103753d3080e6963f4fb7",
+    "actual": "b7869cf3599f86e206066afbd86892738ead7318363103753d3080e6963f4fb7",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.113-bicicletas-v1.zip",
+    "expected": "16a1eb601bd3e1e4cef5a5517257ac645be5bd3cb564170412087e173fb61cc2",
+    "actual": "16a1eb601bd3e1e4cef5a5517257ac645be5bd3cb564170412087e173fb61cc2",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.114-ferramentas-manuais-v1.zip",
+    "expected": "9a0b958926f32cc8bd3f131e715763dd9cbdc9597d67f6cb582ead1bb7b66d08",
+    "actual": "9a0b958926f32cc8bd3f131e715763dd9cbdc9597d67f6cb582ead1bb7b66d08",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.115-ferramentas-eletricas-v1.zip",
+    "expected": "d8e8e2f0530f9e4ab560e9d2053744b5b53416084c91d7eda0c0c4f3fe81be20",
+    "actual": "d8e8e2f0530f9e4ab560e9d2053744b5b53416084c91d7eda0c0c4f3fe81be20",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.116-instrumentos-musicais-mecanicos-v1.zip",
+    "expected": "e1c494ee1c324fead3ff656c4ac72dd312c004f5a4c4aebd8a4c4acb64abe03f",
+    "actual": "e1c494ee1c324fead3ff656c4ac72dd312c004f5a4c4aebd8a4c4acb64abe03f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.117-cameras-fotograficas-v1.zip",
+    "expected": "e1f6ea292bbe17972795da77df8aba127a33dc30f330c208a000e08e7ace3895",
+    "actual": "e1f6ea292bbe17972795da77df8aba127a33dc30f330c208a000e08e7ace3895",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.118-telescopios-v1.zip",
+    "expected": "ceb39a3d687048aae60eac163b09cf5a904304e3c93ba404beca3d5daa6723d1",
+    "actual": "ceb39a3d687048aae60eac163b09cf5a904304e3c93ba404beca3d5daa6723d1",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.119-microscopios-v1.zip",
+    "expected": "d2722d56b1ef3c81f7c1fb3e45bdcac1fb0db3da1994ac2a9a07be0031e32720",
+    "actual": "d2722d56b1ef3c81f7c1fb3e45bdcac1fb0db3da1994ac2a9a07be0031e32720",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.120-computadores-e-componentes-internos-v1.zip",
+    "expected": "04f2601ce562b9e39dcb22b71732b0d1d0b3875fd05a7cb75694af9a432163fa",
+    "actual": "04f2601ce562b9e39dcb22b71732b0d1d0b3875fd05a7cb75694af9a432163fa",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.121-pontes-e-sistemas-de-cabos-v1.zip",
+    "expected": "1e9c31f351c1452e49162d72608dc5c7bf4a7610318bd313acb7d0bc06fb87b9",
+    "actual": "1e9c31f351c1452e49162d72608dc5c7bf4a7610318bd313acb7d0bc06fb87b9",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.122-estruturas-de-edificios-v1.zip",
+    "expected": "53954cdce0c911acc577ad3a67213a0c6c5f5c1ce8cf6bc92fd20087dd56610f",
+    "actual": "53954cdce0c911acc577ad3a67213a0c6c5f5c1ce8cf6bc92fd20087dd56610f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.123-sistemas-de-fundacao-v1.zip",
+    "expected": "ace010b06811a7da645da1dc68bdaed804968e4e88aa2e960320d993a6d68a69",
+    "actual": "ace010b06811a7da645da1dc68bdaed804968e4e88aa2e960320d993a6d68a69",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.124-vigas-e-deformacoes-v1.zip",
+    "expected": "549d1f8bf3e6bde326091b6f3412cb295a069a51c5ab9cb88487c0bd4953d732",
+    "actual": "549d1f8bf3e6bde326091b6f3412cb295a069a51c5ab9cb88487c0bd4953d732",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.125-lentes-espelhos-e-prismas-v1.zip",
+    "expected": "f1b42b05955c28c526d3134765187b195fee663d62ac5ac7a98ddf88f6407c31",
+    "actual": "f1b42b05955c28c526d3134765187b195fee663d62ac5ac7a98ddf88f6407c31",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.126-propagacao-de-ondas-v1.zip",
+    "expected": "072e4cbc268860923c725986c90d51c106a31e99a2e7c1dc5e3361b851cc6d67",
+    "actual": "072e4cbc268860923c725986c90d51c106a31e99a2e7c1dc5e3361b851cc6d67",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.127-campos-magneticos-v1.zip",
+    "expected": "718c2f24c2ef68e1c768f6f182969a1c9016400e1a22a67eb7638af63d48491f",
+    "actual": "718c2f24c2ef68e1c768f6f182969a1c9016400e1a22a67eb7638af63d48491f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.128-sistemas-de-transferencia-termica-v1.zip",
+    "expected": "38f779ec43643c0a6ebd939b65cd87892b93ce0a04924a1fe130e4323a3e499b",
+    "actual": "38f779ec43643c0a6ebd939b65cd87892b93ce0a04924a1fe130e4323a3e499b",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.129-esqueleto-humano-estilizado-v1.zip",
+    "expected": "c4bb4cfb23e6200f140f6194d0149eebfb48b2f11ee6310661a0cb7fc62743fd",
+    "actual": "c4bb4cfb23e6200f140f6194d0149eebfb48b2f11ee6310661a0cb7fc62743fd",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.130-musculos-tendoes-e-articulacoes-v1.zip",
+    "expected": "c19aabfd92190f131617fcf569968cb79938ac000405f79b62f736b110a52a39",
+    "actual": "c19aabfd92190f131617fcf569968cb79938ac000405f79b62f736b110a52a39",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.131-sistema-circulatorio-v1.zip",
+    "expected": "fc8f7c6bf3e6884736d22a49e97849463d9351aa15ae6fb8dda528477ceeae81",
+    "actual": "fc8f7c6bf3e6884736d22a49e97849463d9351aa15ae6fb8dda528477ceeae81",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.132-sistema-respiratorio-v1.zip",
+    "expected": "1ec7ecbc0e23809811fbbffcb710a97f985284d13e4a7fff7a1733cd579c32cc",
+    "actual": "1ec7ecbc0e23809811fbbffcb710a97f985284d13e4a7fff7a1733cd579c32cc",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.133-sistema-digestivo-v1.zip",
+    "expected": "fc7e8c7ee0e140c09ef490a0ff0c957a70f8bf606a5434a20d9bb735fd4c9532",
+    "actual": "fc7e8c7ee0e140c09ef490a0ff0c957a70f8bf606a5434a20d9bb735fd4c9532",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.134-celulas-e-estruturas-microscopicas-v1.zip",
+    "expected": "94dc1bd2b42fe3ab38e944b84043e4489eab5838779c3683f2a1790ad26d6f44",
+    "actual": "94dc1bd2b42fe3ab38e944b84043e4489eab5838779c3683f2a1790ad26d6f44",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02.135-sistema-solar-e-orbitas-v1.zip",
+    "expected": "d41b98689ccf64e900b28a61309410727d9f13962af11403b37160064e535cc4",
+    "actual": "d41b98689ccf64e900b28a61309410727d9f13962af11403b37160064e535cc4",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_009_alavancas.zip",
+    "expected": "279bec94dbd2cbe522a4f80c6a2500d57e53cc02146a165a5c2606a93810c81e",
+    "actual": "279bec94dbd2cbe522a4f80c6a2500d57e53cc02146a165a5c2606a93810c81e",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_010_dobradicas_articulacoes.zip",
+    "expected": "8413213faf4abc3faa3c5dd4adb9ce842f5142f802484b3e00e7e9d05a31cba1",
+    "actual": "8413213faf4abc3faa3c5dd4adb9ce842f5142f802484b3e00e7e9d05a31cba1",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_011_cames_seguidores.zip",
+    "expected": "5e9a0150f879a76addf9ad12ad3a4548ad0dc51956d9e99223d288991a13c835",
+    "actual": "5e9a0150f879a76addf9ad12ad3a4548ad0dc51956d9e99223d288991a13c835",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_012_bielas_manivelas_pistoes.zip",
+    "expected": "1f3c25c7f728e9349fff65da314dcff278d194d461d73ac48aefa30ac8ba39ee",
+    "actual": "1f3c25c7f728e9349fff65da314dcff278d194d461d73ac48aefa30ac8ba39ee",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_013_catracas_linguetas.zip",
+    "expected": "06026384d48bebea4b0a77ee377a01cbdf1ccc0024abd296b806e15b8cae0457",
+    "actual": "06026384d48bebea4b0a77ee377a01cbdf1ccc0024abd296b806e15b8cae0457",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_014_embreagens.zip",
+    "expected": "209319b4ecd539a0aa0b76f177353cc4742cea9e8e57b949863b4763df2bdd46",
+    "actual": "209319b4ecd539a0aa0b76f177353cc4742cea9e8e57b949863b4763df2bdd46",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_015_freios.zip",
+    "expected": "60f6e79e56e047619fff2238887435dc6ff1fc744816e06665f01ac0547c5b9a",
+    "actual": "60f6e79e56e047619fff2238887435dc6ff1fc744816e06665f01ac0547c5b9a",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_016_juntas_universais.zip",
+    "expected": "1268aff23abfed09c94dc2cf9bf4bcba05b94bfc77a2c95045e66431fb0f4ac1",
+    "actual": "1268aff23abfed09c94dc2cf9bf4bcba05b94bfc77a2c95045e66431fb0f4ac1",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_017_redutores.zip",
+    "expected": "854b20fbfa3473b7c3a66eeabe58a191a2a2817e326f91e3b6bfd71e9d6c330d",
+    "actual": "854b20fbfa3473b7c3a66eeabe58a191a2a2817e326f91e3b6bfd71e9d6c330d",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_018_diferenciais.zip",
+    "expected": "b4ef8c68589c7197c5a4406d7e6abaf1f2d6b75570949fb2ed7cbd1a9038270d",
+    "actual": "b4ef8c68589c7197c5a4406d7e6abaf1f2d6b75570949fb2ed7cbd1a9038270d",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_019_planetarios.zip",
+    "expected": "09d201c4090fac08552802da126f886384762fd6083ea2da4016a96e312b4675",
+    "actual": "09d201c4090fac08552802da126f886384762fd6083ea2da4016a96e312b4675",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_020_volantes_inercia.zip",
+    "expected": "421836054a45279bd04126b8a690358439dc87114ee364b3d87596d04767971c",
+    "actual": "421836054a45279bd04126b8a690358439dc87114ee364b3d87596d04767971c",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_021_tubulacoes_conexoes.zip",
+    "expected": "12702e7e492eb12933d24b6cb99f579f23034d3189e0c9b96bbbb137e3bb94a6",
+    "actual": "12702e7e492eb12933d24b6cb99f579f23034d3189e0c9b96bbbb137e3bb94a6",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_022_fluxo_transparente.zip",
+    "expected": "cd8f45c7cd6cb854039fc0dc3429ea5a16e090742690c9c534c1d751dcc6605e",
+    "actual": "cd8f45c7cd6cb854039fc0dc3429ea5a16e090742690c9c534c1d751dcc6605e",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_023_valvulas_registros.zip",
+    "expected": "1d4d1d9805a46603130588570a2305d4c599e2e25ba8c0099473d6e66150e7b7",
+    "actual": "1d4d1d9805a46603130588570a2305d4c599e2e25ba8c0099473d6e66150e7b7",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_024_bombas_centrifugas.zip",
+    "expected": "a3780d5e75e15f7ad60701f91276109c3371aa61de1f51c0463b5d47e06330df",
+    "actual": "a3780d5e75e15f7ad60701f91276109c3371aa61de1f51c0463b5d47e06330df",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_025_bombas_deslocamento_positivo.zip",
+    "expected": "5c4a0e6467c3d569abeabac5c51b7dc28162dc8c3a5aa227871b257c64f46016",
+    "actual": "5c4a0e6467c3d569abeabac5c51b7dc28162dc8c3a5aa227871b257c64f46016",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_026_reservatorios.zip",
+    "expected": "7c9619c9fc3ba9a8debc06e3e7a1b761f8a01ced6085a44ce39ec2ed163eab2a",
+    "actual": "7c9619c9fc3ba9a8debc06e3e7a1b761f8a01ced6085a44ce39ec2ed163eab2a",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_027_cilindros_hidraulicos.zip",
+    "expected": "1d7cce5859bddac96aee74efa953f7a18dfa1af9c14941c4a17f083cace7f8ae",
+    "actual": "1d7cce5859bddac96aee74efa953f7a18dfa1af9c14941c4a17f083cace7f8ae",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_028_circuitos_hidraulicos.zip",
+    "expected": "81cf6a8718b7de2be5f7c4a77ab53b1adb0340e104009bfa1156eb5611d2e9c2",
+    "actual": "81cf6a8718b7de2be5f7c4a77ab53b1adb0340e104009bfa1156eb5611d2e9c2",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_029_compressores.zip",
+    "expected": "f64bd5d6abbe0eaacb0b26f3dfe9bef1cbd07616325fc3697b80f38f8e445c5a",
+    "actual": "f64bd5d6abbe0eaacb0b26f3dfe9bef1cbd07616325fc3697b80f38f8e445c5a",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_030_atuadores_pneumaticos.zip",
+    "expected": "883f6b6cc897ee99a774380e4ae71a7e6c401d15cb8f8f820fe1456955e6a773",
+    "actual": "883f6b6cc897ee99a774380e4ae71a7e6c401d15cb8f8f820fe1456955e6a773",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_031_macacos_prensas.zip",
+    "expected": "5f155ad96123d66c9887dcd5211a4e21220415fa6a5b5d5293613507c659e0a2",
+    "actual": "5f155ad96123d66c9887dcd5211a4e21220415fa6a5b5d5293613507c659e0a2",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_032_manometros_vazao.zip",
+    "expected": "0217e3b1971ba44856e1af2637794d50f442ced12705dd824df9dc776e23f311",
+    "actual": "0217e3b1971ba44856e1af2637794d50f442ced12705dd824df9dc776e23f311",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_033_turbinas_hidraulicas.zip",
+    "expected": "e3dd5312708a6e96272dbb242f3393525cafa806faf5070efe178534b10d4a39",
+    "actual": "e3dd5312708a6e96272dbb242f3393525cafa806faf5070efe178534b10d4a39",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_034_sistemas_filtragem.zip",
+    "expected": "d84be1d9095f5342aef1b3128a002741fa9aa814e0f725feff73562abe6723e8",
+    "actual": "d84be1d9095f5342aef1b3128a002741fa9aa814e0f725feff73562abe6723e8",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_035_sistemas_drenagem.zip",
+    "expected": "a5829d600aa3560ca331f8dc763c0d6596d7db92148506937c8d15430e54a537",
+    "actual": "a5829d600aa3560ca331f8dc763c0d6596d7db92148506937c8d15430e54a537",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_036_fios_conectores.zip",
+    "expected": "cf6ff3567e065561aa1d25cdac740888fe8d48c77b49d4a0014c9367ceaa944c",
+    "actual": "cf6ff3567e065561aa1d25cdac740888fe8d48c77b49d4a0014c9367ceaa944c",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_037_pilhas_baterias.zip",
+    "expected": "240a09abe632e9ced98bbeac81321a21f9f84595c04b88688a5c54ef79e16348",
+    "actual": "240a09abe632e9ced98bbeac81321a21f9f84595c04b88688a5c54ef79e16348",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_038_resistores.zip",
+    "expected": "6ab3928080f45975d97a5a2a8dcfb2bb5e6a75641d2b1d5fff460ff572039729",
+    "actual": "6ab3928080f45975d97a5a2a8dcfb2bb5e6a75641d2b1d5fff460ff572039729",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_039_capacitores.zip",
+    "expected": "43f3a70d8d6a20fcfe1308cbe712b12218e436f96ba8ab2028a1df8e1288873c",
+    "actual": "43f3a70d8d6a20fcfe1308cbe712b12218e436f96ba8ab2028a1df8e1288873c",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_040_indutores.zip",
+    "expected": "c7c680ef9b75740b7980e19dccb9d99b160a777a73743920d9bc5da9c2f43e16",
+    "actual": "c7c680ef9b75740b7980e19dccb9d99b160a777a73743920d9bc5da9c2f43e16",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_041_diodos_leds.zip",
+    "expected": "2cd51bf07ce459ca9f6f7eb3605167bb84e40f09faf07df67363d4d13e52aa6d",
+    "actual": "2cd51bf07ce459ca9f6f7eb3605167bb84e40f09faf07df67363d4d13e52aa6d",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_042_transistores.zip",
+    "expected": "0a3d132f911ca11efde035303f7d879e3765be686a05fabdfdddc2430843411f",
+    "actual": "0a3d132f911ca11efde035303f7d879e3765be686a05fabdfdddc2430843411f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_043_reles_contatores.zip",
+    "expected": "21b6835dea3720d4bb3cec733e0414fe4615431aef5df3ad8cb1fcf425cd2858",
+    "actual": "21b6835dea3720d4bb3cec733e0414fe4615431aef5df3ad8cb1fcf425cd2858",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_044_interruptores_disjuntores.zip",
+    "expected": "a83a6bff8de4ec852b475d752b0aff77b0aa04bdb383f1ffe5079154567b3377",
+    "actual": "a83a6bff8de4ec852b475d752b0aff77b0aa04bdb383f1ffe5079154567b3377",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_045_fusiveis.zip",
+    "expected": "c6049a642890b0feb26af0fa34692e8ab9ee21af2c01b4ef8b5452cf11cd66b1",
+    "actual": "c6049a642890b0feb26af0fa34692e8ab9ee21af2c01b4ef8b5452cf11cd66b1",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_046_transformadores.zip",
+    "expected": "ec5712d91c64c16682de0f75d929f9cb8de6016ba4a0f73697b11d3a52962b40",
+    "actual": "ec5712d91c64c16682de0f75d929f9cb8de6016ba4a0f73697b11d3a52962b40",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_047_motores_cc.zip",
+    "expected": "c9b3235faafa58a498db2d516402d03f1a887287cba8adb88d8acd6e09736ab4",
+    "actual": "c9b3235faafa58a498db2d516402d03f1a887287cba8adb88d8acd6e09736ab4",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_048_motores_ca.zip",
+    "expected": "33a2d7025595cf8d91c273e8c854e7f46a6bd0101ef4026e9b4d2f0c34e3e4f5",
+    "actual": "33a2d7025595cf8d91c273e8c854e7f46a6bd0101ef4026e9b4d2f0c34e3e4f5",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_049_geradores.zip",
+    "expected": "19e39f3d8813895a6006892a65b1ade77cebbb4cf221d91d505ae6aef5179426",
+    "actual": "19e39f3d8813895a6006892a65b1ade77cebbb4cf221d91d505ae6aef5179426",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_050_pcbs.zip",
+    "expected": "e310a10a8010e25e0baa0586d4846d88f0fd142ac062be84605709ea21486405",
+    "actual": "e310a10a8010e25e0baa0586d4846d88f0fd142ac062be84605709ea21486405",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_051_microcontroladores.zip",
+    "expected": "3880bf32512e2f384979a56332a5b4c38d9a7b46509741f7c44606ef130728a1",
+    "actual": "3880bf32512e2f384979a56332a5b4c38d9a7b46509741f7c44606ef130728a1",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_052_sensores_atuadores.zip",
+    "expected": "7448d5c2c8abd38258662a34752c4dd5a3a459f28a78e7518fc9dc9a9b6b108b",
+    "actual": "7448d5c2c8abd38258662a34752c4dd5a3a459f28a78e7518fc9dc9a9b6b108b",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_053_fontes.zip",
+    "expected": "a76fa370b4267d17800bfb8371ba35399a47818ca736c34aff77e7424b41da7b",
+    "actual": "a76fa370b4267d17800bfb8371ba35399a47818ca736c34aff77e7424b41da7b",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_054_instrumentos.zip",
+    "expected": "eafc6944e3b890f3015761f2d5079a7d33f8fd07147325a150d2c74c36fd09d5",
+    "actual": "eafc6944e3b890f3015761f2d5079a7d33f8fd07147325a150d2c74c36fd09d5",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_055_paineis_solares.zip",
+    "expected": "8f42c9bd284987e0279fa31de468731eb8e4adfd59672abce1a4f9c3803d4813",
+    "actual": "8f42c9bd284987e0279fa31de468731eb8e4adfd59672abce1a4f9c3803d4813",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_056_inversores_conversores.zip",
+    "expected": "8e766480e429423f5411d30d6ea06924516206b71bfd73ba7baac5f0cc6e746f",
+    "actual": "8e766480e429423f5411d30d6ea06924516206b71bfd73ba7baac5f0cc6e746f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_057_instalacoes_residenciais.zip",
+    "expected": "e8f0b63df8afb19b10cbceca39f52bef6c76800392d640b73c4b9dca55466934",
+    "actual": "e8f0b63df8afb19b10cbceca39f52bef6c76800392d640b73c4b9dca55466934",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_058_distribuicao_energia.zip",
+    "expected": "63dbe04d585f38da7d3a217cb86e37d3d61fbfdadb4de7296f20a5a23e2f12a7",
+    "actual": "63dbe04d585f38da7d3a217cb86e37d3d61fbfdadb4de7296f20a5a23e2f12a7",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_059_motor_combustao.zip",
+    "expected": "f9c8c74d550954ff60382b65e76631314e0c6f1fda060a2af87eaa452bbc9ea7",
+    "actual": "f9c8c74d550954ff60382b65e76631314e0c6f1fda060a2af87eaa452bbc9ea7",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_060_motor_vapor.zip",
+    "expected": "1ac7424bf6d5aaa0ba0746aca54cad67b12ed13c27ddddd1b6cb435963eb60c2",
+    "actual": "1ac7424bf6d5aaa0ba0746aca54cad67b12ed13c27ddddd1b6cb435963eb60c2",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_061_turbina_gas.zip",
+    "expected": "4385d1808aae4bb66a66c7eb1a018af9414823e85cebed70d7dba78a75defed8",
+    "actual": "4385d1808aae4bb66a66c7eb1a018af9414823e85cebed70d7dba78a75defed8",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_062_turbocompressor.zip",
+    "expected": "1b3d73912b5beea71ac4594f02a7f17e7be9be687e2809ec15544398c7873743",
+    "actual": "1b3d73912b5beea71ac4594f02a7f17e7be9be687e2809ec15544398c7873743",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_063_refrigeracao.zip",
+    "expected": "5118834136175792cbb2a65ee639f9f481dd47f795bf24461956b054a2ff4b6d",
+    "actual": "5118834136175792cbb2a65ee639f9f481dd47f795bf24461956b054a2ff4b6d",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_064_lubrificacao.zip",
+    "expected": "89b6bb21007cd4fa6916864b056767a80a4bfea81affc36e117b6bff4c82ef1f",
+    "actual": "89b6bb21007cd4fa6916864b056767a80a4bfea81affc36e117b6bff4c82ef1f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_065_caixa_cambio.zip",
+    "expected": "7a88aa79c3a5a1aa867b1670141bae650aae8668065091994b16b1dc620306d0",
+    "actual": "7a88aa79c3a5a1aa867b1670141bae650aae8668065091994b16b1dc620306d0",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_066_suspensao.zip",
+    "expected": "c32434409a732c882a2e2a9f4775879a769ee54dd967eacb8aa9a24b52b52d31",
+    "actual": "c32434409a732c882a2e2a9f4775879a769ee54dd967eacb8aa9a24b52b52d31",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_067_direcao_veicular.zip",
+    "expected": "b6ead5a64eb46fe1d64aa3d578cefa61481d498b9e618e7ceb607c2e6cf46f8b",
+    "actual": "b6ead5a64eb46fe1d64aa3d578cefa61481d498b9e618e7ceb607c2e6cf46f8b",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_068_frenagem_automotiva.zip",
+    "expected": "66d02c840a1dadd791ed144f59e62ff76772e410f557a4bd1b8610f08815edf7",
+    "actual": "66d02c840a1dadd791ed144f59e62ff76772e410f557a4bd1b8610f08815edf7",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_069_elevadores.zip",
+    "expected": "7021b2fc7d3929157ee103305d55f78e97a4d055afc8a1bd16b34f9bf3c50494",
+    "actual": "7021b2fc7d3929157ee103305d55f78e97a4d055afc8a1bd16b34f9bf3c50494",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_070_escadas_rolantes.zip",
+    "expected": "a6d36d87744b111cda5cd67060d6e0d8789942eee25588720b28854b216ba169",
+    "actual": "a6d36d87744b111cda5cd67060d6e0d8789942eee25588720b28854b216ba169",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_071_guindastes.zip",
+    "expected": "9ac88f536dcf03404a0c38abcb3339d7c9fe6e81abdabbb5dc9636a1816881ad",
+    "actual": "9ac88f536dcf03404a0c38abcb3339d7c9fe6e81abdabbb5dc9636a1816881ad",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_072_esteiras_transportadoras.zip",
+    "expected": "1350f5d4cf3a8a2e6a1a8d71e2e3a67790b357e36d3146852314345b1decf3d4",
+    "actual": "1350f5d4cf3a8a2e6a1a8d71e2e3a67790b357e36d3146852314345b1decf3d4",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_073_bracos_roboticos.zip",
+    "expected": "ee2e6d4195051536ee2e0218175f16ea866e0d76f065c481cafac79d2920a06a",
+    "actual": "ee2e6d4195051536ee2e0218175f16ea866e0d76f065c481cafac79d2920a06a",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_074_impressoras_3d.zip",
+    "expected": "7ed04412f5105c860f4fd20eb37727cdcabdbaf545766d0b7ac50cd6f86b4153",
+    "actual": "7ed04412f5105c860f4fd20eb37727cdcabdbaf545766d0b7ac50cd6f86b4153",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_075_tornos_fresadoras.zip",
+    "expected": "77d6ea826ef4c09278eac3aba623d61a24b1ac1c7bd5772678476e244efe9dde",
+    "actual": "77d6ea826ef4c09278eac3aba623d61a24b1ac1c7bd5772678476e244efe9dde",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_076_prensas_industriais.zip",
+    "expected": "9c9ab1852437110601d12dc1b91c280fe63eed0949d8f39d84a76f03ab38ac1d",
+    "actual": "9c9ab1852437110601d12dc1b91c280fe63eed0949d8f39d84a76f03ab38ac1d",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_077_maquinas_envase.zip",
+    "expected": "107077e3a3d477dba171e5fcf18ec5d081544a9f22ec060eff62a6240af30b2f",
+    "actual": "107077e3a3d477dba171e5fcf18ec5d081544a9f22ec060eff62a6240af30b2f",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_078_triagem_automatizada.zip",
+    "expected": "22a3ffac6c3789209a6514da9fc9a41e1327df2aaeac72f0ced2a31713249467",
+    "actual": "22a3ffac6c3789209a6514da9fc9a41e1327df2aaeac72f0ced2a31713249467",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_080_asas_aerodinamicas.zip",
+    "expected": "e0f19f17639e27172dc45e88415043f78b3e909c3368cfe386ea56e01e8089b0",
+    "actual": "e0f19f17639e27172dc45e88415043f78b3e909c3368cfe386ea56e01e8089b0",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_081_motores_aeronauticos.zip",
+    "expected": "e2518fdffd8f1a80971022a50bbc2f1b1e74099ebff8dd11eaab08a2164c44ca",
+    "actual": "e2518fdffd8f1a80971022a50bbc2f1b1e74099ebff8dd11eaab08a2164c44ca",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_082_trem_pouso.zip",
+    "expected": "35122171c296ba5d39bfa7a6e7c170ac96b6504c857be5811555ce1825ac0141",
+    "actual": "35122171c296ba5d39bfa7a6e7c170ac96b6504c857be5811555ce1825ac0141",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_083_irrigacao_gotejamento.zip",
+    "expected": "3921d6eebb744ecb6febe1b80d388950bf1ac7f560d6304bf9b98644c683529d",
+    "actual": "3921d6eebb744ecb6febe1b80d388950bf1ac7f560d6304bf9b98644c683529d",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_084_irrigacao_aspersao.zip",
+    "expected": "88fa0b83a64a1cbf209c2aacff8c0bca5646931a16a728108fbe2826e018dd04",
+    "actual": "88fa0b83a64a1cbf209c2aacff8c0bca5646931a16a728108fbe2826e018dd04",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_085_pivo_central.zip",
+    "expected": "2f04a416a46af7ffe98df6da2dc847276cd20312d3770bd928e9df3d3999b3d3",
+    "actual": "2f04a416a46af7ffe98df6da2dc847276cd20312d3770bd928e9df3d3999b3d3",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_086_bombeamento_rural.zip",
+    "expected": "4f13b1a952bdf279da0e7289effdd62d5015474dd82c3379ddc3c698d4260b16",
+    "actual": "4f13b1a952bdf279da0e7289effdd62d5015474dd82c3379ddc3c698d4260b16",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_087_plantadeiras.zip",
+    "expected": "a4d5f126c52b3c11fad9324a466217b0e5b0a9631484adf339662fe5d7bf4953",
+    "actual": "a4d5f126c52b3c11fad9324a466217b0e5b0a9631484adf339662fe5d7bf4953",
+    "valid": true
+  },
+  {
+    "path": "02-M02-Mecanismos-e-sistemas/M02_088_colheitadeiras.zip",
+    "expected": "4afc56cdfbe6cf78c763506782d32c660d03ad0b3679f07c1d79b379dedd3b50",
+    "actual": "4afc56cdfbe6cf78c763506782d32c660d03ad0b3679f07c1d79b379dedd3b50",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/A-Nucleo-de-personagens/MP-COZY-A04-DIRECAO-OLHAR.zip",
+    "expected": "62f45ef40946ac5141d56b23faf8537b2c0db6666d7601e154c1f5a329e63b7a",
+    "actual": "62f45ef40946ac5141d56b23faf8537b2c0db6666d7601e154c1f5a329e63b7a",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/A-Nucleo-de-personagens/MP-COZY-A05-POSICIONAMENTO-MOVIMENTACAO.zip",
+    "expected": "fcec63bb0ea06431cc70c1f555e43a25ca91fa35332ee861376a076e65e9065c",
+    "actual": "fcec63bb0ea06431cc70c1f555e43a25ca91fa35332ee861376a076e65e9065c",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/A-Nucleo-de-personagens/MP-COZY-A06-MOVIMENTOS-COMBINADOS.zip",
+    "expected": "56cfc15678bf3fbb0f5cbedc4845991ef378995c3eda9d5190c97ffae8bc2020",
+    "actual": "56cfc15678bf3fbb0f5cbedc4845991ef378995c3eda9d5190c97ffae8bc2020",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/A-Nucleo-de-personagens/MP-COZY-A07-CONTATO-MAOS.zip",
+    "expected": "2ae750bfcb627124fea1ca39297a9ed2edd3be8da6c4151741fbbe3b5ec43001",
+    "actual": "2ae750bfcb627124fea1ca39297a9ed2edd3be8da6c4151741fbbe3b5ec43001",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/A-Nucleo-de-personagens/MP-COZY-A08-CAMINHADA-TERRENOS.zip",
+    "expected": "0acb05699828ab6164e61abeb77ad13eb9ce60c718906f2d0abeb4afc60a6268",
+    "actual": "0acb05699828ab6164e61abeb77ad13eb9ce60c718906f2d0abeb4afc60a6268",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/A-Nucleo-de-personagens/MP-COZY-A09-ACESSORIOS-EQUIPAMENTOS.zip",
+    "expected": "d4f8f0d6670e077074b1896d61e651fb22fa25b9e1607f2fededa2e3de7071d1",
+    "actual": "d4f8f0d6670e077074b1896d61e651fb22fa25b9e1607f2fededa2e3de7071d1",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/A-Nucleo-de-personagens/MP-COZY-A10-COORDENACAO-PERSONAGENS.zip",
+    "expected": "ff928245b953ac009dd03390aee51c2985cf2c3500e0634ff563d3b0a3cfd69d",
+    "actual": "ff928245b953ac009dd03390aee51c2985cf2c3500e0634ff563d3b0a3cfd69d",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B11-ENGENHEIRO-MECANICO.zip",
+    "expected": "041656eb40535f4a3ff0e613c178eac36878b4a86bf771975a0622620a2dbb7e",
+    "actual": "041656eb40535f4a3ff0e613c178eac36878b4a86bf771975a0622620a2dbb7e",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B12-ENGENHEIRA-CIVIL.zip",
+    "expected": "6fd5df06034cb512f71c3b4eacacc560cccd03c869924c05b26caba65c4d9133",
+    "actual": "6fd5df06034cb512f71c3b4eacacc560cccd03c869924c05b26caba65c4d9133",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B13-ENGENHEIRO-ELETRICISTA.zip",
+    "expected": "603a07d1d5d95fa6cfcbce07809d419ba6788d74102d91019cabeb868d120e95",
+    "actual": "603a07d1d5d95fa6cfcbce07809d419ba6788d74102d91019cabeb868d120e95",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B14-TECNICA-ELETRONICA.zip",
+    "expected": "5b9f69d0c712e544c1387733d2934ce34442e847a46b0be613c1615f4199ea6d",
+    "actual": "5b9f69d0c712e544c1387733d2934ce34442e847a46b0be613c1615f4199ea6d",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B15-CIENTISTA.zip",
+    "expected": "db50a2c838e7aae995007d070c1948bf3bcb826fb047b2459221ea33c0644d44",
+    "actual": "db50a2c838e7aae995007d070c1948bf3bcb826fb047b2459221ea33c0644d44",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B16-TECNICA-LABORATORIO.zip",
+    "expected": "9e755d756c3f136fa3364c35032c818b324680b947f663a5d7714eec02ec87ab",
+    "actual": "9e755d756c3f136fa3364c35032c818b324680b947f663a5d7714eec02ec87ab",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B17-AGRICULTOR.zip",
+    "expected": "677b24b2797423b6a0c0ecf34ad44326994074758c2a4baf4ec2dd55aba2935f",
+    "actual": "677b24b2797423b6a0c0ecf34ad44326994074758c2a4baf4ec2dd55aba2935f",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B18-VETERINARIA.zip",
+    "expected": "a99f486f5094b3cad24ff081ece9e62f470e7959dffadfbb137d90a680e252ff",
+    "actual": "a99f486f5094b3cad24ff081ece9e62f470e7959dffadfbb137d90a680e252ff",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B19-BIOLOGA.zip",
+    "expected": "e5111b14f9ad328098f92e91a6aa01da77694c26b329c120bfa60c80e87f3905",
+    "actual": "e5111b14f9ad328098f92e91a6aa01da77694c26b329c120bfa60c80e87f3905",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B20-MEDICA.zip",
+    "expected": "01f8c623c5897a36eded43ac24f9e1d42720c631b0a4b5b73f6047af8494608a",
+    "actual": "01f8c623c5897a36eded43ac24f9e1d42720c631b0a4b5b73f6047af8494608a",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B21-PILOTO.zip",
+    "expected": "ae17827a93000347b3e91bc8e8c7fc5d5c145a1e54f0b502d3b59a21d81db093",
+    "actual": "ae17827a93000347b3e91bc8e8c7fc5d5c145a1e54f0b502d3b59a21d81db093",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B22-ASTRONAUTA.zip",
+    "expected": "837cd322643458f0fa8c849f1471dbafcb90285ef6a36a80b75bb9c5b5971e46",
+    "actual": "837cd322643458f0fa8c849f1471dbafcb90285ef6a36a80b75bb9c5b5971e46",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B23-ASTRONOMA.zip",
+    "expected": "25393bfc07c5157735a79e554523e744f53fac538e2c8b3ebdab1098ba2b055c",
+    "actual": "25393bfc07c5157735a79e554523e744f53fac538e2c8b3ebdab1098ba2b055c",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B24-GEOLOGA.zip",
+    "expected": "9e2b1cfbb963cefde0b9d86671ace62bf6e5801afa1389c8df27fd49489d3b74",
+    "actual": "9e2b1cfbb963cefde0b9d86671ace62bf6e5801afa1389c8df27fd49489d3b74",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B25-MECANICA-AUTOMOTIVA.zip",
+    "expected": "108f910d4522abcfa929a9e3683c0d2fd843d1c22cc4d876c8717f2bfc22be21",
+    "actual": "108f910d4522abcfa929a9e3683c0d2fd843d1c22cc4d876c8717f2bfc22be21",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B26-OPERADORA-INDUSTRIAL.zip",
+    "expected": "a7dff5f733d4e37a12390930ec2423c9ba28e36e8d6789b689ea16c7b669a99a",
+    "actual": "a7dff5f733d4e37a12390930ec2423c9ba28e36e8d6789b689ea16c7b669a99a",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B27-PROFISSIONAL-CONSTRUCAO.zip",
+    "expected": "03c4ec0ff9a9fb47c34519d3d175752a6be210737a657df50a5b69f7231dc92c",
+    "actual": "03c4ec0ff9a9fb47c34519d3d175752a6be210737a657df50a5b69f7231dc92c",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B28-PROFISSIONAL-MINERACAO.zip",
+    "expected": "a8c4902610ffbcf4a4e11e28cd8e462c0b439b5b8c57497b868cd75d74439bab",
+    "actual": "a8c4902610ffbcf4a4e11e28cd8e462c0b439b5b8c57497b868cd75d74439bab",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B29-PROGRAMADOR.zip",
+    "expected": "4067ad17f2b06a1826cd72065d3b6bebeecefdb856af0e78aefad3e28e541053",
+    "actual": "4067ad17f2b06a1826cd72065d3b6bebeecefdb856af0e78aefad3e28e541053",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B30-PROFESSOR.zip",
+    "expected": "777f5917b00a68a20e5749d1ebd1014c65c38a985162031e26af6f63d56007e4",
+    "actual": "777f5917b00a68a20e5749d1ebd1014c65c38a985162031e26af6f63d56007e4",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B31-COZINHEIRA.zip",
+    "expected": "7c7da1ec94bf3f8eed22833907187b2541d756af32a55dcfa27a004fc8df3738",
+    "actual": "7c7da1ec94bf3f8eed22833907187b2541d756af32a55dcfa27a004fc8df3738",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B32-ATLETA.zip",
+    "expected": "47b42318eff28257c5eba3c42914534d3b93e852cdba0325b5b43057106fb90d",
+    "actual": "47b42318eff28257c5eba3c42914534d3b93e852cdba0325b5b43057106fb90d",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B33-APRESENTADOR-CURIOSO.zip",
+    "expected": "12aeb74d9f060ea9c9d2809704eff52432d0029a143f70162e6b82d0ab1995a3",
+    "actual": "12aeb74d9f060ea9c9d2809704eff52432d0029a143f70162e6b82d0ab1995a3",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B34-APRESENTADORA-CURIOSA.zip",
+    "expected": "7f7449a186c8893f794c12231d8e99e821f931b86cf851b137df37f7af353f6a",
+    "actual": "7f7449a186c8893f794c12231d8e99e821f931b86cf851b137df37f7af353f6a",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B35-INVENTORA.zip",
+    "expected": "e6825ba1f1d551f1fad8f1df606a7b70033aabad7c46d3a9e0812416dc7007c9",
+    "actual": "e6825ba1f1d551f1fad8f1df606a7b70033aabad7c46d3a9e0812416dc7007c9",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B36-PERSONAGEM-HISTORICO.zip",
+    "expected": "e6b6b9b322fd7472a9f5dde1c2b6e1ba2d72de688ffe29935ba775c6e0457db0",
+    "actual": "e6b6b9b322fd7472a9f5dde1c2b6e1ba2d72de688ffe29935ba775c6e0457db0",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/B-Personagens/MP-COZY-B37-PERSONAGENS-SECUNDARIOS.zip",
+    "expected": "43438a18e8e239951bd0362beed88656727777ba02969d70059fa89d3480cc97",
+    "actual": "43438a18e8e239951bd0362beed88656727777ba02969d70059fa89d3480cc97",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C38-GESTO-APRESENTACAO.zip",
+    "expected": "51a5bb1522e6d5cc1063cb3454b35a040da942500d13387fa79fce0237aab168",
+    "actual": "51a5bb1522e6d5cc1063cb3454b35a040da942500d13387fa79fce0237aab168",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C39-GESTO-APONTAR.zip",
+    "expected": "fe3da22be8d15bbf5adcbcd91c97294e7cd63949b0788f9fc4a711c1cc91ad57",
+    "actual": "fe3da22be8d15bbf5adcbcd91c97294e7cd63949b0788f9fc4a711c1cc91ad57",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C40-ACOMPANHAMENTO-OLHAR.zip",
+    "expected": "500480176c415a81ac88d0ee47c717c232b0cff95ecd0f8b3b6f166e4dddc039",
+    "actual": "500480176c415a81ac88d0ee47c717c232b0cff95ecd0f8b3b6f166e4dddc039",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C41-EXPRESSAO-DUVIDA.zip",
+    "expected": "b5ed3394bd720f50f99de7ee5f7dbcdd05c404ab3da19a1618859a37795272dd",
+    "actual": "b5ed3394bd720f50f99de7ee5f7dbcdd05c404ab3da19a1618859a37795272dd",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C42-EXPRESSAO-SURPRESA.zip",
+    "expected": "503a7c7a85949f2182dfb5ecc3f948d0234d24d1ea514295928186b8451fcb4d",
+    "actual": "503a7c7a85949f2182dfb5ecc3f948d0234d24d1ea514295928186b8451fcb4d",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C43-EXPRESSAO-PREOCUPACAO.zip",
+    "expected": "314ce7e141cf8f4a8c3dfc5c98fd79391c90a65151f874add042d17a836b7e41",
+    "actual": "314ce7e141cf8f4a8c3dfc5c98fd79391c90a65151f874add042d17a836b7e41",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C44-EXPRESSAO-CONCENTRACAO.zip",
+    "expected": "de79eda477a1a0279fb165f11f2f422611355f8ed9a557e3f699d9488c2e3f8d",
+    "actual": "de79eda477a1a0279fb165f11f2f422611355f8ed9a557e3f699d9488c2e3f8d",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C45-EXPRESSAO-SATISFACAO.zip",
+    "expected": "46305dc39c02950771101f996cdf543686c15b23bd834c51a9de1f6ae8416d48",
+    "actual": "46305dc39c02950771101f996cdf543686c15b23bd834c51a9de1f6ae8416d48",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C46-CELEBRAR.zip",
+    "expected": "f60d2401468735da881f9195f7f8708307c7a600cbddf387b10d7bf5adac6a5c",
+    "actual": "f60d2401468735da881f9195f7f8708307c7a600cbddf387b10d7bf5adac6a5c",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C47-GESTOS-DUAS-MAOS.zip",
+    "expected": "5303d55face4881632c936d8ec761c87f01c879aa769989e019335a19a243719",
+    "actual": "5303d55face4881632c936d8ec761c87f01c879aa769989e019335a19a243719",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C48-ACENAR.zip",
+    "expected": "9a0bbe7c4d4093a9d1f32358b48b520e8805a1fbebcd096bf9847b1ea5e5bd76",
+    "actual": "9a0bbe7c4d4093a9d1f32358b48b520e8805a1fbebcd096bf9847b1ea5e5bd76",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C49-DESPEDIR.zip",
+    "expected": "4c855df52288192d771b78be80054d0bd43129006ed4114dd809cd7d7027d982",
+    "actual": "4c855df52288192d771b78be80054d0bd43129006ed4114dd809cd7d7027d982",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C50-CARTAO-SEGUIR.zip",
+    "expected": "f8d94c48072948946128af527bde4c442c006551fd9bec736f6c266ca08ee9f8",
+    "actual": "f8d94c48072948946128af527bde4c442c006551fd9bec736f6c266ca08ee9f8",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C51-REACOES-SUTIS.zip",
+    "expected": "afa6df3b9c6df3bddb6a33c5edcb40871e687ba5fb2ef30bdb729d55b8bec35d",
+    "actual": "afa6df3b9c6df3bddb6a33c5edcb40871e687ba5fb2ef30bdb729d55b8bec35d",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C52-RESPIRACAO-IDLE.zip",
+    "expected": "9fe8f86ac9b7ed5c9b60279d2819b69bd2c34847d43edaebda012e888d5dd7a0",
+    "actual": "9fe8f86ac9b7ed5c9b60279d2819b69bd2c34847d43edaebda012e888d5dd7a0",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C53-PISCADAS-SOBRANCELHAS.zip",
+    "expected": "ee98e4011b9abe18014cd3a318615271ed394d25bbe1aa76202f1909a0bdc945",
+    "actual": "ee98e4011b9abe18014cd3a318615271ed394d25bbe1aa76202f1909a0bdc945",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C54-SINCRONIZACAO-LABIAL.zip",
+    "expected": "92072854dee09b079fe145978f26c895dd3644a5dbf0236dc7eddfc4a04aee83",
+    "actual": "92072854dee09b079fe145978f26c895dd3644a5dbf0236dc7eddfc4a04aee83",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D55-CAMINHAR.zip",
+    "expected": "441bc63a858ff26a0d1f71dc4080d4b54d466e3c132ba38cd5f00926cb0718f6",
+    "actual": "441bc63a858ff26a0d1f71dc4080d4b54d466e3c132ba38cd5f00926cb0718f6",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D56-CORRER.zip",
+    "expected": "1ce8b7c25d559ea6d7b50b1e30947814c097e61db013cbe1271be11bb6557ff2",
+    "actual": "1ce8b7c25d559ea6d7b50b1e30947814c097e61db013cbe1271be11bb6557ff2",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D57-SALTAR.zip",
+    "expected": "a855b5f9b8d9c1dfe9b49a0bd8586138e721ac1fc83756224d002ab1b5fc56ce",
+    "actual": "a855b5f9b8d9c1dfe9b49a0bd8586138e721ac1fc83756224d002ab1b5fc56ce",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D58-SENTAR.zip",
+    "expected": "a4ac44869f8743ba89d04daec65000c41a34c63f7cc8614ce9d3d929c4d18ea0",
+    "actual": "a4ac44869f8743ba89d04daec65000c41a34c63f7cc8614ce9d3d929c4d18ea0",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D59-AGACHAR.zip",
+    "expected": "ec09a930e93cb3f3d96fa1aa8019862f3ff4e8c4d2b849c3376c00bb3ef76432",
+    "actual": "ec09a930e93cb3f3d96fa1aa8019862f3ff4e8c4d2b849c3376c00bb3ef76432",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D60-EMPURRAR.zip",
+    "expected": "ac35a6d3e5ac530c260b19fd117bfe7eeba550bc149e31c78bdb781793fbe0c4",
+    "actual": "ac35a6d3e5ac530c260b19fd117bfe7eeba550bc149e31c78bdb781793fbe0c4",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D61-PUXAR.zip",
+    "expected": "53fcae0449fb69cad5cc186c21eaa6cab9b5b1f8dcbcf646bc77dd4523b01243",
+    "actual": "53fcae0449fb69cad5cc186c21eaa6cab9b5b1f8dcbcf646bc77dd4523b01243",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D62-LEVANTAR-OBJETOS.zip",
+    "expected": "8eb21b2ef275360ac80c1348b834a2b8e71dccae79cf50a2b7b1544ad0fd0ceb",
+    "actual": "8eb21b2ef275360ac80c1348b834a2b8e71dccae79cf50a2b7b1544ad0fd0ceb",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D63-AGARRAR-OBJETOS.zip",
+    "expected": "8c3bfbe87f60ffccfa6a10af79078cac8293e2fa2e04d9ade3257fc778ae433e",
+    "actual": "8c3bfbe87f60ffccfa6a10af79078cac8293e2fa2e04d9ade3257fc778ae433e",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D64-PORTAS.zip",
+    "expected": "ee694df773bd876b4c2a2c4886f592b9e127c137475c97b462cf97a743c6dd41",
+    "actual": "ee694df773bd876b4c2a2c4886f592b9e127c137475c97b462cf97a743c6dd41",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D65-ACIONAR-BOTOES.zip",
+    "expected": "bc1eca0354033c388930e92da2ebe17f84f99c3260048c5e483f7a0c4d0851c4",
+    "actual": "bc1eca0354033c388930e92da2ebe17f84f99c3260048c5e483f7a0c4d0851c4",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D66-GIRAR-VALVULAS(1).zip",
+    "expected": "c216f81abf76a0d258c39daa8b046ab738eab9051396086d495f8eaf1e473cda",
+    "actual": "c216f81abf76a0d258c39daa8b046ab738eab9051396086d495f8eaf1e473cda",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D66-GIRAR-VALVULAS(2).zip",
+    "expected": "49fe52174e392a6f8e0fcbb751376f79aa0f370284ac1ca48cd75a69afcc7934",
+    "actual": "49fe52174e392a6f8e0fcbb751376f79aa0f370284ac1ca48cd75a69afcc7934",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D66-GIRAR-VALVULAS.zip",
+    "expected": "47e01da5f5d994f6958de2012119943aeb5efc509cf0e9201ec12959f6b37168",
+    "actual": "47e01da5f5d994f6958de2012119943aeb5efc509cf0e9201ec12959f6b37168",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D67-APERTAR-PARAFUSOS.zip",
+    "expected": "8a2a1244a1527d6dbf47aebfe863b92b05e337442a87b50a37323d2ef46e85d9",
+    "actual": "8a2a1244a1527d6dbf47aebfe863b92b05e337442a87b50a37323d2ef46e85d9",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D68-ENCAIXAR-PECAS.zip",
+    "expected": "666953005e3d018efe80b824ea827de44b594d08dafe406d00249bb0fb84273c",
+    "actual": "666953005e3d018efe80b824ea827de44b594d08dafe406d00249bb0fb84273c",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D69-INSTRUMENTOS-MEDICAO.zip",
+    "expected": "06c4eb531a875d90abcf42bc23cade478cfbb85e3290daa015c48cf538808293",
+    "actual": "06c4eb531a875d90abcf42bc23cade478cfbb85e3290daa015c48cf538808293",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D70-FERRAMENTAS-MANUAIS.zip",
+    "expected": "0a5f466eb75268af61d3febe775e9f4bc1f07838f511fc370886e07bd5d420f7",
+    "actual": "0a5f466eb75268af61d3febe775e9f4bc1f07838f511fc370886e07bd5d420f7",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D71-FERRAMENTAS-ELETRICAS.zip",
+    "expected": "a449f475248c81f23fe820357186de04f6e32e14528a960f39a61e9f4b5848c6",
+    "actual": "a449f475248c81f23fe820357186de04f6e32e14528a960f39a61e9f4b5848c6",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D72-INSPECIONAR-MECANISMOS.zip",
+    "expected": "34fe6b570cdae1805765c3aba260cc8611c3c7e20bea12ac0017693bcad8b836",
+    "actual": "34fe6b570cdae1805765c3aba260cc8611c3c7e20bea12ac0017693bcad8b836",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D73-ESCREVER-SUPERFICIES.zip",
+    "expected": "6c3f49fb94cd5954fefc5ec2ff875a40ba188ef10dac714b465bd28bb518325a",
+    "actual": "6c3f49fb94cd5954fefc5ec2ff875a40ba188ef10dac714b465bd28bb518325a",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D74-COMPUTADORES.zip",
+    "expected": "16af8f54aa256730915587361da8a44c3422abbee78ba2ba4c3ff1686e31af9b",
+    "actual": "16af8f54aa256730915587361da8a44c3422abbee78ba2ba4c3ff1686e31af9b",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D75-PLANTAR-REGAR.zip",
+    "expected": "ff05b9175889eb4dd6900a8cac8363a8303b1158822831839c1a272746eff43c",
+    "actual": "ff05b9175889eb4dd6900a8cac8363a8303b1158822831839c1a272746eff43c",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D76-COLHER-TRANSPORTAR.zip",
+    "expected": "bebf3d53a240146d63cfc70f233d134777f2c5ee2cbb9ce98793015369e31e29",
+    "actual": "bebf3d53a240146d63cfc70f233d134777f2c5ee2cbb9ce98793015369e31e29",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D77-INTERAGIR-PERSONAGENS.zip",
+    "expected": "a14b40c3c497949b194240ae66b06abab96a236841771f14b97146a420d98fff",
+    "actual": "a14b40c3c497949b194240ae66b06abab96a236841771f14b97146a420d98fff",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/D-Movimentos-e-interacoes/MP-COZY-D78-INTERAGIR-ANIMAIS.zip",
+    "expected": "5592f08166478099880ffeff0209dadb089cfd1826b1f9878605353370142f97",
+    "actual": "5592f08166478099880ffeff0209dadb089cfd1826b1f9878605353370142f97",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E79-NUCLEO-QUADRUPEDES.zip",
+    "expected": "cb095e12ad76d928659afa46fd92960562286c0076451526e0e47d2c5c0021fe",
+    "actual": "cb095e12ad76d928659afa46fd92960562286c0076451526e0e47d2c5c0021fe",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E80-NUCLEO-AVES.zip",
+    "expected": "a1d23a2142d705442eb1ef8a0e0c596af8dd9ebaa83ccf63cf251814e76ec4f1",
+    "actual": "a1d23a2142d705442eb1ef8a0e0c596af8dd9ebaa83ccf63cf251814e76ec4f1",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E81-NUCLEO-PEIXES.zip",
+    "expected": "ef13ecb09e84149693a8cc113b948b63d57323f27e7e9dd1262015eec8b6d049",
+    "actual": "ef13ecb09e84149693a8cc113b948b63d57323f27e7e9dd1262015eec8b6d049",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E82-NUCLEO-REPTEIS.zip",
+    "expected": "bec742fa0c8df4984c7008b5a2d8f9c7e760e4cd35c0d3cf085aa350497ddf4a",
+    "actual": "bec742fa0c8df4984c7008b5a2d8f9c7e760e4cd35c0d3cf085aa350497ddf4a",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E83-NUCLEO-INSETOS.zip",
+    "expected": "d6e2c867b8f802bf85fcd9a34500fb6f4b2bc19b185009a872ecf0f50e4ef8ec",
+    "actual": "d6e2c867b8f802bf85fcd9a34500fb6f4b2bc19b185009a872ecf0f50e4ef8ec",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E84-ANIMAIS-DOMESTICOS.zip",
+    "expected": "9d47297f1214d6f332bb4825685826c97c49d3c135fc8ec16ca30207e2b0c46d",
+    "actual": "9d47297f1214d6f332bb4825685826c97c49d3c135fc8ec16ca30207e2b0c46d",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E85-ANIMAIS-FAZENDA.zip",
+    "expected": "ae90a682770beb0d76c2fe2b74d43de15ff000b18468554872e6417626992ad3",
+    "actual": "ae90a682770beb0d76c2fe2b74d43de15ff000b18468554872e6417626992ad3",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E86-ANIMAIS-FLORESTA.zip",
+    "expected": "da262c36b2914c6dbf8c686d59b33b405faccd16fb8f3ea71b131972e5cdc23c",
+    "actual": "da262c36b2914c6dbf8c686d59b33b405faccd16fb8f3ea71b131972e5cdc23c",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E87-ANIMAIS-SAVANA.zip",
+    "expected": "7e33567ec3465eed890f67d3aa6ccbee6056cb695c46d927eb4cf9214d87b140",
+    "actual": "7e33567ec3465eed890f67d3aa6ccbee6056cb695c46d927eb4cf9214d87b140",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E88-ANIMAIS-POLARES.zip",
+    "expected": "24b41ef8695bb56ae268ec9c7a78bb49bc78f2879c79db5545fd27a954460432",
+    "actual": "24b41ef8695bb56ae268ec9c7a78bb49bc78f2879c79db5545fd27a954460432",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E89-ANIMAIS-MARINHOS.zip",
+    "expected": "2d6f4d21fee31b2e6c201d0364bfe03eb1f47324a8b88b82b1c9e5ac4ba162d2",
+    "actual": "2d6f4d21fee31b2e6c201d0364bfe03eb1f47324a8b88b82b1c9e5ac4ba162d2",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E90-ANFIBIOS.zip",
+    "expected": "8dba93648b7712e393d3f7380926d65c81139722bd4e300f68a3a4b2a975b751",
+    "actual": "8dba93648b7712e393d3f7380926d65c81139722bd4e300f68a3a4b2a975b751",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E91-POLINIZADORES.zip",
+    "expected": "a56c39ee369c0ba1842433d6887b45a4cc854d10934412840f28908418fe698a",
+    "actual": "a56c39ee369c0ba1842433d6887b45a4cc854d10934412840f28908418fe698a",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/E-Animais/MP-COZY-E92-ANIMAIS-PRE-HISTORICOS.zip",
+    "expected": "71396e15728539d2a79a49dc689e127ec0be8cd3cfed1915a62e0cbcb5d838bb",
+    "actual": "71396e15728539d2a79a49dc689e127ec0be8cd3cfed1915a62e0cbcb5d838bb",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F100-SALTAR.zip",
+    "expected": "9d67f4fd3fa48313d951a5315c2b97a3467ba537eb128e5c2ec3f6a1f1727864",
+    "actual": "9d67f4fd3fa48313d951a5315c2b97a3467ba537eb128e5c2ec3f6a1f1727864",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F101-CAUDAS-ORELHAS-ASAS.zip",
+    "expected": "01c8b69f67cd2caed43845fce3670835fbccc94f03d493098908ee9867703414",
+    "actual": "01c8b69f67cd2caed43845fce3670835fbccc94f03d493098908ee9867703414",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F102-INTERAGIR-ANIMAIS.zip",
+    "expected": "f881a56674309396011a4c63c88963f173e7b6aa1c047e056b756c226b9280de",
+    "actual": "f881a56674309396011a4c63c88963f173e7b6aa1c047e056b756c226b9280de",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F103-COMPORTAMENTO-GRUPO.zip",
+    "expected": "0c2371aeb5384b290f3a2293dba8b7eb7d40bcdb30be779c0874934b54ee017e",
+    "actual": "0c2371aeb5384b290f3a2293dba8b7eb7d40bcdb30be779c0874934b54ee017e",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F93-ANDAR-CORRER.zip",
+    "expected": "b45d0412e614f8c32ad07dab761ff3b41d83f9818abc1437e8f0ef8d4e504646",
+    "actual": "b45d0412e614f8c32ad07dab761ff3b41d83f9818abc1437e8f0ef8d4e504646",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F94-COMER.zip",
+    "expected": "12dca348ed037530ac315abe160b3f0e6b6dd86474a1800f9ce9d34ff10536da",
+    "actual": "12dca348ed037530ac315abe160b3f0e6b6dd86474a1800f9ce9d34ff10536da",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F95-BEBER.zip",
+    "expected": "61a08968b87e2ede549e3689a349272cddcce9af892d4ec8625b55b5f8b73d6c",
+    "actual": "61a08968b87e2ede549e3689a349272cddcce9af892d4ec8625b55b5f8b73d6c",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F96-DORMIR.zip",
+    "expected": "e90e3f1712486cff18814ad3f8ee1cf62773e963044fb01dd93792021f248f6b",
+    "actual": "e90e3f1712486cff18814ad3f8ee1cf62773e963044fb01dd93792021f248f6b",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F97-OBSERVAR-REAGIR.zip",
+    "expected": "dcf5c17df5ba4649b2490d7360fa83dc650897b980f9122a7dc6a8c0cf8245b4",
+    "actual": "dcf5c17df5ba4649b2490d7360fa83dc650897b980f9122a7dc6a8c0cf8245b4",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F98-VOAR-POUSAR.zip",
+    "expected": "4e5e0ce9ccf712dc89ffe611bea08dbc4df9fbe4d128392b2475445ad307c282",
+    "actual": "4e5e0ce9ccf712dc89ffe611bea08dbc4df9fbe4d128392b2475445ad307c282",
+    "valid": true
+  },
+  {
+    "path": "03-MP-Cozy-Personagens-e-animais/F-Comportamento-animal/MP-COZY-F99-NADAR.zip",
+    "expected": "4e2f92728257124a415f208a3a97d4c15fadf26e80d9f7e2415022ad93c2b773",
+    "actual": "4e2f92728257124a415f208a3a97d4c15fadf26e80d9f7e2415022ad93c2b773",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A10-orbita-suave.zip",
+    "expected": "23bc0c6675d9895da58e73cd02f6fe86b1eceeef8ff5b1cf1ea9e3649c54b420",
+    "actual": "23bc0c6675d9895da58e73cd02f6fe86b1eceeef8ff5b1cf1ea9e3649c54b420",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A11-deslocamento-lateral.zip",
+    "expected": "7bbfeb184efd2001cbd91564798a9ff8a6dc8234e363866a2ff199aa75ee2150",
+    "actual": "7bbfeb184efd2001cbd91564798a9ff8a6dc8234e363866a2ff199aa75ee2150",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A12-movimento-vertical.zip",
+    "expected": "f3b974f914f30d781ed6a59408be72342ca2079abbf8c86faa19e9e356734740",
+    "actual": "f3b974f914f30d781ed6a59408be72342ca2079abbf8c86faa19e9e356734740",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A13-camera-acompanhamento-personagens.zip",
+    "expected": "5d6259cdef691055b783cd866310f7a9e202b5057314b2fe7058b6d9d357656a",
+    "actual": "5d6259cdef691055b783cd866310f7a9e202b5057314b2fe7058b6d9d357656a",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A14-camera-acompanhamento-pecas.zip",
+    "expected": "57c0802c0b023c0e191cd4b44528f5557d17ceaffe656e189e776110e37eb360",
+    "actual": "57c0802c0b023c0e191cd4b44528f5557d17ceaffe656e189e776110e37eb360",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A15-transicao-continua-alvos.zip",
+    "expected": "a204be4f0726877c216b171c18e16373765fe3e46d5402877a20940804fd9217",
+    "actual": "a204be4f0726877c216b171c18e16373765fe3e46d5402877a20940804fd9217",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A16-revelacao-cinematografica.zip",
+    "expected": "fac3795062441f53c1324f691d6c3304398a9d18fb70493332e27db4f428de47",
+    "actual": "fac3795062441f53c1324f691d6c3304398a9d18fb70493332e27db4f428de47",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A17-entrada-involucros.zip",
+    "expected": "b97dadb72681fe3726fa7f8cf3f77b82df662b86fa4817c3dc7856719396953c",
+    "actual": "b97dadb72681fe3726fa7f8cf3f77b82df662b86fa4817c3dc7856719396953c",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A18-foco-visual.zip",
+    "expected": "e059324c0645a69dae859382fa1db11ddaf56e3b21a226dc2c14bf6827a0c6a7",
+    "actual": "e059324c0645a69dae859382fa1db11ddaf56e3b21a226dc2c14bf6827a0c6a7",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A19-composicao-personagem-mecanismo.zip",
+    "expected": "b4b0c2d13f4e239782aa8cd20074044128de98dc80c18618afb3f4dfaceb3aff",
+    "actual": "b4b0c2d13f4e239782aa8cd20074044128de98dc80c18618afb3f4dfaceb3aff",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A20-protecao-enquadramento-aberto.zip",
+    "expected": "78ede710b19dfa72c2f522e1a727f4e20b1c0c158ccc7fcc2dac34138e931740",
+    "actual": "78ede710b19dfa72c2f522e1a727f4e20b1c0c158ccc7fcc2dac34138e931740",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A21-protecao-cortes-enquadramento.zip",
+    "expected": "f75338c4e3276de7cc0b757d93e520f83422b2e15a6a000fc68cc7d97e657030",
+    "actual": "f75338c4e3276de7cc0b757d93e520f83422b2e15a6a000fc68cc7d97e657030",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A22-protecao-colisoes-camera.zip",
+    "expected": "4b9636e44c20b932e44eb9bcb963a5aaaadafc3c8fc906c9ac8094b0c1563622",
+    "actual": "4b9636e44c20b932e44eb9bcb963a5aaaadafc3c8fc906c9ac8094b0c1563622",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/A-Camera/M4-A23-cobertura-chao-ceu-cenario.zip",
+    "expected": "3010c27cb8e4d896d75ed88dea5e7feed2f6ede5d2ef6a55f9c2a727429c3957",
+    "actual": "3010c27cb8e4d896d75ed88dea5e7feed2f6ede5d2ef6a55f9c2a727429c3957",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B24-iluminacao-cozy-oficina.zip",
+    "expected": "7249388c60d37a05acb401a37b8c33dc5dedde082f0dd68ada0aa57306cb46bf",
+    "actual": "7249388c60d37a05acb401a37b8c33dc5dedde082f0dd68ada0aa57306cb46bf",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B25-iluminacao-cozy-laboratorio.zip",
+    "expected": "e18b34b8f960aa45f2c6e7d7ec2e137bac5ae0a745c8dc19a0250c90d6e837ca",
+    "actual": "e18b34b8f960aa45f2c6e7d7ec2e137bac5ae0a745c8dc19a0250c90d6e837ca",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B26-iluminacao-cozy-agricola.zip",
+    "expected": "4354eee2dd8e04e216052af272f18bd53fefd4d1c6020fa677860ec1f8d27503",
+    "actual": "4354eee2dd8e04e216052af272f18bd53fefd4d1c6020fa677860ec1f8d27503",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B27-iluminacao-cozy-industrial.zip",
+    "expected": "0c9fa07a15d342e4a8cfcdb48c10f99bf5fe1e963954d36514f7c2f844fa5045",
+    "actual": "0c9fa07a15d342e4a8cfcdb48c10f99bf5fe1e963954d36514f7c2f844fa5045",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B28-iluminacao-cozy-residencial.zip",
+    "expected": "34cb12dc77033abd06bdd5f9c089441cffa379654aa5e1be8deb7af732bcab0e",
+    "actual": "34cb12dc77033abd06bdd5f9c089441cffa379654aa5e1be8deb7af732bcab0e",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B29-iluminacao-cozy-natureza.zip",
+    "expected": "f236ebae79f256e031b4daed464fd03c909504baffe8fcdb2217e02ad0dfa9d2",
+    "actual": "f236ebae79f256e031b4daed464fd03c909504baffe8fcdb2217e02ad0dfa9d2",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B30-iluminacao-close-personagem.zip",
+    "expected": "ebcb359e43eb0ccf28a68bb52c2409c0f4d56c13980e175cc526e0a1d598d0e9",
+    "actual": "ebcb359e43eb0ccf28a68bb52c2409c0f4d56c13980e175cc526e0a1d598d0e9",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B31-iluminacao-demonstracoes-tecnicas.zip",
+    "expected": "5bd808f106a1fe5081c1584d05abff4338371a5f2b74a2e931b3deed400953e3",
+    "actual": "5bd808f106a1fe5081c1584d05abff4338371a5f2b74a2e931b3deed400953e3",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B32-iluminacao-mecanismos-transparentes.zip",
+    "expected": "7969931bbe05dc66c2b6332e73368f64d1c382b086dfc2a7ba5a19473a1a9698",
+    "actual": "7969931bbe05dc66c2b6332e73368f64d1c382b086dfc2a7ba5a19473a1a9698",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B33-iluminacao-cozy-noturna.zip",
+    "expected": "367da27b48a8b710a6127ea9f0a8d5370fcb52e7ec5327d24a6eed7371b67a55",
+    "actual": "367da27b48a8b710a6127ea9f0a8d5370fcb52e7ec5327d24a6eed7371b67a55",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B34-iluminacao-cozy-espacial.zip",
+    "expected": "18e32555a7933980c9074b3ed904a69d57a689e38fb9fa836b3ca8d204f3d4be",
+    "actual": "18e32555a7933980c9074b3ed904a69d57a689e38fb9fa836b3ca8d204f3d4be",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B35-iluminacao-cozy-subaquatica.zip",
+    "expected": "afcce2910c4c91f775d53b0e1c7dbe111b96dc9c59fb55e1b9e50f2de9b1de73",
+    "actual": "afcce2910c4c91f775d53b0e1c7dbe111b96dc9c59fb55e1b9e50f2de9b1de73",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B36-materiais-metalicos-estilizados.zip",
+    "expected": "9dbf9b44a4d43bb1a75ddcdee12b888abeefdcf200d7d14841bd0623386bbb52",
+    "actual": "9dbf9b44a4d43bb1a75ddcdee12b888abeefdcf200d7d14841bd0623386bbb52",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B37-materiais-plasticos-estilizados.zip",
+    "expected": "09f00f44f254e3378688aab87d42ac83b9f01b98fe341713c0761ef83c292d6a",
+    "actual": "09f00f44f254e3378688aab87d42ac83b9f01b98fe341713c0761ef83c292d6a",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B38-materiais-madeira-estilizados.zip",
+    "expected": "76757bb580c5b16d0a9726864acaadbf7d4c5fa9b19decef7046b3b88a0c92bf",
+    "actual": "76757bb580c5b16d0a9726864acaadbf7d4c5fa9b19decef7046b3b88a0c92bf",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B39-materiais-naturais-estilizados.zip",
+    "expected": "edeab4fe0f2344d539092e79c1be3cad1e2f0a5ad09066d1081c1206abd5c459",
+    "actual": "edeab4fe0f2344d539092e79c1be3cad1e2f0a5ad09066d1081c1206abd5c459",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B40-materiais-transparentes.zip",
+    "expected": "36f80eacf9629e3dc6afbe5e51ec2f7e18fd724b2cd71620050bebbe3b850285",
+    "actual": "36f80eacf9629e3dc6afbe5e51ec2f7e18fd724b2cd71620050bebbe3b850285",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B41-sombras-suaves.zip",
+    "expected": "630f98b8b340dff7a94e9ba625d18d239d3984ce6b62520d85f1200f2b2ec113",
+    "actual": "630f98b8b340dff7a94e9ba625d18d239d3984ce6b62520d85f1200f2b2ec113",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B42-consistencia-exposicao-cor.zip",
+    "expected": "68e0e36edcc2ad00cb7fc45eab19f52ffd62cf8a6b5b3569cad37073b83bf8e2",
+    "actual": "68e0e36edcc2ad00cb7fc45eab19f52ffd62cf8a6b5b3569cad37073b83bf8e2",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/B-Iluminacao-e-materiais/M4-B43-pos-processamento-sutil.zip",
+    "expected": "a3d91bffe77b0056599697f35ac67039abbb3ed696cf45073f2e851a438d6234",
+    "actual": "a3d91bffe77b0056599697f35ac67039abbb3ed696cf45073f2e851a438d6234",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C44-vista-explodida-mecanismos.zip",
+    "expected": "3620ae530988fb1e2ea526b614fe29d5d5f2a9390beeb86ed0b6d303fd5394c7",
+    "actual": "3620ae530988fb1e2ea526b614fe29d5d5f2a9390beeb86ed0b6d303fd5394c7",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C45-remontagem-progressiva-mecanismos.zip",
+    "expected": "8ec5cfcbc549be8711589eab733f70da8bc6baf115bc9fe78a70942be6a2af2a",
+    "actual": "8ec5cfcbc549be8711589eab733f70da8bc6baf115bc9fe78a70942be6a2af2a",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C46-corte-tecnico-mecanismos.zip",
+    "expected": "1431bd779f728301e54d42b8c4bf38ad92c18ba6144a698db5fce689291892c9",
+    "actual": "1431bd779f728301e54d42b8c4bf38ad92c18ba6144a698db5fce689291892c9",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C47-carcacas-transparentes-mecanismos.zip",
+    "expected": "1e4e0c4de1390f7a77d9bcd95353f934becec1d70dedc8fd3f9553d015adae33",
+    "actual": "1e4e0c4de1390f7a77d9bcd95353f934becec1d70dedc8fd3f9553d015adae33",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C48-efeito-raio-x-estilizado.zip",
+    "expected": "97db3874a41651be63bfe8c297794fb67a84629983b970acb2c943f6aa2f2486",
+    "actual": "97db3874a41651be63bfe8c297794fb67a84629983b970acb2c943f6aa2f2486",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C49-isolamento-visual-componentes.zip",
+    "expected": "85bb5c42285109c790367b0e261caec5aaf29291f7b30e3e303e9a3e61d1924c",
+    "actual": "85bb5c42285109c790367b0e261caec5aaf29291f7b30e3e303e9a3e61d1924c",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C50-destaque-seletivo-componentes.zip",
+    "expected": "c080e5ff9168055c6e1e94e37e3ee7865059e7a64f701dac860bf67ea56d91fa",
+    "actual": "c080e5ff9168055c6e1e94e37e3ee7865059e7a64f701dac860bf67ea56d91fa",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C51-contornos-visuais-componentes.zip",
+    "expected": "940da54936f2cbceb969e9e7303620acbcb56fb836c01b9620ae250fb0a3b25b",
+    "actual": "940da54936f2cbceb969e9e7303620acbcb56fb836c01b9620ae250fb0a3b25b",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C52-setas-didaticas-animadas.zip",
+    "expected": "46e7a92bfca65aa229763051ba37ce28cecc11d052de56694af7d2942f6cef5b",
+    "actual": "46e7a92bfca65aa229763051ba37ce28cecc11d052de56694af7d2942f6cef5b",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C53-visualizacao-de-forcas.zip",
+    "expected": "2dd1ec796daf595a72c83a3b75af6b32581e8b40659ae83226b6ef59667cbced",
+    "actual": "2dd1ec796daf595a72c83a3b75af6b32581e8b40659ae83226b6ef59667cbced",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C54-visualizacao-de-torque.zip",
+    "expected": "928a6c7d8e79d4f695cf2fa764497d38240327fa65d26529dd6df34d64734410",
+    "actual": "928a6c7d8e79d4f695cf2fa764497d38240327fa65d26529dd6df34d64734410",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C55-visualizacao-velocidade-rotacao.zip",
+    "expected": "1c5e8aa72783c9e9e9ca2ff6ed0160879d7d1f02a66c9e8c365f4851bbb80b76",
+    "actual": "1c5e8aa72783c9e9e9ca2ff6ed0160879d7d1f02a66c9e8c365f4851bbb80b76",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C56-visualizacao-de-pressao.zip",
+    "expected": "18883b21bb2455c2dc751a12921c2cfac88a8a6c6cae4fd359c222c6189a3173",
+    "actual": "18883b21bb2455c2dc751a12921c2cfac88a8a6c6cae4fd359c222c6189a3173",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C57-visualizacao-corrente-eletrica.zip",
+    "expected": "fbcf3e5b3aac308d2a21654b4b14d58e86d58cff3021faf24b85501f8bb6d10d",
+    "actual": "fbcf3e5b3aac308d2a21654b4b14d58e86d58cff3021faf24b85501f8bb6d10d",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C58-visualizacao-campos-magneticos.zip",
+    "expected": "826bdbd2d98d00e98276c6a91dd25324b5f6a50ca31c6d125040dad5d9b398f2",
+    "actual": "826bdbd2d98d00e98276c6a91dd25324b5f6a50ca31c6d125040dad5d9b398f2",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C59-visualizacao-calor-temperatura.zip",
+    "expected": "dab6d36f050e500d7205d9e18da4ec1109b8768d18f961e99ccbff0cabd251b2",
+    "actual": "dab6d36f050e500d7205d9e18da4ec1109b8768d18f961e99ccbff0cabd251b2",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C60-visualizacao-fluxo-liquidos.zip",
+    "expected": "9ec88cc0404422a0c22049cba3d6c51e2b0f5553bb7279423358cea647ddef86",
+    "actual": "9ec88cc0404422a0c22049cba3d6c51e2b0f5553bb7279423358cea647ddef86",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C61-visualizacao-fluxo-gases.zip",
+    "expected": "86e8ab98cad34d6599be9d7caf36009a257734756550c5cc7e71aa27d7bb410a",
+    "actual": "86e8ab98cad34d6599be9d7caf36009a257734756550c5cc7e71aa27d7bb410a",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C62-visualizacao-de-ondas.zip",
+    "expected": "2a5e7f9fa4bbcfc56ad29a40ba08fea56c9b61ec94b0276430eef7f38c0c3b30",
+    "actual": "2a5e7f9fa4bbcfc56ad29a40ba08fea56c9b61ec94b0276430eef7f38c0c3b30",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C63-marcadores-de-movimento.zip",
+    "expected": "65088203846891290545b5de9c587cd95c03d2db504db4d5f3e174eda4f56a9b",
+    "actual": "65088203846891290545b5de9c587cd95c03d2db504db4d5f3e174eda4f56a9b",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C64-visualizacao-de-trajetorias.zip",
+    "expected": "8ebdb13d4268a4e45831bc3d1c371a28e10c242d1e35d6b2706da69cd243cf6d",
+    "actual": "8ebdb13d4268a4e45831bc3d1c371a28e10c242d1e35d6b2706da69cd243cf6d",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C65-reguas-escalas-dimensoes.zip",
+    "expected": "c26e9295cd64af05a532a61c638969a2339ea113c8d88ec5c031c619c6977b17",
+    "actual": "c26e9295cd64af05a532a61c638969a2339ea113c8d88ec5c031c619c6977b17",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C66-contadores-medidores.zip",
+    "expected": "b9c217eb2fe6063e39387f3da038582c2d0e3d725e4ec73c216aff9105f41be3",
+    "actual": "b9c217eb2fe6063e39387f3da038582c2d0e3d725e4ec73c216aff9105f41be3",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C67-graficos-visualizacao-dados.zip",
+    "expected": "67048901fa81d6c058d384764f7aaef16e7d0635b7402f17773d9e2a0d391d8a",
+    "actual": "67048901fa81d6c058d384764f7aaef16e7d0635b7402f17773d9e2a0d391d8a",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C68-comparacao-lado-a-lado.zip",
+    "expected": "60fc99171dd4e8abc0b5ad49971278decc5fac20c4a332977329048ca196d716",
+    "actual": "60fc99171dd4e8abc0b5ad49971278decc5fac20c4a332977329048ca196d716",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C69-comparacao-antes-depois.zip",
+    "expected": "1a177e734f09f408fd8e108b96b30e03ffdd033c74b8e327aadd331e2a609f6b",
+    "actual": "1a177e734f09f408fd8e108b96b30e03ffdd033c74b8e327aadd331e2a609f6b",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C70-comparacao-com-sem-componente.zip",
+    "expected": "4486c87454e99df65cef3d12f73274c931a235fd6d49826e7256fc0148d6bc2a",
+    "actual": "4486c87454e99df65cef3d12f73274c931a235fd6d49826e7256fc0148d6bc2a",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C71-freeze-frame.zip",
+    "expected": "435dbcd020edc689c1d5bcae955c3c2f0c81f4bb1619666049d70294cd62a0d4",
+    "actual": "435dbcd020edc689c1d5bcae955c3c2f0c81f4bb1619666049d70294cd62a0d4",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C72-camera-lenta.zip",
+    "expected": "fd3c18964099a0d35f7e5133c37d8b703cd86838610ed51a55a4082265400924",
+    "actual": "fd3c18964099a0d35f7e5133c37d8b703cd86838610ed51a55a4082265400924",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C73-rebobinar.zip",
+    "expected": "ef521a0703b88564dde9b3c7225f832d8d64fc09bccbd82819448c3ee03f71e5",
+    "actual": "ef521a0703b88564dde9b3c7225f832d8d64fc09bccbd82819448c3ee03f71e5",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C74-comparacao-de-escala(1).zip",
+    "expected": "03fcbc660225dc228b7285ea187a0b7d2295cf8243923e38da477ac3e58fa768",
+    "actual": "03fcbc660225dc228b7285ea187a0b7d2295cf8243923e38da477ac3e58fa768",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C74-comparacao-de-escala.zip",
+    "expected": "a7484ec7eccf7fc2e1d13360cea18c2b5d2f2b944fc86a2eac06fc00e51e1820",
+    "actual": "a7484ec7eccf7fc2e1d13360cea18c2b5d2f2b944fc86a2eac06fc00e51e1820",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C75-falhas-e-solucoes.zip",
+    "expected": "0d99c58104d198f92a1436ac6204980e374c207bcfffcc54cfad0e3c11ba8a3e",
+    "actual": "0d99c58104d198f92a1436ac6204980e374c207bcfffcc54cfad0e3c11ba8a3e",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D76-particulas-de-poeira.zip",
+    "expected": "c1556d94cef396d97a55aaa927f191f4979d875350122253a0eb11ee0d23a8eb",
+    "actual": "c1556d94cef396d97a55aaa927f191f4979d875350122253a0eb11ee0d23a8eb",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D77-faiscas.zip",
+    "expected": "c35c512a00da8adf8a87d81445921b5491ee015de23932e1db427951643b0f4e",
+    "actual": "c35c512a00da8adf8a87d81445921b5491ee015de23932e1db427951643b0f4e",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D78-fumaca-estilizada.zip",
+    "expected": "f507d1ec2660d821d6357e4bef4575b27a432952da7eaa083351b50ab624155b",
+    "actual": "f507d1ec2660d821d6357e4bef4575b27a432952da7eaa083351b50ab624155b",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D79-vapor.zip",
+    "expected": "a1d987266f8ed53364206f717ac11c548ff030e14cf7113120ca01d5fbb18307",
+    "actual": "a1d987266f8ed53364206f717ac11c548ff030e14cf7113120ca01d5fbb18307",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D80-fogo-estilizado.zip",
+    "expected": "f330382b076905db4a6965bcaa38e136d25397d8a4000b0708dfca5e4497a1e3",
+    "actual": "f330382b076905db4a6965bcaa38e136d25397d8a4000b0708dfca5e4497a1e3",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D81-gotas-e-respingos.zip",
+    "expected": "97ce016f9318c12675200b1dc30c90973eac809262820f067f4d90ed2b1a1ea7",
+    "actual": "97ce016f9318c12675200b1dc30c90973eac809262820f067f4d90ed2b1a1ea7",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D82-bolhas.zip",
+    "expected": "c4f22ecd52a00d2ac58478615336b0958e6922632137faab216491efe0ac98fa",
+    "actual": "c4f22ecd52a00d2ac58478615336b0958e6922632137faab216491efe0ac98fa",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D83-chuva-e-neve.zip",
+    "expected": "706caeea05b1971290c1b5e4eb010764c793f314d4017026346f92b4fb51d013",
+    "actual": "706caeea05b1971290c1b5e4eb010764c793f314d4017026346f92b4fb51d013",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D84-vento-e-vegetacao.zip",
+    "expected": "e65fdc01cb7acc145a336f4ce9bfe19ff87a3a8641e084bc70ccfd08bc7ca190",
+    "actual": "e65fdc01cb7acc145a336f4ce9bfe19ff87a3a8641e084bc70ccfd08bc7ca190",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D85-ondulacoes-em-fluidos.zip",
+    "expected": "b69fc3484442d9b2dec8b6529b76eb85b3248e42a4a1b1365bf0cababc458576",
+    "actual": "b69fc3484442d9b2dec8b6529b76eb85b3248e42a4a1b1365bf0cababc458576",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D86-brilhos-de-destaque.zip",
+    "expected": "71eae91b9f70a8214d75cda5a8011e31488ac99910dd8817c0f66bb0df38e3e9",
+    "actual": "71eae91b9f70a8214d75cda5a8011e31488ac99910dd8817c0f66bb0df38e3e9",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D87-pulsos-de-energia.zip",
+    "expected": "55f87ee29d8fb83dbf84298104a3909d3611810780beae2fd2a5191bd996439a",
+    "actual": "55f87ee29d8fb83dbf84298104a3909d3611810780beae2fd2a5191bd996439a",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D88-vibracoes.zip",
+    "expected": "ea9e4bc53c39c9eaf87b5e1dfea8b15f2c91e5629b13fadacc4c377adcf20fe0",
+    "actual": "ea9e4bc53c39c9eaf87b5e1dfea8b15f2c91e5629b13fadacc4c377adcf20fe0",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D89-impactos-e-deformacoes.zip",
+    "expected": "d057e3d3eb2e609ea01caea9491155d09b1707561a499a712b70240ca14000e6",
+    "actual": "d057e3d3eb2e609ea01caea9491155d09b1707561a499a712b70240ca14000e6",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D90-sons-mecanicos.zip",
+    "expected": "72052e46e3f0c4e1a3d331aa50a2f7d7eb81b75827e0e73de48217a0c20a1784",
+    "actual": "72052e46e3f0c4e1a3d331aa50a2f7d7eb81b75827e0e73de48217a0c20a1784",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D91-sons-eletricos.zip",
+    "expected": "361c115af3413c876b6d74f8d3f5190ce805794353edf06f64b52f6c4da66696",
+    "actual": "361c115af3413c876b6d74f8d3f5190ce805794353edf06f64b52f6c4da66696",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D92-sons-de-natureza.zip",
+    "expected": "c35da8cd741610048eaa991819e127421aba88cc05a87f7fada20f00e9205be5",
+    "actual": "c35da8cd741610048eaa991819e127421aba88cc05a87f7fada20f00e9205be5",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D93-sons-de-transicao.zip",
+    "expected": "dc67525df455e089b73068dbcc2f3d3f305ace386795dbe16ff19e99443ccfcd",
+    "actual": "dc67525df455e089b73068dbcc2f3d3f305ace386795dbe16ff19e99443ccfcd",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/D-Efeitos-e-sons/M4-D94-sons-de-anotacao-e-descoberta.zip",
+    "expected": "cf798bcf4e6f41c00c7ad39bf7decf64a2e730247c1fa989e6325b7b320019a1",
+    "actual": "cf798bcf4e6f41c00c7ad39bf7decf64a2e730247c1fa989e6325b7b320019a1",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E100-palavras-destacadas.zip",
+    "expected": "9d306d244cc899d04a0a09e9ea0bc1645ffd2942df65ef3263f37236d14ff7ea",
+    "actual": "9d306d244cc899d04a0a09e9ea0bc1645ffd2942df65ef3263f37236d14ff7ea",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E101-cores-por-canal.zip",
+    "expected": "e61ea83e108b22eac9ac0781b741ffa19ec2dfbeb7da96429fe89254e4001053",
+    "actual": "e61ea83e108b22eac9ac0781b741ffa19ec2dfbeb7da96429fe89254e4001053",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E102-identidade-visual-configuravel.zip",
+    "expected": "add10beb67fd94c3e23815ba6f91a757acbd15e716cacdb1eb572ab8823c7ca3",
+    "actual": "add10beb67fd94c3e23815ba6f91a757acbd15e716cacdb1eb572ab8823c7ca3",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E103-cartoes-de-abertura.zip",
+    "expected": "61596b94cc402b4c764d520038f29e7a70aaa06b7a99fb64a13ebb0c6ae512ab",
+    "actual": "61596b94cc402b4c764d520038f29e7a70aaa06b7a99fb64a13ebb0c6ae512ab",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E104-cartoes-de-seguir.zip",
+    "expected": "4d22b86346f499a0a2192076c8decd16b6757a9b1fd3b386e240c35c8d772f20",
+    "actual": "4d22b86346f499a0a2192076c8decd16b6757a9b1fd3b386e240c35c8d772f20",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E105-cartoes-de-curtida.zip",
+    "expected": "be2f0058dd5765a434c95e443a3974d41e3f600335cac99224379eb7940f7e5e",
+    "actual": "be2f0058dd5765a434c95e443a3974d41e3f600335cac99224379eb7940f7e5e",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E106-encerramento-com-personagem.zip",
+    "expected": "0a18379247c2b9aa47ef6d2b4d0c37ba6d55b2611bca2863c154c093532bb526",
+    "actual": "0a18379247c2b9aa47ef6d2b4d0c37ba6d55b2611bca2863c154c093532bb526",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E107-indicadores-de-problema-e-solucao.zip",
+    "expected": "bbaf9e591b4e58087468f3e25c98f7a549c8c8e41ef75d672555b4fbea56c706",
+    "actual": "bbaf9e591b4e58087468f3e25c98f7a549c8c8e41ef75d672555b4fbea56c706",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E108-interface-estilo-videogame.zip",
+    "expected": "c4f66b766a1d9386ec73df7391be09c45f799bbfcc265f5728df7dc516d1f8be",
+    "actual": "c4f66b766a1d9386ec73df7391be09c45f799bbfcc265f5728df7dc516d1f8be",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E109-areas-seguras-por-plataforma.zip",
+    "expected": "c43a10784e9b4f9b00bfba97ff3de62e757db00a141a31966490639bd91aebf2",
+    "actual": "c43a10784e9b4f9b00bfba97ff3de62e757db00a141a31966490639bd91aebf2",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E110-prevencao-de-sobreposicao-de-overlays.zip",
+    "expected": "a33db7bb4ae2298056155ae07341c3f3a7efb2c567b95ff979f66d208c3ff5a2",
+    "actual": "a33db7bb4ae2298056155ae07341c3f3a7efb2c567b95ff979f66d208c3ff5a2",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E95-rotulos-tecnicos-animados.zip",
+    "expected": "e8599a61637741e964d5a59fc77a0eedf3674193f69bb2d7130d19b646503f04",
+    "actual": "e8599a61637741e964d5a59fc77a0eedf3674193f69bb2d7130d19b646503f04",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E96-caixas-explicativas.zip",
+    "expected": "c9dc56f9df52a34352ac6428f821971129e6fde1b5cffb6cf6badcfa3282aec7",
+    "actual": "c9dc56f9df52a34352ac6428f821971129e6fde1b5cffb6cf6badcfa3282aec7",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E97-numeros-animados.zip",
+    "expected": "a44ac4e202015f5b449cd218e2b3650f827c19d3a753f8071901933832d3a646",
+    "actual": "a44ac4e202015f5b449cd218e2b3650f827c19d3a753f8071901933832d3a646",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E98-equacoes-animadas.zip",
+    "expected": "b057926beb430edabcbb4ca8920da971cb7dc8a9d0799ecac3268f2ea552ceae",
+    "actual": "b057926beb430edabcbb4ca8920da971cb7dc8a9d0799ecac3268f2ea552ceae",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/E-Textos-e-identidade-visual/M4-E99-legendas-sincronizadas.zip",
+    "expected": "3372b618eeac46107343c36276ed8e7a3c63ca1933119373e4eb5d60ca55b4e0",
+    "actual": "3372b618eeac46107343c36276ed8e7a3c63ca1933119373e4eb5d60ca55b4e0",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F111-presets-cinematograficos.zip",
+    "expected": "316ae0d50846a259d7306b27c8d295196c95e726da58e8b4a0994046c1658d32",
+    "actual": "316ae0d50846a259d7306b27c8d295196c95e726da58e8b4a0994046c1658d32",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F112-pontos-de-interesse.zip",
+    "expected": "655ea4e4a9525213c61151a2ed9924917fc8dd932cf79bffcc8629a71f0a36d6",
+    "actual": "655ea4e4a9525213c61151a2ed9924917fc8dd932cf79bffcc8629a71f0a36d6",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F113-hierarquia-narrativa.zip",
+    "expected": "f701e964670a9375f62a94080b4e2abc75faeb7a26cbe868658e05c9fc8c4a41",
+    "actual": "f701e964670a9375f62a94080b4e2abc75faeb7a26cbe868658e05c9fc8c4a41",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F114-distribuicao-de-eventos-visuais.zip",
+    "expected": "a48902572d26af9a2b9000b5145ecb9488a91cd00d6b688ac49f555dc88b3656",
+    "actual": "a48902572d26af9a2b9000b5145ecb9488a91cd00d6b688ac49f555dc88b3656",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F115-sincronizacao-de-eventos-com-palavras.zip",
+    "expected": "7a05d8003ad2feea33e620c89ab99dd9819a7c32754f8cf3a62c3e8f2283d953",
+    "actual": "7a05d8003ad2feea33e620c89ab99dd9819a7c32754f8cf3a62c3e8f2283d953",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F116-selecao-contextual-de-efeitos.zip",
+    "expected": "9a2035fa03c610ab9550a0af8effb2a672c6fd8d842d21d8cdd6c4045d1f5fcf",
+    "actual": "9a2035fa03c610ab9550a0af8effb2a672c6fd8d842d21d8cdd6c4045d1f5fcf",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F117-continuidade-cinematografica.zip",
+    "expected": "0e36279cab6e2ebef990010401bba804f253d85ad866aa6fb772834bed8f57bf",
+    "actual": "0e36279cab6e2ebef990010401bba804f253d85ad866aa6fb772834bed8f57bf",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F118-auditoria-de-presenca-e-atuacao.zip",
+    "expected": "26b47650cd0bd4d4b4ebad14118183f7cf3e213a43060883e1faa3c93d94e5d9",
+    "actual": "26b47650cd0bd4d4b4ebad14118183f7cf3e213a43060883e1faa3c93d94e5d9",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F119-auditoria-de-enquadramento.zip",
+    "expected": "2298e31a8146d4d4d30cef1dfe6d9e4b6165150b9e96f8839315c845b487b05d",
+    "actual": "2298e31a8146d4d4d30cef1dfe6d9e4b6165150b9e96f8839315c845b487b05d",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F120-auditoria-de-flutuacao-e-interpenetracao.zip",
+    "expected": "1040e2fb098e1948fb5079c78dc64c4052b220b9fd03784924415403c8a570a2",
+    "actual": "1040e2fb098e1948fb5079c78dc64c4052b220b9fd03784924415403c8a570a2",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F121-auditoria-de-textos-e-areas-seguras.zip",
+    "expected": "0a67982699b74ff5159290354686b1c224e87e4a8dd5108948fb53cc2c57980b",
+    "actual": "0a67982699b74ff5159290354686b1c224e87e4a8dd5108948fb53cc2c57980b",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F122-geracao-de-folhas-de-contato.zip",
+    "expected": "716e2399d4c5a0e586d823c12efa957d09e4df9b243de507ddb00f9471ac5605",
+    "actual": "716e2399d4c5a0e586d823c12efa957d09e4df9b243de507ddb00f9471ac5605",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F123-previas-de-camera.zip",
+    "expected": "604a2c7ac45a0d6cb870e5d5589df5d174ce470d08966c43cad6855eb9c1e6ba",
+    "actual": "604a2c7ac45a0d6cb870e5d5589df5d174ce470d08966c43cad6855eb9c1e6ba",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F124-avaliacao-de-duracao.zip",
+    "expected": "318cfdbbeb82850843741b254bc75badfd07d752857390e1f762a1b242e66e4f",
+    "actual": "318cfdbbeb82850843741b254bc75badfd07d752857390e1f762a1b242e66e4f",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F125-matriz-de-homologacao.json",
+    "expected": "127501f6d64c3bb9309389a9e8121a6eb1874b371cd7e4b00b252d381b3b0f27",
+    "actual": "127501f6d64c3bb9309389a9e8121a6eb1874b371cd7e4b00b252d381b3b0f27",
+    "valid": true
+  },
+  {
+    "path": "04-M4-Camera-e-efeitos/F-Planejamento-e-homologacao/M4-F125-perfil-cinematografico-oficial-cozy.zip",
+    "expected": "ba49859e8157ed6d645171457ec6d27b90c512fcdaa3e7cf500283aac5258d30",
+    "actual": "ba49859e8157ed6d645171457ec6d27b90c512fcdaa3e7cf500283aac5258d30",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/M01/M01-C01-consolidacao.zip",
+    "expected": "e7c49c4b4cf484562516365bf0941a3cf7cafd75f60c7c8f7e1ed033671d5818",
+    "actual": "e7c49c4b4cf484562516365bf0941a3cf7cafd75f60c7c8f7e1ed033671d5818",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/M01/M01-C02-integracao.zip",
+    "expected": "0b719a7fe20b370de83182e5ada9c433fda192b70db62cbcb883ce0bf052407b",
+    "actual": "0b719a7fe20b370de83182e5ada9c433fda192b70db62cbcb883ce0bf052407b",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/M01/M01-C03-homologacao.zip",
+    "expected": "759fdb85f48cd20176d4a5e70fc24b0c4c49422c2ebf94a53c244b85655d8e17",
+    "actual": "759fdb85f48cd20176d4a5e70fc24b0c4c49422c2ebf94a53c244b85655d8e17",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/M01/M01-C04-benchmark.zip",
+    "expected": "221356b0fda7f71d008bc2bdde2c802f6c0b5c288a0fc84d40d60fe1b8ae3e2c",
+    "actual": "221356b0fda7f71d008bc2bdde2c802f6c0b5c288a0fc84d40d60fe1b8ae3e2c",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/M01/M01-C05-biblioteca-producao.zip",
+    "expected": "df5fb1706a446e42b490cfcac393f92164485f30673f93a711d54c5bce7c05d0",
+    "actual": "df5fb1706a446e42b490cfcac393f92164485f30673f93a711d54c5bce7c05d0",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/M01/M01-C06-homologacao-local.zip",
+    "expected": "85976473fbe46105798b03e41194effa2e43303b74e8bae08545286fe1600535",
+    "actual": "85976473fbe46105798b03e41194effa2e43303b74e8bae08545286fe1600535",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/M01/M01-C06-instalacao.zip",
+    "expected": "2b621075c7cf860a63a16e52a70d12dd480661e5aca27e2ec5887d17a8f6313e",
+    "actual": "2b621075c7cf860a63a16e52a70d12dd480661e5aca27e2ec5887d17a8f6313e",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/MP-Cozy/MP-COZY-MISSAO3-CONSOLIDACAO-RC1.zip",
+    "expected": "e870bcbb3d6989ad57707e1d67047300833a392f0ee0a5574a3d400d8a20a4fd",
+    "actual": "e870bcbb3d6989ad57707e1d67047300833a392f0ee0a5574a3d400d8a20a4fd",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/MP-Cozy/MP-COZY-MISSAO3-CONSOLIDACAO-RC2.zip",
+    "expected": "5f77de4758b0413c1382d0b4de636ee90deb7ea70ded3d0fe52d2c9440125e59",
+    "actual": "5f77de4758b0413c1382d0b4de636ee90deb7ea70ded3d0fe52d2c9440125e59",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/MP-Cozy/MP-COZY-MISSAO3-CONSOLIDACAO-RC3.zip",
+    "expected": "8966edcb38802041025b9ea8c3003d64f329cbbb797c41cd4ebc6af9e070b986",
+    "actual": "8966edcb38802041025b9ea8c3003d64f329cbbb797c41cd4ebc6af9e070b986",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/MP-Cozy/MP-COZY-MISSAO3-CONSOLIDACAO-RC4.zip",
+    "expected": "bf8d23291693d404d0260a92b22a178a8f7730a14199381e4952f9c26e53f02d",
+    "actual": "bf8d23291693d404d0260a92b22a178a8f7730a14199381e4952f9c26e53f02d",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/MP-Cozy/MP-COZY-MISSAO3-CONSOLIDACAO-RC5.zip",
+    "expected": "e5c6fd2462240b7839f9716977d29681316472a6158ab36ee000e78a91224595",
+    "actual": "e5c6fd2462240b7839f9716977d29681316472a6158ab36ee000e78a91224595",
+    "valid": true
+  },
+  {
+    "path": "05-Consolidacoes-e-integracao/MP-Cozy/MP-COZY-MISSAO3-CONSOLIDACAO-RC6.zip",
+    "expected": "6e68e602c25ccf4c0928351add04a98a55165ba23d88402540e48026257452e7",
+    "actual": "6e68e602c25ccf4c0928351add04a98a55165ba23d88402540e48026257452e7",
+    "valid": true
+  },
+  {
+    "path": "06-Autoshorts/Autotube-main.zip",
+    "expected": "974461b2b03fa8e67ca6acfd46be123431993e1551e2efcfd9ba6b877cc9fe56",
+    "actual": "974461b2b03fa8e67ca6acfd46be123431993e1551e2efcfd9ba6b877cc9fe56",
+    "valid": true
+  },
+  {
+    "path": "06-Autoshorts/Autotube_shorts-main.zip",
+    "expected": "980ef16dee1b9fed3faac81eb36f495da8398e76fafdcb14caba38ad5eeda008",
+    "actual": "980ef16dee1b9fed3faac81eb36f495da8398e76fafdcb14caba38ad5eeda008",
+    "valid": true
+  }
+]

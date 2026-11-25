@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "checks": [
+    "11 chamadas, duas amostras",
+    "texto exato com acentos em ambos os planos",
+    "seed e parâmetros comuns",
+    "hashes e PCM mono 24kHz",
+    "trechos integrais byte a byte na montagem",
+    "áudios anteriores preservados",
+    "fala >=30s e classificação temporal honesta",
+    "links locais"
+  ],
+  "duration_valid": {
+    "A": true,
+    "B": true
+  }
+}

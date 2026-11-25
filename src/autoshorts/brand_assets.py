@@ -390,6 +390,8 @@ class BrandAssetService:
         if not branding.exists():
             return ()
         for manifest_path in branding.glob("*/*/*/v*/manifest.json"):
+            if manifest_path.parent.parent.name not in {"logo", "banner"}:
+                continue
             payload = json.loads(manifest_path.read_text(encoding="utf-8"))
             asset = _asset_from_manifest(payload)
             if self.store.brand_asset(

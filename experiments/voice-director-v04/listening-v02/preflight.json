@@ -1,0 +1,39 @@
+{
+  "winners": {
+    "teste1": {
+      "winner": "Y",
+      "condition": "A: pergunta e resposta isoladas, join_pcm; alvo 710 ms; fronteira real 910 ms",
+      "source": "listening-v01/run-02/teste1-Y.wav"
+    },
+    "teste2": {
+      "winner": "Y",
+      "condition": "B: A engrenagem maior gira mais devagar. mas transmite mais torque.",
+      "source": "listening-v01/run-02/teste2-Y.wav"
+    }
+  },
+  "original_generation": {
+    "input": "Um terraco agricola desacelera a agua e permite que parte dela se infiltre.",
+    "seed": 42,
+    "params": {
+      "exaggeration": 0.56,
+      "temperature": 0.8,
+      "cfg_weight": 0.45,
+      "repetition_penalty": 1.2,
+      "min_p": 0.05,
+      "top_p": 1.0
+    },
+    "reference": "/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav",
+    "checkpoint": "t3_pt_br.safetensors",
+    "device": "cpu",
+    "threads": 4,
+    "resources_sha256": {
+      "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/ve.pt": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1",
+      "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/t3_pt_br.safetensors": "074aaf65255eb9cb960288f7cc72e09d3b5008f6e0b14868c0d4e5b0bd7cbb6c",
+      "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/s3gen.pt": "f7abce4b196dae2d08d9296cbebc6521b046079577643b42a19a03499d08721e",
+      "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/grapheme_mtl_merged_expanded_v1.json": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf",
+      "/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e"
+    }
+  },
+  "new_input": "Um terraco agrícola desacelera a agua e permite que parte dela se infiltre.",
+  "question_reused_sha256": "b3fcf39bafd21ff6240113da9616222134458e93f2eb9ff4805e41f8f984d68f"
+}

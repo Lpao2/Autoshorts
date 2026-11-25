@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "duas vencedoras Y registradas",
+    "máximo de duas chamadas",
+    "texto canônico e parâmetros",
+    "hashes e durações WAV PCM16 mono",
+    "todos os nove WAVs da etapa 8 preservados",
+    "links cegos locais",
+    "tonicidade pendente; sem ASR"
+  ],
+  "calls": 2,
+  "wav_count": 5
+}

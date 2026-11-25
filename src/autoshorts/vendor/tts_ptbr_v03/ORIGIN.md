@@ -1,0 +1,2 @@
+Snapshot integral dos três módulos do laboratório local aprovado pelo usuário, copiado em 09/11/2026 de /home/lpao/tts-ptbr-lab-v03/autoshorts_tts_lab_ptbr_v03. Sem alterações nos módulos; integração e supervisão ficam fora deles. Pesos e ambientes não são incluídos.
+Única alteração no snapshot: allowed_missing restringido explicitamente aos dois buffers tokenizer._mel_filters/tokenizer.window; não confiar em lista futura ampliada da dependência.

@@ -1,0 +1,5 @@
+{
+  "reason": "Align actual slab center with tank center; keep physical footprint verification.",
+  "before": "d7c05ba6bfcd3d5ac5f908414a4b1c800cdbb4180da04beb5cd9e7032d05ba43",
+  "after": "b0a1109c0b5b87a1e92747715eab3ebb822994990ebac92c38fc02ae9b889c20"
+}

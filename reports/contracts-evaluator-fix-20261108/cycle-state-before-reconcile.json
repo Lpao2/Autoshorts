@@ -1,0 +1,24 @@
+{
+  "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+  "content_failure": true,
+  "date": "2026-11-08",
+  "detail": "visual_review failed after bounded Codex repairs",
+  "effort": "high",
+  "elapsed_seconds": 1340.5889544487,
+  "exit_code": 1,
+  "failure_stage": "visual_review",
+  "finished_at": 1794128674.7316816,
+  "model": "gpt-6.1-sol",
+  "plan": {
+    "plan_id": "daily-2026-11-08-grana-clara",
+    "state": "READY",
+    "topic": "Mecanismo térmico de impressão de comprovantes em maquininhas e caixas eletrônicos sem uso de tinta"
+  },
+  "production_started_at": 1794127340.1667216,
+  "revision": "daily-2026-11-08",
+  "schema_version": 1,
+  "slug": "grana-clara",
+  "started_at": 1794127334.1427274,
+  "state": "FAILED",
+  "youtube_id": "UCnPVVz0pFpN0qSJc7mSrr5Q"
+}

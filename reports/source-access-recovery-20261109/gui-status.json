@@ -1,0 +1,57 @@
+{
+  "health": [
+    {
+      "channel": "Engenharia em 3D",
+      "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+      "kind": "AWAITING_REVIEW",
+      "severity": "info",
+      "detail": "Publication 351: READY_FOR_REVIEW, sem job. Aguardando revisão; sem agendamento automático.",
+      "action": "Revisar o vídeo; aprovar e agendar somente se desejado.",
+      "observed": "2026-11-04T17:55:06.719822+00:00"
+    },
+    {
+      "channel": "Engenharia em 3D",
+      "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+      "kind": "AWAITING_REVIEW",
+      "severity": "info",
+      "detail": "Publication 352: READY_FOR_REVIEW, sem job. Aguardando revisão; sem agendamento automático.",
+      "action": "Revisar o vídeo; aprovar e agendar somente se desejado.",
+      "observed": "2026-11-04T18:07:41.292520+00:00"
+    },
+    {
+      "channel": "Engenharia em 3D",
+      "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+      "kind": "AWAITING_REVIEW",
+      "severity": "info",
+      "detail": "Publication 353: READY_FOR_REVIEW, sem job. Aguardando revisão; sem agendamento automático.",
+      "action": "Revisar o vídeo; aprovar e agendar somente se desejado.",
+      "observed": "2026-11-04T20:43:27.810735+00:00"
+    },
+    {
+      "channel": "Fato Rápido",
+      "channel_id": "e672db71-a53a-515b-aa83-dbeb762d1fc8",
+      "kind": "AWAITING_REVIEW",
+      "severity": "info",
+      "detail": "Publication 361: READY_FOR_REVIEW, sem job. Aguardando revisão; sem agendamento automático.",
+      "action": "Revisar o vídeo; aprovar e agendar somente se desejado.",
+      "observed": "2026-11-05T02:28:49.212363+00:00"
+    },
+    {
+      "channel": "Mente Cúbica",
+      "channel_id": "cbacbb98-91b5-51ae-91c2-669a6da3c0b9",
+      "kind": "SOURCE_ACCESS_BLOCKED",
+      "detail": "A última tentativa de produção falhou por verificação de acesso à fonte.",
+      "action": "Validar acesso às fontes; renovar sessão de coleta ou selecionar fonte pública autorizada. OAuth de upload é separado.",
+      "observed": "2026-11-09T22:24:19.836079+00:00"
+    },
+    {
+      "channel": "Jornada Viva",
+      "channel_id": "e76405c6-5e84-502d-a851-4edfad3b4b92",
+      "kind": "SOURCE_ACCESS_BLOCKED",
+      "detail": "A última tentativa de produção falhou por verificação de acesso à fonte.",
+      "action": "Validar acesso às fontes; renovar sessão de coleta ou selecionar fonte pública autorizada. OAuth de upload é separado.",
+      "observed": "2026-11-09T23:10:40.337504+00:00"
+    }
+  ],
+  "worker_blocked": false
+}

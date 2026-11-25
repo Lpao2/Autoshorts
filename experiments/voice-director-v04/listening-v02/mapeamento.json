@@ -1,0 +1,14 @@
+{
+  "amostra-K.wav": {
+    "role": "new",
+    "seed": 44
+  },
+  "amostra-M.wav": {
+    "role": "stage8_test1_Y",
+    "seed": 42
+  },
+  "amostra-R.wav": {
+    "role": "new",
+    "seed": 43
+  }
+}

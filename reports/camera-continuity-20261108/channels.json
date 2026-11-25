@@ -1,0 +1,97 @@
+[
+  {
+    "channel": "grana-clara",
+    "context_bytes": 155034,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "eureca-rapida",
+    "context_bytes": 157357,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "lente-aberta",
+    "context_bytes": 159663,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "motor-aberto",
+    "context_bytes": 162945,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "energia-em-giro",
+    "context_bytes": 164916,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "voo-por-dentro",
+    "context_bytes": 167583,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "casa-em-corte",
+    "context_bytes": 165844,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "campo-em-camadas",
+    "context_bytes": 166025,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "fabrica-aberta",
+    "context_bytes": 166694,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "colheita-3d",
+    "context_bytes": 167172,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "prato-limpo",
+    "context_bytes": 171164,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "do-fundo-da-terra",
+    "context_bytes": 172161,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "estrutura-viva",
+    "context_bytes": 167721,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "canos-e-fluxos",
+    "context_bytes": 172820,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "cidade-por-dentro",
+    "context_bytes": 171425,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "cronosfera",
+    "context_bytes": 170700,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "fabrica-em-movimento",
+    "context_bytes": 173380,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "biomecanica-em-foco",
+    "context_bytes": 172147,
+    "new_camera_guidance": true
+  },
+  {
+    "channel": "tropa-pixel",
+    "context_bytes": 144016,
+    "new_camera_guidance": true
+  }
+]

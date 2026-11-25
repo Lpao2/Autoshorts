@@ -1,0 +1,14 @@
+{
+  "version": "A",
+  "segment": 6,
+  "text": "Sem esse cuidado, a chuva continua causando erosão. No fim, o segredo não é parar a água: é controlar por onde ela passa.",
+  "seed": 42,
+  "params": {
+    "exaggeration": 0.56,
+    "temperature": 0.8,
+    "cfg_weight": 0.45,
+    "repetition_penalty": 1.2,
+    "min_p": 0.05,
+    "top_p": 1.0
+  }
+}

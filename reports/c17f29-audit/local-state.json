@@ -1,0 +1,145 @@
+{
+  "observed_at": "2026-11-16T20:48:52.050545-03:00",
+  "days": {
+    "2026-11-16": {
+      "eureca-rapida": {
+        "state": "FAILED",
+        "detail": "Speech fidelity requires correction",
+        "failure_stage": "speech_qa",
+        "content_failure": true,
+        "started_at": 1794869036.3494298,
+        "finished_at": 1794869147.2827544,
+        "topic": "Como a lapiseira segura o grafite com três garras?",
+        "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-6ec5814b73bb7593fd8750ba",
+        "automation": {
+          "status": "FAILED",
+          "stage": "speech_qa",
+          "detail": "Speech fidelity requires correction",
+          "backend": "library",
+          "output_episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-6ec5814b73bb7593fd8750ba-speechfix1"
+        },
+        "narration_exists": true,
+        "duration": 103.404334
+      },
+      "energia-em-giro": {
+        "state": "FAILED",
+        "detail": "Speech fidelity requires correction",
+        "failure_stage": "speech_qa",
+        "content_failure": true,
+        "started_at": 1794869650.5595112,
+        "finished_at": 1794869834.9551518,
+        "topic": "Como o jato de água gira a turbina Pelton?",
+        "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-eaf86d27f805669250e850a7",
+        "automation": {
+          "status": "FAILED",
+          "stage": "speech_qa",
+          "detail": "Speech fidelity requires correction",
+          "backend": "library",
+          "output_episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-eaf86d27f805669250e850a7"
+        },
+        "narration_exists": true,
+        "duration": 97.885188
+      },
+      "voo-por-dentro": {
+        "state": "FAILED",
+        "detail": "Speech fidelity requires correction",
+        "failure_stage": "speech_qa",
+        "content_failure": true,
+        "started_at": 1794870602.722065,
+        "finished_at": 1794870969.2512665,
+        "topic": "Como o leme controla a guinada?",
+        "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-5ff31ea55e56ce9bbba2f727",
+        "automation": {
+          "status": "FAILED",
+          "stage": "speech_qa",
+          "detail": "Speech fidelity requires correction",
+          "backend": "library",
+          "output_episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-5ff31ea55e56ce9bbba2f727"
+        },
+        "narration_exists": true,
+        "duration": 97.95246
+      },
+      "motor-aberto": {
+        "state": "BACKLOG",
+        "detail": null,
+        "failure_stage": null,
+        "content_failure": null,
+        "started_at": 1794870601.3790004,
+        "finished_at": 1794870602.7162678,
+        "topic": null
+      },
+      "campo-em-camadas": {
+        "state": "PRODUCING",
+        "detail": null,
+        "failure_stage": null,
+        "content_failure": null,
+        "started_at": 1794871997.2270477,
+        "finished_at": null,
+        "topic": "Por que a água segue caminhos diferentes no mesmo corte?",
+        "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-7a37e23494fbbee8ea8f476b",
+        "automation": {
+          "status": "RUNNING",
+          "stage": "library",
+          "detail": null,
+          "backend": "library",
+          "output_episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-7a37e23494fbbee8ea8f476b"
+        },
+        "narration_exists": false
+      },
+      "casa-em-corte": {
+        "state": "FAILED",
+        "detail": "Speech fidelity requires correction",
+        "failure_stage": "speech_qa",
+        "content_failure": true,
+        "started_at": 1794870969.256334,
+        "finished_at": 1794871997.2249897,
+        "topic": "Como a cobertura leva esforços à fundação?",
+        "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-efc90897e71f4750c3856718",
+        "automation": {
+          "status": "FAILED",
+          "stage": "speech_qa",
+          "detail": "Speech fidelity requires correction",
+          "backend": "library",
+          "output_episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-efc90897e71f4750c3856718"
+        },
+        "narration_exists": true,
+        "duration": 107.50450099999999
+      },
+      "lente-aberta": {
+        "state": "NEEDS_RECONCILIATION",
+        "detail": "Remote AI request failed: Traceback (most recent call last):\n  File \"<string>\", line 9, in <module>\n  File \"/srv/projects/autoshorts/src/autoshorts/ai_openrouter.py\", line 110, in complete_free\n    with request('/chat/completions',payload,timeout=120) as res:\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/srv/projects/autoshorts/src/autoshorts/ai_openrouter.py\", line 38, in request\n    raise RuntimeError('Falha de rede: '+type(e.reason).__name__) from None\nRuntimeError: Falha de rede: OSError\n",
+        "failure_stage": null,
+        "content_failure": null,
+        "started_at": 1794867310.3095322,
+        "finished_at": 1794867627.3941126,
+        "topic": null
+      },
+      "grana-clara": {
+        "state": "BACKLOG",
+        "detail": null,
+        "failure_stage": null,
+        "content_failure": null,
+        "started_at": 1794870599.9757338,
+        "finished_at": 1794870601.3729985,
+        "topic": null
+      }
+    }
+  },
+  "processes": [
+    {
+      "pid": 206672,
+      "ppid": "1570",
+      "name": "systemd-inhibit"
+    },
+    {
+      "pid": 206679,
+      "ppid": "206672",
+      "name": "python"
+    },
+    {
+      "pid": 233157,
+      "ppid": "206679",
+      "name": "MainThread"
+    }
+  ]
+}

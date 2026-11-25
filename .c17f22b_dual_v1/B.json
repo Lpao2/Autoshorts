@@ -1,0 +1,76 @@
+{
+  "dependency": "d30ea232a9e52c4e94c72b60db9a8484e3cf5be621abc75da8d120448e611701",
+  "status": "BLOCKED",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f22b-ferro-dual-v1-M1",
+      "state": "SETTLED",
+      "reserved_micro_usd": 40000,
+      "actual_micro_usd": 17930
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-M2",
+      "state": "SETTLED",
+      "reserved_micro_usd": 99996,
+      "actual_micro_usd": 66471
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-A",
+      "state": "SETTLED",
+      "reserved_micro_usd": 39999,
+      "actual_micro_usd": 28848
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-B",
+      "state": "SETTLED",
+      "reserved_micro_usd": 39999,
+      "actual_micro_usd": 25523
+    }
+  ],
+  "model": "deepseek-v4-1-flash",
+  "max_output": 29616,
+  "limit_source": "catalogo; saldo livre",
+  "pricing": {
+    "input": "0.3",
+    "output": "1.2"
+  },
+  "schema_adapter": "plain_text_full_contract_v2",
+  "catalog_max_output": 262144,
+  "pending_preserved": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "video_id": "c17f20-bimetal-editorial-v1",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    },
+    {
+      "call_id": "c17f21c-ferro-direcao-v1-W",
+      "video_id": "c17f21c-ferro-direcao-v1",
+      "state": "UNCERTAIN",
+      "reserved_micro_usd": 2613552,
+      "actual_micro_usd": null
+    }
+  ],
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "3.77669545"
+  },
+  "available_after_pending_micro_usd": 592177,
+  "estimated_reservation_micro_usd": 39999,
+  "reservation_mode": "single_benchmark_with_fully_held_known_pending",
+  "elapsed_seconds": 76.19,
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"shots_by_id\": {\n    \"ferro_corte_lamina_duas_tiras\": {\n      \"camera\": {\n        \"from\": [0.66, 0.36, 0.62],\n        \"to\": [0.3, 0.23, 0.36],\n        \"look_from\": [0.0, 0.1, 0.0],\n        \"look_to\": [-0.01, 0.072, 0.0],\n        \"fov\": 40\n      },\n      \"gesture\": \"observar\",\n      \"changes\": [\n        {\n          \"id\": \"ferro_modelo\",\n          \"field\": \"opacity\",\n          \"values\": [0.12]\n        },\n        {\n          \"id\": \"tira_ferro\",\n          \"field\": \"glow\",\n          \"values\": [0.4]\n        },\n        {\n          \"id\": \"tira_latao\",\n          \"field\": \"glow\",\n          \"values\": [0.6]\n        }\n      ]\n    },\n    \"aquecimento_dilatacao_diferente\": {\n      \"camera\": {\n        \"from\": [0.2, 0.18, 0.52],\n        \"to\": [0.09, 0.14, 0.53],\n        \"look_from\": [0.01, 0.07, 0.0],\n        \"look_to\": [0.01, 0.069, 0.0],\n        \"fov\": 34\n      },\n      \"gesture\": \"inspecionar_eixo\",\n      \"changes\": [\n        {\n          \"id\": \"tira_ferro\",\n          \"field\": \"glow\",\n          \"values\": [1.1]\n        },\n        {\n          \"id\": \"tira_latao\",\n          \"field\": \"glow\",\n          \"values\": [1.6]\n        },\n        {\n          \"id\": \"calor_ponto_1\",\n          \"field\": \"visible\",\n          \"values\": [1]\n        },\n        {\n          \"id\": \"calor_ponto_2\",\n          \"field\": \"visible\",\n          \"values\": [1]\n        },\n        {\n          \"id\": \"calor_ponto_3\",\n          \"field\": \"visible\",\n          \"values\": [1]\n        },\n        {\n          \"id\": \"calor_ponto_2\",\n          \"field\": \"glow\",\n          \"values\": [2.2]\n        },\n        {\n          \"id\": \"seta_dilatacao_latao\",\n          \"field\": \"position\",\n          \"values\": [0.088, 0.0685, 0.0128]\n        },\n        {\n          \"id\": \"seta_dilatacao_latao\",\n          \"field\": \"visible\",\n          \"values\": [1]\n        },\n        {\n          \"id\": \"seta_dilatacao_latao\",\n          \"field\": \"scale\",\n          \"values\": [1.6, 1, 1]\n        },\n        {\n          \"id\": \"seta_dilatacao_ferro\",\n          \"field\": \"position\",\n          \"values\": [0.081, 0.0715, 0.0128]\n        },\n        {\n          \"id\": \"seta_dilatacao_ferro\",\n          \"field\": \"visible\",\n          \"values\": [1]\n        },\n        {\n          \"id\": \"seta_dilatacao_ferro\",\n          \"field\": \"scale\",\n          \"values\": [1.2, 1, 1]\n        },\n        {\n          \"id\": \"tira_latao\",\n          \"field\": \"scale\",\n          \"values\": [1.06, 1, 1]\n        }\n      ]\n    },\n    \"lamina_enverga_para_metal_menor\": {\n      \"camera\": {\n        \"from\": [0.3, 0.16, 0.42],\n        \"to\": [-0.1, 0.12, 0.46],\n        \"look_from\": [0.0, 0.075, 0.0],\n        \"look_to\": [0.0, 0.085, 0.0],\n        \"fov\": 35\n      },\n      \"gesture\": \"curiosidade\",\n      \"changes\": [\n        {\n          \"id\": \"tira_latao\",\n          \"field\": \"bend\",\n          \"values\": [0.6]\n        },\n        {\n          \"id\": \"tira_ferro\",\n          \"field\": \"bend\",\n          \"values\": [0.6]\n        },\n        {\n          \"id\": \"seta_dilatacao_latao\",\n          \"field\": \"opacity\",\n          \"values\": [0.4]\n        },\n        {\n          \"id\": \"seta_dilatacao_ferro\",\n          \"field\": \"opacity\",\n          \"values\": [0.4]\n        }\n      ]\n    }\n  }\n}",
+  "usage": {
+    "prompt_tokens": 4466,
+    "completion_tokens": 20152,
+    "total_tokens": 24618
+  },
+  "actual_micro_usd": 25523,
+  "error_type": "ValueError",
+  "error": "Plano combinado inválido"
+}

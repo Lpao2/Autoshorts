@@ -1,0 +1,399 @@
+[
+  {
+    "slug": "grana-clara",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao=[x,0,z] no solo\n    at options (<anonymous>:26382:139)\n    at Object.criar (<anonymous>:26392:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/grana-clara.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "eureca-rapida",
+    "status": "PASS",
+    "errors": [],
+    "renderer": "WebKit WebGL",
+    "coverage": [
+      {
+        "point": [
+          -0.19175282853534847,
+          -0.00299999970197673,
+          -8.758549270961169
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.446597500874961,
+          -0.00299999970197673,
+          -8.927699780843458
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.812767029659199,
+          -0.00299999970197673,
+          0.7080061488566036
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.013165124880242,
+          -0.00299999970197673,
+          0.6419942059999784
+        ],
+        "inside": true
+      }
+    ]
+  },
+  {
+    "slug": "lente-aberta",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:29742:144)\n    at Object.criar (<anonymous>:29752:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/lente-aberta.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "motor-aberto",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:31357:144)\n    at Object.criar (<anonymous>:31367:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/motor-aberto.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "energia-em-giro",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:29420:144)\n    at Object.criar (<anonymous>:29430:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/energia-em-giro.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "voo-por-dentro",
+    "status": "PASS",
+    "errors": [],
+    "renderer": "WebKit WebGL",
+    "coverage": [
+      {
+        "point": [
+          0.7124685135406428,
+          -0.00299999970197673,
+          -7.476780623765649
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          6.554946706687206,
+          -0.00299999970197673,
+          -7.652054969560098
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.7895589522356294,
+          -0.00299999970197673,
+          2.3324969792957875
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.069619100416367,
+          -0.00299999970197673,
+          2.264095174850344
+        ],
+        "inside": true
+      }
+    ]
+  },
+  {
+    "slug": "casa-em-corte",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:29254:144)\n    at Object.criar (<anonymous>:29264:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/casa-em-corte.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "campo-em-camadas",
+    "status": "PASS",
+    "errors": [],
+    "renderer": "WebKit WebGL",
+    "coverage": [
+      {
+        "point": [
+          -0.11164941688721708,
+          0.001999997615814486,
+          -8.84350634033523
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.670585112736542,
+          0.001999997615814042,
+          -9.016973376223927
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.9440234771702976,
+          0.001999997615814042,
+          0.8646246602427441
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          4.200573195044273,
+          0.001999997615814042,
+          0.7969281687065299
+        ],
+        "inside": true
+      }
+    ]
+  },
+  {
+    "slug": "fabrica-aberta",
+    "status": "PASS",
+    "errors": [],
+    "renderer": "WebKit WebGL",
+    "coverage": [
+      {
+        "point": [
+          1.1565225444270752,
+          -0.0030000023841858514,
+          -8.962300352760442
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          6.688646018088876,
+          -0.0030000023841858514,
+          -9.128264056970279
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.123277129202771,
+          -0.0030000023841858514,
+          0.325904599586214
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.282219593362524,
+          -0.0030000023841858514,
+          0.2611363256614272
+        ],
+        "inside": true
+      }
+    ]
+  },
+  {
+    "slug": "colheita-3d",
+    "status": "PASS",
+    "errors": [],
+    "renderer": "WebKit WebGL",
+    "coverage": [
+      {
+        "point": [
+          3.7406687974762747,
+          -0.0030000013411046744,
+          -6.360871568184461
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          9.536086261706494,
+          -0.0030000013411046744,
+          -6.534734092111421
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.801028426600621,
+          -0.0030000013411046744,
+          3.3693930306548383
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          8.06272285924093,
+          -0.0030000013411046744,
+          3.301542197675608
+        ],
+        "inside": true
+      }
+    ]
+  },
+  {
+    "slug": "prato-limpo",
+    "status": "PASS",
+    "errors": [],
+    "renderer": "WebKit WebGL",
+    "coverage": [
+      {
+        "point": [
+          1.2571697845079668,
+          -0.0029999992549418764,
+          -7.79680377063487
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          6.495287920069748,
+          -0.0029999992549418764,
+          -7.953947314701706
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.119400970735221,
+          -0.0029999992549418764,
+          0.9977784615469014
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.163606189398601,
+          -0.0029999992549418764,
+          0.9364523049870055
+        ],
+        "inside": true
+      }
+    ]
+  },
+  {
+    "slug": "do-fundo-da-terra",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:30633:144)\n    at Object.criar (<anonymous>:30643:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/do-fundo-da-terra.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "estrutura-viva",
+    "status": "PASS",
+    "errors": [],
+    "renderer": "WebKit WebGL",
+    "coverage": [
+      {
+        "point": [
+          0.9813906740407026,
+          -0.0030000013411046744,
+          -7.257581003672905
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          6.536362997125511,
+          -0.0030000013411046744,
+          -7.424230173365431
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.9562683745735745,
+          -0.0030000013411046744,
+          2.0689862154193497
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.124127731407791,
+          -0.0030000013411046744,
+          2.003950434714328
+        ],
+        "inside": true
+      }
+    ]
+  },
+  {
+    "slug": "canos-e-fluxos",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:29254:144)\n    at Object.criar (<anonymous>:29264:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/canos-e-fluxos.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "cidade-por-dentro",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:29254:144)\n    at Object.criar (<anonymous>:29264:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/cidade-por-dentro.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "cronosfera",
+    "status": "PASS",
+    "errors": [],
+    "renderer": "WebKit WebGL",
+    "coverage": [
+      {
+        "point": [
+          0.07795328749087105,
+          -0.00299999970197673,
+          -8.000916089820358
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          5.284564043859568,
+          -0.00299999970197673,
+          -8.157114412511401
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          1.9289831180764283,
+          -0.002999999701976952,
+          0.7407665646766519
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.9608924038673443,
+          -0.00299999970197673,
+          0.6798092861029295
+        ],
+        "inside": true
+      }
+    ]
+  },
+  {
+    "slug": "fabrica-em-movimento",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:31540:144)\n    at Object.criar (<anonymous>:31550:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/fabrica-em-movimento.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "biomecanica-em-foco",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:32276:144)\n    at Object.criar (<anonymous>:32286:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/biomecanica-em-foco.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  },
+  {
+    "slug": "tropa-pixel",
+    "status": "FAILED",
+    "errors": [
+      "page.evaluate: RangeError: posicao deve ser [x,0,z]\n    at validate (<anonymous>:31357:144)\n    at Object.criar (<anonymous>:31367:11)\n    at Object.montar (/home/lpao/Documents/ChatGPT/Autoshorts/reports/c17f28-runtime-plans/tropa-pixel.js:44:87)\n    at eval (eval at evaluate (:370:30), <anonymous>:1:425)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)"
+    ]
+  }
+]

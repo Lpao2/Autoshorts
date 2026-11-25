@@ -1,0 +1,15 @@
+{
+  "tests": 131,
+  "dense_frames": 151,
+  "dense_failures": 0,
+  "video": "/home/lpao/Desktop/maquina-preguica-3d/videos/lab-rewind-main-integration-20261110/video.mp4",
+  "sha256": "42c3197968522a47014316ea40781c69d433c7440388fff0e23948903eb7714e",
+  "width": 1080,
+  "height": 1920,
+  "duration": 43.382,
+  "native_render_frames_seconds": 67,
+  "audio_retry_unchanged": true,
+  "source_samples_outside_rewinds_unchanged": true,
+  "native_legacy_review_warnings": 24,
+  "production_delivery_attempted": false
+}

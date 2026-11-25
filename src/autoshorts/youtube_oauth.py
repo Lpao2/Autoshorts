@@ -182,13 +182,18 @@ class YouTubeConnectionService:
         )
         if conflict and conflict.publishing_channel_id != channel.channel_id:
             raise ValueError(
-                "Este YouTube Channel ID já está vinculado a outro canal de "
-                "publicação."
+                "Este YouTube Channel ID já está vinculado a outro canal de publicação."
             )
         previous = self.state_store.get_channel_binding(channel.channel_id)
-        previous_payload = (
-            self.credential_store.read(previous.credential_ref) if previous else None
-        )
+        try:
+            previous_payload = (
+                self.credential_store.read(previous.credential_ref)
+                if previous
+                else None
+            )
+        except FileNotFoundError:
+            # A disconnected/imported binding can legitimately have no token yet.
+            previous_payload = None
         credential_ref = self.credential_store.write(
             channel.channel_id, pending.credential_payload
         )
@@ -244,7 +249,23 @@ class YouTubeConnectionService:
             actual = self.backend.identify_channel(credentials)
         except OAuthCredentialError:
             raise
-        except Exception:
+        except Exception as exc:
+            message = str(exc).lower()
+            if not isinstance(exc, (FileNotFoundError, ValueError)) and not any(
+                marker in message
+                for marker in (
+                    "invalid_grant",
+                    "credential revoked",
+                    "token has been revoked",
+                    "token has been expired or revoked",
+                    "invalid credentials",
+                )
+            ):
+                # Transport/quota/server failures do not prove revocation. Keep the
+                # binding, but fail this operation without exposing raw errors.
+                raise OAuthCredentialError(
+                    "OAuth verification unavailable; try again later."
+                ) from None
             self._mark_invalid(binding, "REVOKED")
             raise OAuthCredentialError("OAuth credential revoked or invalid.") from None
         if actual.channel_id != binding.youtube_channel_id:
@@ -293,9 +314,7 @@ class YouTubeConnectionService:
                     return channel
         raise KeyError(f"Publishing channel not found: {publishing_channel_id}")
 
-    def _mark_invalid(
-        self, binding: ChannelCredentialBinding, status: str
-    ) -> None:
+    def _mark_invalid(self, binding: ChannelCredentialBinding, status: str) -> None:
         self.state_store.save_channel_binding(replace(binding, status=status))
 
     @staticmethod

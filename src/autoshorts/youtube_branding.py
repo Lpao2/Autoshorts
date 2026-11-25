@@ -2,9 +2,12 @@
 
 from __future__ import annotations
 
+import difflib
 import hashlib
 import json
 import mimetypes
+import time
+import unicodedata
 from copy import deepcopy
 from dataclasses import dataclass, replace
 from pathlib import Path
@@ -107,6 +110,117 @@ class BannerApplyResult:
     banner_active: bool
 
 
+class BrandingValidationPending(RuntimeError):
+    """A completed/uncertain write needs reconciliation; never implies reupload."""
+
+
+def description_comparison(expected, actual):
+    def normalize(value):
+        if not isinstance(value, str):
+            return None
+        value = (
+            unicodedata.normalize("NFC", value)
+            .replace("\r\n", "\n")
+            .replace("\r", "\n")
+        )
+        return "\n".join(line.rstrip(" \t") for line in value.split("\n")).strip()
+
+    return dict(
+        exact_match=expected == actual,
+        matches=normalize(expected) is not None
+        and normalize(expected) == normalize(actual),
+        expected_chars=len(expected) if isinstance(expected, str) else None,
+        actual_chars=len(actual) if isinstance(actual, str) else None,
+        expected_sha256=hashlib.sha256(expected.encode()).hexdigest()
+        if isinstance(expected, str)
+        else None,
+        actual_sha256=hashlib.sha256(actual.encode()).hexdigest()
+        if isinstance(actual, str)
+        else None,
+        diff="\n".join(
+            difflib.unified_diff(
+                (expected or "").splitlines(),
+                (actual or "").splitlines(),
+                fromfile="expected",
+                tofile="actual",
+            )
+        )[:4000],
+    )
+
+
+def observe_branding(
+    backend,
+    credentials,
+    channel_id,
+    description,
+    banner_url,
+    *,
+    attempts=4,
+    delays=(1, 2, 4),
+    sleep=None,
+    allow_no_description=False,
+):
+    """Bounded GETs only; normalize presentation, never words/numbers/accents."""
+    if not allow_no_description and (
+        not isinstance(description, str) or not description.strip()
+    ):
+        raise ValueError("Expected description is required")
+    if not 1 <= attempts <= 5:
+        raise ValueError("Invalid read attempt count")
+    sleep = sleep or time.sleep
+    observations = []
+    remote = None
+    for attempt in range(attempts):
+        if attempt:
+            sleep(delays[min(attempt - 1, len(delays) - 1)] if delays else 0)
+        try:
+            current = backend.get_channel(credentials)
+            if current.get("id") != channel_id:
+                raise ValueError("Read returned another channel ID")
+            remote = current
+            comparison = description_comparison(
+                description,
+                current.get("brandingSettings", {})
+                .get("channel", {})
+                .get("description"),
+            )
+            if allow_no_description and description is None:
+                comparison["matches"] = True
+            banner = _banner_matches(current, banner_url)
+            observations.append(
+                dict(attempt=attempt + 1, description=comparison, banner_matches=banner)
+            )
+            if comparison["matches"] and banner:
+                return dict(
+                    passed=True,
+                    remote=current,
+                    observations=observations,
+                    description=comparison,
+                    banner_matches=True,
+                )
+        except ValueError:
+            raise
+        except Exception as error:
+            observations.append(
+                dict(attempt=attempt + 1, read_error=type(error).__name__)
+            )
+    comparison = description_comparison(
+        description,
+        (remote or {})
+        .get("brandingSettings", {})
+        .get("channel", {})
+        .get("description"),
+    )
+    return dict(
+        passed=False,
+        remote=remote,
+        observations=observations,
+        description=comparison,
+        banner_matches=_banner_matches(remote or {}, banner_url),
+        read_uncertain=bool(observations[-1].get("read_error")),
+    )
+
+
 class YouTubeBrandingBackend(Protocol):
     def get_channel(self, credentials: object) -> dict[str, Any]: ...
     def upload_banner(self, credentials: object, path: Path) -> str: ...
@@ -164,9 +278,7 @@ class GoogleYouTubeBrandingBackend:
             .execute()
         )
 
-    def set_watermark(
-        self, credentials: object, channel_id: str, path: Path
-    ) -> object:
+    def set_watermark(self, credentials: object, channel_id: str, path: Path) -> object:
         from googleapiclient.http import MediaFileUpload
 
         request = (
@@ -193,6 +305,7 @@ class YouTubeBrandingService:
         *,
         connection_service: YouTubeConnectionService | None = None,
         backend: YouTubeBrandingBackend | None = None,
+        allow_paused_branding: bool = False,
     ) -> None:
         self.config = config
         self.state_store = state_store
@@ -201,6 +314,7 @@ class YouTubeBrandingService:
             config, state_store, credential_store
         )
         self.backend = backend or GoogleYouTubeBrandingBackend()
+        self.allow_paused_branding = allow_paused_branding
 
     def dry_run(self, publishing_channel_id: str) -> ChannelBrandingPlan:
         channel = self._channel(publishing_channel_id)
@@ -275,9 +389,7 @@ class YouTubeBrandingService:
         current = after.get("brandingSettings", {}).get("channel", {})
         if current.get("description") != plan.description:
             raise RuntimeError("Remote validation failed for channel description.")
-        if not _language_matches(
-            plan.default_language, current.get("defaultLanguage")
-        ):
+        if not _language_matches(plan.default_language, current.get("defaultLanguage")):
             raise RuntimeError("Remote validation failed for channel language.")
         if current.get("country") != plan.country:
             raise RuntimeError("Remote validation failed for channel country.")
@@ -315,6 +427,33 @@ class YouTubeBrandingService:
 
     def apply_banner_only(self, publishing_channel_id: str) -> BannerApplyResult:
         """Apply only the latest valid banner and preserve all other settings."""
+        return self._apply_banner(publishing_channel_id)
+
+    def apply_banner_and_description(
+        self, publishing_channel_id, description, *, banner_url=None, checkpoint=None
+    ):
+        if (
+            not isinstance(description, str)
+            or not description.strip()
+            or len(description) > 1000
+        ):
+            raise ValueError("Channel description must contain 1..1000 characters")
+        return self._apply_banner(
+            publishing_channel_id,
+            description=description,
+            banner_url=banner_url,
+            checkpoint=checkpoint,
+        )
+
+    def _apply_banner(
+        self,
+        publishing_channel_id,
+        *,
+        description=None,
+        banner_url=None,
+        checkpoint=None,
+    ):
+        checkpoint = checkpoint or (lambda stage, values: None)
         channel = self._channel(publishing_channel_id)
         kit = self.state_store.get_approved_brand_kit(channel.channel_id)
         brand_plan_id = channel.brand_plan_id or (
@@ -341,12 +480,43 @@ class YouTubeBrandingService:
         before = self.backend.get_channel(credentials)
         if before.get("id") != target_id:
             raise ValueError("Authenticated channel ID does not match target.")
+        if banner_url:
+            assessment = observe_branding(
+                self.backend,
+                credentials,
+                target_id,
+                description,
+                banner_url,
+                allow_no_description=description is None,
+            )
+            if assessment["passed"]:
+                checkpoint(
+                    "API_VERIFIED",
+                    dict(
+                        banner_url=banner_url,
+                        remote=assessment["remote"],
+                        validation=assessment,
+                        skipped_existing_update=True,
+                    ),
+                )
+                return BannerApplyResult(
+                    publishing_channel_id, target_id, banner, assessment["remote"], True
+                )
+            before = assessment["remote"] or before
         immutable_before = _immutable_channel_identity(before)
-        banner_url = self.backend.upload_banner(credentials, banner.file_path)
+        old_image = before.get("brandingSettings", {}).get("image", {})
+        if banner_url is None:
+            checkpoint("UPLOAD_STARTED", {})
+            banner_url = self.backend.upload_banner(credentials, banner.file_path)
+            checkpoint("BANNER_UPLOADED", {"banner_url": banner_url})
         after_upload = self.backend.get_channel(credentials)
         if after_upload.get("id") != target_id:
             raise RuntimeError("Remote validation returned the wrong channel.")
-        if _active_banner(after_upload):
+        activated = _banner_matches(after_upload, banner_url) or (
+            _active_banner(after_upload)
+            and after_upload.get("brandingSettings", {}).get("image", {}) != old_image
+        )
+        if activated and description is None:
             return BannerApplyResult(
                 publishing_channel_id,
                 target_id,
@@ -361,16 +531,52 @@ class YouTubeBrandingService:
         # YouTube requires channel.title in channels.update even when the title is
         # unchanged. Echo the exact remote value; this flow never renames channels.
         branding.setdefault("channel", {})["title"] = remote_title
-        branding["image"] = {"bannerExternalUrl": banner_url}
+        if description is not None:
+            branding["channel"]["description"] = description
+        # Some accounts activate the uploaded banner immediately. Their API rejects
+        # the deprecated image property, so only update the channel fields then.
+        if not activated:
+            branding["image"] = {"bannerExternalUrl": banner_url}
+        checkpoint("UPDATE_STARTED", {"banner_url": banner_url})
         self.backend.update_branding(credentials, target_id, branding)
-        after = self.backend.get_channel(credentials)
-        if after.get("id") != target_id:
-            raise RuntimeError("Remote validation returned the wrong channel.")
+        assessment = observe_branding(
+            self.backend,
+            credentials,
+            target_id,
+            description,
+            banner_url,
+            allow_no_description=description is None,
+        )
+        after = assessment["remote"]
+        if not assessment["passed"]:
+            checkpoint(
+                "NEEDS_RECONCILIATION",
+                dict(
+                    banner_url=banner_url,
+                    validation=assessment,
+                    remote=after,
+                    api_verified=False,
+                    next_safe_action="READ_RECONCILIATION",
+                ),
+            )
+            raise BrandingValidationPending(
+                "Branding validation remains uncertain/divergent after bounded reads"
+            )
         if _immutable_channel_identity(after) != immutable_before:
+            checkpoint(
+                "NEEDS_RECONCILIATION",
+                dict(
+                    banner_url=banner_url,
+                    remote=after,
+                    api_verified=False,
+                    divergent_field="channel_identity",
+                ),
+            )
             raise RuntimeError("Remote validation found changed channel identity.")
-        active = _active_banner(after)
-        if not active:
-            raise RuntimeError("Remote validation did not confirm an active banner.")
+        checkpoint(
+            "API_VERIFIED",
+            {"banner_url": banner_url, "remote": after, "validation": assessment},
+        )
         return BannerApplyResult(
             publishing_channel_id,
             target_id,
@@ -389,7 +595,7 @@ class YouTubeBrandingService:
             ),
             None,
         )
-        if channel is None or not channel.enabled:
+        if channel is None or (not channel.enabled and not self.allow_paused_branding):
             raise ValueError("Publishing channel is missing or disabled.")
         return channel
 
@@ -515,3 +721,18 @@ def _stable_thumbnail_identity(value: object) -> object:
         parts = urlsplit(thumbnail["url"])
         thumbnail["url"] = urlunsplit((parts.scheme, parts.netloc, parts.path, "", ""))
     return result
+
+
+def _banner_matches(remote, url):
+    if not url:
+        return False
+
+    def key(value):
+        parts = urlsplit(value)
+        return parts.netloc, parts.path.split("=", 1)[0]
+
+    expected = key(url)
+    return any(
+        isinstance(value, str) and key(value) == expected
+        for value in remote.get("brandingSettings", {}).get("image", {}).values()
+    )

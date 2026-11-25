@@ -1,0 +1,17 @@
+{
+  "id": "gen-1794948441-8LbHCKPlTsnCk1mDWGbP",
+  "model": "baidu/ernie-5.5-flash-preview:free",
+  "provider": "Baidu",
+  "finish_reason": "stop",
+  "content": "{\n  \"topic\": \"Como o botão de uma caneta retrátil trava a ponta para escrever e depois a recolhe?\",\n  \"model_id\": \"mp-m02099-escrita-v1.js@764ae5f8ba03c3c0bcf7f6534949bda0a0efdc6a2410e9ac1d3a3cfc03cc1d1d\",\n  \"reason\": \"O recurso de escrita inclui botão, came, mola, refil e esfera, permitindo mostrar em 3D a sequência de acionamento, retenção e retorno da ponta de uma caneta retrátil.\"\n}",
+  "usage": {
+    "prompt_tokens": 5861,
+    "completion_tokens": 1743,
+    "total_tokens": 7604,
+    "cost": 0
+  },
+  "cost_confirmed_zero": true,
+  "events": 14,
+  "elapsed_seconds": 7.18,
+  "requested_model": "baidu/ernie-5.5-flash-preview:free"
+}

@@ -1,0 +1,562 @@
+{
+  "schema": "autoshorts.library-selection.v1",
+  "channel": "motor-aberto",
+  "topic": "diferencial carro oficina automotiva",
+  "mode": "exploration",
+  "executable": false,
+  "production_registry": "shared_visual_assets.available",
+  "existing_runtime_candidates": [
+    {
+      "assignment_id": "C10-P1",
+      "package_id": "mp-motor-v1",
+      "package_name": "motor-de-combustao-em-corte",
+      "namespace": "K.MPMotorV1",
+      "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+      "category": "cenarios-mecanismos",
+      "status": "RUNTIME_PASS",
+      "score": 1
+    },
+    {
+      "assignment_id": "C10-P2",
+      "package_id": "mp-transmissao-v1",
+      "package_name": "transmissao-e-diferencial",
+      "namespace": "K.MPTransmissaoV1",
+      "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+      "category": "cenarios-mecanismos",
+      "status": "RUNTIME_PASS",
+      "score": 1
+    },
+    {
+      "assignment_id": "C10-P3",
+      "package_id": "mp-motor-eletrico-v1",
+      "package_name": "motor-eletrico-seccionado",
+      "namespace": "K.MPMotorEletricoV1",
+      "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+      "category": "cenarios-mecanismos",
+      "status": "RUNTIME_PASS",
+      "score": 1
+    },
+    {
+      "assignment_id": "L02-I32",
+      "package_id": "caminho-aberto-bloqueado-v1",
+      "package_name": "caminho-aberto-bloqueado-v1",
+      "namespace": "K.MPCaminhoAbertoBloqueadoV1",
+      "channel_id": null,
+      "category": "causa-efeito",
+      "status": "RUNTIME_PASS",
+      "score": 1
+    }
+  ],
+  "resources": [
+    {
+      "id": "mp-m02-diferenciais-v1.js@bb9d46bf50496a5117baf1e7b1833f19323cc73e92f64c9514f6a0af5a8c1453",
+      "filename": "mp-m02-diferenciais-v1.js",
+      "sha256": "bb9d46bf50496a5117baf1e7b1833f19323cc73e92f64c9514f6a0af5a8c1453",
+      "namespaces": [
+        "MPM02DiferenciaisV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [
+        [
+          {
+            "namespace": "K.MPM02EngrenagensV1",
+            "version": "1.0.0",
+            "file": "dependencias/mp-m02-engrenagens-v1.js",
+            "sha256": "584739cde2d1b4e1ee237fc589945c7902283f4ec2f46b5f21e8e61bd9358e5e",
+            "install": "explicit_optional_no_overwrite"
+          }
+        ]
+      ],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!02-M02-Mecanismos-e-sistemas/M02_018_diferenciais.zip!M02_018_diferenciais/catalogo/manifest.json",
+          "entry_hash": "PASS",
+          "declared": {
+            "package_id": "mp-m02-diferenciais-v1",
+            "title": "Transmissões diferenciais Cozy 3D",
+            "version": "1.0.0",
+            "status": "candidate_pending_runtime_and_library_audit",
+            "tags": [
+              "diferencial aberto",
+              "diferencial bloqueável",
+              "satélites",
+              "semieixos",
+              "curvas",
+              "transmissão",
+              "planetárias laterais"
+            ],
+            "public_api": {
+              "factories": [
+                "criar",
+                "criarAberto",
+                "criarBloqueavel"
+              ],
+              "helpers": [
+                "dimensoes",
+                "cinematica"
+              ],
+              "controller": [
+                "g",
+                "pecas",
+                "dimensoes",
+                "pontos",
+                "ponto",
+                "atualizar",
+                "estado",
+                "descartar"
+              ]
+            },
+            "limits": [
+              "entrada direta pelo porta; sem coroa/pinhão hipóide",
+              "cinemática ideal; sem torque, aderência de pneus, dinâmica de bloqueio",
+              "perfil cônico aproximado; sem verificação de colisões 3D",
+              "auditoria da biblioteca mãe e render pendentes"
+            ],
+            "parts": {
+              "aberto": [
+                "planetariaDireita",
+                "planetariaEsquerda",
+                "satelite1",
+                "satelite2",
+                "semiEixoDireito",
+                "semiEixoEsquerdo",
+                "pinoSatelites",
+                "tampaDireita",
+                "tampaEsquerda",
+                "janelaFrontal",
+                "janelaTraseira",
+                "flangeEntrada"
+              ],
+              "bloqueavel_adiciona": [
+                "flangeBloqueio",
+                "guiaBloqueio",
+                "pinoBloqueio"
+              ]
+            },
+            "points": [
+              "centro",
+              "entrada",
+              "direita",
+              "esquerda",
+              "contato",
+              "apoio"
+            ],
+            "states": [
+              "normal",
+              "bloqueado (somente bloqueável)",
+              "travado"
+            ],
+            "modes": [
+              "manual",
+              "reta",
+              "curva",
+              "esquerdaParada",
+              "direitaParada"
+            ],
+            "views": [
+              "montado",
+              "corte",
+              "transparente"
+            ],
+            "units": "m",
+            "axis_up": "Y"
+          }
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "mp-oficina-automotiva-v1.js@39892056010635f1e179eaf1b8c8690b5f44d8829b1621e171a64d1c329027ce",
+      "filename": "mp-oficina-automotiva-v1.js",
+      "sha256": "39892056010635f1e179eaf1b8c8690b5f44d8829b1621e171a64d1c329027ce",
+      "namespaces": [
+        "MPOficinaAutomotivaV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [
+        [
+          "K.MPParedesV1",
+          "K.MPAmbientesInternosV1",
+          "K.MPDecoracaoV1"
+        ]
+      ],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B12-oficina-automotiva-v1.zip!B12-oficina-automotiva-v1/manifest.json",
+          "entry_hash": "PASS",
+          "declared": {
+            "id": "M01-B12",
+            "title": "Oficina automotiva",
+            "version": "1.0.0-rc.1",
+            "status": "candidate_unapproved"
+          }
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "mp-oficina-mecanica-v2.js@dc62304ec06de7b0e681f91ea3dff70efc325a1e1a92899a21b9f7b02951475f",
+      "filename": "mp-oficina-mecanica-v2.js",
+      "sha256": "dc62304ec06de7b0e681f91ea3dff70efc325a1e1a92899a21b9f7b02951475f",
+      "namespaces": [
+        "MPOficinaV2"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [
+        [
+          "K.MPParedesV1",
+          "K.MPAmbientesInternosV1",
+          "K.MPDecoracaoV1"
+        ]
+      ],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B11-oficina-mecanica-v2.zip!B11-oficina-mecanica-v2/manifest.json",
+          "entry_hash": "PASS",
+          "declared": {
+            "id": "M01-B11",
+            "title": "Oficina mecânica completa",
+            "version": "2.0.0-rc.1",
+            "status": "candidate_unapproved"
+          }
+        }
+      ],
+      "score": 2
+    },
+    {
+      "id": "autoshorts-cozy-workshop-lighting-v1.js@b116b7adee687392d1d632a4989cd129bf4fbfbbb479787d308b71dbe1504b2c",
+      "filename": "autoshorts-cozy-workshop-lighting-v1.js",
+      "sha256": "b116b7adee687392d1d632a4989cd129bf4fbfbbb479787d308b71dbe1504b2c",
+      "namespaces": [
+        "cozyWorkshopLightingV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [],
+      "manifest_claims": [],
+      "score": 1
+    },
+    {
+      "id": "autoshorts-wide-framing-guard-v1.js@454c9287da93095c7fe4efb04261e3cf2f6eb65e82e1d214291a9e34893cf1e7",
+      "filename": "autoshorts-wide-framing-guard-v1.js",
+      "sha256": "454c9287da93095c7fe4efb04261e3cf2f6eb65e82e1d214291a9e34893cf1e7",
+      "namespaces": [
+        "wideFramingGuardV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [],
+      "manifest_claims": [],
+      "score": 1
+    },
+    {
+      "id": "mp-ambientes-internos-v1.js@b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192",
+      "filename": "mp-ambientes-internos-v1.js",
+      "sha256": "b1e4551401232e82cd26b1c7923c9d0d22b649af1bf98185741765cfbc0aa192",
+      "namespaces": [
+        "MPAmbientesInternosV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [
+        []
+      ],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A08-ambientes-internos-v1.zip!A08-ambientes-internos-v1/manifest.json",
+          "entry_hash": "NOT_DECLARED_OR_UNSUPPORTED",
+          "declared": {
+            "id": "M01-A08",
+            "version": "1.0.0-rc.1",
+            "status": "candidate_pending_library_audit_and_webgl"
+          }
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "mp-cozy-mecanica-automotiva-direcao-v1.js@c242e3b80944a8b2ed8ef6c34b78a09da595200956f896b04ba9ca4d302514e4",
+      "filename": "mp-cozy-mecanica-automotiva-direcao-v1.js",
+      "sha256": "c242e3b80944a8b2ed8ef6c34b78a09da595200956f896b04ba9ca4d302514e4",
+      "namespaces": [
+        "MPCozyMecanicaAutomotivaDirecaoV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [],
+      "manifest_claims": [],
+      "score": 1
+    },
+    {
+      "id": "mp-decoracao-contextual-v1.js@747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3",
+      "filename": "mp-decoracao-contextual-v1.js",
+      "sha256": "747d17b43910727eb664a1336d2c9ff3e2f001a7bedd92a18417d82cd51b1de3",
+      "namespaces": [
+        "MPDecoracaoV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [
+        []
+      ],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A10-decoracao-contextual-v1.zip!A10-decoracao-contextual-v1/manifest.json",
+          "entry_hash": "NOT_DECLARED_OR_UNSUPPORTED",
+          "declared": {
+            "id": "M01-A10",
+            "version": "1.0.0-rc.1",
+            "status": "candidate_pending_library_audit_and_webgl"
+          }
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "mp-ferramentas-oficina-v1.js@0dc4b0bb4dece9f1b1b983c8464f96a81e74ca7b827aa4f81409aa96ae0db7cf",
+      "filename": "mp-ferramentas-oficina-v1.js",
+      "sha256": "0dc4b0bb4dece9f1b1b983c8464f96a81e74ca7b827aa4f81409aa96ae0db7cf",
+      "namespaces": [
+        "MPFerramentasOficinaV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!01-M01-Cenarios-e-ambientes/E-Elementos-modulares/E66-ferramentas-oficina-v1.zip!E66-ferramentas-oficina-v1/manifesto.json",
+          "entry_hash": "NOT_DECLARED_OR_UNSUPPORTED",
+          "declared": {
+            "id": "M01-E66",
+            "version": "1.0.0-rc.1",
+            "status": "candidato"
+          }
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "mp-m02-baterias-v1.js@53ce23dfc04510009321514c89189c7b7ce3957209ea4000dda03e25d3f086ba",
+      "filename": "mp-m02-baterias-v1.js",
+      "sha256": "53ce23dfc04510009321514c89189c7b7ce3957209ea4000dda03e25d3f086ba",
+      "namespaces": [
+        "MPM02BateriasV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [
+        []
+      ],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!02-M02-Mecanismos-e-sistemas/M02_037_pilhas_baterias.zip!catalogo/manifest.json",
+          "entry_hash": "PASS",
+          "declared": {
+            "package_id": "mp-m02-baterias-v1",
+            "title": "Pilhas e baterias",
+            "version": "1.0.0",
+            "status": "candidate_pending_runtime_and_library_audit",
+            "public_api": {
+              "factories": [
+                "criar",
+                "criarAA",
+                "criarLiIon",
+                "criar9V",
+                "criarPack"
+              ],
+              "helpers": [
+                "modelo",
+                "pose",
+                "setor",
+                "layout"
+              ],
+              "controller": [
+                "g",
+                "pecas",
+                "dimensoes",
+                "pontos",
+                "ponto",
+                "portas",
+                "porta",
+                "atualizar",
+                "estado",
+                "descartar"
+              ]
+            },
+            "limits": [
+              "OCV linear hipotética, células idênticas, desconexão ideal nos limites",
+              "carga por corrente prescrita não CC/CV; sem BMS ou modelo térmico",
+              "camadas e conexões esquemáticas; WebGL, colisões e auditoria pendentes"
+            ],
+            "states": [
+              "normal",
+              "aberto",
+              "curto",
+              "degradada",
+              "desmontado"
+            ],
+            "modes": [
+              "descarga",
+              "carga",
+              "repouso"
+            ],
+            "views": [
+              "montado",
+              "corte",
+              "transparente",
+              "isolado"
+            ],
+            "units": "SI; capacidade em Ah",
+            "axis_up": "Y"
+          }
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "mp-m02-capacitores-v1.js@60f99bdec54f47c60e0527965ceedf2f3f0af06cf6369044aa81b32e08770338",
+      "filename": "mp-m02-capacitores-v1.js",
+      "sha256": "60f99bdec54f47c60e0527965ceedf2f3f0af06cf6369044aa81b32e08770338",
+      "namespaces": [
+        "MPM02CapacitoresV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [
+        []
+      ],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!02-M02-Mecanismos-e-sistemas/M02_039_capacitores.zip!catalogo/manifest.json",
+          "entry_hash": "PASS",
+          "declared": {
+            "package_id": "mp-m02-capacitores-v1",
+            "title": "Capacitores",
+            "version": "1.0.0",
+            "status": "candidate_pending_runtime_and_library_audit",
+            "public_api": {
+              "factories": [
+                "criar",
+                "criarEletrolitico",
+                "criarCeramico",
+                "criarFilme",
+                "criarVariavel"
+              ],
+              "helpers": [
+                "modelo",
+                "pose",
+                "equivalente"
+              ],
+              "controller": [
+                "g",
+                "pecas",
+                "dimensoes",
+                "pontos",
+                "ponto",
+                "portas",
+                "porta",
+                "atualizar",
+                "estado",
+                "descartar"
+              ]
+            },
+            "limits": [
+              "RC com ESR e fuga, parâmetros constantes por avaliação",
+              "camadas e placas didáticas; sem campos reais ou simulação eletroquímica",
+              "runtime, WebGL, colisões e auditoria integral pendentes"
+            ],
+            "states": [
+              "normal",
+              "aberto",
+              "curto",
+              "fuga",
+              "desmontado"
+            ],
+            "modes": [
+              "carga",
+              "descarga",
+              "repouso"
+            ],
+            "views": [
+              "montado",
+              "corte",
+              "transparente",
+              "isolado"
+            ],
+            "units": "SI: F, V, Ω, C, J, s",
+            "axis_up": "Y"
+          }
+        }
+      ],
+      "score": 1
+    },
+    {
+      "id": "mp-m02-combustao-v1.js@57552aecbba1328d9e8f069c8e732b26aed7efefbd847ff61506c4d257bc2568",
+      "filename": "mp-m02-combustao-v1.js",
+      "sha256": "57552aecbba1328d9e8f069c8e732b26aed7efefbd847ff61506c4d257bc2568",
+      "namespaces": [
+        "MPM02CombustaoV1"
+      ],
+      "status": "CANDIDATE_STATIC_ONLY",
+      "comparison": "new_name",
+      "namespace_conflicts": [],
+      "declared_dependencies": [
+        []
+      ],
+      "manifest_claims": [
+        {
+          "source": "Biblioteca_Autoshorts_Maquina_Preguica.zip!02-M02-Mecanismos-e-sistemas/M02_059_motor_combustao.zip!catalogo/manifest.json",
+          "entry_hash": "PASS",
+          "declared": {
+            "package_id": "mp-m02-combustao-v1",
+            "title": "Motor de combustão interna",
+            "version": "1.0.0",
+            "status": "candidate_pending_runtime",
+            "public_api": [
+              "criar",
+              "criarMonocilindrico",
+              "criarQuatroCilindros",
+              "modelo",
+              "pose",
+              "simular"
+            ],
+            "limits": [
+              "educational only",
+              "polytropic pressure model",
+              "prescribed rpm",
+              "schematic geometry and valve timing"
+            ],
+            "states": [
+              "normal",
+              "semIgnicao",
+              "travado"
+            ],
+            "views": [
+              "montado",
+              "corte",
+              "transparente",
+              "isolado"
+            ],
+            "units": "m",
+            "axis_up": "Y"
+          }
+        }
+      ],
+      "score": 1
+    }
+  ]
+}

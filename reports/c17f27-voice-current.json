@@ -1,0 +1,12 @@
+{
+  "motor": "chatterbox",
+  "id": "engenharia-alex-sintetica-v1",
+  "seed": 42,
+  "modelo": "chatterbox-ptbr-v03",
+  "versaoModelo": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff",
+  "referencia": "engenharia-alex-sintetica-v1",
+  "acelerar": 1,
+  "limiteAceleracao": 1,
+  "velocidade": 1,
+  "voiceDirector": "voice-director-ptbr-v0.5"
+}

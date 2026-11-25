@@ -1,0 +1,74 @@
+{
+  "assignment_id": "C15-P3",
+  "category": "cenarios-mecanismos",
+  "channel_id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+  "channel_slug": "fabrica-aberta",
+  "contract_files": [
+    {
+      "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C15-fabrica-aberta/P03-injecao-e-extrusao/canal/pecas/MP-INJECAO-E-EXTRUSAO-V1.md",
+      "sha256": "6f6c5d31a4953d8bb82fea5442f39134bee508367af862321b1ef704cfae0d4f"
+    },
+    {
+      "path": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C15-fabrica-aberta/P03-injecao-e-extrusao/videos/injecao-e-extrusao-pacote-v1-demo/cena.js",
+      "sha256": "bfe40e19b484c8acaf494ee1d7808febaf78811c8c31263d6cd6a582011acb99"
+    }
+  ],
+  "demos": [
+    "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C15-fabrica-aberta/P03-injecao-e-extrusao/videos/injecao-e-extrusao-pacote-v1-demo/cena.js"
+  ],
+  "dependencies": [
+    "window.THREE (0.160.0)",
+    "window.K (Máquina Preguiça 3D)"
+  ],
+  "deterministic": true,
+  "errors": [],
+  "extensions": [
+    {
+      "name": "mp-injecao-e-extrusao-v1.js",
+      "sha256": "efc081dab2e6ff5c6aed7154e5903af1cc87870749f3fd867141599bb4ddd4e0",
+      "source": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/injecao-particle-scale-20261108/prepared/mp-injecao-e-extrusao-v1.js"
+    }
+  ],
+  "group": "Canais",
+  "hand_adapter_required": false,
+  "manifest": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C15-fabrica-aberta/P03-injecao-e-extrusao/manifest.json",
+  "manuals": [
+    "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C15-fabrica-aberta/P03-injecao-e-extrusao/canal/pecas/MP-INJECAO-E-EXTRUSAO-V1.md"
+  ],
+  "namespace": "K.MPInjecaoExtrusaoV1",
+  "namespaceCount": 207,
+  "package_id": "mp-injecao-e-extrusao-v1",
+  "package_name": "injecao-e-extrusao",
+  "preview_folder": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/visual-catalog-20261108/C15-P3",
+  "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C15-fabrica-aberta/P03-injecao-e-extrusao",
+  "runtime_files": [
+    {
+      "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-injecao-e-extrusao-v1.js",
+      "sha256": "1a525708734c4431c696b8f30d9cd45488601fe38fc952b14e4bd737d0b0e7f3"
+    }
+  ],
+  "runtime_installed": true,
+  "samples": [
+    {
+      "calls": 209,
+      "t": 1,
+      "triangles": 28252
+    },
+    {
+      "calls": 82,
+      "t": 5,
+      "triangles": 5748
+    },
+    {
+      "calls": 113,
+      "t": 9,
+      "triangles": 15276
+    }
+  ],
+  "static_issues": [],
+  "status": "STATIC_PASS",
+  "warnings": [
+    "Compatibility correction: physical primitive dimensions preserved during animation; original preserved"
+  ],
+  "camera_adapter_required": false
+}

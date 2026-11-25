@@ -1,0 +1,56 @@
+{
+  "text": "Olha para esta encosta. Quando a chuva fica forte, a água escorre morro abaixo e pode arrastar a terra. Então, por que algumas plantações resistem melhor à enxurrada? Uma parte da resposta está no terraço agrícola. Em vez de deixar a encosta como uma rampa longa, o agricultor organiza o terreno em faixas quase planas, separadas por desníveis. Isso diminui a velocidade da água e oferece mais tempo para ela se infiltrar no solo. Mas presta atenção: o terraço não faz a água desaparecer. Ele ajuda a controlar o escoamento e pode reduzir a perda de solo, desde que seja bem projetado e mantido. Sem esse cuidado, a chuva continua causando erosão. No fim, o segredo não é parar a água: é controlar por onde ela passa.",
+  "plans": {
+    "A": {
+      "segments": [
+        "Olha para esta encosta. Quando a chuva fica forte, a água escorre morro abaixo e pode arrastar a terra.",
+        "Então, por que algumas plantações resistem melhor à enxurrada?",
+        "Uma parte da resposta está no terraço agrícola. Em vez de deixar a encosta como uma rampa longa, o agricultor organiza o terreno em faixas quase planas, separadas por desníveis.",
+        "Isso diminui a velocidade da água e oferece mais tempo para ela se infiltrar no solo.",
+        "Mas presta atenção: o terraço não faz a água desaparecer. Ele ajuda a controlar o escoamento e pode reduzir a perda de solo, desde que seja bem projetado e mantido.",
+        "Sem esse cuidado, a chuva continua causando erosão. No fim, o segredo não é parar a água: é controlar por onde ela passa."
+      ],
+      "gaps": [
+        180,
+        710,
+        160,
+        300,
+        440
+      ],
+      "transitions": [
+        "entrada_pergunta",
+        "pergunta_resposta_Y",
+        "continuidade",
+        "contraste_Y",
+        "conclusao"
+      ]
+    },
+    "B": {
+      "segments": [
+        "Olha para esta encosta. Quando a chuva fica forte, a água escorre morro abaixo e pode arrastar a terra. Então, por que algumas plantações resistem melhor à enxurrada?",
+        "Uma parte da resposta está no terraço agrícola. Em vez de deixar a encosta como uma rampa longa, o agricultor organiza o terreno em faixas quase planas, separadas por desníveis.",
+        "Isso diminui a velocidade da água e oferece mais tempo para ela se infiltrar no solo.",
+        "Mas presta atenção: o terraço não faz a água desaparecer. Ele ajuda a controlar o escoamento e pode reduzir a perda de solo, desde que seja bem projetado e mantido.",
+        "Sem esse cuidado, a chuva continua causando erosão. No fim, o segredo não é parar a água: é controlar por onde ela passa."
+      ],
+      "gaps": [
+        620,
+        130,
+        270,
+        480
+      ],
+      "transitions": [
+        "pergunta_resposta",
+        "continuidade",
+        "contraste",
+        "conclusao"
+      ]
+    }
+  },
+  "prior_results": [
+    "listening-v01/run-02/resultado.json",
+    "listening-v02/resultado.json",
+    "listening-v02/vencedoras-etapa8.json"
+  ],
+  "adaptation": "A isola pergunta/resposta e inicia contraste em novo trecho. O ponto antes de Mas já existe no canônico: não se altera pontuação nem caixa. B conserva pergunta no contexto visual/causal; alvos semânticos dentro da pause-policy. Bordas naturais nunca cortadas; só se preenche silêncio faltante."
+}

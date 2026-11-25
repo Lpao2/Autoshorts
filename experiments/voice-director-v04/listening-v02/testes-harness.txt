@@ -1,0 +1,12 @@
+test_budget (test_benchmark.HarnessTests.test_budget) ... ok
+test_exact_unicode_and_order (test_benchmark.HarnessTests.test_exact_unicode_and_order) ... ok
+test_integrity (test_benchmark.HarnessTests.test_integrity) ... ok
+test_measures_known_silence_without_disk (test_benchmark.HarnessTests.test_measures_known_silence_without_disk) ... ok
+test_only_punctuation_changes (test_benchmark.HarnessTests.test_only_punctuation_changes) ... ok
+test_refuses_external_output (test_benchmark.HarnessTests.test_refuses_external_output) ... ok
+test_refuses_harness_root (test_benchmark.HarnessTests.test_refuses_harness_root) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

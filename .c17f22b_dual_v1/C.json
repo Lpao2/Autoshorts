@@ -1,0 +1,307 @@
+{
+  "dependency": "c08e9687c5de8876b4884bdc1d59f8e656042efa998be45213e8560234173952",
+  "status": "OK",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f22b-ferro-dual-v1-M1",
+      "state": "SETTLED",
+      "reserved_micro_usd": 40000,
+      "actual_micro_usd": 17930
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-M2",
+      "state": "SETTLED",
+      "reserved_micro_usd": 99996,
+      "actual_micro_usd": 66471
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-A",
+      "state": "SETTLED",
+      "reserved_micro_usd": 39999,
+      "actual_micro_usd": 28848
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-B",
+      "state": "SETTLED",
+      "reserved_micro_usd": 39999,
+      "actual_micro_usd": 25523
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-C",
+      "state": "SETTLED",
+      "reserved_micro_usd": 99999,
+      "actual_micro_usd": 26346
+    }
+  ],
+  "model": "gemini-3-8-flash",
+  "max_output": 18739,
+  "limit_source": "catalogo; saldo livre",
+  "pricing": {
+    "input": "0.9375",
+    "output": "4.6875"
+  },
+  "schema_adapter": "plain_text_full_contract_v2",
+  "catalog_max_output": 65536,
+  "pending_preserved": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "video_id": "c17f20-bimetal-editorial-v1",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    },
+    {
+      "call_id": "c17f21c-ferro-direcao-v1-W",
+      "video_id": "c17f21c-ferro-direcao-v1",
+      "state": "UNCERTAIN",
+      "reserved_micro_usd": 2613552,
+      "actual_micro_usd": null
+    }
+  ],
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "3.75117325"
+  },
+  "available_after_pending_micro_usd": 566655,
+  "estimated_reservation_micro_usd": 99999,
+  "reservation_mode": "single_benchmark_with_fully_held_known_pending",
+  "elapsed_seconds": 41.97,
+  "finish_reason": "stop",
+  "raw_output": "{\"shots_by_id\":{\"ferro_corte_lamina_duas_tiras\":{\"camera\":{\"from\":[0.35,0.42,1.15],\"to\":[0.18,0.28,0.72],\"look_from\":[0,0.16,0],\"look_to\":[0,0.15,0],\"fov\":42},\"gesture\":\"curiosidade\",\"changes\":[{\"id\":\"ferro_modelo\",\"field\":\"opacity\",\"values\":[0.12]},{\"id\":\"alca_barra\",\"field\":\"opacity\",\"values\":[0.25]},{\"id\":\"alca_suporte_esq\",\"field\":\"opacity\",\"values\":[0.25]},{\"id\":\"alca_suporte_dir\",\"field\":\"opacity\",\"values\":[0.25]},{\"id\":\"base_ferro\",\"field\":\"opacity\",\"values\":[0.35]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.15]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[0.2]}]},\"aquecimento_dilatacao_diferente\":{\"camera\":{\"from\":[0.18,0.28,0.72],\"to\":[0.08,0.22,0.52],\"look_from\":[0,0.15,0],\"look_to\":[0.02,0.15,0],\"fov\":36},\"gesture\":\"inspecionar_eixo\",\"changes\":[{\"id\":\"luz_indicadora\",\"field\":\"glow\",\"values\":[0.95]},{\"id\":\"botao_temperatura\",\"field\":\"glow\",\"values\":[0.35]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[0.7]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.25]},{\"id\":\"tira_ferro\",\"field\":\"bend\",\"values\":[0.12]},{\"id\":\"tira_latao\",\"field\":\"bend\",\"values\":[0.12]}]},\"lamina_enverga_para_metal_menor\":{\"camera\":{\"from\":[0.08,0.22,0.52],\"to\":[-0.12,0.26,0.48],\"look_from\":[0.02,0.15,0],\"look_to\":[0,0.18,0],\"fov\":38},\"gesture\":\"observar\",\"changes\":[{\"id\":\"tira_ferro\",\"field\":\"bend\",\"values\":[0.48]},{\"id\":\"tira_latao\",\"field\":\"bend\",\"values\":[0.48]},{\"id\":\"luz_indicadora\",\"field\":\"glow\",\"values\":[0]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[0.15]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.05]}]}}}",
+  "usage": {
+    "prompt_tokens": 3587,
+    "completion_tokens": 4903,
+    "total_tokens": 8490
+  },
+  "actual_micro_usd": 26346,
+  "answer": {
+    "data": {
+      "shots_by_id": {
+        "ferro_corte_lamina_duas_tiras": {
+          "camera": {
+            "from": [
+              0.35,
+              0.42,
+              1.15
+            ],
+            "to": [
+              0.18,
+              0.28,
+              0.72
+            ],
+            "look_from": [
+              0,
+              0.16,
+              0
+            ],
+            "look_to": [
+              0,
+              0.15,
+              0
+            ],
+            "fov": 42
+          },
+          "gesture": "curiosidade",
+          "changes": [
+            {
+              "id": "ferro_modelo",
+              "field": "opacity",
+              "values": [
+                0.12
+              ]
+            },
+            {
+              "id": "alca_barra",
+              "field": "opacity",
+              "values": [
+                0.25
+              ]
+            },
+            {
+              "id": "alca_suporte_esq",
+              "field": "opacity",
+              "values": [
+                0.25
+              ]
+            },
+            {
+              "id": "alca_suporte_dir",
+              "field": "opacity",
+              "values": [
+                0.25
+              ]
+            },
+            {
+              "id": "base_ferro",
+              "field": "opacity",
+              "values": [
+                0.35
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.15
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.2
+              ]
+            }
+          ]
+        },
+        "aquecimento_dilatacao_diferente": {
+          "camera": {
+            "from": [
+              0.18,
+              0.28,
+              0.72
+            ],
+            "to": [
+              0.08,
+              0.22,
+              0.52
+            ],
+            "look_from": [
+              0,
+              0.15,
+              0
+            ],
+            "look_to": [
+              0.02,
+              0.15,
+              0
+            ],
+            "fov": 36
+          },
+          "gesture": "inspecionar_eixo",
+          "changes": [
+            {
+              "id": "luz_indicadora",
+              "field": "glow",
+              "values": [
+                0.95
+              ]
+            },
+            {
+              "id": "botao_temperatura",
+              "field": "glow",
+              "values": [
+                0.35
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.7
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.25
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.12
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.12
+              ]
+            }
+          ]
+        },
+        "lamina_enverga_para_metal_menor": {
+          "camera": {
+            "from": [
+              0.08,
+              0.22,
+              0.52
+            ],
+            "to": [
+              -0.12,
+              0.26,
+              0.48
+            ],
+            "look_from": [
+              0.02,
+              0.15,
+              0
+            ],
+            "look_to": [
+              0,
+              0.18,
+              0
+            ],
+            "fov": 38
+          },
+          "gesture": "observar",
+          "changes": [
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.48
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.48
+              ]
+            },
+            {
+              "id": "luz_indicadora",
+              "field": "glow",
+              "values": [
+                0
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.15
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.05
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "model": "gemini-3-8-flash",
+    "provider_id": "gcp-1794786149382-yh2obv",
+    "prompt_tokens": 3587,
+    "completion_tokens": 4903,
+    "cost_micro_usd": 26346,
+    "reserved_micro_usd": 99999,
+    "payload_sha256": "393cd09c1b59f81aaa9c1bd9db79468cc38bddc90f74e929bfb91f62be9094f3"
+  },
+  "metrics": {
+    "objects": 12,
+    "shots": 3
+  }
+}

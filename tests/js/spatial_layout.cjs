@@ -1,0 +1,43 @@
+const assert=require('node:assert/strict'),path=require('node:path');
+const T=require('/home/lpao/Desktop/maquina-preguica-3d/node_modules/three/build/three.cjs');
+const S=require('../../src/autoshorts/assets/spatial-layout.js').createAPI(T);
+function box(size,pos=[0,0,0]){const m=new T.Mesh(new T.BoxGeometry(...size));m.position.set(...pos);return m;}
+const table=new T.Group();const top=box([3.6,.12,1.55],[0,1.14,0]);table.add(top);
+for(const x of [-1.6,1.6])table.add(box([.1,1,.1],[x,.5,0]));
+const person=box([.5,1.8,.4],[-.94,.9,.38]);
+assert.ok(S.collisions(person,table).count>0,'detect torso through top');
+const d=S.beside(person,table,{gap:.1});assert.equal(d.relation,'beside');
+assert.equal(S.collisions(person,table).count,0);
+const pos=person.position.clone();S.beside(person,table,{gap:.1});assert.ok(person.position.distanceTo(pos)<1e-8,'idempotent placement');
+assert.equal(S.collisions(box([.1,.1,.1],[0,.6,0]),table).count,0,'empty space under top is free');
+assert.equal(S.collisions(box([.3,.2,.3],[0,1.3,0]),table).count,0,'contact surface is not penetration');
+const thinA=box([3,.1,.1]),thinB=box([3,.1,.1],[0,0,.4]);thinA.rotation.y=thinB.rotation.y=Math.PI/4;
+assert.ok(new T.Box3().setFromObject(thinA).intersectsBox(new T.Box3().setFromObject(thinB)));
+assert.equal(S.collisions(thinA,thinB).count,0,'oriented boxes reject broad-phase false positive');
+const rotated=new T.Group();rotated.rotation.y=.7;rotated.scale.set(1.2,1.2,1.2);rotated.add(table,person);
+assert.equal(S.collisions(person,table).count,0,'rotated/scaled shared parent');
+const item=box([.2,.2,.2],[0,1.8,0]);rotated.add(item);
+const surface={object:table,area:[-1,-.5,1,.5],y:1.2};
+assert.equal(S.supportInfo(item,surface).supported,false);
+assert.ok(S.placeOn(item,surface).supported,'world placement respects transformed support');
+item.position.x=10;assert.throws(()=>S.placeOn(item,surface),/footprint/);
+const tilted=new T.Group();tilted.rotation.z=.3;assert.throws(()=>S.supportInfo(item,{object:tilted,area:[-20,-20,20,20],y:0}),/horizontal/);
+const inst=new T.InstancedMesh(new T.BoxGeometry(),new T.MeshBasicMaterial(),2);
+assert.throws(()=>S.obb(inst),/proxies/);
+const badParent=new T.Group();badParent.scale.set(2,1,1);const sheared=box([1,1,1]);sheared.rotation.z=.4;badParent.add(sheared);
+assert.ok(S.obb(sheared),'affine inherited nonuniform scale supported');
+assert.ok(S.collisions(sheared,box([.1,.1,.1])).count>0,'real sheared overlap detected');
+assert.equal(S.collisions(sheared,box([.1,.1,.1],[5,0,0])).count,0,'separated affine boxes');
+const hidden=new T.Group();hidden.visible=false;hidden.add(box([20,20,20]));assert.equal(S.collisions(hidden,table).count,0,'ancestor visibility');
+assert.throws(()=>S.beside(person,table,{gap:-1}),/Invalid/);
+assert.throws(()=>S.beside(person,table,{maxDistance:.000001,side:1}),/exceeds/);
+const issues=S.audit({version:1,pairs:[{id:'unsupported',a:inst,b:table}]});assert.equal(issues[0].kind,'spatial_contract_error','unsupported geometry fails explicitly');
+
+const registered=box([.2,.2,.2]);registered.userData.casa={};assert.throws(()=>S.beside(registered,table),/before K.lugar/);
+
+console.log('Spatial regression scenarios passed');
+assert.equal(S.coverage({version:1,pairs:[]},[person])[0].kind,'spatial_uncovered_actor');
+assert.equal(S.coverage({version:1,pairs:[{id:'body-table',a:person,b:table}]},[person]).length,0);
+assert.equal(S.coverage({version:1,pairs:[],environment:'open_stage',openStageReason:'Empty floor with no obstacles near the actor.'},[person]).length,0);
+assert.equal(S.coverage({version:1,pairs:[],environment:'open_stage',openStageReason:'no'},[person]).length,1);
+const staging=new T.Group();staging.add(person);assert.equal(S.coverage({version:1,pairs:[{a:staging,b:table}]},[person]).length,0,'coverage through placement parent');

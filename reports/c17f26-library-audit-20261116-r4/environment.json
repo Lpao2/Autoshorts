@@ -1,0 +1,91 @@
+{
+  "local_branch": "codex/chatterbox-ptbr-v03-cozy",
+  "local_head": "7c33e9420c54bf9ca3b9e1af2d31fdf4c41ac803",
+  "server_comparison": {
+    "src/autoshorts/ai_openrouter.py": {
+      "server": "57dce79bd3545b5ba1b3d9a456209da258c3c6cabe579cc13cab344b5c272a95",
+      "local": null
+    },
+    "src/autoshorts/visual_catalog.py": {
+      "server": null,
+      "local": "45308483278f6eb12c17c39a91172057e9386aeeaca486476c33411f870c0139"
+    },
+    "src/autoshorts/shared_visual_assets.py": {
+      "server": null,
+      "local": "3370a9e03fb644ba3856087549d71d0aa2c5a473c186f9f11aa543f2a41cacc7"
+    },
+    "src/autoshorts/creative_art_catalog.py": {
+      "server": null,
+      "local": "a8b1cc8351cabec81885eb0991b2199636295afca4685d244c66dcd677d49b55"
+    },
+    "src/autoshorts/creative_episode.py": {
+      "server": null,
+      "local": "08e031be20c2edf5c3126641b5fc6818ecf8ea6423b1e8b21e67aa24c2c1d7f8"
+    },
+    "src/autoshorts/voice_director_v05.py": {
+      "server": null,
+      "local": "01ac8c983eed9f9c66fa73e0e1d655c3ad9f81ce87dffab3a326ed46742cd66a"
+    }
+  },
+  "pilots": [
+    {
+      "root": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f24c2-cozy-eDfBV5",
+      "total": 108.451545,
+      "files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f24c2-cozy-eDfBV5/cena.js",
+          "sha256": "cb50bd2f0d74c97a104cc42e6e15d319333f4c5e004357a3162e47102f805d58",
+          "size": 9491
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f24c2-cozy-eDfBV5/timeline.json",
+          "sha256": "6167c015f4a3d2b160922063fe0f8b7eaf62b997aa1d359c5114b690b2f819b5",
+          "size": 54941
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f24c2-cozy-eDfBV5/roteiro.json",
+          "sha256": "75bd097659c70f1486badab5137653369328737b73ac6f47ded7cf1bcf7417b8",
+          "size": 3615
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f24c2-cozy-eDfBV5/testes/trecho-0s-108.451545s.mp4",
+          "sha256": "a6cc65c1d8707eaa686db5845e6404f3a09f785c4be77e4cf8c329aa6c245876",
+          "size": 64876806
+        }
+      ]
+    },
+    {
+      "root": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f25b-campo-xm2yEZ",
+      "total": 116.447626,
+      "files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f25b-campo-xm2yEZ/cena.js",
+          "sha256": "30fc85d2153f9e3672a817574dc0cf48b1ad26cae1715fab951fcc13d89c2a23",
+          "size": 6606
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f25b-campo-xm2yEZ/timeline.json",
+          "sha256": "99e8b42c79812b9ef1372b3a1a868de75d9c27b7238a29672ec96631158d41d9",
+          "size": 58105
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f25b-campo-xm2yEZ/roteiro.json",
+          "sha256": "214310f60dbec4df2541461c303e67d46626bba85f5868b41b2439e8568518d5",
+          "size": 3574
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/c17f25b-campo-xm2yEZ/testes/trecho-0s-116.447626s.mp4",
+          "sha256": "a5d7a7de327a208d61b0541d7760f918aa89335df977dd7ac17854a652567ad8",
+          "size": 50150248
+        }
+      ]
+    }
+  ],
+  "production_files_unchanged": true,
+  "machine_version": "2.3.0",
+  "three_version": "0.160.0",
+  "local_tts_3910": "connection_refused",
+  "server_memory_MiB": 7923,
+  "server_gpu": "GTX 1050 Ti",
+  "server_cpu": "FX-6300"
+}

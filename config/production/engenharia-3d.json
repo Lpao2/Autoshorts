@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "enabled": false,
+  "description": "Explicações visuais de mecanismos e princípios de engenharia usando animações 3D.",
+  "editorial_line": "Explicar como mecanismos funcionam, com rigor técnico, linguagem acessível e demonstrações visuais. Evitar promessas ou dados sem fundamentação.",
+  "audience": "Público brasileiro curioso sobre máquinas, estudantes e entusiastas de engenharia.",
+  "language": "pt-BR",
+  "duration_seconds": 65,
+  "videos_per_week": 7,
+  "recipes": [
+    "engrenagens-14"
+  ],
+  "review_policy": "human",
+  "voice": {
+    "narrator": "engenharia-expressiva-aprovada-v1",
+    "engine": "chatterbox",
+    "preset": "custom",
+    "speed": 1,
+    "reference_audio": "/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav",
+    "exaggeration": 0.95,
+    "temperature": 0.65,
+    "cfg_weight": 0.7,
+    "fallback": "none"
+  },
+  "budget": {
+    "currency": "USD",
+    "gemini_per_video": null,
+    "script_per_video": 0,
+    "daily_total": null,
+    "script_input_tokens": 0,
+    "script_output_tokens": 0
+  }
+}

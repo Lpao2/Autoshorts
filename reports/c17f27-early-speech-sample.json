@@ -1,0 +1,6 @@
+{
+  "expected": "Numa reta, as duas rodas podem girar juntas. Na curva, a de fora percorre um arco maior. Como o carro resolve isso sem travar as rodas?",
+  "heard": "Numa reta, as duas rodas podem girar juntas.  Na curva, a de fora percorre um arco maior.  Como o carro resolve isso sem travar as rodas?",
+  "kind": "early_speech_sample",
+  "model": "faster-whisper-small-int8"
+}

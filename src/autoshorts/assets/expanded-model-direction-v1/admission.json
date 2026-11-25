@@ -1,0 +1,3661 @@
+{
+  "version": 1,
+  "catalog_sha256": "89f608267151ed713619e4133ac283c7d8eddada3f67821c12f91808866d1433",
+  "models": {
+    "mp-m02-bombas-centrifugas-v1.js@33d15b8e144a00978f6f32639ead5db0b0f98135386dda131930cf1e246580db": {
+      "descriptor_sha256": "8e8455e93fc204895f9f37d308989bd89563a24a2f791075c92b7afc36221400",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "tampaTraseira"
+          ],
+          "conjunto": [
+            "voluta"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampaFrontal"
+          ],
+          "conjunto": [
+            "entrada"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "descarga"
+          ],
+          "conjunto": [
+            "rotor"
+          ]
+        }
+      }
+    },
+    "mp-m02-transformadores-v1.js@dac5d22a0663b0ef3bd7eceb55ca2c3e4b73c5e2e4bfcfd2ef70fd10809a3261": {
+      "descriptor_sha256": "34b6e28d6da040e33ff7ecb24866748562692e4387ded3583520c546c84d5b66",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaFrente"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "nucleo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "carcacaFrente"
+          ],
+          "conjunto": [
+            "primario0"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaFrente"
+          ]
+        }
+      }
+    },
+    "mp-m02-motores-cc-v1.js@2544f3fc56c2052440a95b4f9e4cd0af8a3fa46b77180b1ca7d5bbd84289b23c": {
+      "descriptor_sha256": "0133e21ff1c0190005362d76ea1f783117188013946932ac35d47a99c50c8186",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "carcacaFrente"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampaSuperior"
+          ],
+          "conjunto": [
+            "tampaInferior"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "estator"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaTras"
+          ]
+        }
+      }
+    },
+    "mp-m02-gotejamento-v1.js@e58c5ed0367ff10e36c9a530b7dadaeced97a7fe8922b4d66432b9154287edd4": {
+      "descriptor_sha256": "a169e8044951150889fe0db54907c9bcd7facf500f6e41eaeea5502757b7c354",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "baseSolo"
+          ],
+          "conjunto": [
+            "solo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "lateral"
+          ],
+          "conjunto": [
+            "entrada"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "filtro"
+          ],
+          "conjunto": [
+            "solo"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "baseSolo"
+          ]
+        }
+      }
+    },
+    "mp-m02-asas-v1.js@ee8d3d91cb30fd72925c3e613ec925ad81e95bf39ef5146eca3ab6afc6607052": {
+      "descriptor_sha256": "c661febfdafd47ed13349d4efb9f1f0a21fc7c40538673fd6ef36bc3877e1c62",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "longarina"
+          ],
+          "conjunto": [
+            "suporte"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "fuselagem"
+          ],
+          "conjunto": [
+            "revestimentoE"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "nervurasE"
+          ],
+          "conjunto": [
+            "flapE"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "longarina"
+          ]
+        }
+      }
+    },
+    "mp-m02-trem-pouso-v1.js@4ce9c43ab687426a74e4b45400a2eae426e8f4bb2dd5cd6d309413eed559f94c": {
+      "descriptor_sha256": "9e2f33cb80b45264f05778b0832fdcb1410b7e994f1cbc0480240e9d3cbdc8f8",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "suporte"
+          ],
+          "conjunto": [
+            "compartimento"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "cilindroOleo"
+          ],
+          "conjunto": [
+            "hasteOleo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "cilindroRecolhimento"
+          ],
+          "conjunto": [
+            "eixoRodas"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "suporte"
+          ]
+        }
+      }
+    },
+    "mp-m02-esteiras-v1.js@619261584ef49fc361228cce2c668e22f97ab742c6f6355f36f1599c35e997e4": {
+      "descriptor_sha256": "f60ecadeae586e867c736a3ed9e200b294fc2a3869f4ad38d3c557ce48e43674",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "suporte0"
+          ],
+          "conjunto": [
+            "estrutura"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "suporte1"
+          ],
+          "conjunto": [
+            "suporte2"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "tamborMotor"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "suporte0"
+          ]
+        }
+      }
+    },
+    "mp-m02-valvulas-v1.js@42ea00dedae6cc7e56d28fef0391f4bcd164424b113846644486cecb080fbf58": {
+      "descriptor_sha256": "1fff785f8b0438e6c8e838a0316bd320dd76d7c2cc563816beba664a1b260e07",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "saida"
+          ],
+          "conjunto": [
+            "entrada"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "corpo"
+          ],
+          "conjunto": [
+            "esfera"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "sedeEntrada"
+          ],
+          "conjunto": [
+            "entrada"
+          ]
+        }
+      }
+    },
+    "mp-m02100-torneiras-v1.js@48cb3f636dd43e9c75bac0f2dd1e0f92b74fa84576edcc0d520a3da965953a51": {
+      "descriptor_sha256": "cc3107e43b5f010e4e4bed401cff4f243cf485ef7f269064221fc0dd8ab6269a",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "acionamento"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "vedacao"
+          ],
+          "conjunto": [
+            "disco_fixo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "disco_movel"
+          ],
+          "conjunto": [
+            "fluxo"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "acionamento"
+          ]
+        }
+      }
+    },
+    "mp-m02121-pontes-v1.js@08badf2c8454dc462ab7ccf830b111c0b2949e8a5cd8a2e89f8e52c6c671ac5b": {
+      "descriptor_sha256": "e6a2b79d45aa4b3139b58bb50497520e62c62279148134d374441af76f5235e0",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "pilares"
+          ],
+          "conjunto": [
+            "fundacoes"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tabuleiro"
+          ],
+          "conjunto": [
+            "cabos"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "ancoragens"
+          ],
+          "conjunto": [
+            "esforcos"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "pilares"
+          ]
+        }
+      }
+    },
+    "mp-m02118-telescopios-v1.js@c16bee7329d6cee8180efe640aae049065c1df2f5c94a1f42f7fb46cfa7bd791": {
+      "descriptor_sha256": "bc5d90b7064100bba73aef99ac1c04f84487f017bd97bb4cb9d36e66ec18a8b2",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "montagem"
+          ],
+          "conjunto": [
+            "tripe"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tubo"
+          ],
+          "conjunto": [
+            "objetiva"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "ocular"
+          ],
+          "conjunto": [
+            "raios"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "montagem"
+          ]
+        }
+      }
+    },
+    "mp-m02129-esqueleto-v1.js@8803edb869a1756bb9eee7809d02aac4783a0add19ec92313daf9380bd8eaaa7": {
+      "descriptor_sha256": "4e6356c962dc7b6260530cbea09fd43560e8d8e2fc862473e878e7a6ab7884e2",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "mandibula"
+          ],
+          "conjunto": [
+            "cranio"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "esterno"
+          ],
+          "conjunto": [
+            "sacro"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "coccix"
+          ],
+          "conjunto": [
+            "L4"
+          ]
+        }
+      }
+    },
+    "mp-m02-redutores-v1.js@48b675741fb651c8d8cfeca6e2d69ddf21129a1d1b2aa48ff00ce1c135bc2322": {
+      "descriptor_sha256": "684446c3074bd7e8e4fbacb2dfcbf5e665436e235a330dbd4d38ac25782bef6c",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "eixoIntermediario"
+          ],
+          "conjunto": [
+            "eixoEntrada"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "eixoSaida"
+          ],
+          "conjunto": [
+            "pinhaoEntrada"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "roda1"
+          ],
+          "conjunto": [
+            "roda2"
+          ]
+        }
+      }
+    },
+    "mp-m02104-lavadoras-v1.js@187b714584f84a7971a9d19cb19ae36343aeadb58baedfc588df21a98b2eea12": {
+      "descriptor_sha256": "6c953c8e35d5f1123ea24419c6b27fc071bd6d4cf04616304e1931a83bd7d343",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "porta"
+          ],
+          "conjunto": [
+            "gabinete"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "painel"
+          ],
+          "conjunto": [
+            "gaveta"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "cuba"
+          ],
+          "conjunto": [
+            "roupas"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "porta"
+          ]
+        }
+      }
+    },
+    "mp-m02-alavancas-v1.js@aee59dd2ce483eb0b770cb6fae94d19080c00f1de2b1fd68f4fa2332b033dbcc": {
+      "descriptor_sha256": "148f2f0d28bdda2d33ecb7690c4e532b97785c75a5078f7cd5828babf1062498",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "fulcro"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "barra"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "empunhadura"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        }
+      }
+    },
+    "mp-m02-biela-manivela-v1.js@688445680612ae2ff3d9d914974d089a0f609a0bcbe88bbc88bd7b3bbf25df55": {
+      "descriptor_sha256": "38297e8bad992d79885de5849e759331a2720118af570ce92f1fd80463802be2",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "pinoManivela"
+          ],
+          "conjunto": [
+            "virabrequim"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "biela"
+          ],
+          "conjunto": [
+            "bronzinhas"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "pistao"
+          ]
+        }
+      }
+    },
+    "mp-m02-articulacoes-v1.js@159923cd3cefa092a1a175f9c905b05987e91248f96c5939791668758ee5b780": {
+      "descriptor_sha256": "9d997295f683f91b930be6b8dfe1185bbfb16b5e23e4083a38801f19cb9b7a80",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "movel"
+          ],
+          "conjunto": [
+            "fixa"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "pino"
+          ],
+          "conjunto": [
+            "movel"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "fixa"
+          ],
+          "conjunto": [
+            "fixa"
+          ]
+        }
+      }
+    },
+    "mp-m02-aspersao-v1.js@221a08a9fbf5155fdb3e439ff218a0a1bafc6286de8a25770cde9fc6db70e597": {
+      "descriptor_sha256": "05c3c6d7e8994fd4d85c2ea9843c35095cecf1a64f540eace2aaab9914682cb5",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "tubo"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "corpo"
+          ],
+          "conjunto": [
+            "eixo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "valvula"
+          ],
+          "conjunto": [
+            "bico"
+          ]
+        }
+      }
+    },
+    "mp-m02-atuadores-pneumaticos-v1.js@3a0bcd0d069b908beea2a9ffc9f55b5a9f488019c154ff1ba969f8e3cc93fec0": {
+      "descriptor_sha256": "e291d1c4cc9b84f3fea34ce2b647ac9f84976afc2974e5189dd22c67ea0a12a5",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTraseira"
+          ],
+          "conjunto": [
+            "carcacaFrontal"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampaA"
+          ],
+          "conjunto": [
+            "tampaB"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "pistao"
+          ],
+          "conjunto": [
+            "camaraA"
+          ]
+        }
+      }
+    },
+    "mp-m02-baterias-v1.js@53ce23dfc04510009321514c89189c7b7ce3957209ea4000dda03e25d3f086ba": {
+      "descriptor_sha256": "377147ebe495fb27ad27a133555ea4ff6a1d3a1a763fcf6c0ecca8e19fd04b33",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "terminais"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampas"
+          ],
+          "conjunto": [
+            "carcacaFrente"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "eletrodos1_1"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaTras"
+          ]
+        }
+      }
+    },
+    "mp-m02-bombeamento-rural-v1.js@1d74bbc5fff3788afa2b81783346907b866d49f1e53b0736a9df988989c298b4": {
+      "descriptor_sha256": "1ebace945b350ff611f6610e79b392dc9fc46b19d16bfcd929864c47b9f715f2",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "poco"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "aguaFonte"
+          ],
+          "conjunto": [
+            "motor"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "carcaca"
+          ],
+          "conjunto": [
+            "eixo"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "poco"
+          ]
+        }
+      }
+    },
+    "mp-m02-bracos-v1.js@040705361189d4263b2b26c182d41914a409c397116bcfde6e6b40ab37d4b120": {
+      "descriptor_sha256": "9377cdd799b7ece167407799dfb4537e37eba1f1a37c1125cc0ea438fb7d6fff",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "torreta"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "ombro"
+          ],
+          "conjunto": [
+            "cotovelo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "punho"
+          ],
+          "conjunto": [
+            "bracoCapa"
+          ]
+        }
+      }
+    },
+    "mp-m02-cambio-v1.js@55f2850e4358d6e2539e0d69f1d15fde33ef269551d3e06f76cd3d1bd1e48c9a": {
+      "descriptor_sha256": "7933ad009f555bedef2083db02e2856830af01660300c429448ef598824b42a0",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTraseira"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcacaFrontal"
+          ],
+          "conjunto": [
+            "tampa"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "eixoEntrada"
+          ],
+          "conjunto": [
+            "mancalEntradaR"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaTraseira"
+          ]
+        }
+      }
+    },
+    "mp-m02-cames-v1.js@99b4b0e3c662ced424a9c1d4ac28cfb4900452ec9b43e879878944a95896fe13": {
+      "descriptor_sha256": "24f3dbe1bb53eb2eee00a753bd5fb71b07ce603115286d71bf46c7a5f170c626",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "came"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "seguidor"
+          ],
+          "conjunto": [
+            "suporte"
+          ]
+        },
+        "camera_arc": {
+          "conjunto": [
+            "came"
+          ]
+        }
+      }
+    },
+    "mp-m02-capacitores-v1.js@60f99bdec54f47c60e0527965ceedf2f3f0af06cf6369044aa81b32e08770338": {
+      "descriptor_sha256": "fc0976158d716aed7e536268f1d0faec2302e73de0502d70f6da8319a4e8190b",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "terminalB"
+          ],
+          "conjunto": [
+            "terminalA"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "eletrodoA"
+          ],
+          "conjunto": [
+            "eletrodoB"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "dieletrico"
+          ],
+          "conjunto": [
+            "carcacaTras"
+          ]
+        }
+      }
+    },
+    "mp-m02-cardan-v1.js@0ebe06546f5423356ccd7dc9b2b3b712f6e69f857bf5952309eed69380131d7d": {
+      "descriptor_sha256": "ae0ba17612afe1897c40a33c17e780c5f0a2025141fc35ee1191d884e90988a6",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "junta1"
+          ],
+          "conjunto": [
+            "marcadores"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "garfoEntrada1"
+          ],
+          "conjunto": [
+            "garfoSaida1"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "cruzeta1"
+          ],
+          "conjunto": [
+            "marcadores"
+          ]
+        }
+      }
+    },
+    "mp-m02-catracas-v1.js@949e7d98974d568420499fca25f394ffa359e3ea43da9b438766e67b3c604e2f": {
+      "descriptor_sha256": "2e0cd30fc176f96115c847a7823a897ed2047a6044d6cd7d26e0265e08fb05f6",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "roda"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "linguetaRetencao"
+          ],
+          "conjunto": [
+            "linguetaAcionamento"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "alavanca"
+          ],
+          "conjunto": [
+            "tampa"
+          ]
+        }
+      }
+    },
+    "mp-m02-cilindros-v1.js@fd639d54cafa87d3540da1d61a01bd4cd96cae3a19a0be26ec821c19511c1724": {
+      "descriptor_sha256": "cba4e09ca80cd255a76602adde7d2c6c5d81805fc5680d32065b9fb05b6b3ed9",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "camisaTraseira"
+          ],
+          "conjunto": [
+            "camisaFrontal"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampaTraseira"
+          ],
+          "conjunto": [
+            "cabecote"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "pistao"
+          ],
+          "conjunto": [
+            "vedacoes"
+          ]
+        }
+      }
+    },
+    "mp-m02-colheitadeiras-v1.js@07047c906633abcb8d4277ff1bc04ba6f2e020c62987e8c37d90fc1e16336ee9": {
+      "descriptor_sha256": "508baae48ce9260bb14be8863a6e317b468b9d0c82760b590bd4dba41060ab40",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcaca"
+          ],
+          "conjunto": [
+            "chassi"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "cabine"
+          ],
+          "conjunto": [
+            "plataforma"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "barraCorte"
+          ],
+          "conjunto": [
+            "roscaPlataforma"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcaca"
+          ]
+        }
+      }
+    },
+    "mp-m02-combustao-v1.js@57552aecbba1328d9e8f069c8e732b26aed7efefbd847ff61506c4d257bc2568": {
+      "descriptor_sha256": "b9608876adf4fc5d6223758513bd5d9c18e4e736e1a680d74e6ae3b773b25d9f",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "volante"
+          ],
+          "conjunto": [
+            "comando"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "manivela1"
+          ],
+          "conjunto": [
+            "pistao1"
+          ]
+        }
+      }
+    },
+    "mp-m02-compressores-v1.js@053f05cae2f3355e27e0f78d70781c5c138b1fc2dda0f15c2a769588a9908504": {
+      "descriptor_sha256": "8b18cd75a758be99506757f131e4ca8bf628ab9124255abb6437aa028f969211",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaFrontal"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcacaTraseira"
+          ],
+          "conjunto": [
+            "bocais"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "motor"
+          ],
+          "conjunto": [
+            "virabrequim"
+          ]
+        }
+      }
+    },
+    "mp-m02-diferenciais-v1.js@bb9d46bf50496a5117baf1e7b1833f19323cc73e92f64c9514f6a0af5a8c1453": {
+      "descriptor_sha256": "1f5161766f04edd69f6c11703e9991d5c3c30841e6e91c63ea7dbbef374f5670",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "planetariaEsquerda"
+          ],
+          "conjunto": [
+            "planetariaDireita"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "satelite1"
+          ],
+          "conjunto": [
+            "satelite2"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "semiEixoDireito"
+          ],
+          "conjunto": [
+            "pinoSatelites"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "planetariaEsquerda"
+          ]
+        }
+      }
+    },
+    "mp-m02-diodos-v1.js@e9aad3928b8b8ca569cddb803e6a227b28572fe191b96caa720df3632ddf17e7": {
+      "descriptor_sha256": "9d3d5894e6a1ef1b6ffb6a5db99446b0b4b996d354794e4a6015997e41e75bc5",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "catodo"
+          ],
+          "conjunto": [
+            "anodo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "regiaoP"
+          ],
+          "conjunto": [
+            "regiaoN"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "juncao"
+          ],
+          "conjunto": [
+            "carcacaFrente"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "catodo"
+          ]
+        }
+      }
+    },
+    "mp-m02-direcao-v1.js@4da02a927ac8e3d179a9dac7222750b844dc0d8d3fb02268db0b07e51a1a7dab": {
+      "descriptor_sha256": "1856e0b2c0b6ffc479136229177138fdff59346118d08a30ca21be44ccdc00cf",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcaca"
+          ],
+          "conjunto": [
+            "chassi"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "cremalheira"
+          ],
+          "conjunto": [
+            "rodaE"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "coluna"
+          ],
+          "conjunto": [
+            "chassi"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcaca"
+          ]
+        }
+      }
+    },
+    "mp-m02-distribuicao-v1.js@e63e04fa403ad4939982b3ac69b0761e592700fa2160b2addf947a8316129116": {
+      "descriptor_sha256": "d7074b2aaec085bc28c2f7baf13d7f32f73a271e9ec63e3e79b9dedf6f5aa4de",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "suporte"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tanque"
+          ],
+          "conjunto": [
+            "nucleo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "bobina0"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "suporte"
+          ]
+        }
+      }
+    },
+    "mp-m02-drenagem-v1.js@ff29aea6b94c2786f92aa178ab0e7f7d201297012ada9cb39a366d82ffa9e841": {
+      "descriptor_sha256": "d65006b3a5dd178ece289b09cf8f4976296c1e90c978e14fd3e876ea1ba5996f",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaFrente"
+          ],
+          "conjunto": [
+            "terreno"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "grelha"
+          ],
+          "conjunto": [
+            "detritos"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaFrente"
+          ]
+        }
+      }
+    },
+    "mp-m02-elevadores-v1.js@d560d37562de5577ca12c2ae62b2b817e725b703363c1e24fc61ccc231d889b5": {
+      "descriptor_sha256": "a2d3540db659bd18a34e8649430e111265932c4c3a028c4e17040f0e6aff2c1c",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "parede"
+          ],
+          "conjunto": [
+            "estrutura"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "guias"
+          ],
+          "conjunto": [
+            "cabina"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "painelCabina"
+          ],
+          "conjunto": [
+            "portaDireita"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "parede"
+          ]
+        }
+      }
+    },
+    "mp-m02-embreagens-v1.js@baf01cd6a436476c4daea200ade1c7d763393362ee6c55ee81747355032561f0": {
+      "descriptor_sha256": "2113c714bebe5de4ace94100b7b17afe5a087299030ac08e76f2440ed0d81bf7",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "saida"
+          ],
+          "conjunto": [
+            "entrada"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "eixoEntrada"
+          ],
+          "conjunto": [
+            "eixoSaida"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "cesto"
+          ],
+          "conjunto": [
+            "disco1"
+          ]
+        }
+      }
+    },
+    "mp-m02-envase-v1.js@19080677a5e85c2d55ed9d7852a7cd688a69ebd682267428a8294c8d4f272047": {
+      "descriptor_sha256": "22726b15f40ed77882ed265c07302ad0e934f833492d513448e811072a6c8c99",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "esteira"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "estrutura"
+          ],
+          "conjunto": [
+            "reservatorio"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "tubulacao"
+          ],
+          "conjunto": [
+            "protecao"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "esteira"
+          ]
+        }
+      }
+    },
+    "mp-m02-escadas-rolantes-v1.js@0d1abfd27902b70da85bf7cbaadf2f780a6466f1e0feb3de22dcf39c43e277d6": {
+      "descriptor_sha256": "fec8a742da13448260ca770820742aaa824484dbc536aa3ce020100c92b399f3",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "guias"
+          ],
+          "conjunto": [
+            "estrutura"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "painelTras"
+          ],
+          "conjunto": [
+            "corrimaoTras"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "correnteTras"
+          ],
+          "conjunto": [
+            "corrimaoFrente"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "painelTras"
+          ]
+        }
+      }
+    },
+    "mp-m02-filtragem-v1.js@dfbfdbb8e545c300647160f94d7dc8b1df9a866337e66d7b7bd9153bd088feb1": {
+      "descriptor_sha256": "4d6abaff3d081aa4bb5378f88a6c190535220871c2c214833df66eff6d07f686",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "carcacaFrente"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampaSuperior"
+          ],
+          "conjunto": [
+            "tampaInferior"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "fixadores"
+          ],
+          "conjunto": [
+            "meioFiltrante"
+          ]
+        }
+      }
+    },
+    "mp-m02-fios-v1.js@c079d9fb424ac281f476616ae3cf6ff97b64353ed95502d492d3ab925c664eeb": {
+      "descriptor_sha256": "69379b903c43f49130083f46842aff5d2e649bd29f868f10e9225c1550517041",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "isolante"
+          ],
+          "conjunto": [
+            "isolanteTras"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "condutor1"
+          ],
+          "conjunto": [
+            "condutor3"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "condutor2"
+          ],
+          "conjunto": [
+            "isolanteTras"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "isolante"
+          ]
+        }
+      }
+    },
+    "mp-m02-fluxo-transparente-v1.js@9f52262bee85d95180fd3d6dcf5985f18ac8f81653d59fab87da8a7b54208d1f": {
+      "descriptor_sha256": "81d15a9fba575463316fc6e1dda5865bd3d19f6326ef9b94cc55a137caf9d5f6",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "colar_entrada"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "colar_saida"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "particulas"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        }
+      }
+    },
+    "mp-m02-fontes-v1.js@b72c31c5a3b438b74cb657d4ad89cd69a95556382dd897017cdcae305323a372": {
+      "descriptor_sha256": "6ce2446fd946bce397607ee4d165f7591cd4817832de0ec0a96c9e9600f2d625",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "capacitorEntrada"
+          ],
+          "conjunto": [
+            "placa"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "capacitorSaida"
+          ],
+          "conjunto": [
+            "trilhas"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "indutor"
+          ],
+          "conjunto": [
+            "diodo"
+          ]
+        }
+      }
+    },
+    "mp-m02-freios-v1.js@b14d0a440b0dec0ce75aa54bc29f40976b5a93c29a9c547de8e588fd1ceb765c": {
+      "descriptor_sha256": "e0d7869570c5e402b339c294d70089bf856b8841c0ef2a5dfbfe8d4a6563f8b9",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "suporte"
+          ],
+          "conjunto": [
+            "rotor"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "marcadores"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "disco"
+          ],
+          "conjunto": [
+            "pinca"
+          ]
+        }
+      }
+    },
+    "mp-m02-frenagem-v1.js@4c245be1499e3ba8736f6ce1e9453c600a12711fec28eef6c395175377b64430": {
+      "descriptor_sha256": "bdc675436d7fe59c53afa8a852df7594db45235d74e4a6858938a865c2b6ce78",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "pedal"
+          ],
+          "conjunto": [
+            "chassi"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "mestre"
+          ],
+          "conjunto": [
+            "chassi"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "reservatorio"
+          ],
+          "conjunto": [
+            "chassi"
+          ]
+        }
+      }
+    },
+    "mp-m02-fusiveis-v1.js@a7ca753d544b4aa31acf425797f5157d0c987f7d07a2b998081fd024f8b31bdf": {
+      "descriptor_sha256": "7b73082ffc5b736224122e5868bdeb6a101b36b81819db963cb4f20d2fb4fb59",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "terminalB"
+          ],
+          "conjunto": [
+            "terminalA"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcacaFrente"
+          ],
+          "conjunto": [
+            "carcacaTras"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "elementoA"
+          ],
+          "conjunto": [
+            "terminalA"
+          ]
+        }
+      }
+    },
+    "mp-m02-geradores-v1.js@06a32d870def33d2183642138232dbdc4ef44e05529cfd350b068dea1e5b32a9": {
+      "descriptor_sha256": "55d921102d0861e9c1bcc1e5972df49a3263ec86da89153b30aa8ecb0466dd94",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "carcacaFrente"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampaSuperior"
+          ],
+          "conjunto": [
+            "tampaInferior"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "estator"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaTras"
+          ]
+        }
+      }
+    },
+    "mp-m02-guindastes-v1.js@1e6493db56326d31d27b633e1de6bbac4477f9494a11a9b75c13b669d4ed7c86": {
+      "descriptor_sha256": "3c571de1604a89902a10f13189037a6c3b406cd51cc60ce6063d76cd6b50612d",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "torre"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "coroa"
+          ],
+          "conjunto": [
+            "lanca"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "contrapeso"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "torre"
+          ]
+        }
+      }
+    },
+    "mp-m02-impressoras-v1.js@f2974ad4473bd8ae114e6f0f05104729f8e245d3defb25d04542caa0bb14f9aa": {
+      "descriptor_sha256": "b88eb4e964d56f1567e6f4258a5e6896fe550a291c39ec821b337f1d1c04cf8c",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "estrutura"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "guias"
+          ],
+          "conjunto": [
+            "correias"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "mesa"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        }
+      }
+    },
+    "mp-m02-indutores-v1.js@1ac450f0a710d51d891d88270d1371dbe9a8ecb00e1e2321aaf7f2048da1481d": {
+      "descriptor_sha256": "e68b3a2fab0f1d16fe8a766e0a08ef0784b154539ad51f1a1759a1656592ae75",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "nucleo"
+          ],
+          "conjunto": [
+            "bobina"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "suporte"
+          ],
+          "conjunto": [
+            "carcacaFrente"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "terminalB"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "nucleo"
+          ]
+        }
+      }
+    },
+    "mp-m02-interruptores-v1.js@d72e1ac68f7fbf58f159d2a0770c521e4a497ce942a0ebe1724f4f2ee111e9a2": {
+      "descriptor_sha256": "078bf6ea2ad4b17b600515377c6ac4123a8edd2fda9a7a7a12522b1c0c0fdd24",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaFrente"
+          ],
+          "conjunto": [
+            "carcacaTras"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "base"
+          ],
+          "conjunto": [
+            "contatoMovel"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "terminalCOM"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaFrente"
+          ]
+        }
+      }
+    },
+    "mp-m02-inversores-v1.js@718d3bd201727fb0030b21b771a695a5224b4270f755bdbde9634194a24675de": {
+      "descriptor_sha256": "15b4a6fc81c205dc4a3b0d24482b93e3e0f11bb8b471a6933ecbe1e49df88c10",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcaca"
+          ],
+          "conjunto": [
+            "placa"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "dissipador"
+          ],
+          "conjunto": [
+            "barramentos"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "capacitor"
+          ],
+          "conjunto": [
+            "chave0"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcaca"
+          ]
+        }
+      }
+    },
+    "mp-m02-lubrificacao-v1.js@7f7b878b4ab3795ce6b40e167ee3d2beaa72f992bbc0c6f2d0ad919b70d40430": {
+      "descriptor_sha256": "772bbff2aef60949847599166b7c61dc288fe6805b4a81c4cd988ee93ba0aa04",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carter"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampaReservatorio"
+          ],
+          "conjunto": [
+            "oleo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "bomba"
+          ],
+          "conjunto": [
+            "bombaEngrenagem0"
+          ]
+        }
+      }
+    },
+    "mp-m02-macacos-prensas-v1.js@2bec618eadaea4c91154f5d884a0cb3a2a084859f85548403a2fdfb245bbe1e7": {
+      "descriptor_sha256": "9f30c20091dc63f80a092ecc7229353345f7ab42d1972926ab44f23ba2f693fd",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTraseira"
+          ],
+          "conjunto": [
+            "estrutura"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcacaFrontal"
+          ],
+          "conjunto": [
+            "tampas"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "pistao"
+          ],
+          "conjunto": [
+            "camara"
+          ]
+        }
+      }
+    },
+    "mp-m02-microcontroladores-v1.js@cf890894100874e98dbf0e11a67c956d6e66b19c8925bc529648054483dc54c2": {
+      "descriptor_sha256": "7dbf08e2d6cddc4b4274a393293cb7b2f338fdb31009e663b824dc6ddc8d3dc9",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcaca"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "marcaPino1"
+          ],
+          "conjunto": [
+            "silicio"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "cpu"
+          ],
+          "conjunto": [
+            "ram"
+          ]
+        }
+      }
+    },
+    "mp-m02-motores-aeronauticos-v1.js@01003ffb2137488488a5f8e58010b35b5342b7cfbb4d5367671cdb0f918c780a": {
+      "descriptor_sha256": "855bf60c8d434d27fbf08576ec0d658167a3f19257a3f893363d57addbb64301",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "nacele"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcacaCore"
+          ],
+          "conjunto": [
+            "entrada"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "eixoCore"
+          ],
+          "conjunto": [
+            "estatorC0"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "nacele"
+          ]
+        }
+      }
+    },
+    "mp-m02-motores-ca-v1.js@6272bd74220a0962511463586e345d61c20519bff8582988b46f47aa0d3cbfe0": {
+      "descriptor_sha256": "a1792892cdef21483fa0960e10116ce3c249d43f28882239e80e636d1fbf8d02",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "carcacaFrente"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampaSuperior"
+          ],
+          "conjunto": [
+            "tampaInferior"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "estator"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaTras"
+          ]
+        }
+      }
+    },
+    "mp-m02-pcbs-v1.js@d26a23694a70f7e8c7fd9a682c7ae3fa3309c81c1dc87d7a37c953ff43c9174c": {
+      "descriptor_sha256": "4944ae12902bce978f90492aea9bb8599875e64042cabbf047caf8d9030133d9",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "cobre0"
+          ],
+          "conjunto": [
+            "substrato0"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "cobre1"
+          ],
+          "conjunto": [
+            "mascara1"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "via2_1"
+          ],
+          "conjunto": [
+            "substrato0"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "cobre0"
+          ]
+        }
+      }
+    },
+    "mp-m02-pivo-v1.js@77a9755ae060da84b1e3628cb97ccbf20058b8b8a3c5efeff0b2608a3677654d": {
+      "descriptor_sha256": "63433af11332212cbc3f574d108acade29c5380f5d58d5c3d9728f1ab58a4abb",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "entrada"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "valvula"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "tubo"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "entrada"
+          ]
+        }
+      }
+    },
+    "mp-m02-planetarios-v1.js@90189cd45d6405ff571dfca1c4b78dde431206a13471b6b345c46bdd102d0edd": {
+      "descriptor_sha256": "87c070c15c4a1b87644a1dc41a802b034ab74348b53930823fabb363e9486bc2",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "eixoSolar"
+          ],
+          "conjunto": [
+            "solar"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "coroa"
+          ],
+          "conjunto": [
+            "flangeCoroa"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "portaPlanetas"
+          ],
+          "conjunto": [
+            "planeta1"
+          ]
+        }
+      }
+    },
+    "mp-m02-plantadeiras-v1.js@73c0d790a95743ddf78bd6f7cf628bfbd0b2a03d4130762445d7ce2c52674a34": {
+      "descriptor_sha256": "38803736287fa151a3d48b9842023dca8735857637af553b9218d76364dc7457",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "chassi"
+          ],
+          "conjunto": [
+            "solo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "reservatorio0"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "carcaca0"
+          ],
+          "conjunto": [
+            "solo"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "chassi"
+          ]
+        }
+      }
+    },
+    "mp-m02-prensas-v1.js@d4c273575b032fb75942b0556d558c696179aa5b5fdb1f0e1374250d11bca853": {
+      "descriptor_sha256": "5946537fa1a5a7816c59d1379c69410d77051a32f749b019a7dab39ecb896c09",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "estrutura"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "guias"
+          ],
+          "conjunto": [
+            "matriz"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "puncao"
+          ],
+          "conjunto": [
+            "protecao"
+          ]
+        }
+      }
+    },
+    "mp-m02-refrigeracao-v1.js@bc7c3508d3849488e04e170d948e93443aaba1d89ef9c44e16e455f37c7e7131": {
+      "descriptor_sha256": "6eb256590604d7d9622225e3b7fcb2c49bb120ea06fdb3f3fdf028603597a4d8",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "blocoMotor"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "camisa"
+          ],
+          "conjunto": [
+            "radiador"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "radiadorSerpentina"
+          ],
+          "conjunto": [
+            "grade"
+          ]
+        }
+      }
+    },
+    "mp-m02-reles-v1.js@0487a6d64504f692e118dceb71c678bc55caf16c24acf8321ca5c4ba174d4edb": {
+      "descriptor_sha256": "e21c23c474670d8d183077db5a2e6e091c4cba79f663cb84c1829fb0d4f6f29e",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcacaFrente"
+          ],
+          "conjunto": [
+            "bobina"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "nucleo"
+          ],
+          "conjunto": [
+            "mola"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaTras"
+          ]
+        }
+      }
+    },
+    "mp-m02-reservatorios-v1.js@d17437e822db5700c69d1ca1e92d1d104e9d2276d45150ff370d93cff2355a50": {
+      "descriptor_sha256": "96444bf34d3954ca8f9e2a2de1d64a41467cc6fb283c1b9d3704f7c8e612a739",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "paredeTraseira"
+          ],
+          "conjunto": [
+            "paredeFrontal"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tampa"
+          ],
+          "conjunto": [
+            "fundo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "suportes"
+          ]
+        }
+      }
+    },
+    "mp-m02-residencial-v1.js@6811cf9405e84d2805e82f5bc8cb80d2dcd10d8b4262d71240168a5ef625fda8": {
+      "descriptor_sha256": "79f7c5aaeb92ad1373bfa91cae92033391db02eef939f9bde8a560d5afd36ee4",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "divisoria"
+          ],
+          "conjunto": [
+            "parede"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "cobertura"
+          ],
+          "conjunto": [
+            "quadro"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "tampa"
+          ],
+          "conjunto": [
+            "parede"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "divisoria"
+          ]
+        }
+      }
+    },
+    "mp-m02-resistores-v1.js@1740356d264c85a3956a568e567c1c5dfe11dac672e8b7c9383fd6a223a6b26c": {
+      "descriptor_sha256": "404cec57fb1d6150ac725d2a926434cb8ef1e8849ae10045ce8896ab8698db1f",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "terminalB"
+          ],
+          "conjunto": [
+            "terminalA"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "substrato"
+          ],
+          "conjunto": [
+            "elemento"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "carcacaFrente"
+          ],
+          "conjunto": [
+            "marcacao"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "terminalB"
+          ]
+        }
+      }
+    },
+    "mp-m02-sensores-atuadores-v1.js@068567456cfc8055c55d7b2deb926ca5358cccc5b9a1c7958d4eaa337f04ba20": {
+      "descriptor_sha256": "47139b84b68387fdb7ca51bc2c703fe7673b23430bb5d893dd8cf2eb1cfbed49",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "sensor"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "elementoSensor"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "VCC"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        }
+      }
+    },
+    "mp-m02-solar-v1.js@bcaad60d1a109f25f1c405b6293caa87ee9fe262f04369e181b87439dd8d44ae": {
+      "descriptor_sha256": "e78be0c2920ab996cb652bf3892311ffa7c29b3b7013443bee423067aa04e490",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "moldura0_0"
+          ],
+          "conjunto": [
+            "substrato0_0"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "celulas0_0"
+          ],
+          "conjunto": [
+            "vidro0_0"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "bypass0_0"
+          ],
+          "conjunto": [
+            "luz0_0"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "moldura0_0"
+          ]
+        }
+      }
+    },
+    "mp-m02-suspensao-v1.js@b665ac217c806e17860a69a067d66417d51dc2b251195982026a609cd28981db": {
+      "descriptor_sha256": "5a420e30183b169c150a3e727d1b768daee5de86f7a79e72dabbf5f7bffffe89",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "pista"
+          ],
+          "conjunto": [
+            "chassi"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "roda"
+          ],
+          "conjunto": [
+            "mangaEixo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "bracoInferior"
+          ],
+          "conjunto": [
+            "amortecedor"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "pista"
+          ]
+        }
+      }
+    },
+    "mp-m02-transistores-v1.js@20f7537bb7c0f05f6c19cb2ae12bfeef72a5467649c4e59e7b5a237041378196": {
+      "descriptor_sha256": "c33a0ad5174c3cb48ef9465b78d7a098e19e8b98a562ae598115f0cf751d895d",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "carcacaTras"
+          ],
+          "conjunto": [
+            "carcacaFrente"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "suporte"
+          ],
+          "conjunto": [
+            "substrato"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "regioes"
+          ],
+          "conjunto": [
+            "juncao"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "carcacaTras"
+          ]
+        }
+      }
+    },
+    "mp-m02-triagem-v1.js@773f7d1187d3250cee7ec669da5d651fef92af91e127a6bce15d5d39a6bb757a": {
+      "descriptor_sha256": "97a6b946c7355794c93eb1e1842c6d125f1f6f8cee0629eeb95415a22de0785e",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "correia"
+          ],
+          "conjunto": [
+            "estrutura"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tamborMotor"
+          ],
+          "conjunto": [
+            "tamborRetorno"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "motor"
+          ],
+          "conjunto": [
+            "estrutura"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "correia"
+          ]
+        }
+      }
+    },
+    "mp-m02-tubulacoes-v1.js@53c77049452f5ea4abe55ff0bf0cd12813913e0ac410003dca5d09dafbe8cf13": {
+      "descriptor_sha256": "c8aeb03dd4e652899ce8b0a122590c47e6213a8ed792cc1f88ab0b5f34bef835",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "colar_entrada"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "colar_saida"
+          ],
+          "conjunto": [
+            "colar_saida"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "corpo"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        }
+      }
+    },
+    "mp-m02-turbina-gas-v1.js@59b3faad4f84c892b2f8ec3075824d2141da42cce76602df1125d0237afedccf": {
+      "descriptor_sha256": "8fe632cb439b0d28f5150c6cad4fa8ac4ffa84c6d32a55f3bb5e710d035361aa",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "mancalEntrada"
+          ],
+          "conjunto": [
+            "compressor1"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "compressor0"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "eixo"
+          ]
+        }
+      }
+    },
+    "mp-m02-turbinas-hidraulicas-v1.js@dc9f51e3fe3233a5bdf6a8e9ccf7b1166c7213c2fff1ec587f0388b65d241442": {
+      "descriptor_sha256": "b032692c4a35b1dbb681a274efc25da755867859a0434abf1254ea400f94eb4b",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "rotor"
+          ],
+          "conjunto": [
+            "suporte"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "mancal"
+          ]
+        },
+        "camera_arc": {
+          "conjunto": [
+            "pa3"
+          ]
+        }
+      }
+    },
+    "mp-m02-turbocompressor-v1.js@cfe3d76d8d44a5720840ee3fda03a1a5546935bb79408253a9a0c74aea64c302": {
+      "descriptor_sha256": "26553a9c47e07a6204ca20ba8364c498ffbe357a9469d210c51d7fb52b2c76ba",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "corpoCentral"
+          ],
+          "conjunto": [
+            "rotorTurbina"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "mancalT"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        }
+      }
+    },
+    "mp-m02-usinagem-v1.js@3390af18ce870713f78890c9511d07a35ac87824871450e57794862428bab4fe": {
+      "descriptor_sha256": "0c0161d5fd6e84250fa341a9b292be71b1be427ad2a04db2fb1b301652975dd1",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "guias"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "motor"
+          ],
+          "conjunto": [
+            "eixo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "carro"
+          ],
+          "conjunto": [
+            "pecaBruta"
+          ]
+        }
+      }
+    },
+    "mp-m02-vapor-v1.js@9b136fd66326ca50cd34d561931b44c8b2d7045e956d968ebd523ba5dcb60d36": {
+      "descriptor_sha256": "321f92456e5a79deeee7f3ae95a36c30d3e70a5fb9a115b7e008481766a18bdb",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "estrutura"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "volante"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "manivela"
+          ],
+          "conjunto": [
+            "cruzeta"
+          ]
+        }
+      }
+    },
+    "mp-m02-volantes-v1.js@1b6e95dcfc71b82b52dd518f6e4c9732e2e7be027b2cba7481b32cafdd0d71e0": {
+      "descriptor_sha256": "e2903885d18586ee2881cc1561430a9f0e3afc6b03c2cd729876962aaac06899",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "eixo"
+          ],
+          "conjunto": [
+            "disco"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "mancalTraseiro"
+          ],
+          "conjunto": [
+            "mancalFrontal"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "base"
+          ],
+          "conjunto": [
+            "disco"
+          ]
+        }
+      }
+    },
+    "mp-m02096-fechaduras-v1.js@7b47b7dc5dba2ac92c75da5909afa0de37b95e0f24a3798a5133601cd52a64e7": {
+      "descriptor_sha256": "b9c2b57de334c4997f29c2f2847ce7b338061eb9592f0baa945e2e909b13301e",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "miolo"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "pinos"
+          ],
+          "conjunto": [
+            "contrapinos"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "molas"
+          ],
+          "conjunto": [
+            "came"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "miolo"
+          ]
+        }
+      }
+    },
+    "mp-m02097-cofres-v1.js@31689796bb7ba4f2f33c0409ac7647a35f23400aef8ca62ed08ae41e2fa16137": {
+      "descriptor_sha256": "374a41b18d0c67fd0e98d17b7e5d72050dc916831a69496b77a532e1c22e2154",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "prateleira"
+          ],
+          "conjunto": [
+            "gabinete"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "porta"
+          ],
+          "conjunto": [
+            "seletor"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "discos"
+          ],
+          "conjunto": [
+            "manopla"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "prateleira"
+          ]
+        }
+      }
+    },
+    "mp-m02098-relogios-v1.js@aaaf4a6d45a90b04ea290e4bd3039d87ffb09dc8ef8ece0a9264445ca2c61a8d": {
+      "descriptor_sha256": "01b068880f1588a50ec53986ad89267c5b8be54d09c0c35a07eb41293335ff4f",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "energia"
+          ],
+          "conjunto": [
+            "estrutura"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "trem"
+          ],
+          "conjunto": [
+            "escape"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "regulador"
+          ],
+          "conjunto": [
+            "ponteiros"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "energia"
+          ]
+        }
+      }
+    },
+    "mp-m02099-escrita-v1.js@764ae5f8ba03c3c0bcf7f6534949bda0a0efdc6a2410e9ac1d3a3cfc03cc1d1d": {
+      "descriptor_sha256": "4f312e2498ad5819d3c8c16e3ae4f0359ae448ff8146c1efc4b8bc3f0dad21c2",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "botao"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "came"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "refil"
+          ],
+          "conjunto": [
+            "escrita"
+          ]
+        }
+      }
+    },
+    "mp-m02101-caixas-v1.js@98d087318e18e2c2a959257f42695b9e8c85347e733fffd7dde1cea213a59a3a": {
+      "descriptor_sha256": "8c0bf72aa5bc0cabeb0b665ab593860ff1835c567b20cae057ffa0af171a8105",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "botao"
+          ],
+          "conjunto": [
+            "reservatorio"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "boia"
+          ],
+          "conjunto": [
+            "entrada"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "valvula_descarga"
+          ],
+          "conjunto": [
+            "vedacao"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "botao"
+          ]
+        }
+      }
+    },
+    "mp-m02102-geladeiras-v1.js@6d7f85f145d1cc5569a14ba43c41e55d50a9c993cba5790e02259acea62dcec6": {
+      "descriptor_sha256": "ebedd7e6eba6b307cafee358a3674cb0a0fa6f0534c657e4571bd7ca0446c2c1",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "porta"
+          ],
+          "conjunto": [
+            "gabinete"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "prateleiras"
+          ],
+          "conjunto": [
+            "compressor"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "motor"
+          ],
+          "conjunto": [
+            "capilar"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "porta"
+          ]
+        }
+      }
+    },
+    "mp-m02103-ar-condicionado-v1.js@c312d97e7b6690d457a7773c395b6bfb8f434f641531c707d5ce81481073d8e6": {
+      "descriptor_sha256": "87e0f5e63fe451e871fa56abd4137e074fbacfd8152edfb58de7100218c73796",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "filtro"
+          ],
+          "conjunto": [
+            "carcaca_interna"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "evaporador"
+          ],
+          "conjunto": [
+            "turbina"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "aletas"
+          ],
+          "conjunto": [
+            "dreno"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "filtro"
+          ]
+        }
+      }
+    },
+    "mp-m02105-ventiladores-v1.js@3e87f5644442ad52a3293e09929f3262eabb13810f17768b24bc60a503006442": {
+      "descriptor_sha256": "8590e0922e372f2df08a7ad369f6297786f4448972248642ba6a6e666e31246f",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "suporte"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "carcaca"
+          ],
+          "conjunto": [
+            "estator"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "rotor"
+          ],
+          "conjunto": [
+            "grade"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "suporte"
+          ]
+        }
+      }
+    },
+    "mp-m02106-chuveiros-v1.js@a4bed9d9e75c15c60b317852a5d41a6b93c955f9e44096ac5d6fd4f2e8d7c56f": {
+      "descriptor_sha256": "243d423af3b8023f478127c4dd38aba724b61dbccaa355627bfab1e6ae51afa3",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "entrada"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "camara"
+          ],
+          "conjunto": [
+            "diafragma"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "contatos"
+          ],
+          "conjunto": [
+            "espalhador"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "entrada"
+          ]
+        }
+      }
+    },
+    "mp-m02107-ferros-v1.js@841a05dedcd965a38de4a7afa1414b52a345d40f73374508cd773bbf5a453265": {
+      "descriptor_sha256": "1308dc8a8212f174a5d3d60f57dce4f0839050462b93dffabf9b33753f6fd374",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "base"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "resistencia"
+          ],
+          "conjunto": [
+            "termostato"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "seletor"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "base"
+          ]
+        }
+      }
+    },
+    "mp-m02108-liquidificadores-v1.js@81d14c11be1c67155ed498f491a2828323e22d5dcd2f5495791642ca0f924b4b": {
+      "descriptor_sha256": "eb8c11341520357e2861b56c48cad461da7852b938a1afa1448d8ce07f594559",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "estator"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "rotor"
+          ],
+          "conjunto": [
+            "acoplamento"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "seletor"
+          ],
+          "conjunto": [
+            "copo"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "estator"
+          ]
+        }
+      }
+    },
+    "mp-m02109-cafeteiras-v1.js@a1573eaea0982007c495ae75b7c0e9fac5abbb4cb963433f9b27dd82e078747a": {
+      "descriptor_sha256": "222a8cef364cdc80c34eb7b5d7d8fbe566144db4472e70774ed1fda66a6622d4",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "reservatorio"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "aquecedor"
+          ],
+          "conjunto": [
+            "resistencia"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "tubos"
+          ],
+          "conjunto": [
+            "leito"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "reservatorio"
+          ]
+        }
+      }
+    },
+    "mp-m02110-fogoes-v1.js@651f949c8a015d0a015834be0f129bd8a394c2c72874eaa0b399c26e7f3aeae5": {
+      "descriptor_sha256": "8bac8a97baaab297b29a5cd3aa4df1c1507ecb52c5f1016b90cd3b53681bb5fd",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "seletor"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "panela"
+          ],
+          "conjunto": [
+            "agua"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "calor"
+          ],
+          "conjunto": [
+            "queimador"
+          ]
+        }
+      }
+    },
+    "mp-m02111-microondas-v1.js@c8d8e386d6c5e77f81582945c660ad532d7d3cc43270963d4c0606cc0f09124e": {
+      "descriptor_sha256": "77645ab921807b6e90474d79eef92dc90c2aa54fd5b45473a75c4fbeb2a6ca6b",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "painel"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "cavidade"
+          ],
+          "conjunto": [
+            "porta"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "prato"
+          ],
+          "conjunto": [
+            "alimento"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "painel"
+          ]
+        }
+      }
+    },
+    "mp-m02112-aspiradores-v1.js@94ea5c4354fd94b1451af89989be4092021ffa8abeb44a04de814d14d5d1ef5e": {
+      "descriptor_sha256": "fb6212c9d2d25302c818f54fa20a5d96eb5e17b6a2251b3bea8192575a85c00e",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "mangueira"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "bocal"
+          ],
+          "conjunto": [
+            "motor"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "turbina"
+          ],
+          "conjunto": [
+            "exaustao"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "mangueira"
+          ]
+        }
+      }
+    },
+    "mp-m02113-bicicletas-v1.js@5e8af8a4357e86ac4e721d1aaf38bf772b48f54dfcf8b6473ab78dca1aadfe1d": {
+      "descriptor_sha256": "6346ee5ecaabd8c6d5b674aaf5cbc9c54c55774798fcc0ba5937becfc5834b72",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "roda_dianteira"
+          ],
+          "conjunto": [
+            "quadro"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "guidao"
+          ],
+          "conjunto": [
+            "selim"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "freio_dianteiro"
+          ],
+          "conjunto": [
+            "coroa"
+          ]
+        }
+      }
+    },
+    "mp-m02114-ferramentas-v1.js@3ec4bf1fdca2d9b3cf24ba3ad3c77c94a4ab7899a085d619917b206bd800fc4a": {
+      "descriptor_sha256": "c4fe379fa7b4362a0363a05ae85f882fe42abd988a77cb76e55601503d2836fe",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "braco_b"
+          ],
+          "conjunto": [
+            "braco_a"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "pivo"
+          ],
+          "conjunto": [
+            "pivo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "braco_a"
+          ],
+          "conjunto": [
+            "braco_a"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "braco_b"
+          ]
+        }
+      }
+    },
+    "mp-m02115-ferramentas-eletricas-v1.js@0ffd8aa295f54ef7e3ed1c7875d09c0080f332fd192c754f5132196660eccd36": {
+      "descriptor_sha256": "c9b4e32aa314fb242ccd06e23aa17505e430929ab44127dc90fe013f5fcd5989",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "gatilho"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "alimentacao"
+          ],
+          "conjunto": [
+            "estator"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "rotor"
+          ],
+          "conjunto": [
+            "eixo"
+          ]
+        }
+      }
+    },
+    "mp-m02116-instrumentos-v1.js@785fdb0381eeb15990d40dee708b02b7150a9a44a50f52a754c6a348b98900e9": {
+      "descriptor_sha256": "fad55cc7ba80449ab756563f736dfff4b53bec9576bc6d799978ef379b1dc629",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "braco"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "tarraxas"
+          ],
+          "conjunto": [
+            "ponte"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "cordas"
+          ],
+          "conjunto": [
+            "corpo"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "braco"
+          ]
+        }
+      }
+    },
+    "mp-m02117-cameras-v1.js@14a6d13cde83db33efcb14cacfb497dded74c9a26c19e884d3f03fa64c0f496f": {
+      "descriptor_sha256": "0ac75a6a9c43816847fec9d1ec7988ab9b0f84153c6e737b113bc20eb77bb8eb",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "objetiva"
+          ],
+          "conjunto": [
+            "carcaca"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "diafragma"
+          ],
+          "conjunto": [
+            "foco"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "obturador"
+          ],
+          "conjunto": [
+            "raios"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "objetiva"
+          ]
+        }
+      }
+    },
+    "mp-m02119-microscopios-v1.js@d3f65f1cdd15dd0669326ee8175bf576ab6be15d050ada4866135046566294fe": {
+      "descriptor_sha256": "bb53bb740afcdc03e9681bfa6b245d03a39c16acabbe9124bb282a747f344d72",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "suporte"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "iluminador"
+          ],
+          "conjunto": [
+            "condensador"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "platina"
+          ],
+          "conjunto": [
+            "revolver"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "suporte"
+          ]
+        }
+      }
+    },
+    "mp-m02120-computadores-v1.js@499506188ad0fda58ddeee9f550d073438e67a37c32ad42e85d17d496d6272e4": {
+      "descriptor_sha256": "10c3d2c5f766e6064e997d0c1ba6b9ade23d26e96433c11173c5b4cd8ea9a519",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "placa_mae"
+          ],
+          "conjunto": [
+            "gabinete"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "cpu"
+          ],
+          "conjunto": [
+            "cooler_cpu"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "ram"
+          ],
+          "conjunto": [
+            "ssd"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "placa_mae"
+          ]
+        }
+      }
+    },
+    "mp-m02122-edificios-v1.js@5601ab8d7ed530ef004083651cb4eff466b88a4983bc7c60602a8d5b536b3107": {
+      "descriptor_sha256": "722b515c52b387244c6a26fd36176bb69a024cff089a1fd4fedcb8ee73bff3b6",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "pilares"
+          ],
+          "conjunto": [
+            "fundacoes"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "vigas"
+          ],
+          "conjunto": [
+            "lajes"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "cargas"
+          ],
+          "conjunto": [
+            "fundacoes"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "pilares"
+          ]
+        }
+      }
+    },
+    "mp-m02123-fundacoes-v1.js@94f46fc43526a6234e3e6f33ea78ecef50f7e00fc6122004720ce7b65626333d": {
+      "descriptor_sha256": "c10f1c675110392a3c00a86d3745102bc18e75d67a75a4785ebe044d7cf0bda2",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "base"
+          ],
+          "conjunto": [
+            "solo"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "pilares"
+          ],
+          "conjunto": [
+            "estacas"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "armaduras"
+          ],
+          "conjunto": [
+            "esforcos"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "base"
+          ]
+        }
+      }
+    },
+    "mp-m02124-vigas-v1.js@6360e4ce0bc02bd3c6ec24f3b35a9148712a23e660bc257f33cb2502d83ad0e9": {
+      "descriptor_sha256": "7592a596005608232f20443e82ed28918883eadb003381ac30eeda5b9be1dff1",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "apoios"
+          ],
+          "conjunto": [
+            "viga"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "cargas"
+          ],
+          "conjunto": [
+            "reacoes"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "cisalhamento"
+          ],
+          "conjunto": [
+            "referencia"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "apoios"
+          ]
+        }
+      }
+    },
+    "mp-m02125-optica-v1.js@5375e757147230ccd8c01b60f72460fb7f451f45109a4b83eb31ae2022f23f56": {
+      "descriptor_sha256": "192b30d1820f93b2b01cf498c27bfdaa6d2bbce62803a3c63b0ba39776588f56",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "elemento"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "suporte"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "raios"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "elemento"
+          ]
+        }
+      }
+    },
+    "mp-m02126-ondas-v1.js@8fe097be7bf78792fc97d6a21488a3d52e73c59b383554f920b8c3a88b3242a3": {
+      "descriptor_sha256": "e762df492fc4ed419d5008d0ecee4ff2ccc558c4a748dec12ab3335788dac62d",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "fonte"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "meio"
+          ],
+          "conjunto": [
+            "equilibrio"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "incidente"
+          ],
+          "conjunto": [
+            "resultado"
+          ]
+        }
+      }
+    },
+    "mp-m02127-magnetismo-v1.js@6d88fb777923819056f16e80bbb7cd695875e240ba2eec31f42e1d875d26d0bf": {
+      "descriptor_sha256": "0d4f68a80ca568ad108ec64409c503cbe99a944110940d5378b9987b18fdedb9",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "fonte"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "segundo_ima"
+          ],
+          "conjunto": [
+            "bobina"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "nucleo"
+          ],
+          "conjunto": [
+            "linhas"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "fonte"
+          ]
+        }
+      }
+    },
+    "mp-m02128-termica-v1.js@06c7eda2ba30b4b002e8f7350cdeff4de780d1e3c7c56436697f2a9cf4e2ab66": {
+      "descriptor_sha256": "268c844f7533bb906f04f1a4f5f651ac5eba9e63844c893e83e6712c16762566",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "fonte"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "corpo"
+          ],
+          "conjunto": [
+            "isolante"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "fluxo"
+          ],
+          "conjunto": [
+            "sondas"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "fonte"
+          ]
+        }
+      }
+    },
+    "mp-m02130-musculos-v1.js@aeb4c0425f484a75e6c7084edee3496e92e7b5ba9762549fc2a23ab277ffcf22": {
+      "descriptor_sha256": "6494d6ee44f446707538df6bf90b5743b175da292bf1de82e26d8fe52a5ec3a7",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "osso_proximal"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "osso_distal"
+          ],
+          "conjunto": [
+            "osso_secundario"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "articulacao"
+          ],
+          "conjunto": [
+            "musculo_flexor"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "osso_proximal"
+          ]
+        }
+      }
+    },
+    "mp-m02131-circulatorio-v1.js@768ed612476232cda81ab8a26abe172e7344fff99c72964cd6770969d6166b98": {
+      "descriptor_sha256": "47b5011e18ccf67ff3c1f7431a902cc857fb22c54e4061bf3fada0f174edc3ad",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "atrio_direito"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "ventriculo_direito"
+          ],
+          "conjunto": [
+            "atrio_esquerdo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "ventriculo_esquerdo"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "atrio_direito"
+          ]
+        }
+      }
+    },
+    "mp-m02132-respiratorio-v1.js@3196d8772d4fce8e137300d4cdb6eaddc4530d28dfb0eebf8b6b738df5985dd5": {
+      "descriptor_sha256": "256f4a6651b854d84c1f8f02b117af22fde25ed70951ce39927474725526ace9",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "traqueia"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "bronquios"
+          ],
+          "conjunto": [
+            "bronquiolos"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "pulmao_direito"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "traqueia"
+          ]
+        }
+      }
+    },
+    "mp-m02133-digestivo-v1.js@22c0b620b67d79c5fafdf84ab3646ec8a91214cfce6f2bae8156a2a9ff8f33e6": {
+      "descriptor_sha256": "81e4812c9dd6aa02f22d3f2bc64d284f7d09085f461ee2b3f7c9d256d2e48f9a",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "boca"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "esofago"
+          ],
+          "conjunto": [
+            "estomago"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "figado"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "boca"
+          ]
+        }
+      }
+    },
+    "mp-m02134-celulas-v1.js@198ed327246b9ab2a998cd965177a2dd642aed7419789e4543fdb28c52ffdcaf": {
+      "descriptor_sha256": "62abc32a0625e1448bbe8b740649d819f2ef7522a532e6a4916d67eaddc97571",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "membrana"
+          ],
+          "conjunto": [
+            "base"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "citoplasma"
+          ],
+          "conjunto": [
+            "nucleo"
+          ]
+        },
+        "camera_arc": {
+          "detalhe": [
+            "nucleolo"
+          ],
+          "conjunto": [
+            "reticulo_rugoso"
+          ]
+        },
+        "focus": {
+          "detalhe": [
+            "membrana"
+          ]
+        }
+      }
+    },
+    "mp-m02135-solar-v1.js@b54e73dc4b2b3766df289d95b2bed995c30de9c57cbf32cdae229c2f09aad239": {
+      "descriptor_sha256": "d89888000e057fd069f592354ae477bbce2cdab88da865113179d187e6e2e88c",
+      "capabilities": {
+        "camera_push": {
+          "detalhe": [
+            "venus"
+          ],
+          "conjunto": [
+            "sol"
+          ]
+        },
+        "camera_pull": {
+          "detalhe": [
+            "jupiter"
+          ],
+          "conjunto": [
+            "saturno"
+          ]
+        },
+        "camera_arc": {
+          "conjunto": [
+            "sol"
+          ]
+        }
+      }
+    }
+  }
+}

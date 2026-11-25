@@ -1,0 +1,74 @@
+{
+  "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+  "name": "Engenharia em 3D",
+  "youtube_channel_id": "UCBQp-H6k8qxvtQOwMIWizYg",
+  "google_identity_id": "google-a",
+  "enabled": true,
+  "editorial": {
+    "prompt_append": "",
+    "headline_style": "",
+    "tone": "[Voz P1 aprovada] Perguntas com curiosidade evidente; respostas com entusiasmo; destacar contrastes como porém. Usar ??? e !!! pontualmente para orientar essa atuação, como na amostra P1 aprovada, sem acrescentar palavras nem instruções de palco à narração. Preservar dicção e evitar leitura uniforme."
+  },
+  "visual": {
+    "palette": {
+      "primary": "#ffffff",
+      "secondary": "#000000",
+      "accent": "#3b82f6",
+      "background": "#0f172a"
+    },
+    "crop_preset": "default",
+    "caption_preset": "default",
+    "branding_preset": "none",
+    "crop_mode": "blurred_fit",
+    "focal_x": 0.5,
+    "focal_y": 0.5,
+    "foreground_scale": 1.0,
+    "blur_strength": 20,
+    "safe_top": 120,
+    "safe_bottom": 450
+  },
+  "production": {
+    "schema_version": 1,
+    "enabled": false,
+    "description": "Explicações visuais de mecanismos e princípios de engenharia usando animações 3D.",
+    "editorial_line": "Explicar como mecanismos funcionam, com rigor técnico, linguagem acessível e demonstrações visuais. Evitar promessas ou dados sem fundamentação.",
+    "audience": "Público brasileiro curioso sobre máquinas, estudantes e entusiastas de engenharia.",
+    "language": "pt-BR",
+    "duration_seconds": 65,
+    "videos_per_week": 7,
+    "recipes": [
+      "engrenagens-14"
+    ],
+    "review_policy": "human",
+    "voice": {
+      "narrator": "engenharia-expressiva-aprovada-v1",
+      "engine": "chatterbox",
+      "preset": "custom",
+      "speed": 1,
+      "reference_audio": "/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav",
+      "exaggeration": 0.95,
+      "temperature": 0.65,
+      "cfg_weight": 0.7,
+      "fallback": "none"
+    },
+    "budget": {
+      "currency": "USD",
+      "gemini_per_video": null,
+      "script_per_video": 0,
+      "daily_total": null,
+      "script_input_tokens": 0,
+      "script_output_tokens": 0
+    }
+  },
+  "theme": "Animação 3D - Engenharia",
+  "theme_prompt": "Produza explicações originais de engenharia com animações 3D e revisão científica.",
+  "brand": {
+    "handle": "@engenhariaem3d1",
+    "description": "Animações 3D originais que explicam como funcionam máquinas, mecanismos, engenharia e tecnologia.",
+    "visual_direction": "Azul e amarelo, mecânica 3D"
+  },
+  "category_id": "28",
+  "category_name": "Science & Technology",
+  "binding_status": "CONNECTED",
+  "binding_matches": true
+}

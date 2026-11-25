@@ -1,0 +1,15 @@
+{
+  "state": "FINISHED",
+  "results": [
+    {
+      "test": "polias",
+      "returncode": 0,
+      "elapsed_seconds": 865.8153204917908
+    },
+    {
+      "test": "pistao",
+      "returncode": 0,
+      "elapsed_seconds": 1275.311928987503
+    }
+  ]
+}

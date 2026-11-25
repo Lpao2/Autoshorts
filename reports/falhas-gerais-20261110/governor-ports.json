@@ -1,0 +1,9 @@
+{
+  "parts": {
+    "grupo": true,
+    "rotor": true,
+    "colar": true,
+    "alavanca": true
+  },
+  "all_present": true
+}

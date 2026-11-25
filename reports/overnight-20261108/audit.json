@@ -1,0 +1,90 @@
+{
+  "as_of_local": "2026-11-08T05:38:57.787758-03:00",
+  "attempts": [
+    {
+      "channel": "grana-clara",
+      "state": "FAILED",
+      "topic": "Mecanismo de leitura e comunicação por indução em terminais NFC/aproximação",
+      "start_local": "2026-11-07T23:53:23.452089-03:00",
+      "end_local": "2026-11-08T00:03:16.550968-03:00",
+      "completed_stages": [
+        "authoring",
+        "syntax"
+      ],
+      "stage": "visual_review",
+      "detail": "visual_review failed after bounded Codex repairs",
+      "codex_errors": [],
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-22af14ba901c85047b589a33",
+      "mp4_exists": false
+    },
+    {
+      "channel": "eureca-rapida",
+      "state": "FAILED",
+      "topic": "Mecanismo de catraca e mola em espiral da trena retrátil",
+      "start_local": "2026-11-08T00:03:16.552815-03:00",
+      "end_local": "2026-11-08T00:11:03.560420-03:00",
+      "completed_stages": [
+        "authoring",
+        "syntax"
+      ],
+      "stage": "visual_review",
+      "detail": "Codex exited with code 1; inspect the installed CLI/model configuration",
+      "codex_errors": [
+        "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 2:58 AM."
+      ],
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-84866e58a4a88f07deb2eaab",
+      "mp4_exists": false
+    },
+    {
+      "channel": "lente-aberta",
+      "state": "FAILED",
+      "topic": "Como a abertura do diafragma altera a profundidade de campo em uma câmera",
+      "start_local": "2026-11-08T00:11:03.562327-03:00",
+      "end_local": "2026-11-08T00:11:12.369080-03:00",
+      "completed_stages": [],
+      "stage": null,
+      "detail": "Codex exited with code 1; inspect the installed CLI/model configuration",
+      "codex_errors": [
+        "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 2:58 AM."
+      ],
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1dc32a1e873a1af7c2cdf982",
+      "mp4_exists": false
+    },
+    {
+      "channel": "motor-aberto",
+      "state": "FAILED",
+      "topic": "Como o anel sincronizador iguala rotações em um câmbio manual",
+      "start_local": "2026-11-08T00:11:12.370936-03:00",
+      "end_local": "2026-11-08T00:11:20.614630-03:00",
+      "completed_stages": [],
+      "stage": null,
+      "detail": "Codex exited with code 1; inspect the installed CLI/model configuration",
+      "codex_errors": [
+        "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 2:58 AM."
+      ],
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-8ee4f972490d240c84a60ed7",
+      "mp4_exists": false
+    },
+    {
+      "channel": "energia-em-giro",
+      "state": "FAILED",
+      "topic": "Conversão de energia cinética do vento em torque mecânico por meio de sustentação aerodinâmica nas pás e controle de passo",
+      "start_local": "2026-11-08T00:11:20.616397-03:00",
+      "end_local": "2026-11-08T00:11:29.421453-03:00",
+      "completed_stages": [],
+      "stage": null,
+      "detail": "Codex exited with code 1; inspect the installed CLI/model configuration",
+      "codex_errors": [
+        "You’ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at 2:58 AM."
+      ],
+      "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-036f3b3e00cd3407867dc1ac",
+      "mp4_exists": false
+    }
+  ],
+  "completed_new_videos": 0,
+  "new_publications": 0,
+  "future_scheduled_new_videos": 0,
+  "producer_circuit_open": true,
+  "publisher_active": true,
+  "changes_performed": "Audit only; no retry, reactivation or publication"
+}

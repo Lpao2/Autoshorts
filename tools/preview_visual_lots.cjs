@@ -1,0 +1,15 @@
+// Silent isolated integration preview; never invokes authoring, TTS or publishing.
+const fs=require('node:fs'),path=require('node:path'),cp=require('node:child_process'),{once}=require('node:events');
+const machine='/home/lpao/Desktop/maquina-preguica-3d',root=path.join(machine,'videos/lotes-atuacao-integracao-demo');
+(async()=>{const start=Date.now();const {browser}=await require(path.join(machine,'motor/navegador.js')).abrir();try{
+const page=await browser.newPage({viewport:{width:1080,height:1920}}),errors=[];page.on('pageerror',e=>errors.push(e.message));
+const source=fs.readFileSync(path.join(machine,'motor/render.js'),'utf8');await page.setContent(source.match(/const PAGINA = `([\s\S]*?)`;/)[1]);
+for(const s of ['node_modules/three/build/three.min.js','motor/kit.js',...fs.readdirSync(path.join(machine,'motor/modelos')).filter(f=>f.endsWith('.js')).map(f=>'motor/modelos/'+f),'motor/bichos.js','motor/cenarios.js',...fs.readdirSync(path.join(machine,'canal/pecas')).filter(f=>f.endsWith('.js')).sort().map(f=>'canal/pecas/'+f)])await page.addScriptTag({path:path.join(machine,s)});
+await page.addScriptTag({path:path.join(root,'cena.js')});
+await page.evaluate(()=>{const tl={total:10,roteiro:{},frases:[{inicio:0,fim:10,plano:'conjunto',texto:'',palavras:[],marcado:''}]};K.init();K.preparar(tl);CENA.montar(tl)});
+for(const t of [1,5,8.5]){const d=await page.evaluate(t=>{K.quadro(t);return K.canvas.toDataURL('image/png')},t);fs.writeFileSync(path.join(root,'testes',`quadro-${t}.png`),Buffer.from(d.split(',')[1],'base64'));}
+const audit=await page.evaluate(()=>{K.quadro(5);return {actors:K.medir().bonecos,triangles:K.renderer.info.render.triangles,calls:K.renderer.info.render.calls}});if(!audit.actors.some(a=>a.tipo==='ator-narrativo'&&a.visivel&&Array.isArray(a.pose)&&a.pos.length===3))throw Error('Actor audit registration failed');
+if(process.argv.includes('--render')){const ffmpeg=require(path.join(machine,'node_modules/ffmpeg-static'));const dest=path.join(root,'testes','integracao.partial.mp4');const proc=cp.spawn(ffmpeg,['-y','-loglevel','error','-f','image2pipe','-framerate','30','-i','pipe:0','-an','-c:v','libx264','-preset','fast','-crf','22','-pix_fmt','yuv420p','-movflags','+faststart',dest],{stdio:['pipe','inherit','inherit']});const done=once(proc,'close');
+for(let f=0;f<300;f++){const d=await page.evaluate(t=>{K.quadro(t);return K.canvas.toDataURL('image/jpeg',.92)},f/30);if(!proc.stdin.write(Buffer.from(d.split(',')[1],'base64')))await once(proc.stdin,'drain');if(f%60===0)console.log('frame '+f+'/300');}proc.stdin.end();const [code]=await done;if(code!==0)throw Error('ffmpeg '+code);fs.renameSync(dest,path.join(root,'testes','integracao.mp4'));}
+if(errors.length)throw Error(errors.join(';'));fs.writeFileSync(path.join(root,'testes','resultado.json'),JSON.stringify({elapsed_seconds:(Date.now()-start)/1000,...audit,errors},null,2));console.log(JSON.stringify(audit));
+}finally{await browser.close()}})().catch(e=>{console.error(e);process.exitCode=1});

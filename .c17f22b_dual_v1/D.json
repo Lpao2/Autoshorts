@@ -1,0 +1,416 @@
+{
+  "dependency": "d30ea232a9e52c4e94c72b60db9a8484e3cf5be621abc75da8d120448e611701",
+  "status": "OK",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f22b-ferro-dual-v1-M1",
+      "state": "SETTLED",
+      "reserved_micro_usd": 40000,
+      "actual_micro_usd": 17930
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-M2",
+      "state": "SETTLED",
+      "reserved_micro_usd": 99996,
+      "actual_micro_usd": 66471
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-A",
+      "state": "SETTLED",
+      "reserved_micro_usd": 39999,
+      "actual_micro_usd": 28848
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-B",
+      "state": "SETTLED",
+      "reserved_micro_usd": 39999,
+      "actual_micro_usd": 25523
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-C",
+      "state": "SETTLED",
+      "reserved_micro_usd": 99999,
+      "actual_micro_usd": 26346
+    },
+    {
+      "call_id": "c17f22b-ferro-dual-v1-D",
+      "state": "SETTLED",
+      "reserved_micro_usd": 99996,
+      "actual_micro_usd": 47873
+    }
+  ],
+  "model": "gemini-3-8-flash",
+  "max_output": 18360,
+  "limit_source": "catalogo; saldo livre",
+  "pricing": {
+    "input": "0.9375",
+    "output": "4.6875"
+  },
+  "schema_adapter": "plain_text_full_contract_v2",
+  "catalog_max_output": 65536,
+  "pending_preserved": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "video_id": "c17f20-bimetal-editorial-v1",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    },
+    {
+      "call_id": "c17f21c-ferro-direcao-v1-W",
+      "video_id": "c17f21c-ferro-direcao-v1",
+      "state": "UNCERTAIN",
+      "reserved_micro_usd": 2613552,
+      "actual_micro_usd": null
+    }
+  ],
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "3.72482763"
+  },
+  "available_after_pending_micro_usd": 540309,
+  "estimated_reservation_micro_usd": 99996,
+  "reservation_mode": "single_benchmark_with_fully_held_known_pending",
+  "elapsed_seconds": 59.28,
+  "finish_reason": "stop",
+  "raw_output": "{\"shots_by_id\":{\"ferro_corte_lamina_duas_tiras\":{\"camera\":{\"from\":[0.42,0.32,0.82],\"to\":[0.18,0.18,0.42],\"look_from\":[0,0.11,0],\"look_to\":[0.01,0.075,0],\"fov\":42},\"gesture\":\"observar\",\"changes\":[{\"id\":\"ferro_modelo\",\"field\":\"opacity\",\"values\":[0.12]},{\"id\":\"ferro_alca_superior\",\"field\":\"opacity\",\"values\":[0.2]},{\"id\":\"ferro_alca_frontal\",\"field\":\"opacity\",\"values\":[0.2]},{\"id\":\"ferro_apoio_traseiro\",\"field\":\"opacity\",\"values\":[0.2]},{\"id\":\"ferro_seletor\",\"field\":\"opacity\",\"values\":[0.3]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.35]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[0.45]}]},\"aquecimento_dilatacao_diferente\":{\"camera\":{\"from\":[0.18,0.18,0.42],\"to\":[0.08,0.14,0.32],\"look_from\":[0.01,0.075,0],\"look_to\":[0.01,0.072,0],\"fov\":38},\"gesture\":\"curiosidade\",\"changes\":[{\"id\":\"bloco_aquecedor\",\"field\":\"glow\",\"values\":[0.8]},{\"id\":\"calor_ponto_1\",\"field\":\"visible\",\"values\":[1]},{\"id\":\"calor_ponto_2\",\"field\":\"visible\",\"values\":[1]},{\"id\":\"calor_ponto_3\",\"field\":\"visible\",\"values\":[1]},{\"id\":\"calor_ponto_1\",\"field\":\"position\",\"values\":[-0.038,0.076,0.014]},{\"id\":\"calor_ponto_2\",\"field\":\"position\",\"values\":[0.002,0.078,0.014]},{\"id\":\"calor_ponto_3\",\"field\":\"position\",\"values\":[0.042,0.076,0.014]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[0.85]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.55]},{\"id\":\"seta_dilatacao_latao\",\"field\":\"visible\",\"values\":[1]},{\"id\":\"seta_dilatacao_latao\",\"field\":\"scale\",\"values\":[1.4,1,1]},{\"id\":\"seta_dilatacao_ferro\",\"field\":\"visible\",\"values\":[1]},{\"id\":\"seta_dilatacao_ferro\",\"field\":\"scale\",\"values\":[1.05,1,1]}]},\"lamina_enverga_para_metal_menor\":{\"camera\":{\"from\":[0.08,0.14,0.32],\"to\":[0.16,0.16,0.3],\"look_from\":[0.01,0.072,0],\"look_to\":[0.01,0.085,0],\"fov\":38},\"gesture\":\"inspecionar_eixo\",\"changes\":[{\"id\":\"seta_dilatacao_latao\",\"field\":\"visible\",\"values\":[0]},{\"id\":\"seta_dilatacao_ferro\",\"field\":\"visible\",\"values\":[0]},{\"id\":\"calor_ponto_1\",\"field\":\"visible\",\"values\":[0]},{\"id\":\"calor_ponto_2\",\"field\":\"visible\",\"values\":[0]},{\"id\":\"calor_ponto_3\",\"field\":\"visible\",\"values\":[0]},{\"id\":\"tira_ferro\",\"field\":\"bend\",\"values\":[0.36]},{\"id\":\"tira_latao\",\"field\":\"bend\",\"values\":[0.36]},{\"id\":\"contato_movel\",\"field\":\"position\",\"values\":[0.067,0.101,0]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.25]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[0.35]},{\"id\":\"bloco_aquecedor\",\"field\":\"glow\",\"values\":[0.4]}]}}}",
+  "usage": {
+    "prompt_tokens": 4404,
+    "completion_tokens": 9332,
+    "total_tokens": 13736
+  },
+  "actual_micro_usd": 47873,
+  "answer": {
+    "data": {
+      "shots_by_id": {
+        "ferro_corte_lamina_duas_tiras": {
+          "camera": {
+            "from": [
+              0.42,
+              0.32,
+              0.82
+            ],
+            "to": [
+              0.18,
+              0.18,
+              0.42
+            ],
+            "look_from": [
+              0,
+              0.11,
+              0
+            ],
+            "look_to": [
+              0.01,
+              0.075,
+              0
+            ],
+            "fov": 42
+          },
+          "gesture": "observar",
+          "changes": [
+            {
+              "id": "ferro_modelo",
+              "field": "opacity",
+              "values": [
+                0.12
+              ]
+            },
+            {
+              "id": "ferro_alca_superior",
+              "field": "opacity",
+              "values": [
+                0.2
+              ]
+            },
+            {
+              "id": "ferro_alca_frontal",
+              "field": "opacity",
+              "values": [
+                0.2
+              ]
+            },
+            {
+              "id": "ferro_apoio_traseiro",
+              "field": "opacity",
+              "values": [
+                0.2
+              ]
+            },
+            {
+              "id": "ferro_seletor",
+              "field": "opacity",
+              "values": [
+                0.3
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.35
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.45
+              ]
+            }
+          ]
+        },
+        "aquecimento_dilatacao_diferente": {
+          "camera": {
+            "from": [
+              0.18,
+              0.18,
+              0.42
+            ],
+            "to": [
+              0.08,
+              0.14,
+              0.32
+            ],
+            "look_from": [
+              0.01,
+              0.075,
+              0
+            ],
+            "look_to": [
+              0.01,
+              0.072,
+              0
+            ],
+            "fov": 38
+          },
+          "gesture": "curiosidade",
+          "changes": [
+            {
+              "id": "bloco_aquecedor",
+              "field": "glow",
+              "values": [
+                0.8
+              ]
+            },
+            {
+              "id": "calor_ponto_1",
+              "field": "visible",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "calor_ponto_2",
+              "field": "visible",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "calor_ponto_3",
+              "field": "visible",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "calor_ponto_1",
+              "field": "position",
+              "values": [
+                -0.038,
+                0.076,
+                0.014
+              ]
+            },
+            {
+              "id": "calor_ponto_2",
+              "field": "position",
+              "values": [
+                0.002,
+                0.078,
+                0.014
+              ]
+            },
+            {
+              "id": "calor_ponto_3",
+              "field": "position",
+              "values": [
+                0.042,
+                0.076,
+                0.014
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.85
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.55
+              ]
+            },
+            {
+              "id": "seta_dilatacao_latao",
+              "field": "visible",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "seta_dilatacao_latao",
+              "field": "scale",
+              "values": [
+                1.4,
+                1,
+                1
+              ]
+            },
+            {
+              "id": "seta_dilatacao_ferro",
+              "field": "visible",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "seta_dilatacao_ferro",
+              "field": "scale",
+              "values": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        "lamina_enverga_para_metal_menor": {
+          "camera": {
+            "from": [
+              0.08,
+              0.14,
+              0.32
+            ],
+            "to": [
+              0.16,
+              0.16,
+              0.3
+            ],
+            "look_from": [
+              0.01,
+              0.072,
+              0
+            ],
+            "look_to": [
+              0.01,
+              0.085,
+              0
+            ],
+            "fov": 38
+          },
+          "gesture": "inspecionar_eixo",
+          "changes": [
+            {
+              "id": "seta_dilatacao_latao",
+              "field": "visible",
+              "values": [
+                0
+              ]
+            },
+            {
+              "id": "seta_dilatacao_ferro",
+              "field": "visible",
+              "values": [
+                0
+              ]
+            },
+            {
+              "id": "calor_ponto_1",
+              "field": "visible",
+              "values": [
+                0
+              ]
+            },
+            {
+              "id": "calor_ponto_2",
+              "field": "visible",
+              "values": [
+                0
+              ]
+            },
+            {
+              "id": "calor_ponto_3",
+              "field": "visible",
+              "values": [
+                0
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.36
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.36
+              ]
+            },
+            {
+              "id": "contato_movel",
+              "field": "position",
+              "values": [
+                0.067,
+                0.101,
+                0
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.25
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.35
+              ]
+            },
+            {
+              "id": "bloco_aquecedor",
+              "field": "glow",
+              "values": [
+                0.4
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "model": "gemini-3-8-flash",
+    "provider_id": "gcp-1794786203449-chmhoo",
+    "prompt_tokens": 4404,
+    "completion_tokens": 9332,
+    "cost_micro_usd": 47873,
+    "reserved_micro_usd": 99996,
+    "payload_sha256": "9e1550bae22043d25351b0b00f1a25862fe021af684a3f931650f7e735504707"
+  },
+  "metrics": {
+    "objects": 19,
+    "shots": 3
+  }
+}

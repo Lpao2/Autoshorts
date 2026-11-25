@@ -1,0 +1,640 @@
+{
+  "status": "OK",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f21g-ferro-direcao-v1-V",
+      "state": "SETTLED",
+      "reserved_micro_usd": 150000,
+      "actual_micro_usd": 65666
+    }
+  ],
+  "model": "gemini-3-8-flash",
+  "max_output": 29805,
+  "limit_source": "catalogo; saldo livre",
+  "pricing": {
+    "input": "0.9375",
+    "output": "4.6875"
+  },
+  "schema_adapter": "plain_text_full_contract_v2",
+  "catalog_max_output": 65536,
+  "pending_preserved": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "video_id": "c17f20-bimetal-editorial-v1",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    },
+    {
+      "call_id": "c17f21c-ferro-direcao-v1-W",
+      "video_id": "c17f21c-ferro-direcao-v1",
+      "state": "UNCERTAIN",
+      "reserved_micro_usd": 2613552,
+      "actual_micro_usd": null
+    }
+  ],
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "3.955608"
+  },
+  "available_after_pending_micro_usd": 771090,
+  "estimated_reservation_micro_usd": 150000,
+  "reservation_mode": "single_benchmark_with_fully_held_known_pending",
+  "elapsed_seconds": 69.82,
+  "finish_reason": "stop",
+  "raw_output": "{\"objects\":[{\"id\":\"base_apoio_suporte\",\"shape\":\"box\",\"size\":[0.58,0.02,0.32],\"color\":\"#282c34\",\"metalness\":0.2,\"initial\":{\"position\":[0.01,0.01,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"ferro_base_metal\",\"shape\":\"iron\",\"size\":[0.46,0.024,0.22],\"color\":\"#d8dce0\",\"metalness\":0.95,\"initial\":{\"position\":[0.02,0.032,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"resistencia_base\",\"shape\":\"box\",\"size\":[0.32,0.012,0.14],\"color\":\"#542018\",\"metalness\":0.4,\"initial\":{\"position\":[0.02,0.05,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"bloco_termostato\",\"shape\":\"box\",\"size\":[0.06,0.04,0.06],\"color\":\"#3a3d42\",\"metalness\":0.7,\"initial\":{\"position\":[-0.09,0.07,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"tira_latao\",\"shape\":\"strip\",\"size\":[0.22,0.005,0.03],\"color\":\"#d4af37\",\"metalness\":0.85,\"initial\":{\"position\":[-0.08,0.07,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"tira_ferro\",\"shape\":\"strip\",\"size\":[0.22,0.005,0.03],\"color\":\"#858d94\",\"metalness\":0.9,\"initial\":{\"position\":[-0.08,0.076,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"parafuso_fixacao\",\"shape\":\"cylinder\",\"size\":[0.008,0.022,0.008],\"color\":\"#202226\",\"metalness\":0.85,\"initial\":{\"position\":[-0.06,0.08,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"contato_eletrico\",\"shape\":\"cylinder\",\"size\":[0.01,0.045,0.01],\"color\":\"#c87d32\",\"metalness\":0.9,\"initial\":{\"position\":[0.142,0.095,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"ferro_modelo\",\"shape\":\"iron\",\"size\":[0.44,0.15,0.2],\"color\":\"#2a759e\",\"metalness\":0.15,\"initial\":{\"position\":[0.02,0.12,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"ferro_alca\",\"shape\":\"box\",\"size\":[0.26,0.032,0.045],\"color\":\"#1e2836\",\"metalness\":0.2,\"initial\":{\"position\":[-0.02,0.23,0],\"rotation\":[0,0,-0.06],\"scale\":[1,1,1],\"visible\":true,\"bend\":0,\"glow\":0,\"opacity\":1}},{\"id\":\"indicador_exp_latao\",\"shape\":\"box\",\"size\":[0.045,0.006,0.01],\"color\":\"#ffaa00\",\"metalness\":0.1,\"initial\":{\"position\":[0.165,0.068,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":false,\"bend\":0,\"glow\":0.8,\"opacity\":1}},{\"id\":\"indicador_exp_ferro\",\"shape\":\"box\",\"size\":[0.018,0.006,0.01],\"color\":\"#a0c4e2\",\"metalness\":0.1,\"initial\":{\"position\":[0.152,0.082,0],\"rotation\":[0,0,0],\"scale\":[1,1,1],\"visible\":false,\"bend\":0,\"glow\":0.5,\"opacity\":1}}],\"shots_by_id\":{\"ferro_corte_lamina_duas_tiras\":{\"camera\":{\"from\":[0.68,0.42,0.88],\"to\":[0.46,0.3,0.64],\"look_from\":[0.02,0.14,0],\"look_to\":[0.03,0.09,0],\"fov\":44},\"gesture\":\"curiosidade\",\"changes\":[{\"id\":\"ferro_modelo\",\"field\":\"opacity\",\"values\":[0.12]},{\"id\":\"ferro_alca\",\"field\":\"opacity\",\"values\":[0.15]}]},\"aquecimento_dilatacao_diferente\":{\"camera\":{\"from\":[0.22,0.22,0.54],\"to\":[0.16,0.18,0.48],\"look_from\":[0.03,0.075,0],\"look_to\":[0.05,0.075,0],\"fov\":42},\"gesture\":\"inspecionar_eixo\",\"changes\":[{\"id\":\"resistencia_base\",\"field\":\"glow\",\"values\":[0.85]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[0.55]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.25]},{\"id\":\"indicador_exp_latao\",\"field\":\"visible\",\"values\":[1]},{\"id\":\"indicador_exp_ferro\",\"field\":\"visible\",\"values\":[1]}]},\"lamina_enverga_para_metal_menor\":{\"camera\":{\"from\":[0.34,0.24,0.42],\"to\":[0.15,0.28,0.5],\"look_from\":[0.04,0.09,0],\"look_to\":[0.03,0.1,0],\"fov\":40},\"gesture\":\"observar\",\"changes\":[{\"id\":\"indicador_exp_latao\",\"field\":\"visible\",\"values\":[0]},{\"id\":\"indicador_exp_ferro\",\"field\":\"visible\",\"values\":[0]},{\"id\":\"tira_latao\",\"field\":\"bend\",\"values\":[0.62]},{\"id\":\"tira_ferro\",\"field\":\"bend\",\"values\":[0.62]},{\"id\":\"tira_latao\",\"field\":\"glow\",\"values\":[0.35]},{\"id\":\"tira_ferro\",\"field\":\"glow\",\"values\":[0.15]},{\"id\":\"resistencia_base\",\"field\":\"glow\",\"values\":[0.6]}]}}}",
+  "usage": {
+    "prompt_tokens": 2673,
+    "completion_tokens": 13474,
+    "total_tokens": 16147
+  },
+  "actual_micro_usd": 65666,
+  "answer": {
+    "data": {
+      "objects": [
+        {
+          "id": "base_apoio_suporte",
+          "shape": "box",
+          "size": [
+            0.58,
+            0.02,
+            0.32
+          ],
+          "color": "#282c34",
+          "metalness": 0.2,
+          "initial": {
+            "position": [
+              0.01,
+              0.01,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "ferro_base_metal",
+          "shape": "iron",
+          "size": [
+            0.46,
+            0.024,
+            0.22
+          ],
+          "color": "#d8dce0",
+          "metalness": 0.95,
+          "initial": {
+            "position": [
+              0.02,
+              0.032,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "resistencia_base",
+          "shape": "box",
+          "size": [
+            0.32,
+            0.012,
+            0.14
+          ],
+          "color": "#542018",
+          "metalness": 0.4,
+          "initial": {
+            "position": [
+              0.02,
+              0.05,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "bloco_termostato",
+          "shape": "box",
+          "size": [
+            0.06,
+            0.04,
+            0.06
+          ],
+          "color": "#3a3d42",
+          "metalness": 0.7,
+          "initial": {
+            "position": [
+              -0.09,
+              0.07,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "tira_latao",
+          "shape": "strip",
+          "size": [
+            0.22,
+            0.005,
+            0.03
+          ],
+          "color": "#d4af37",
+          "metalness": 0.85,
+          "initial": {
+            "position": [
+              -0.08,
+              0.07,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "tira_ferro",
+          "shape": "strip",
+          "size": [
+            0.22,
+            0.005,
+            0.03
+          ],
+          "color": "#858d94",
+          "metalness": 0.9,
+          "initial": {
+            "position": [
+              -0.08,
+              0.076,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "parafuso_fixacao",
+          "shape": "cylinder",
+          "size": [
+            0.008,
+            0.022,
+            0.008
+          ],
+          "color": "#202226",
+          "metalness": 0.85,
+          "initial": {
+            "position": [
+              -0.06,
+              0.08,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "contato_eletrico",
+          "shape": "cylinder",
+          "size": [
+            0.01,
+            0.045,
+            0.01
+          ],
+          "color": "#c87d32",
+          "metalness": 0.9,
+          "initial": {
+            "position": [
+              0.142,
+              0.095,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "ferro_modelo",
+          "shape": "iron",
+          "size": [
+            0.44,
+            0.15,
+            0.2
+          ],
+          "color": "#2a759e",
+          "metalness": 0.15,
+          "initial": {
+            "position": [
+              0.02,
+              0.12,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "ferro_alca",
+          "shape": "box",
+          "size": [
+            0.26,
+            0.032,
+            0.045
+          ],
+          "color": "#1e2836",
+          "metalness": 0.2,
+          "initial": {
+            "position": [
+              -0.02,
+              0.23,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              -0.06
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": true,
+            "bend": 0,
+            "glow": 0,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "indicador_exp_latao",
+          "shape": "box",
+          "size": [
+            0.045,
+            0.006,
+            0.01
+          ],
+          "color": "#ffaa00",
+          "metalness": 0.1,
+          "initial": {
+            "position": [
+              0.165,
+              0.068,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": false,
+            "bend": 0,
+            "glow": 0.8,
+            "opacity": 1
+          }
+        },
+        {
+          "id": "indicador_exp_ferro",
+          "shape": "box",
+          "size": [
+            0.018,
+            0.006,
+            0.01
+          ],
+          "color": "#a0c4e2",
+          "metalness": 0.1,
+          "initial": {
+            "position": [
+              0.152,
+              0.082,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ],
+            "visible": false,
+            "bend": 0,
+            "glow": 0.5,
+            "opacity": 1
+          }
+        }
+      ],
+      "shots_by_id": {
+        "ferro_corte_lamina_duas_tiras": {
+          "camera": {
+            "from": [
+              0.68,
+              0.42,
+              0.88
+            ],
+            "to": [
+              0.46,
+              0.3,
+              0.64
+            ],
+            "look_from": [
+              0.02,
+              0.14,
+              0
+            ],
+            "look_to": [
+              0.03,
+              0.09,
+              0
+            ],
+            "fov": 44
+          },
+          "gesture": "curiosidade",
+          "changes": [
+            {
+              "id": "ferro_modelo",
+              "field": "opacity",
+              "values": [
+                0.12
+              ]
+            },
+            {
+              "id": "ferro_alca",
+              "field": "opacity",
+              "values": [
+                0.15
+              ]
+            }
+          ]
+        },
+        "aquecimento_dilatacao_diferente": {
+          "camera": {
+            "from": [
+              0.22,
+              0.22,
+              0.54
+            ],
+            "to": [
+              0.16,
+              0.18,
+              0.48
+            ],
+            "look_from": [
+              0.03,
+              0.075,
+              0
+            ],
+            "look_to": [
+              0.05,
+              0.075,
+              0
+            ],
+            "fov": 42
+          },
+          "gesture": "inspecionar_eixo",
+          "changes": [
+            {
+              "id": "resistencia_base",
+              "field": "glow",
+              "values": [
+                0.85
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.55
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.25
+              ]
+            },
+            {
+              "id": "indicador_exp_latao",
+              "field": "visible",
+              "values": [
+                1
+              ]
+            },
+            {
+              "id": "indicador_exp_ferro",
+              "field": "visible",
+              "values": [
+                1
+              ]
+            }
+          ]
+        },
+        "lamina_enverga_para_metal_menor": {
+          "camera": {
+            "from": [
+              0.34,
+              0.24,
+              0.42
+            ],
+            "to": [
+              0.15,
+              0.28,
+              0.5
+            ],
+            "look_from": [
+              0.04,
+              0.09,
+              0
+            ],
+            "look_to": [
+              0.03,
+              0.1,
+              0
+            ],
+            "fov": 40
+          },
+          "gesture": "observar",
+          "changes": [
+            {
+              "id": "indicador_exp_latao",
+              "field": "visible",
+              "values": [
+                0
+              ]
+            },
+            {
+              "id": "indicador_exp_ferro",
+              "field": "visible",
+              "values": [
+                0
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "bend",
+              "values": [
+                0.62
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "bend",
+              "values": [
+                0.62
+              ]
+            },
+            {
+              "id": "tira_latao",
+              "field": "glow",
+              "values": [
+                0.35
+              ]
+            },
+            {
+              "id": "tira_ferro",
+              "field": "glow",
+              "values": [
+                0.15
+              ]
+            },
+            {
+              "id": "resistencia_base",
+              "field": "glow",
+              "values": [
+                0.6
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "model": "gemini-3-8-flash",
+    "provider_id": "gcp-1794785325596-cbevou",
+    "prompt_tokens": 2673,
+    "completion_tokens": 13474,
+    "cost_micro_usd": 65666,
+    "reserved_micro_usd": 150000,
+    "payload_sha256": "60d2e31bf8c40a4d14371001c4612b48a01a775536c9b0932c454f779225f3a1"
+  },
+  "metrics": {
+    "objects": 12,
+    "shots": 3
+  }
+}

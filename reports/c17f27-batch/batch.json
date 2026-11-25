@@ -1,0 +1,45 @@
+[
+  {
+    "source_sha256": "a739afa0355f6f1f6ed5ba8c9b7cbe94ad2f968daaa252056ca63e0e8bedf6e6",
+    "member": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B12-oficina-automotiva-v1.zip",
+    "tests": [
+      "B12-oficina-automotiva-v1/tests/test.cjs"
+    ],
+    "returncode": 0,
+    "status": "FUNCTIONAL_PASS",
+    "production_approved": false,
+    "network": "unshared",
+    "credentials": "not mounted"
+  },
+  {
+    "source_sha256": "b4ef8c68589c7197c5a4406d7e6abaf1f2d6b75570949fb2ed7cbd1a9038270d",
+    "member": "02-M02-Mecanismos-e-sistemas/M02_018_diferenciais.zip",
+    "tests": [
+      "M02_018_diferenciais/tests/kinematics.test.cjs",
+      "M02_018_diferenciais/tests/runtime.test.cjs"
+    ],
+    "returncode": 0,
+    "status": "FUNCTIONAL_PASS",
+    "production_approved": false,
+    "network": "unshared",
+    "credentials": "not mounted"
+  },
+  {
+    "source_sha256": "51a5bb1522e6d5cc1063cb3454b35a040da942500d13387fa79fce0237aab168",
+    "member": "03-MP-Cozy-Personagens-e-animais/C-Gestos-e-expressoes/MP-COZY-C38-GESTO-APRESENTACAO.zip",
+    "status": "NO_NODE_TESTS",
+    "production_approved": false
+  },
+  {
+    "source_sha256": "a7484ec7eccf7fc2e1d13360cea18c2b5d2f2b944fc86a2eac06fc00e51e1820",
+    "member": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C74-comparacao-de-escala.zip",
+    "tests": [
+      "M4-C74/tests/scale.test.cjs"
+    ],
+    "returncode": 1,
+    "status": "FUNCTIONAL_FAILED_OR_FIXTURE_MISSING",
+    "production_approved": false,
+    "network": "unshared",
+    "credentials": "not mounted"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "source_sha256": "a739afa0355f6f1f6ed5ba8c9b7cbe94ad2f968daaa252056ca63e0e8bedf6e6",
+  "member": "01-M01-Cenarios-e-ambientes/B-Industria-e-laboratorios/B12-oficina-automotiva-v1.zip",
+  "tests": [
+    "B12-oficina-automotiva-v1/tests/test.cjs"
+  ],
+  "returncode": 0,
+  "status": "FUNCTIONAL_PASS",
+  "production_approved": false,
+  "network": "unshared",
+  "credentials": "not mounted"
+}

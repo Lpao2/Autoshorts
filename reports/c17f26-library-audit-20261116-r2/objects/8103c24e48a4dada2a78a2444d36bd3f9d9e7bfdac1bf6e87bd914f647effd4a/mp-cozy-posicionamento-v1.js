@@ -1,0 +1,35 @@
+/* A05 - trajetórias da raiz Cozy, sem criar geometria ou substituir rigs. */
+(function(factory){'use strict';if(typeof module==='object'&&module.exports)module.exports=factory();else{if(typeof K==='undefined'||!K)throw Error('Carregue K antes de A05');if(K.MPCozyPosicionamentoV1)throw Error('A05 já registrado');K.MPCozyPosicionamentoV1=factory();}})(function(){
+'use strict';
+const VERSION='1.0.0',EPS=1e-7,TAU=2*Math.PI;
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+function obj(v,n){if(!v||typeof v!=='object'||Array.isArray(v))throw TypeError(n+' inválido');return v;}
+function num(v,n,a=-Infinity,b=Infinity){if(typeof v!=='number'||!Number.isFinite(v)||v<a||v>b)throw RangeError(n+' inválido');return v;}
+function vec(v,n,len){if(!Array.isArray(v)||v.length!==len||Array.from(v).some(x=>!Number.isFinite(x)))throw TypeError(n+' inválido');return Object.freeze(v.slice());}
+function compilar(spec){obj(spec,'plano');const duracao=num(spec.duracao,'duracao',.001,3600),maxVelocidade=num(spec.maxVelocidade??1.5,'maxVelocidade',.001,100),maxVelocidadeAngular=num(spec.maxVelocidadeAngular??2.5,'maxVelocidadeAngular',.001,100);
+if(spec.permitirDeslocamentoContinuo!==undefined&&typeof spec.permitirDeslocamentoContinuo!=='boolean')throw TypeError('permitirDeslocamentoContinuo inválido');
+const raw=spec.chaves;if(!Array.isArray(raw)||!raw.length||raw.length>10000)throw TypeError('chaves: 1 a 10000 entradas');
+const chaves=raw.map((r,i)=>{obj(r,'chave');const tempo=num(r.tempo,'tempo',0,duracao),deslocamento=vec(r.deslocamento??[0,0],'deslocamento',2);deslocamento.forEach(x=>num(x,'deslocamento',-10000,10000));const giro=num(r.giro??0,'giro',-100*TAU,100*TAU),transicao=r.transicao??'suave';if(!['suave','linear','corte'].includes(transicao))throw RangeError('transicao inválida');if(i===0&&(tempo!==0||deslocamento.some(x=>x!==0)||giro!==0))throw Error('Primeira chave deve ser t=0, deslocamento e giro zero');return Object.freeze({tempo,deslocamento,giro,transicao});});
+for(let i=1;i<chaves.length;i++){const a=chaves[i-1],b=chaves[i],dt=b.tempo-a.tempo;if(dt<=0)throw Error('Chaves devem estar em ordem estritamente crescente');if(b.transicao==='corte')continue;const d=Math.hypot(b.deslocamento[0]-a.deslocamento[0],b.deslocamento[1]-a.deslocamento[1]),g=Math.abs(b.giro-a.giro),f=b.transicao==='suave'?1.5:1;if(d>0&&spec.permitirDeslocamentoContinuo!==true)throw Error('Deslocamento contínuo exige opt-in; não há ciclo de passos nem IK em A05');if(f*d/dt>maxVelocidade+EPS)throw RangeError('Limite de velocidade entre chaves '+(i-1)+' e '+i);if(f*g/dt>maxVelocidadeAngular+EPS)throw RangeError('Limite de velocidade angular entre chaves '+(i-1)+' e '+i);}
+return Object.freeze({duracao,maxVelocidade,maxVelocidadeAngular,chaves:Object.freeze(chaves)});}
+function amostrar(plano,tempo){const t=clamp(num(tempo,'tempo'),0,plano.duracao),ks=plano.chaves;let lo=0,hi=ks.length;while(lo+1<hi){const m=(lo+hi)>>1;if(ks[m].tempo<=t)lo=m;else hi=m;}const a=ks[lo],b=ks[lo+1];
+let u=0,der=0;if(b&&b.transicao!=='corte'){const dt=b.tempo-a.tempo,v=clamp((t-a.tempo)/dt,0,1);u=b.transicao==='suave'?v*v*(3-2*v):v;der=(b.transicao==='suave'?6*v*(1-v):1)/dt;}
+const dx=b?b.deslocamento[0]-a.deslocamento[0]:0,dz=b?b.deslocamento[1]-a.deslocamento[1]:0,dg=b?b.giro-a.giro:0;return Object.freeze({tempo:t,deslocamento:Object.freeze([a.deslocamento[0]+dx*u,a.deslocamento[1]+dz*u]),giro:a.giro+dg*u,velocidade:Object.freeze([dx*der||0,dz*der||0]),velocidadeAngular:dg*der||0,indice:lo,transicao:b?b.transicao:'manter'});}
+function raiz(ator){obj(ator,'ator');const g=ator.g;if(!g||typeof ator.atuar!=='function'||typeof ator.restaurarPose!=='function'||typeof g.position?.set!=='function'||typeof g.rotation?.set!=='function'||typeof g.scale?.set!=='function')throw TypeError('Ator requer g.position, g.rotation, g.scale, atuar e restaurarPose');return g;}
+function read(g){return {p:['x','y','z'].map(k=>num(g.position[k],'posição')),r:['x','y','z'].map(k=>num(g.rotation[k],'rotação')),order:g.rotation.order,s:['x','y','z'].map(k=>num(g.scale[k],'escala',1e-8))};}
+function write(g,s){g.position.set(...s.p);g.rotation.set(...s.r,s.order);g.scale.set(...s.s);}
+// Same angle modulo 2pi (Euler may be normalized by native code).
+const angleDiff=(a,b)=>Math.atan2(Math.sin(a-b),Math.cos(a-b));
+function igual(a,b){return a.order===b.order&&a.s.every((v,i)=>Math.abs(v-b.s[i])<=EPS)&&a.p.every((v,i)=>Math.abs(v-b.p[i])<=EPS)&&a.r.every((v,i)=>Math.abs(angleDiff(v,b.r[i]))<=EPS);}
+function criar(ator,spec,opcoes){obj(opcoes,'opcoes');const plano=compilar(spec),g=raiz(ator),parent=g.parent,base=read(g);if(!['XYZ','YXZ','ZXY','ZYX','YZX','XZY'].includes(base.order)||Math.abs(angleDiff(base.r[0],0))>EPS||Math.abs(angleDiff(base.r[2],0))>EPS)throw Error('A05 requer raiz vertical (rotação X/Z zero) e ordem Euler explícita');
+let apoio=null;if(opcoes.apoio!==undefined){const a=obj(opcoes.apoio,'apoio'),pisoY=num(a.pisoY,'pisoY'),origemAcimaPiso=num(a.origemAcimaPiso,'origemAcimaPiso',-10000,10000);if(Math.abs(base.p[1]-pisoY-origemAcimaPiso)>EPS)throw Error('Altura inicial diverge do apoio calibrado');apoio=Object.freeze({pisoY,origemAcimaPiso});}
+if(typeof opcoes.criarDriver!=='function')throw TypeError('criarDriver(preparar) obrigatório');let pending=null,calls=0,driver;
+function check(){if(ator.g!==g||g.parent!==parent)throw Error('Raiz ou pai alterado; recrie A05');}
+function pose(s){return {p:[base.p[0]+s.deslocamento[0],base.p[1],base.p[2]+s.deslocamento[1]],r:[base.r[0],base.r[1]+s.giro,base.r[2]],order:base.order,s:base.s};}
+function preparar(a,t){check();if(!pending||a!==ator||t!==pending.tempo||++calls!==1)throw Error('Hook preparar deve ser chamado exatamente uma vez pelo A01, com ator e tempo corretos');write(g,pose(pending));}
+try{driver=opcoes.criarDriver(preparar);if(!driver||typeof driver.atualizar!=='function'||typeof driver.restaurar!=='function'||driver.plano?.duracao!==plano.duracao)throw TypeError('Driver A01–A04 com duração igual obrigatório');driver.restaurar();check();write(g,base);}catch(e){if(ator.g===g&&g.parent===parent)write(g,base);throw e;}
+function restaurar(){if(pending)throw Error('Chamada reentrante em A05');check();try{driver.restaurar();}finally{check();write(g,base);}}
+function atualizar(tempo){if(pending)throw Error('Chamada reentrante em A05');check();const s=amostrar(plano,tempo),expected=pose(s);pending=s;calls=0;try{write(g,base);const nativo=driver.atualizar(s.tempo);check();if(calls!==1)throw Error('Driver não invocou preparar exatamente uma vez');if(!igual(read(g),expected))throw Error('Gesto ou camada nativa modificou raiz após preparar; conflito A05');return Object.freeze({...s,posicao:Object.freeze(expected.p),rotacaoY:expected.r[1],apoio:apoio?'altura_calibrada_sem_verificacao_dos_pes':'nao_calibrado',nativo});}catch(e){pending=null;try{restaurar();}catch(_){}throw e;}finally{pending=null;}}
+return Object.freeze({plano,amostrar:t=>amostrar(plano,t),atualizar,restaurar});}
+return Object.freeze({VERSION,compilar,amostrar,criar});
+});

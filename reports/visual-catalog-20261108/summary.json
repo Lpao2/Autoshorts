@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "registered_packages": 185,
+  "groups": {
+    "Canais": 97,
+    "Personagens": 38,
+    "Acoes": 50
+  },
+  "active_channels": 19,
+  "packages_per_active_channel": 5,
+  "missing": [
+    "C01-P3 Bancada de fluidos",
+    "C01-P4 Mesa de estruturas",
+    "C01-P5 Bancada de instrumentação"
+  ],
+  "technical_smoke_pass": 185,
+  "pytest_passed": 99,
+  "demo": "/home/lpao/Desktop/maquina-preguica-3d/videos/catalogo-personalizado-integracao-v1",
+  "demo_seconds": 10,
+  "demo_render_seconds": 18.856,
+  "dense_frames": 45,
+  "dense_passed": true,
+  "continuous_boundaries": 2,
+  "seek_deterministic": true,
+  "context_max_bytes": 178440,
+  "model_calls_for_catalog_tests": 0,
+  "tts_calls_for_catalog_tests": 0,
+  "restrictions": [
+    "Hand/contact adapters required for 15 manipulation actions; not selected automatically",
+    "Visual style of every package was not human-approved",
+    "Already-started authoring keeps its frozen selection"
+  ]
+}

@@ -1,0 +1,8 @@
+[Unit]
+Description=Publish due original 3D jobs
+[Timer]
+OnBootSec=1min
+OnUnitInactiveSec=30s
+Unit=autoshorts-original-publisher.service
+[Install]
+WantedBy=timers.target

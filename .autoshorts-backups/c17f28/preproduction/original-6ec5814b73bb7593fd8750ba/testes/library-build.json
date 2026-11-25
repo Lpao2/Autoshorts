@@ -1,0 +1,459 @@
+{
+  "plan": {
+    "version": 1,
+    "title": "Como a lapiseira segura o grafite com três garras?",
+    "cover": "O segredo das três garras",
+    "shots": [
+      {
+        "id": "cena_01",
+        "text": "Esta lapiseira comum esconde uma engenharia curiosa: na ponta, um mandril de três garras segura o grafite com um aperto que aparece só por dentro.",
+        "camera": "ator",
+        "action": "default",
+        "gesture": "curiosidade",
+        "target": "lapiseira",
+        "events": [
+          {
+            "word": "aperto",
+            "label": "Aperto oculto"
+          }
+        ]
+      },
+      {
+        "id": "cena_02",
+        "text": "Por dentro, o corpo translúcido mostra o reservatório com grafites de reserva, a haste de grafite na base e o caminho estreito que conduz tudo até a saída da ponta.",
+        "camera": "detalhe",
+        "action": "default",
+        "gesture": "apontar",
+        "target": "lapiseira",
+        "events": [
+          {
+            "word": "reservatório",
+            "label": "Reservatório"
+          }
+        ]
+      },
+      {
+        "id": "cena_03",
+        "text": "Perto da saída, três garras envolvem a haste e formam um apoio centralizado que a mantém firme e alinhada bem na ponta.",
+        "camera": "detalhe",
+        "action": "default",
+        "gesture": "explicar",
+        "target": "lapiseira",
+        "events": [
+          {
+            "word": "centralizado",
+            "label": "Apoio centralizado"
+          }
+        ]
+      },
+      {
+        "id": "cena_04",
+        "text": "Quando o botão é pressionado, ele empurra o conjunto interno e faz as três garras se afastarem de forma simétrica e coordenada.",
+        "camera": "detalhe",
+        "action": "default",
+        "gesture": "apontar",
+        "target": "lapiseira",
+        "events": [
+          {
+            "word": "simétrica",
+            "label": "Afastamento simétrico"
+          }
+        ]
+      },
+      {
+        "id": "cena_05",
+        "text": "Esse afastamento abre um espaço temporário, e o grafite desliza pelo mandril sem ficar preso entre as garras.",
+        "camera": "detalhe",
+        "action": "default",
+        "gesture": "explicar",
+        "target": "lapiseira",
+        "events": [
+          {
+            "word": "temporário",
+            "label": "Espaço temporário"
+          }
+        ]
+      },
+      {
+        "id": "cena_06",
+        "text": "Ao soltar o botão, a mola empurra as garras de volta, e elas se fecham de novo ao redor da haste, segurando a ponta outra vez.",
+        "camera": "detalhe",
+        "action": "default",
+        "gesture": "descoberta",
+        "target": "lapiseira",
+        "events": [
+          {
+            "word": "fecham",
+            "label": "Garras se fecham"
+          }
+        ]
+      },
+      {
+        "id": "cena_07",
+        "text": "No ciclo demonstrativo, cada clique concluído avança o grafite em passos pequenos até o limite de quatro posições, e depois reinicia.",
+        "camera": "conjunto",
+        "action": "default",
+        "gesture": "explicar",
+        "target": "lapiseira",
+        "events": [
+          {
+            "word": "demonstrativo",
+            "label": "Ciclo demonstrativo"
+          }
+        ]
+      },
+      {
+        "id": "cena_08",
+        "text": "Ao lado, a caneta resolve outro problema: botão, mola e trava simplificada alternam a ponta entre exposta e recolhida.",
+        "camera": "conjunto",
+        "action": "default",
+        "gesture": "explicar",
+        "target": "caneta",
+        "events": [
+          {
+            "word": "simplificada",
+            "label": "Trava simplificada"
+          }
+        ]
+      },
+      {
+        "id": "cena_09",
+        "text": "No apontador, a lógica muda outra vez: o lápis gira no próprio eixo enquanto a lâmina inclinada encontra a madeira em contato constante.",
+        "camera": "conjunto",
+        "action": "default",
+        "gesture": "curiosidade",
+        "target": "apontador",
+        "events": [
+          {
+            "word": "gira",
+            "label": "Rotação do lápis"
+          }
+        ]
+      },
+      {
+        "id": "cena_10",
+        "text": "O avanço lento mantém o contato, e os cavacos helicoidais apenas indicam como a madeira seria retirada a cada volta.",
+        "camera": "detalhe",
+        "action": "default",
+        "gesture": "apontar",
+        "target": "apontador",
+        "events": [
+          {
+            "word": "helicoidais",
+            "label": "Cavacos helicoidais"
+          }
+        ]
+      },
+      {
+        "id": "cena_11",
+        "text": "Juntando as três peças, vemos que mandril, trava e lâmina resolvem problemas bem distintos, cada um com seu próprio movimento e contato.",
+        "camera": "conjunto",
+        "action": "default",
+        "gesture": "explicar",
+        "target": "lapiseira",
+        "events": [
+          {
+            "word": "distintos",
+            "label": "Problemas distintos"
+          }
+        ]
+      },
+      {
+        "id": "cta",
+        "text": "Se você gosta de descobrir a engenharia das pequenas coisas, siga o canal Eureca Rápida e veja os próximos mecanismos.",
+        "camera": "cta",
+        "action": "default",
+        "gesture": "descoberta",
+        "target": "lapiseira",
+        "events": []
+      }
+    ]
+  },
+  "script": {
+    "titulo": "Como a lapiseira segura o grafite com três garras?",
+    "capa": "O segredo das três garras",
+    "idioma": "pt",
+    "cor": "#355d6b",
+    "arroba": "@eurecarapidaoficial",
+    "estilo": "redondo",
+    "fps": 30,
+    "voz": {
+      "motor": "chatterbox",
+      "id": "engenharia-alex-sintetica-v1",
+      "seed": 42,
+      "modelo": "chatterbox-ptbr-v03",
+      "versaoModelo": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff",
+      "referencia": "engenharia-alex-sintetica-v1",
+      "acelerar": 1,
+      "limiteAceleracao": 1,
+      "velocidade": 1,
+      "voiceDirector": "voice-director-ptbr-v0.5"
+    },
+    "efeitos": {
+      "ganho": 0.12,
+      "abaixa": true
+    },
+    "direcaoVisual": {
+      "cameraMotion": "steady",
+      "background": "contextual-v2"
+    },
+    "frases": [
+      {
+        "plano": "cena_01",
+        "texto": "Esta lapiseira comum esconde uma engenharia curiosa: na ponta, um mandril de três garras segura o grafite com um aperto que aparece só por dentro.",
+        "mostra": [
+          "personagem"
+        ]
+      },
+      {
+        "plano": "cena_02",
+        "texto": "Por dentro, o corpo translúcido mostra o reservatório com grafites de reserva, a haste de grafite na base e o caminho estreito que conduz tudo até a saída da ponta.",
+        "mostra": [
+          "lapiseira"
+        ]
+      },
+      {
+        "plano": "cena_03",
+        "texto": "Perto da saída, três garras envolvem a haste e formam um apoio centralizado que a mantém firme e alinhada bem na ponta.",
+        "mostra": [
+          "lapiseira"
+        ]
+      },
+      {
+        "plano": "cena_04",
+        "texto": "Quando o botão é pressionado, ele empurra o conjunto interno e faz as três garras se afastarem de forma simétrica e coordenada.",
+        "mostra": [
+          "lapiseira"
+        ]
+      },
+      {
+        "plano": "cena_05",
+        "texto": "Esse afastamento abre um espaço temporário, e o grafite desliza pelo mandril sem ficar preso entre as garras.",
+        "mostra": [
+          "lapiseira"
+        ]
+      },
+      {
+        "plano": "cena_06",
+        "texto": "Ao soltar o botão, a mola empurra as garras de volta, e elas se fecham de novo ao redor da haste, segurando a ponta outra vez.",
+        "mostra": [
+          "lapiseira"
+        ]
+      },
+      {
+        "plano": "cena_07",
+        "texto": "No ciclo demonstrativo, cada clique concluído avança o grafite em passos pequenos até o limite de quatro posições, e depois reinicia.",
+        "mostra": [
+          "lapiseira"
+        ]
+      },
+      {
+        "plano": "cena_08",
+        "texto": "Ao lado, a caneta resolve outro problema: botão, mola e trava simplificada alternam a ponta entre exposta e recolhida.",
+        "mostra": [
+          "caneta"
+        ]
+      },
+      {
+        "plano": "cena_09",
+        "texto": "No apontador, a lógica muda outra vez: o lápis gira no próprio eixo enquanto a lâmina inclinada encontra a madeira em contato constante.",
+        "mostra": [
+          "apontador"
+        ]
+      },
+      {
+        "plano": "cena_10",
+        "texto": "O avanço lento mantém o contato, e os cavacos helicoidais apenas indicam como a madeira seria retirada a cada volta.",
+        "mostra": [
+          "apontador"
+        ]
+      },
+      {
+        "plano": "cena_11",
+        "texto": "Juntando as três peças, vemos que mandril, trava e lâmina resolvem problemas bem distintos, cada um com seu próprio movimento e contato.",
+        "mostra": [
+          "lapiseira"
+        ]
+      },
+      {
+        "plano": "cta",
+        "texto": "Se você gosta de descobrir a engenharia das pequenas coisas, siga o canal Eureca Rápida e veja os próximos mecanismos.",
+        "mostra": [
+          "personagem"
+        ]
+      }
+    ]
+  },
+  "scene_sha256": "8f2fb245d88272f12489ebdc90dbf31eeb12a535810c62309204ccc02ea57e77",
+  "compiler": "recipe_compiler.compile_native_library_plan",
+  "adapter": "native-library-v1",
+  "branding": {
+    "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+    "youtube_channel_id": "UCwIclRNC6kcv6_fgi5OKn_Q",
+    "name": "Eureca Rápida",
+    "slug": "eureca-rapida",
+    "handle": "@eurecarapidaoficial",
+    "logo_sha256": "bf6feb8f18c6a244c7673245edae61c6d7712fefbd9b62a97e44e65727c96ec0"
+  },
+  "native": {
+    "slug": "eureca-rapida",
+    "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+    "name": "Eureca Rápida",
+    "namespace": "K.MPEscritaV1",
+    "assignment_id": "C17-P1",
+    "actor_namespace": "K.MPCozyApresentadoraCuriosaV1",
+    "environment_mode": "workshop",
+    "registry_resource": "C17-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C17-eureca-rapida/P01-objetos-de-escrita/canal/pecas/MP-ESCRITA-V1.md",
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C17-eureca-rapida/P01-objetos-de-escrita/canal/pecas/MP-OBJETOS-DE-ESCRITA-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-escrita-v1.js",
+        "sha256": "08ae3c066c20c13423a21d2686c1b470ef62d84ba2cc8bb1d819c37af0f55277"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-objetos-de-escrita-v1.js",
+        "sha256": "d3cdc94d146d7ba43ede5def074a30511a93b665f46811154787ca190a0642ae"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-apresentadora-curiosa-v1.js",
+        "sha256": "6becc153c4730e1c9e0c34352795d4bbe6163b834161f4d017eebe37063be7f2"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "caneta",
+        "keys": [
+          "pecas",
+          "caneta"
+        ],
+        "bounds": {
+          "min": [
+            -1.8350000023841857,
+            1.0569999999552966,
+            -0.05999999642372131
+          ],
+          "max": [
+            -1.4609999984800814,
+            3.0650000023245814,
+            0.2919999992847443
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "lapiseira",
+        "keys": [
+          "pecas",
+          "lapiseira"
+        ],
+        "bounds": {
+          "min": [
+            -0.1850000023841858,
+            -0.16999999865889548,
+            -0.05999999642372131
+          ],
+          "max": [
+            0.1886083318878157,
+            3.067000000745058,
+            0.2919999992847443
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "apontador",
+        "keys": [
+          "pecas",
+          "apontador"
+        ],
+        "bounds": {
+          "min": [
+            1.1800000011920928,
+            1.0500000008940698,
+            -0.25500000834465025
+          ],
+          "max": [
+            2.140218999999165,
+            1.814000000026077,
+            1.5974999998509885
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "limites",
+      "ancoras",
+      "pecas",
+      "cameras",
+      "aplicarIluminacao",
+      "atualizar",
+      "camera",
+      "indicadores",
+      "dispose"
+    ],
+    "actor_position": [
+      2.940218999999165,
+      0,
+      1.5974999998509885
+    ],
+    "gestures": [
+      "explicar",
+      "apontar",
+      "curiosidade",
+      "descoberta"
+    ],
+    "width": 3.975219002383351,
+    "height": 3.2369999994039533,
+    "depth": 1.8525000081956386,
+    "floor_coverage": [
+      {
+        "point": [
+          -1.6074592134989363,
+          -0.002999999701977174,
+          3.049716328405262
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.8248895779729555,
+          -0.002999999701977174,
+          1.9416291305372884
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          0.2784362789122672,
+          -0.002999999701977174,
+          7.254150835165876
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          3.139421558438658,
+          -0.002999999701977174,
+          6.538904515284278
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  }
+}

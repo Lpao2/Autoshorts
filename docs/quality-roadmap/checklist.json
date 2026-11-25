@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "production_changed": true,
+  "priorities": [
+    {
+      "id": "positioning",
+      "status": "enabled_for_new_authoring",
+      "next": "monitor_declared_contract_coverage_and_add_resource_adapters"
+    },
+    {
+      "id": "camera_lighting",
+      "status": "runtime_camera_continuity_enabled_for_new_authoring",
+      "next": "monitor_strategic_cut_reasons_and_safe_paths"
+    },
+    {
+      "id": "character_acting",
+      "status": "semantic_beats_enabled_for_new_authoring",
+      "next": "human_review_of_gestures_and_future_contact_adapters"
+    },
+    {
+      "id": "chatterbox",
+      "status": "free_local_models_shortlisted",
+      "next": "isolated_Qwen_VoiceDesign_and_Chatterbox_PTBR_benchmark"
+    },
+    {
+      "id": "story_direction",
+      "status": "planned"
+    }
+  ],
+  "handoff_rules": {
+    "repetitive": "notify_user_before_batch",
+    "high_reuse_architecture_or_master_prompt": "notify_user_before_model_call"
+  },
+  "evidence": {
+    "polias": {
+      "frames": 165,
+      "failures": 0,
+      "deterministic": true
+    },
+    "without_bench": {
+      "frames": 45,
+      "failures": 0,
+      "deterministic": true
+    },
+    "pytest": 76,
+    "camera_lighting": {
+      "clips_seconds": 10,
+      "original_render_seconds": 20.073,
+      "depth_render_seconds": 19.898,
+      "soft_render_seconds": 20.24,
+      "draw_calls": 176,
+      "triangles": 80830,
+      "additional_shadow_lights": 0
+    },
+    "camera_motion": {
+      "sampled_frames_each": 300,
+      "before_extra_rotation_degrees": 0.2446315853,
+      "after_extra_rotation_degrees": 2.4148e-06
+    },
+    "continuous_camera": {
+      "frames": 165,
+      "passed": true,
+      "native_camera_heuristics_classified": 10
+    },
+    "actor_continuity": {
+      "frames": 165,
+      "passed": true,
+      "original_preserved": true
+    },
+    "acting": {
+      "frames": 165,
+      "passed": true,
+      "required_actor_plans": 6,
+      "beats": 11,
+      "random_access_deterministic": true,
+      "render_seconds": 20.496,
+      "clip_seconds": 10,
+      "context_bytes": 150778,
+      "related_pytest": 59,
+      "episode": "polias-atuacao-v1-teste"
+    },
+    "camera_default_continuity": {
+      "schema_version": 1,
+      "demo": "/home/lpao/Desktop/maquina-preguica-3d/videos/polias-transicoes-padrao-v1-teste",
+      "clip": "/home/lpao/Desktop/maquina-preguica-3d/videos/polias-transicoes-padrao-v1-teste/testes/posicionamento.mp4",
+      "clip_seconds": 10,
+      "render_seconds": 25.704,
+      "dense_passed": true,
+      "dense_frames": 165,
+      "deterministic": true,
+      "smooth_boundaries": 10,
+      "converted_cuts": [
+        {
+          "time": 42.737249999999996,
+          "reason": "Recontextualizar a troca da configuração de transmissão",
+          "correction": "smooth_transition"
+        }
+      ],
+      "strategic_cuts": [],
+      "negative_jump_rejected": true,
+      "original_unchanged": true,
+      "new_model_calls": 0,
+      "new_tts_calls_for_demo": 0
+    }
+  }
+}

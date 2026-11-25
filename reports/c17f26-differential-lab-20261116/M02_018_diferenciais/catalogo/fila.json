@@ -1,0 +1,265 @@
+{
+  "missao": 2,
+  "total": 135,
+  "concluidos_validados": [],
+  "existentes_a_validar": [
+    {
+      "item": 1,
+      "arquivo": "M02_001_fixadores_cozy.zip",
+      "validacao": "bytes indisponíveis"
+    },
+    {
+      "item": 2,
+      "recurso": "K.MPOficinaV1",
+      "validacao": "referência, fonte real não inspecionada"
+    },
+    {
+      "item": 4,
+      "recurso": "K.MPOficinaV1",
+      "validacao": "engrenagens citadas; fonte real indisponível"
+    },
+    {
+      "item": 6,
+      "recurso": "K.MPOficinaV1",
+      "validacao": "polias referenciadas; fonte real indisponível"
+    },
+    {
+      "item": 9,
+      "recurso": "C01-P4 Mesa de estruturas",
+      "validacao": "referência histórica a alavancas; código real não inspecionado"
+    },
+    {
+      "item": 17,
+      "recurso": "C15-P04 redutores industriais",
+      "validacao": "referência de inventário; código não acessível"
+    }
+  ],
+  "candidatos_implementados": [
+    {
+      "item": 2,
+      "package_id": "mp-m02-rolamentos-v1",
+      "status": "cinemática testada; geometria e integração pendentes"
+    },
+    {
+      "item": 3,
+      "package_id": "mp-m02-eixos-v1",
+      "status": "cinemática testada; Three.js, auditoria e integração pendentes"
+    },
+    {
+      "item": 4,
+      "package_id": "mp-m02-engrenagens-v1",
+      "status": "núcleo e contato 2D padrão testados; Three.js e integração pendentes"
+    },
+    {
+      "item": 5,
+      "package_id": "mp-m02-cremalheiras-v1",
+      "status": "cinemática e contato 2D testados; Three.js e integração pendentes"
+    },
+    {
+      "item": 6,
+      "package_id": "mp-m02-polias-v1",
+      "status": "cinemática e malha pura testadas; runtime e auditoria pendentes"
+    },
+    {
+      "item": 7,
+      "package_id": "mp-m02-correntes-v1",
+      "status": "núcleo testado; runtime e auditoria pendentes"
+    },
+    {
+      "item": 8,
+      "package_id": "mp-m02-molas-v1",
+      "status": "núcleo e malha pura testados; Three.js, auditoria e integração real pendentes"
+    },
+    {
+      "item": 9,
+      "package_id": "mp-m02-alavancas-v1",
+      "status": "núcleo testado; Three.js, auditoria e integração real pendentes"
+    },
+    {
+      "item": 10,
+      "package_id": "mp-m02-articulacoes-v1",
+      "status": "núcleo e instalador testados; runtime, auditoria e estética pendentes"
+    },
+    {
+      "item": 11,
+      "package_id": "mp-m02-cames-v1",
+      "status": "núcleo e contato 2D testados; Three.js, auditoria e integração pendentes"
+    },
+    {
+      "item": 12,
+      "package_id": "mp-m02-biela-manivela-v1",
+      "status": "núcleo matemático e instalador testados; runtime e auditoria pendentes"
+    },
+    {
+      "item": 13,
+      "package_id": "mp-m02-catracas-v1",
+      "status": "núcleo matemático, contornos 2D e instalador testados; runtime e auditoria pendentes"
+    },
+    {
+      "item": 14,
+      "package_id": "mp-m02-embreagens-v1",
+      "status": "núcleo matemático e instalação testados; Three.js, auditoria e integração pendentes"
+    },
+    {
+      "item": 15,
+      "package_id": "mp-m02-freios-v1",
+      "status": "núcleo matemático e instalador aprovados; runtime e auditoria pendentes"
+    },
+    {
+      "item": 16,
+      "package_id": "mp-m02-cardan-v1",
+      "status": "12 testes matemáticos e 4 de instalação aprovados; runtime e auditoria pendentes"
+    },
+    {
+      "item": 17,
+      "package_id": "mp-m02-redutores-v1",
+      "status": "núcleo e instalação testados, reutiliza M02.004; runtime e auditoria pendentes"
+    },
+    {
+      "item": 18,
+      "package_id": "mp-m02-diferenciais-v1",
+      "status": "núcleo e instalador aprovados; reutiliza M02.004; runtime e auditoria pendentes"
+    }
+  ],
+  "aprimorados_aprovados": [],
+  "pendentes_validacao": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "pendentes_desenvolvimento": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135
+  ],
+  "proximo_item": 19
+}

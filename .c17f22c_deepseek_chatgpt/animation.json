@@ -1,0 +1,150 @@
+{
+  "shots": [
+    {
+      "scene_id": "scene_02",
+      "duration_sec": 6.0,
+      "camera": {
+        "framing": "medium_close",
+        "angle": "front_left_high",
+        "motion": "dolly_in_soft",
+        "focus": [
+          "iron_shell",
+          "heater_coil",
+          "bimetal_pair",
+          "electrical_contact"
+        ]
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "target": "iron_shell",
+          "action": "fade_shell_to_translucent",
+          "details": "Revelar mecanismo interno sem sumir totalmente a silhueta do ferro."
+        },
+        {
+          "t": 1.5,
+          "target": "heater_coil",
+          "action": "highlight",
+          "details": "Brilho quente suave na resistência para localizar a fonte de calor."
+        },
+        {
+          "t": 3.0,
+          "target": "bimetal_pair",
+          "action": "isolate_focus",
+          "details": "Atenuar levemente o resto e destacar a lâmina bimetálica e o contato."
+        },
+        {
+          "t": 4.2,
+          "target": "electrical_contact",
+          "action": "callout",
+          "details": "Indicar visualmente o ponto onde a lâmina encosta no contato."
+        }
+      ],
+      "fx": [
+        "soft_heat_glow",
+        "subtle_outline_highlight"
+      ],
+      "continuity_notes": "Começar com Cozy fora de foco ou ausente; o foco é o mecanismo."
+    },
+    {
+      "scene_id": "scene_03",
+      "duration_sec": 6.0,
+      "camera": {
+        "framing": "macro",
+        "angle": "side_macro",
+        "motion": "pan_micro_right",
+        "focus": [
+          "strip_steel",
+          "strip_brass"
+        ]
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "target": "strip_steel",
+          "action": "heat_up",
+          "details": "Aquecer as duas tiras em conjunto com gradiente térmico crescente."
+        },
+        {
+          "t": 1.2,
+          "target": "strip_brass",
+          "action": "heat_up",
+          "details": "Brilho térmico um pouco mais intenso na tira que se dilata mais."
+        },
+        {
+          "t": 2.0,
+          "target": "strip_brass",
+          "action": "scale_length_subtle",
+          "details": "Alongamento discreto, porém visível, levemente maior que o do aço."
+        },
+        {
+          "t": 2.0,
+          "target": "strip_steel",
+          "action": "scale_length_subtle",
+          "details": "Alongamento também visível, porém menor."
+        },
+        {
+          "t": 3.8,
+          "target": "bimetal_pair",
+          "action": "overlay_compare",
+          "details": "Sobrepor referência fantasma do estado inicial para evidenciar a diferença de dilatação."
+        }
+      ],
+      "fx": [
+        "heat_gradient_visible",
+        "ghost_initial_position"
+      ],
+      "continuity_notes": "Manter as tiras legíveis, com materiais distintos."
+    },
+    {
+      "scene_id": "scene_04",
+      "duration_sec": 6.23,
+      "camera": {
+        "framing": "macro_close",
+        "angle": "contact_side",
+        "motion": "orbit_small",
+        "focus": [
+          "bimetal_pair",
+          "electrical_contact"
+        ]
+      },
+      "beats": [
+        {
+          "t": 0.0,
+          "target": "bimetal_pair",
+          "action": "curve_progressive",
+          "details": "A lâmina começa reta, curva gradualmente e se aproxima do momento de abrir o contato."
+        },
+        {
+          "t": 2.2,
+          "target": "electrical_contact",
+          "action": "separate",
+          "details": "Mostrar claramente o pequeno afastamento entre a lâmina e o contato elétrico."
+        },
+        {
+          "t": 2.4,
+          "target": "current_path",
+          "action": "fade_out",
+          "details": "A corrente visual deixa de fluir quando o contato abre."
+        },
+        {
+          "t": 3.5,
+          "target": "bimetal_pair",
+          "action": "hold_pose",
+          "details": "Segurar a forma curvada por um instante para leitura."
+        },
+        {
+          "t": 4.7,
+          "target": "bimetal_pair",
+          "action": "cool_down_partial",
+          "details": "Iniciar leve retorno, sugerindo o ciclo sem concluir totalmente nesta prévia."
+        }
+      ],
+      "fx": [
+        "current_flow_glow",
+        "contact_ping_subtle"
+      ],
+      "continuity_notes": "Clareza acima de espetáculo; o público precisa entender por que o contato abre."
+    }
+  ]
+}

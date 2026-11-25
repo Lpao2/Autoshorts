@@ -1,0 +1,12 @@
+{
+  "source_sha256": "a7484ec7eccf7fc2e1d13360cea18c2b5d2f2b944fc86a2eac06fc00e51e1820",
+  "member": "04-M4-Camera-e-efeitos/C-Visualizacao-didatica/M4-C74-comparacao-de-escala.zip",
+  "tests": [
+    "M4-C74/tests/scale.test.cjs"
+  ],
+  "returncode": 1,
+  "status": "FUNCTIONAL_FAILED_OR_FIXTURE_MISSING",
+  "production_approved": false,
+  "network": "unshared",
+  "credentials": "not mounted"
+}

@@ -1,0 +1,1227 @@
+{
+  "schema_version": 1,
+  "three_version": "0.160.0",
+  "total": 38,
+  "types": {
+    "humano": 20,
+    "animal": 18
+  },
+  "items": [
+    {
+      "assignment_id": "L01-I13",
+      "item_index": 13,
+      "namespace": "K.MPApresentadoraCuriosaV1",
+      "package_id": "l01-i13-apresentadora-curiosa-v1",
+      "package_name": "l01-i13-apresentadora-curiosa-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-APRESENTADORA-CURIOSA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-apresentadora-curiosa-v1.js",
+          "sha256": "7593d3b3698adc2dc18a4676e3821ac2b4df16347d4e313512ebf51a0dddf46c"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I13/l01-i13-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I13.json"
+    },
+    {
+      "assignment_id": "L01-I14",
+      "item_index": 14,
+      "namespace": "K.MPApresentadorCuriosoV1",
+      "package_id": "l01-i14-apresentador-curioso-v1",
+      "package_name": "l01-i14-apresentador-curioso-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-APRESENTADOR-CURIOSO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-apresentador-curioso-v1.js",
+          "sha256": "88f13e767c119515ffccfb8bead10e3ca206fc2891de979df14e3b3287647383"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I14/l01-i14-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I14.json"
+    },
+    {
+      "assignment_id": "L01-I15",
+      "item_index": 15,
+      "namespace": "K.MPTecnicaLaboratorioV1",
+      "package_id": "l01-i15-tecnica-laboratorio-v1",
+      "package_name": "l01-i15-tecnica-laboratorio-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-TECNICA-LABORATORIO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-tecnica-laboratorio-v1.js",
+          "sha256": "e9226228bef3e820ab45d7ad2d78187a04c7e70bb2da2196c236a1701b55a505"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I15/l01-i15-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I15.json"
+    },
+    {
+      "assignment_id": "L01-I16",
+      "item_index": 16,
+      "namespace": "K.MPEngenheiroMecanicoV1",
+      "package_id": "l01-i16-engenheiro-mecanico-v1",
+      "package_name": "l01-i16-engenheiro-mecanico-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-ENGENHEIRO-MECANICO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-engenheiro-mecanico-v1.js",
+          "sha256": "fb74e9dd0d39c0667f5ed7c81dd2caf95bac48d78640a7fdbfb18be8c483c230"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I16/l01-i16-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I16.json"
+    },
+    {
+      "assignment_id": "L01-I17",
+      "item_index": 17,
+      "namespace": "K.MPTecnicaEletronicaV1",
+      "package_id": "l01-i17-tecnica-eletronica-v1",
+      "package_name": "l01-i17-tecnica-eletronica-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-TECNICA-ELETRONICA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-tecnica-eletronica-v1.js",
+          "sha256": "5fe50f139b7464a32eb7a40e03f374fc8b714f098afb652e6a79ef9edca76b76"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I17/l01-i17-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I17.json"
+    },
+    {
+      "assignment_id": "L01-I18",
+      "item_index": 18,
+      "namespace": "K.MPEngenheiraCivilV1",
+      "package_id": "l01-i18-engenheira-civil-v1",
+      "package_name": "l01-i18-engenheira-civil-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-ENGENHEIRA-CIVIL-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-engenheira-civil-v1.js",
+          "sha256": "614c4e074623fa64398ff890ede4ca606aa96b0ccd2d7129a0402e9f144dda82"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I18/l01-i18-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I18.json"
+    },
+    {
+      "assignment_id": "L01-I19",
+      "item_index": 19,
+      "namespace": "K.MPProfissionalConstrucaoV1",
+      "package_id": "l01-i19-profissional-construcao-v1",
+      "package_name": "l01-i19-profissional-construcao-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-PROFISSIONAL-CONSTRUCAO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-profissional-construcao-v1.js",
+          "sha256": "65d4312eeb5b9c188e14c703c70511eb6ee55a7bcc02d18a538aaceead62cb55"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I19/l01-i19-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I19.json"
+    },
+    {
+      "assignment_id": "L01-I20",
+      "item_index": 20,
+      "namespace": "K.MPMecanicaManutencaoV1",
+      "package_id": "l01-i20-mecanica-manutencao-v1",
+      "package_name": "l01-i20-mecanica-manutencao-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-MECANICA-MANUTENCAO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-mecanica-manutencao-v1.js",
+          "sha256": "4d5921becb340e254cae0cde6ead961614cdef46bc82feb78120776a2e0bcfa5"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I20/l01-i20-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I20.json"
+    },
+    {
+      "assignment_id": "L01-I21",
+      "item_index": 21,
+      "namespace": "K.MPEspecialistaOpticaV1",
+      "package_id": "l01-i21-especialista-optica-v1",
+      "package_name": "l01-i21-especialista-optica-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-ESPECIALISTA-OPTICA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-especialista-optica-v1.js",
+          "sha256": "253fdcf63efa33f12db494532ee4599b5044e02642423e198d47d1f477ccd1d6"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I21/l01-i21-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I21.json"
+    },
+    {
+      "assignment_id": "L01-I22",
+      "item_index": 22,
+      "namespace": "K.MPAstronomaV1",
+      "package_id": "l01-i22-astronoma-v1",
+      "package_name": "l01-i22-astronoma-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-ASTRONOMA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-astronoma-v1.js",
+          "sha256": "0df7c8396c82000c6212b6426a419078c71a532bfeefd5f1edeca63789c07bb2"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I22/l01-i22-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I22.json"
+    },
+    {
+      "assignment_id": "L01-I23",
+      "item_index": 23,
+      "namespace": "K.MPPilotoAeronauticoV1",
+      "package_id": "l01-i23-piloto-aeronautico-v1",
+      "package_name": "l01-i23-piloto-aeronautico-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-PILOTO-AERONAUTICO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-piloto-aeronautico-v1.js",
+          "sha256": "60ce9a33adb46a224a4a51a2a7ea886cc37c4bab2e371c9f0137d1c118c2b0c1"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I23/l01-i23-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I23.json"
+    },
+    {
+      "assignment_id": "L01-I24",
+      "item_index": 24,
+      "namespace": "K.MPOperadoraIndustrialV1",
+      "package_id": "l01-i24-operadora-industrial-v1",
+      "package_name": "l01-i24-operadora-industrial-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-OPERADORA-INDUSTRIAL-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-operadora-industrial-v1.js",
+          "sha256": "74f7cd0e046bb70fcfd242e5964a53ff61a5164ce009fb28c5e3a40b1d21c90c"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I24/l01-i24-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I24.json"
+    },
+    {
+      "assignment_id": "L01-I25",
+      "item_index": 25,
+      "namespace": "K.MPAgricultorV1",
+      "package_id": "l01-i25-agricultor-v1",
+      "package_name": "l01-i25-agricultor-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-AGRICULTOR-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-agricultor-v1.js",
+          "sha256": "8117f67227f7030f68734850d8c26f0ef4197560b99746b2cf798cabe610ac1a"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I25/l01-i25-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I25.json"
+    },
+    {
+      "assignment_id": "L01-I26",
+      "item_index": 26,
+      "namespace": "K.MPGeologaV1",
+      "package_id": "l01-i26-geologa-v1",
+      "package_name": "l01-i26-geologa-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-GEOLOGA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-geologa-v1.js",
+          "sha256": "6824f86a808296c609c26196686eac6324726cfff1b9707b166a6a4d1be982a1"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I26/l01-i26-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I26.json"
+    },
+    {
+      "assignment_id": "L01-I27",
+      "item_index": 27,
+      "namespace": "K.MPProfissionalMineracaoV1",
+      "package_id": "l01-i27-profissional-mineracao-v1",
+      "package_name": "l01-i27-profissional-mineracao-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-PROFISSIONAL-MINERACAO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-profissional-mineracao-v1.js",
+          "sha256": "1073de25754fd4bc17b7a21b0d79e3d80cd7998f47de1db70af7a2a92ceb7aec"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I27/l01-i27-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I27.json"
+    },
+    {
+      "assignment_id": "L01-I28",
+      "item_index": 28,
+      "namespace": "K.MPCozinheiraDemonstradoraV1",
+      "package_id": "l01-i28-cozinheira-demonstradora-v1",
+      "package_name": "l01-i28-cozinheira-demonstradora-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-COZINHEIRA-DEMONSTRADORA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-cozinheira-demonstradora-v1.js",
+          "sha256": "e28fe824443927d9551e011e96e7d153a48af2a3207c9907e767368f5c6811ae"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I28/l01-i28-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I28.json"
+    },
+    {
+      "assignment_id": "L01-I29",
+      "item_index": 29,
+      "namespace": "K.MPTecnicoAlimentosV1",
+      "package_id": "l01-i29-tecnico-alimentos-v1",
+      "package_name": "l01-i29-tecnico-alimentos-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-TECNICO-ALIMENTOS-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-tecnico-alimentos-v1.js",
+          "sha256": "4137a99ba886a859290ffcf538966c3768e8799a87f959d5020bb981d35cb77d"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I29/l01-i29-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I29.json"
+    },
+    {
+      "assignment_id": "L01-I30",
+      "item_index": 30,
+      "namespace": "K.MPPesquisadoraBiomecanicaV1",
+      "package_id": "l01-i30-pesquisadora-biomecanica-v1",
+      "package_name": "l01-i30-pesquisadora-biomecanica-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-PESQUISADORA-BIOMECANICA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-pesquisadora-biomecanica-v1.js",
+          "sha256": "a9eee9cadf9bf188d19561527bc37d449a18d17ee73a9dcbdacc00e4550e39f1"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I30/l01-i30-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I30.json"
+    },
+    {
+      "assignment_id": "L01-I31",
+      "item_index": 31,
+      "namespace": "K.MPAtletaDemonstradorV1",
+      "package_id": "l01-i31-atleta-demonstrador-v1",
+      "package_name": "l01-i31-atleta-demonstrador-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-ATLETA-DEMONSTRADOR-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atleta-demonstrador-v1.js",
+          "sha256": "c5e5e9d2328182d7132e819e2995c8605282cca780caea6fe3ab12c7ad8f9864"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I31/l01-i31-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I31.json"
+    },
+    {
+      "assignment_id": "L01-I32",
+      "item_index": 32,
+      "namespace": "K.MPRelojoeiraInventoraV1",
+      "package_id": "l01-i32-relojoeira-inventora-v1",
+      "package_name": "l01-i32-relojoeira-inventora-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "humano",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-RELOJOEIRA-INVENTORA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-relojoeira-inventora-v1.js",
+          "sha256": "4396f7631332c927694159bca7febb51f5ef548681561beb07723b5f119c52e9"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I32/l01-i32-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I32.json"
+    },
+    {
+      "assignment_id": "L01-I33",
+      "item_index": 33,
+      "namespace": "K.MPCachorroMedioV1",
+      "package_id": "l01-i33-cachorro-medio-v1",
+      "package_name": "l01-i33-cachorro-medio-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPCaninosNucleoV1",
+          "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-CACHORRO-MEDIO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-cachorro-medio-v1.js",
+          "sha256": "b1cbf02142ab66ebf0e8e72f520e65e4ea0846ecb28f8aab701e564bb9019295"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-caninos-nucleo-v1.js",
+          "sha256": "7c4ada0fd0473e3a5768cfd1ccbd9591dbe050c0c0161ef6bc98427fe779d86e"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I33/l01-i33-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I33.json"
+    },
+    {
+      "assignment_id": "L01-I34",
+      "item_index": 34,
+      "namespace": "K.MPCachorroPequenoV1",
+      "package_id": "l01-i34-cachorro-pequeno-v1",
+      "package_name": "l01-i34-cachorro-pequeno-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPCaninosNucleoV1",
+          "path": "canal/pecas/mp-caninos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-CACHORRO-PEQUENO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-cachorro-pequeno-v1.js",
+          "sha256": "42e2e5ac3792781b5e32640150e3241be04505fddb0aad1ac10695b09cdf3acf"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-caninos-nucleo-v1.js",
+          "sha256": "7c4ada0fd0473e3a5768cfd1ccbd9591dbe050c0c0161ef6bc98427fe779d86e"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I34/l01-i34-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I34.json"
+    },
+    {
+      "assignment_id": "L01-I35",
+      "item_index": 35,
+      "namespace": "K.MPGatoPeloCurtoV1",
+      "package_id": "l01-i35-gato-pelo-curto-v1",
+      "package_name": "l01-i35-gato-pelo-curto-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPFelinosNucleoV1",
+          "path": "canal/pecas/mp-felinos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-GATO-PELO-CURTO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-felinos-nucleo-v1.js",
+          "sha256": "72510bd5d89b266a6b60f61485843868b4c7cf710b15803129f7f8ffd5bb740a"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-gato-pelo-curto-v1.js",
+          "sha256": "a89ec1800d68154b01b7a971f5d5719504a648c4a898fbb2b0275d661824c1a7"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I35/l01-i35-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I35.json"
+    },
+    {
+      "assignment_id": "L01-I36",
+      "item_index": 36,
+      "namespace": "K.MPGatoPeloLongoV1",
+      "package_id": "l01-i36-gato-pelo-longo-v1",
+      "package_name": "l01-i36-gato-pelo-longo-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPFelinosNucleoV1",
+          "path": "canal/pecas/mp-felinos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-GATO-PELO-LONGO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-felinos-nucleo-v1.js",
+          "sha256": "72510bd5d89b266a6b60f61485843868b4c7cf710b15803129f7f8ffd5bb740a"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-gato-pelo-longo-v1.js",
+          "sha256": "3533b72cd11f0f9dbf3bab973dfdd6f4af71e126eb26f9f4f52b4876489a6c5d"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I36/l01-i36-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I36.json"
+    },
+    {
+      "assignment_id": "L01-I37",
+      "item_index": 37,
+      "namespace": "K.MPCavaloV1",
+      "package_id": "l01-i37-cavalo-v1",
+      "package_name": "l01-i37-cavalo-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPEquinosNucleoV1",
+          "path": "canal/pecas/mp-equinos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-CAVALO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-cavalo-v1.js",
+          "sha256": "f550e06590f1c8133e65986c046ce863cddd28665225fefe86a6a0835dced945"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-equinos-nucleo-v1.js",
+          "sha256": "d14dd5149f4d222865b4cf3ae9da2652f73b0e5f576925d182b84f74bbb26c81"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I37/l01-i37-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I37.json"
+    },
+    {
+      "assignment_id": "L01-I38",
+      "item_index": 38,
+      "namespace": "K.MPVacaV1",
+      "package_id": "l01-i38-vaca-v1",
+      "package_name": "l01-i38-vaca-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPBovinosNucleoV1",
+          "path": "canal/pecas/mp-bovinos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-VACA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-bovinos-nucleo-v1.js",
+          "sha256": "34a684a11ed0850a4ab41a0d2390ae3f15c34a73710dfc96dc27781799879414"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-vaca-v1.js",
+          "sha256": "c35cb674e678c8de63f4bc6d7ee57930b75cb10ec86e52517f69c43eb47dccb0"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I38/l01-i38-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I38.json"
+    },
+    {
+      "assignment_id": "L01-I39",
+      "item_index": 39,
+      "namespace": "K.MPPorcoV1",
+      "package_id": "l01-i39-porco-v1",
+      "package_name": "l01-i39-porco-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPSuinosNucleoV1",
+          "path": "canal/pecas/mp-suinos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-PORCO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-porco-v1.js",
+          "sha256": "d4326231ece24af139c1723502446a5fccd1cb02567d510faa0742999b7c678c"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-suinos-nucleo-v1.js",
+          "sha256": "cecdf9b30ac2e0f536ee3190a033f47f498fadd6c896f412fe73acc3c7b1139e"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I39/l01-i39-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I39.json"
+    },
+    {
+      "assignment_id": "L01-I40",
+      "item_index": 40,
+      "namespace": "K.MPOvelhaV1",
+      "package_id": "l01-i40-ovelha-v1",
+      "package_name": "l01-i40-ovelha-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPOvinosNucleoV1",
+          "path": "canal/pecas/mp-ovinos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-OVELHA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-ovelha-v1.js",
+          "sha256": "4f6b2584f4451c26c67d7b342eeb2e07be70f2a5b66f52c011f0fb0d6c989315"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-ovinos-nucleo-v1.js",
+          "sha256": "55a72fe8ce5b017fcdee7617dedef5550ef02762c56677bb6bafc94d66ebce72"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I40/l01-i40-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I40.json"
+    },
+    {
+      "assignment_id": "L01-I41",
+      "item_index": 41,
+      "namespace": "K.MPCabraV1",
+      "package_id": "l01-i41-cabra-v1",
+      "package_name": "l01-i41-cabra-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPCaprinosNucleoV1",
+          "path": "canal/pecas/mp-caprinos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-CABRA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-cabra-v1.js",
+          "sha256": "53d9771a06c2e54d1b33403eebc15fc8bb03b1bd157adc39a48851613ce47ce2"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-caprinos-nucleo-v1.js",
+          "sha256": "d516b0b58496bf90c23c9fba30fd74c5e1f4b7ae82ca650138cbb609bac58b8c"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I41/l01-i41-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I41.json"
+    },
+    {
+      "assignment_id": "L01-I42",
+      "item_index": 42,
+      "namespace": "K.MPCoelhoV1",
+      "package_id": "l01-i42-coelho-v1",
+      "package_name": "l01-i42-coelho-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPLagomorfosNucleoV1",
+          "path": "canal/pecas/mp-lagomorfos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-COELHO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-coelho-v1.js",
+          "sha256": "3d0393c80f46e69b466331c306f9d2f0823be7fd3ff7b52aa56381948280da76"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-lagomorfos-nucleo-v1.js",
+          "sha256": "0289aadf7190f404f94bdcbf257a46bbfa0c2a3015e3d0091bd9545ad7905dd8"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I42/l01-i42-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I42.json"
+    },
+    {
+      "assignment_id": "L01-I43",
+      "item_index": 43,
+      "namespace": "K.MPCamundongoV1",
+      "package_id": "l01-i43-camundongo-v1",
+      "package_name": "l01-i43-camundongo-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPRoedoresNucleoV1",
+          "path": "canal/pecas/mp-roedores-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-CAMUNDONGO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-camundongo-v1.js",
+          "sha256": "4fa160cd211e8019bad27b2ccb07c8c99a76a20998108fc06fb00cdb73117470"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-roedores-nucleo-v1.js",
+          "sha256": "b2481f6dd15eac27f318bfa856361bfad5db9c481af36cc8514059eda408ffb3"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I43/l01-i43-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I43.json"
+    },
+    {
+      "assignment_id": "L01-I44",
+      "item_index": 44,
+      "namespace": "K.MPEsquiloV1",
+      "package_id": "l01-i44-esquilo-v1",
+      "package_name": "l01-i44-esquilo-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPEsquilosNucleoV1",
+          "path": "canal/pecas/mp-esquilos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-ESQUILO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-esquilo-v1.js",
+          "sha256": "600a81e3653b0f0e7a319e4cfedfc4ee10d3811d9047348a1b04f41fc024c76e"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-esquilos-nucleo-v1.js",
+          "sha256": "2be6e74410def598d7db6ea5bef8e314128bcaf55588021223ff7b9e5e75a85a"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I44/l01-i44-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I44.json"
+    },
+    {
+      "assignment_id": "L01-I45",
+      "item_index": 45,
+      "namespace": "K.MPRaposaV1",
+      "package_id": "l01-i45-raposa-v1",
+      "package_name": "l01-i45-raposa-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPRaposasNucleoV1",
+          "path": "canal/pecas/mp-raposas-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-RAPOSA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-raposa-v1.js",
+          "sha256": "7cd2d73bc18b307c3b79fc07b8abb6870e9c012851eac629f2c917de3b414840"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-raposas-nucleo-v1.js",
+          "sha256": "a40af7b36e4ce225749ea8ea4602083777678c32904f53aa7781d71d252d2d87"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I45/l01-i45-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I45.json"
+    },
+    {
+      "assignment_id": "L01-I46",
+      "item_index": 46,
+      "namespace": "K.MPLoboV1",
+      "package_id": "l01-i46-lobo-v1",
+      "package_name": "l01-i46-lobo-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPLobosNucleoV1",
+          "path": "canal/pecas/mp-lobos-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-LOBO-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-lobo-v1.js",
+          "sha256": "a0db28b93c97f7cd57d02066c23f4289fa15f19adb28445068741dfed138c5a2"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-lobos-nucleo-v1.js",
+          "sha256": "01695b0e7b4526f791dcd6988fdea435d3784f9ec03104aab1cb4f16ac532d32"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I46/l01-i46-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I46.json"
+    },
+    {
+      "assignment_id": "L01-I47",
+      "item_index": 47,
+      "namespace": "K.MPPardalV1",
+      "package_id": "l01-i47-pardal-v1",
+      "package_name": "l01-i47-pardal-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAvesPequenasNucleoV1",
+          "path": "canal/pecas/mp-aves-pequenas-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-PARDAL-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-aves-pequenas-nucleo-v1.js",
+          "sha256": "8210663c915051479f550601b069c406eea8fa2bdc9312b795d2cb12b07fbacd"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-pardal-v1.js",
+          "sha256": "2dbfc48f9a9d09399db4db2622bdcb8dfa454ac03cdeba5ca1eaeecbf5b7d2d8"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I47/l01-i47-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I47.json"
+    },
+    {
+      "assignment_id": "L01-I48",
+      "item_index": 48,
+      "namespace": "K.MPCorujaV1",
+      "package_id": "l01-i48-coruja-v1",
+      "package_name": "l01-i48-coruja-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPCorujasNucleoV1",
+          "path": "canal/pecas/mp-corujas-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-CORUJA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-coruja-v1.js",
+          "sha256": "c3fb4719a01dc8487872290f86582d2fb97efc6a27bb6a7cccfa186067c43d6c"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-corujas-nucleo-v1.js",
+          "sha256": "b3cd364392ff5c7c2637d026703e9d318922173acb96d5c63bb465d548f08769"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I48/l01-i48-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I48.json"
+    },
+    {
+      "assignment_id": "L01-I49",
+      "item_index": 49,
+      "namespace": "K.MPTilapiaV1",
+      "package_id": "l01-i49-tilapia-v1",
+      "package_name": "l01-i49-tilapia-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPPeixesNucleoV1",
+          "path": "canal/pecas/mp-peixes-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-TILAPIA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-peixes-nucleo-v1.js",
+          "sha256": "fe4b26aa7f420d206d0aaf6bda6734988cf36d8cb190f85aa16d88dd09993f3e"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-tilapia-v1.js",
+          "sha256": "ad63cef9aa1a20ce56bdc1c45b541318b6b359c9a18f4bbb6bda0ee0e274340e"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I49/l01-i49-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I49.json"
+    },
+    {
+      "assignment_id": "L01-I50",
+      "item_index": 50,
+      "namespace": "K.MPTartarugaAquaticaV1",
+      "package_id": "l01-i50-tartaruga-aquatica-v1",
+      "package_name": "l01-i50-tartaruga-aquatica-v1",
+      "dependencies": [
+        {
+          "namespace": "K.MPQueloniosNucleoV1",
+          "path": "canal/pecas/mp-quelonios-nucleo-v1.js",
+          "version": "1.0.0"
+        }
+      ],
+      "type": "animal",
+      "manuals": [
+        "referencia-tecnica/manuais/MP-TARTARUGA-AQUATICA-V1.md"
+      ],
+      "runtime_files": [
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-quelonios-nucleo-v1.js",
+          "sha256": "f6ea4abda3ab3ee0f53bb10286b87eea89cb9e68afed3259667ed6d019cf33e5"
+        },
+        {
+          "path": "referencia-tecnica/canal/pecas/mp-tartaruga-aquatica-v1.js",
+          "sha256": "12a69b1fefbb7c44244790065af1f6255143671e81c77fcc2d454d0dc613b804"
+        }
+      ],
+      "examples": [
+        "referencia-tecnica/exemplos/L01-I50/l01-i50-demo/cena.js"
+      ],
+      "manifest": "referencia-tecnica/manifestos/L01-I50.json"
+    }
+  ]
+}

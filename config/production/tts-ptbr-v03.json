@@ -1,0 +1,82 @@
+{
+  "enabled": true,
+  "model": "chatterbox-ptbr-v03",
+  "model_dir": "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto",
+  "python": "/home/lpao/tts-ptbr-lab-v021/venv-chatterbox-ptbr/bin/python",
+  "reference": "engenharia-alex-sintetica-v1",
+  "cache": "/home/lpao/.cache/autoshorts/tts-ptbr-v03",
+  "direction": {
+    "schema_version": 1,
+    "pausas_ms": {
+      "virgula": 60,
+      "ponto": 620,
+      "pergunta_exclamacao": 710,
+      "entre_cenas": 550
+    },
+    "min_palavras_clausula": 4,
+    "dividir_virgulas": true,
+    "silencio_limiar_dbfs": -42,
+    "perfis": {
+      "curiosidade": {
+        "exaggeration": 0.73,
+        "temperature": 0.8,
+        "cfg_weight": 0.38
+      },
+      "explicacao": {
+        "exaggeration": 0.56,
+        "temperature": 0.8,
+        "cfg_weight": 0.45
+      },
+      "descoberta": {
+        "exaggeration": 0.7,
+        "temperature": 0.8,
+        "cfg_weight": 0.38
+      },
+      "alerta": {
+        "exaggeration": 0.62,
+        "temperature": 0.8,
+        "cfg_weight": 0.43
+      },
+      "contraste": {
+        "exaggeration": 0.63,
+        "temperature": 0.8,
+        "cfg_weight": 0.4
+      }
+    },
+    "substituicoes_por_pontuacao": {
+      "?": {
+        "exaggeration": 0.8,
+        "temperature": 0.8,
+        "cfg_weight": 0.34
+      },
+      "!": {
+        "exaggeration": 0.77,
+        "temperature": 0.8,
+        "cfg_weight": 0.35
+      }
+    }
+  },
+  "voice_director": {
+    "enabled": true,
+    "version": "voice-director-ptbr-v0.5",
+    "short_lead_words": 18,
+    "params": {
+      "exaggeration": 0.56,
+      "temperature": 0.8,
+      "cfg_weight": 0.45,
+      "repetition_penalty": 1.2,
+      "min_p": 0.05,
+      "top_p": 1.0
+    },
+    "pause_targets_ms": {
+      "pergunta": 180,
+      "resposta": 710,
+      "periodo": 160,
+      "contraste": 300,
+      "conclusao": 440,
+      "conectivo_introdutorio": 0,
+      "continuidade": 0
+    },
+    "internal_pause_edits": false
+  }
+}

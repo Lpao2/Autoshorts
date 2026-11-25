@@ -1,0 +1,1449 @@
+{
+  "schema_version": 1,
+  "assembly": {
+    "required": true,
+    "passed": true,
+    "issues": [],
+    "records": [
+      {
+        "part": "cabecote",
+        "time": 0.44999999999999996,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "cabecote",
+        "time": 0.9199999999999999,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "cabecote",
+        "time": 1.3900000000000001,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "disco",
+        "time": 11.918729,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "disco",
+        "time": 12.388729,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "disco",
+        "time": 12.858729,
+        "visible": true,
+        "position_error": 0
+      }
+    ]
+  },
+  "camera_editing": {
+    "version": 1,
+    "plans": {
+      "gancho": {
+        "hold": false,
+        "shot": "anchor_0",
+        "intent": "continuar",
+        "reason": "Ler imediatamente o fechamento vertical sem disco."
+      },
+      "abrir_espaco": {
+        "hold": false,
+        "shot": "anchor_1",
+        "intent": "continuar",
+        "reason": "Revelar o guia e o espaço que será ocupado pelo metal."
+      },
+      "colocar_disco": {
+        "hold": false,
+        "shot": "anchor_2",
+        "intent": "aproximar",
+        "reason": "Ver a entrada e o assentamento da mesma peça."
+      },
+      "observar_alinhamento": {
+        "hold": true,
+        "shot": "anchor_2",
+        "intent": "manter",
+        "reason": "Observar apoio, alinhamento e folga antes do fechamento."
+      },
+      "fechar_sobre_disco": {
+        "hold": false,
+        "shot": "anchor_3",
+        "intent": "aproximar",
+        "reason": "Revelar de perfil a redução da folga até o contato."
+      },
+      "entender_aperto": {
+        "hold": true,
+        "shot": "anchor_3",
+        "intent": "manter",
+        "reason": "Observar a oposição entre ferramenta superior e apoio."
+      },
+      "limite_da_maquete": {
+        "hold": true,
+        "shot": "anchor_3",
+        "intent": "manter",
+        "reason": "Reconhecer as superfícies lisas e o limite da representação."
+      },
+      "liberar_disco": {
+        "hold": false,
+        "shot": "anchor_4",
+        "intent": "continuar",
+        "reason": "Acompanhar a subida que libera a peça."
+      },
+      "conclusao": {
+        "hold": true,
+        "shot": "anchor_5",
+        "intent": "manter",
+        "reason": "Manter resultado e guia durante a conclusão e o convite nativo."
+      }
+    },
+    "cuts": []
+  },
+  "camera_continuity": {
+    "version": 1,
+    "anchored": true,
+    "groups": [
+      {
+        "shot": "fechamento_vazio",
+        "start": 0.15,
+        "end": 6.764,
+        "from": {
+          "position": [
+            3.511046130370584,
+            2.661235168468842,
+            -7.469450465609227
+          ],
+          "quaternion": [
+            -0.011222898365169992,
+            0.9873227856485103,
+            0.08170512099223969,
+            0.13561724335494443
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            3.511046130370584,
+            2.661235168468842,
+            -7.469450465609227
+          ],
+          "quaternion": [
+            -0.011222898365169992,
+            0.9873227856485103,
+            0.08170512099223969,
+            0.13561724335494443
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "guia_preparacao",
+        "start": 6.764,
+        "end": 10.618729,
+        "from": {
+          "position": [
+            9.427180710423777,
+            3.515425298955836,
+            -15.662859773969494
+          ],
+          "quaternion": [
+            -0.02023276604798477,
+            0.9694678137124791,
+            0.08570737235211327,
+            0.22886030603424784
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            9.427180710423777,
+            3.515425298955836,
+            -15.662859773969494
+          ],
+          "quaternion": [
+            -0.02023276604798477,
+            0.9694678137124791,
+            0.08570737235211327,
+            0.22886030603424784
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "assentamento",
+        "start": 10.618729,
+        "end": 25.123479,
+        "from": {
+          "position": [
+            3.3895343561255804,
+            4.9333470518226825,
+            -7.035479843305643
+          ],
+          "quaternion": [
+            -0.03423905902432459,
+            0.9588261604377284,
+            0.24926773541181435,
+            0.13170298774150102
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            3.3895343561255804,
+            4.9333470518226825,
+            -7.035479843305643
+          ],
+          "quaternion": [
+            -0.03423905902432459,
+            0.9588261604377284,
+            0.24926773541181435,
+            0.13170298774150102
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "contato",
+        "start": 25.123479,
+        "end": 46.960874999999994,
+        "from": {
+          "position": [
+            4.848148051942901,
+            1.9724648904325555,
+            -6.8129964580780005
+          ],
+          "quaternion": [
+            -0.007602530288649328,
+            0.9681073770170263,
+            0.02959832602591979,
+            0.24866492956363326
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            4.848148051942901,
+            1.9724648904325555,
+            -6.8129964580780005
+          ],
+          "quaternion": [
+            -0.007602530288649328,
+            0.9681073770170263,
+            0.02959832602591979,
+            0.24866492956363326
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "liberacao",
+        "start": 46.960874999999994,
+        "end": 53.05360399999999,
+        "from": {
+          "position": [
+            4.848148051942901,
+            1.9724648904325555,
+            -6.8129964580780005
+          ],
+          "quaternion": [
+            -0.007602530288649328,
+            0.9681073770170263,
+            0.02959832602591979,
+            0.24866492956363326
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            4.848148051942901,
+            1.9724648904325555,
+            -6.8129964580780005
+          ],
+          "quaternion": [
+            -0.007602530288649328,
+            0.9681073770170263,
+            0.02959832602591979,
+            0.24866492956363326
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "shot": "resultado",
+        "start": 53.05360399999999,
+        "end": 67.742667,
+        "from": {
+          "position": [
+            9.516048627623201,
+            3.5455868394495678,
+            -15.840595608368341
+          ],
+          "quaternion": [
+            -0.020232766047984768,
+            0.9694678137124791,
+            0.08570737235211325,
+            0.22886030603424784
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            9.516048627623201,
+            3.5455868394495678,
+            -15.840595608368341
+          ],
+          "quaternion": [
+            -0.020232766047984768,
+            0.9694678137124791,
+            0.08570737235211325,
+            0.22886030603424784
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      }
+    ],
+    "segments": [
+      {
+        "at": 6.764,
+        "mode": "smooth",
+        "start": 5.564,
+        "end": 7.964,
+        "from": {
+          "position": [
+            3.511046130370584,
+            2.661235168468842,
+            -7.469450465609227
+          ],
+          "quaternion": [
+            -0.011222898365169992,
+            0.9873227856485103,
+            0.08170512099223969,
+            0.13561724335494443
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            9.427180710423777,
+            3.515425298955836,
+            -15.662859773969494
+          ],
+          "quaternion": [
+            -0.02023276604798477,
+            0.9694678137124791,
+            0.08570737235211327,
+            0.22886030603424784
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "at": 10.618729,
+        "mode": "smooth",
+        "start": 9.418729,
+        "end": 11.818729,
+        "from": {
+          "position": [
+            9.427180710423777,
+            3.515425298955836,
+            -15.662859773969494
+          ],
+          "quaternion": [
+            -0.02023276604798477,
+            0.9694678137124791,
+            0.08570737235211327,
+            0.22886030603424784
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            3.3895343561255804,
+            4.9333470518226825,
+            -7.035479843305643
+          ],
+          "quaternion": [
+            -0.0342390590243246,
+            0.9588261604377286,
+            0.24926773541181443,
+            0.13170298774150105
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "at": 25.123479,
+        "mode": "smooth",
+        "start": 23.923479,
+        "end": 26.323479,
+        "from": {
+          "position": [
+            3.3895343561255804,
+            4.9333470518226825,
+            -7.035479843305643
+          ],
+          "quaternion": [
+            -0.0342390590243246,
+            0.9588261604377286,
+            0.2492677354118144,
+            0.13170298774150105
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            4.848148051942901,
+            1.9724648904325555,
+            -6.8129964580780005
+          ],
+          "quaternion": [
+            -0.007602530288649328,
+            0.9681073770170264,
+            0.029598326025919792,
+            0.24866492956363326
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "at": 46.960874999999994,
+        "mode": "smooth",
+        "start": 45.76087499999999,
+        "end": 48.160875,
+        "from": {
+          "position": [
+            4.848148051942901,
+            1.9724648904325555,
+            -6.8129964580780005
+          ],
+          "quaternion": [
+            -0.007602530288649328,
+            0.9681073770170263,
+            0.02959832602591979,
+            0.24866492956363326
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            4.848148051942901,
+            1.9724648904325555,
+            -6.8129964580780005
+          ],
+          "quaternion": [
+            -0.007602530288649328,
+            0.9681073770170263,
+            0.029598326025919785,
+            0.24866492956363326
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      },
+      {
+        "at": 53.05360399999999,
+        "mode": "smooth",
+        "start": 51.85360399999999,
+        "end": 54.253603999999996,
+        "from": {
+          "position": [
+            4.848148051942901,
+            1.9724648904325555,
+            -6.8129964580780005
+          ],
+          "quaternion": [
+            -0.007602530288649328,
+            0.9681073770170263,
+            0.02959832602591979,
+            0.24866492956363326
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        },
+        "to": {
+          "position": [
+            9.516048627623201,
+            3.5455868394495678,
+            -15.840595608368341
+          ],
+          "quaternion": [
+            -0.020232766047984768,
+            0.9694678137124791,
+            0.08570737235211325,
+            0.22886030603424784
+          ],
+          "fov": 34.76286003099074,
+          "near": 0.1,
+          "far": 400
+        }
+      }
+    ],
+    "approved_cuts": [],
+    "converted_cuts": [],
+    "issues": [],
+    "effective_editing": {
+      "version": 1,
+      "plans": {
+        "gancho": {
+          "hold": false,
+          "shot": "anchor_0",
+          "intent": "continuar",
+          "reason": "Ler imediatamente o fechamento vertical sem disco."
+        },
+        "abrir_espaco": {
+          "hold": false,
+          "shot": "anchor_1",
+          "intent": "continuar",
+          "reason": "Revelar o guia e o espaço que será ocupado pelo metal."
+        },
+        "colocar_disco": {
+          "hold": false,
+          "shot": "anchor_2",
+          "intent": "aproximar",
+          "reason": "Ver a entrada e o assentamento da mesma peça."
+        },
+        "observar_alinhamento": {
+          "hold": true,
+          "shot": "anchor_2",
+          "intent": "manter",
+          "reason": "Observar apoio, alinhamento e folga antes do fechamento."
+        },
+        "fechar_sobre_disco": {
+          "hold": false,
+          "shot": "anchor_3",
+          "intent": "aproximar",
+          "reason": "Revelar de perfil a redução da folga até o contato."
+        },
+        "entender_aperto": {
+          "hold": true,
+          "shot": "anchor_3",
+          "intent": "manter",
+          "reason": "Observar a oposição entre ferramenta superior e apoio."
+        },
+        "limite_da_maquete": {
+          "hold": true,
+          "shot": "anchor_3",
+          "intent": "manter",
+          "reason": "Reconhecer as superfícies lisas e o limite da representação."
+        },
+        "liberar_disco": {
+          "hold": false,
+          "shot": "anchor_4",
+          "intent": "continuar",
+          "reason": "Acompanhar a subida que libera a peça."
+        },
+        "conclusao": {
+          "hold": true,
+          "shot": "anchor_5",
+          "intent": "manter",
+          "reason": "Manter resultado e guia durante a conclusão e o convite nativo."
+        }
+      },
+      "cuts": []
+    }
+  },
+  "transition_checks": [
+    {
+      "at": 6.764,
+      "position_delta": 0.06602878312007332,
+      "angle_delta": 0.0012432709202263455,
+      "passed": true
+    },
+    {
+      "at": 10.618729,
+      "position_delta": 0.06917407176938663,
+      "angle_delta": 0.0024914383676724397,
+      "passed": true
+    },
+    {
+      "at": 25.123479,
+      "position_delta": 0.02153728099711058,
+      "angle_delta": 0.0032697610407556124,
+      "passed": true
+    },
+    {
+      "at": 46.960874999999994,
+      "position_delta": 0,
+      "angle_delta": 0,
+      "passed": true
+    },
+    {
+      "at": 53.05360399999999,
+      "position_delta": 0.0669528713802103,
+      "angle_delta": 0.0007923372156919788,
+      "passed": true
+    }
+  ],
+  "timeline_plans": [
+    {
+      "plan": "gancho",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "abrir_espaco",
+      "tail": false,
+      "required_actor": true
+    },
+    {
+      "plan": "colocar_disco",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "observar_alinhamento",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "fechar_sobre_disco",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "entender_aperto",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "limite_da_maquete",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "liberar_disco",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "conclusao",
+      "tail": false,
+      "required_actor": true
+    }
+  ],
+  "acting": [
+    {
+      "plan": "gancho",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "abrir_espaco",
+      "required": true,
+      "measured_joints": 7,
+      "max_angle_radians": 0.6896514623444352,
+      "passed": true
+    },
+    {
+      "plan": "colocar_disco",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "observar_alinhamento",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "fechar_sobre_disco",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "entender_aperto",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "limite_da_maquete",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "liberar_disco",
+      "required": false,
+      "measured_joints": 7,
+      "max_angle_radians": 0,
+      "passed": false
+    },
+    {
+      "plan": "conclusao",
+      "required": true,
+      "measured_joints": 7,
+      "max_angle_radians": 0.7235012458654178,
+      "passed": true
+    }
+  ],
+  "closing_card": {
+    "required": true,
+    "passed": true,
+    "time": 62.133604,
+    "handle": "@granaclaraoficial"
+  },
+  "object_motion": [
+    {
+      "plan": "gancho",
+      "targets": {
+        "cabecote": {
+          "distinct_transforms": 4
+        }
+      }
+    },
+    {
+      "plan": "abrir_espaco",
+      "targets": {
+        "cabecote": {
+          "distinct_transforms": 5
+        }
+      }
+    },
+    {
+      "plan": "colocar_disco",
+      "targets": {
+        "disco": {
+          "distinct_transforms": 4
+        }
+      }
+    },
+    {
+      "plan": "observar_alinhamento",
+      "targets": {}
+    },
+    {
+      "plan": "fechar_sobre_disco",
+      "targets": {
+        "cabecote": {
+          "distinct_transforms": 4
+        }
+      }
+    },
+    {
+      "plan": "entender_aperto",
+      "targets": {}
+    },
+    {
+      "plan": "limite_da_maquete",
+      "targets": {}
+    },
+    {
+      "plan": "liberar_disco",
+      "targets": {
+        "cabecote": {
+          "distinct_transforms": 4
+        }
+      }
+    },
+    {
+      "plan": "conclusao",
+      "targets": {}
+    }
+  ],
+  "object_visibility": [
+    {
+      "plan": "gancho",
+      "objects": [
+        "cabecote"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "abrir_espaco",
+      "objects": [
+        "prensa",
+        "personagem"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "colocar_disco",
+      "objects": [
+        "disco",
+        "cabecote"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "observar_alinhamento",
+      "objects": [
+        "disco",
+        "cabecote"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "fechar_sobre_disco",
+      "objects": [
+        "disco",
+        "cabecote"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "entender_aperto",
+      "objects": [
+        "disco",
+        "cabecote"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "limite_da_maquete",
+      "objects": [
+        "disco",
+        "cabecote"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "liberar_disco",
+      "objects": [
+        "disco",
+        "cabecote"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "conclusao",
+      "objects": [
+        "prensa",
+        "personagem"
+      ],
+      "samples": 12,
+      "all_visible": true
+    }
+  ],
+  "contract_adjustments": [
+    {
+      "kind": "audience_presentation_orientation",
+      "yaw": 2.9288632016227583
+    }
+  ],
+  "passed": false,
+  "frames": 135,
+  "failures": [
+    {
+      "plan": "gancho",
+      "time": 1.4727999999999999,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 645,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "gancho",
+      "time": 3.457,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 645,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "gancho",
+      "time": 5.4412,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 645,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "abrir_espaco",
+      "time": 7.5349458,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "prensa",
+          "visible_pixels": 0,
+          "projected_pixels": 744,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "abrir_espaco",
+      "time": 8.6913645,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "prensa",
+          "visible_pixels": 0,
+          "projected_pixels": 711,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "abrir_espaco",
+      "time": 9.8477832,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "prensa",
+          "visible_pixels": 0,
+          "projected_pixels": 750,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "colocar_disco",
+      "time": 12.0853206,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 36,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 675,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "colocar_disco",
+      "time": 14.285208,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 34,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 675,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "colocar_disco",
+      "time": 16.4850954,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 34,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 675,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "observar_alinhamento",
+      "time": 19.3860454,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 34,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 675,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "observar_alinhamento",
+      "time": 21.537582999999998,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 34,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 675,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "observar_alinhamento",
+      "time": 23.6891206,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 34,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 675,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "fechar_sobre_disco",
+      "time": 26.469904,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 661,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "fechar_sobre_disco",
+      "time": 28.4895415,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "fechar_sobre_disco",
+      "time": 30.509179,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "entender_aperto",
+      "time": 33.3372832,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "entender_aperto",
+      "time": 35.559802,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "entender_aperto",
+      "time": 37.782320799999994,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "limite_da_maquete",
+      "time": 40.803374999999996,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "limite_da_maquete",
+      "time": 43.1124375,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "limite_da_maquete",
+      "time": 45.421499999999995,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "liberar_disco",
+      "time": 48.179420799999995,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 683,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "liberar_disco",
+      "time": 50.0072395,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 661,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "liberar_disco",
+      "time": 51.83505819999999,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "disco",
+          "visible_pixels": 0,
+          "projected_pixels": 20,
+          "visible_fraction": 0,
+          "passed": false
+        },
+        {
+          "kind": "story_object_occluded",
+          "detail": "cabecote",
+          "visible_pixels": 0,
+          "projected_pixels": 661,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "conclusao",
+      "time": 55.991416599999994,
+      "fraction": 0.2,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "prensa",
+          "visible_pixels": 0,
+          "projected_pixels": 684,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "conclusao",
+      "time": 60.398135499999995,
+      "fraction": 0.5,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "prensa",
+          "visible_pixels": 0,
+          "projected_pixels": 684,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    },
+    {
+      "plan": "conclusao",
+      "time": 64.8048544,
+      "fraction": 0.8,
+      "issues": [
+        {
+          "kind": "story_object_occluded",
+          "detail": "prensa",
+          "visible_pixels": 0,
+          "projected_pixels": 684,
+          "visible_fraction": 0,
+          "passed": false
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "deterministic": true,
+  "bounded_camera_drift": false,
+  "warnings": [],
+  "determinism_differences": [],
+  "layout_stats": {
+    "version": 1,
+    "movedText": 23,
+    "unresolved": [],
+    "cameras": []
+  }
+}

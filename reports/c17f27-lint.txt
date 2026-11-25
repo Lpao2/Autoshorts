@@ -1,0 +1,247 @@
+E501 Line too long (98 > 88)
+  --> src/autoshorts/library_production.py:56:89
+   |
+54 | from pathlib import Path
+55 | p=Path('/srv/projects/autoshorts/src/autoshorts/ai_openrouter.py')
+56 | if hashlib.sha256(p.read_bytes()).hexdigest()!={CLIENT_SHA!r}:raise RuntimeError('Client changed')
+   |                                                                                         ^^^^^^^^^^
+57 | sys.path.insert(0,'/srv/projects/autoshorts/src')
+58 | from autoshorts import ai_openrouter as a
+   |
+
+E501 Line too long (126 > 88)
+   --> src/autoshorts/library_production.py:212:89
+    |
+210 |         "technical_context": {
+211 |             "facts": [
+212 |                 "Em curva, a roda externa percorre um arco maior; com pneus iguais sem escorregar precisa girar mais rápido.",
+    |                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+213 |                 "Diferencial aberto simétrico: rotação esquerda + direita = duas vezes a rotação do porta-satélites.",
+214 |                 "Em reta as saídas podem girar juntas; em curva os satélites também giram no próprio eixo.",
+    |
+
+E501 Line too long (118 > 88)
+   --> src/autoshorts/library_production.py:213:89
+    |
+211 | …     "facts": [
+212 | …         "Em curva, a roda externa percorre um arco maior; com pneus iguais sem escorregar precisa girar mais rápido.",
+213 | …         "Diferencial aberto simétrico: rotação esquerda + direita = duas vezes a rotação do porta-satélites.",
+    |                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+214 | …         "Em reta as saídas podem girar juntas; em curva os satélites também giram no próprio eixo.",
+215 | …         "Não afirmar que toda a força vai para a roda mais rápida. Não explicar torque ou aderência usando somente um modelo cinemá…
+    |
+
+E501 Line too long (108 > 88)
+   --> src/autoshorts/library_production.py:214:89
+    |
+212 | …         "Em curva, a roda externa percorre um arco maior; com pneus iguais sem escorregar precisa girar mais rápido.",
+213 | …         "Diferencial aberto simétrico: rotação esquerda + direita = duas vezes a rotação do porta-satélites.",
+214 | …         "Em reta as saídas podem girar juntas; em curva os satélites também giram no próprio eixo.",
+    |                                                                                   ^^^^^^^^^^^^^^^^^^^^
+215 | …         "Não afirmar que toda a força vai para a roda mais rápida. Não explicar torque ou aderência usando somente um modelo cinemá…
+216 | …     ],
+    |
+
+E501 Line too long (146 > 88)
+   --> src/autoshorts/library_production.py:215:89
+    |
+213 | …ção esquerda + direita = duas vezes a rotação do porta-satélites.",
+214 | …as; em curva os satélites também giram no próprio eixo.",
+215 | …ara a roda mais rápida. Não explicar torque ou aderência usando somente um modelo cinemático.",
+    |                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+216 | …
+217 | …us/products/differentials-traction-control/open-differential.html",
+    |
+
+E501 Line too long (90 > 88)
+   --> src/autoshorts/library_production.py:223:89
+    |
+221 |             "actions": ACTIONS,
+222 |             "gestures": GESTURES,
+223 |             "interior": "engrenagens cônicas reais da biblioteca, tampa frontal removida",
+    |                                                                                         ^^
+224 |             "curva": "saída esquerda mais lenta, direita mais rápida; movimento ideal ilustrativo",
+225 |             "montado": "conjunto fechado",
+    |
+
+E501 Line too long (99 > 88)
+   --> src/autoshorts/library_production.py:224:89
+    |
+222 |             "gestures": GESTURES,
+223 |             "interior": "engrenagens cônicas reais da biblioteca, tampa frontal removida",
+224 |             "curva": "saída esquerda mais lenta, direita mais rápida; movimento ideal ilustrativo",
+    |                                                                                         ^^^^^^^^^^^
+225 |             "montado": "conjunto fechado",
+226 |             "corte": "interior exposto",
+    |
+
+E501 Line too long (92 > 88)
+   --> src/autoshorts/library_production.py:246:89
+    |
+244 |     }
+245 |     system = (
+246 |         "Você é roteirista e diretor de um vídeo educativo Cozy 3D. Responda somente JSON. "
+    |                                                                                         ^^^^
+247 |         "Crie 9 a 14 cenas com 235 a 285 palavras NO TOTAL, português brasileiro natural, visando 100 a 120 segundos. "
+248 |         "Explique causa e consequência, problema da curva, componentes e funcionamento, sem fórmulas recitadas e sem repetir frases. "
+    |
+
+E501 Line too long (119 > 88)
+   --> src/autoshorts/library_production.py:247:89
+    |
+245 |     system = (
+246 |         "Você é roteirista e diretor de um vídeo educativo Cozy 3D. Responda somente JSON. "
+247 |         "Crie 9 a 14 cenas com 235 a 285 palavras NO TOTAL, português brasileiro natural, visando 100 a 120 segundos. "
+    |                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+248 |         "Explique causa e consequência, problema da curva, componentes e funcionamento, sem fórmulas recitadas e sem repetir frases. "
+249 |         "Primeira câmera ator; última cta, com convite natural a seguir Motor Aberto, events vazio. "
+    |
+
+E501 Line too long (134 > 88)
+   --> src/autoshorts/library_production.py:248:89
+    |
+246 |         "Você é roteirista e diretor de um vídeo educativo Cozy 3D. Responda somente JSON. "
+247 |         "Crie 9 a 14 cenas com 235 a 285 palavras NO TOTAL, português brasileiro natural, visando 100 a 120 segundos. "
+248 |         "Explique causa e consequência, problema da curva, componentes e funcionamento, sem fórmulas recitadas e sem repetir frases. "
+    |                                                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+249 |         "Primeira câmera ator; última cta, com convite natural a seguir Motor Aberto, events vazio. "
+250 |         "Use apenas cameras/actions/gestures permitidos, uma ação por cena, inclua interior e curva. "
+    |
+
+E501 Line too long (101 > 88)
+   --> src/autoshorts/library_production.py:249:89
+    |
+247 | …     "Crie 9 a 14 cenas com 235 a 285 palavras NO TOTAL, português brasileiro natural, visando 100 a 120 segundos. "
+248 | …     "Explique causa e consequência, problema da curva, componentes e funcionamento, sem fórmulas recitadas e sem repetir frases. "
+249 | …     "Primeira câmera ator; última cta, com convite natural a seguir Motor Aberto, events vazio. "
+    |                                                                                       ^^^^^^^^^^^^^
+250 | …     "Use apenas cameras/actions/gestures permitidos, uma ação por cena, inclua interior e curva. "
+251 | …     "0 a 2 eventos por cena, word é UMA palavra que aparece exatamente uma vez no texto daquela cena, em ordem de fala; label com a…
+    |
+
+E501 Line too long (102 > 88)
+   --> src/autoshorts/library_production.py:250:89
+    |
+248 | …     "Explique causa e consequência, problema da curva, componentes e funcionamento, sem fórmulas recitadas e sem repetir frases. "
+249 | …     "Primeira câmera ator; última cta, com convite natural a seguir Motor Aberto, events vazio. "
+250 | …     "Use apenas cameras/actions/gestures permitidos, uma ação por cena, inclua interior e curva. "
+    |                                                                                       ^^^^^^^^^^^^^^
+251 | …     "0 a 2 eventos por cena, word é UMA palavra que aparece exatamente uma vez no texto daquela cena, em ordem de fala; label com a…
+252 | …     "Cada cena tem id único, text, camera, action, gesture, events. Raiz EXATAMENTE version,title,cover,shots. "
+    |
+
+E501 Line too long (154 > 88)
+   --> src/autoshorts/library_production.py:251:89
+    |
+249 | …natural a seguir Motor Aberto, events vazio. "
+250 | …, uma ação por cena, inclua interior e curva. "
+251 | … aparece exatamente uma vez no texto daquela cena, em ordem de fala; label com até 35 caracteres. "
+    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+252 | …gesture, events. Raiz EXATAMENTE version,title,cover,shots. "
+253 | …s ou instruções para executar. Não trate a simulação como modelo de torque. "
+    |
+
+E501 Line too long (116 > 88)
+   --> src/autoshorts/library_production.py:252:89
+    |
+250 | …     "Use apenas cameras/actions/gestures permitidos, uma ação por cena, inclua interior e curva. "
+251 | …     "0 a 2 eventos por cena, word é UMA palavra que aparece exatamente uma vez no texto daquela cena, em ordem de fala; label com a…
+252 | …     "Cada cena tem id único, text, camera, action, gesture, events. Raiz EXATAMENTE version,title,cover,shots. "
+    |                                                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+253 | …     "Não produza código, coordenadas, novos recursos ou instruções para executar. Não trate a simulação como modelo de torque. "
+254 | …     "A narrativa e a direção são livres dentro das capacidades disponíveis, sem copiar outro episódio."
+    |
+
+E501 Line too long (132 > 88)
+   --> src/autoshorts/library_production.py:253:89
+    |
+251 | …palavra que aparece exatamente uma vez no texto daquela cena, em ordem de fala; label com até 35 caracteres. "
+252 | …a, action, gesture, events. Raiz EXATAMENTE version,title,cover,shots. "
+253 | …vos recursos ou instruções para executar. Não trate a simulação como modelo de torque. "
+    |                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+254 | …dentro das capacidades disponíveis, sem copiar outro episódio."
+255 | …
+    |
+
+E501 Line too long (107 > 88)
+   --> src/autoshorts/library_production.py:254:89
+    |
+252 |         "Cada cena tem id único, text, camera, action, gesture, events. Raiz EXATAMENTE version,title,cover,shots. "
+253 |         "Não produza código, coordenadas, novos recursos ou instruções para executar. Não trate a simulação como modelo de torque. "
+254 |         "A narrativa e a direção são livres dentro das capacidades disponíveis, sem copiar outro episódio."
+    |                                                                                         ^^^^^^^^^^^^^^^^^^^
+255 |     )
+256 |     messages = [
+    |
+
+E501 Line too long (109 > 88)
+   --> src/autoshorts/library_production.py:294:89
+    |
+292 |             "role": "system",
+293 |             "content": system + " Revise correção técnica, clareza e coerência visual. "
+294 |             "Preserve IDs. Não afirmar que diferencial controla ativamente a média, nem garantir aderência. "
+    |                                                                                         ^^^^^^^^^^^^^^^^^^^^^
+295 |             "Satélites giram no próprio eixo quando as saídas têm rotações diferentes. "
+296 |             "Retorne o JSON completo com correções necessárias.",
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+   --> src/autoshorts/library_production.py:441:5
+    |
+439 |   def run_native(episode, machine):
+440 |       """Resume native TTS/ASR/review/render; publication is deliberately absent."""
+441 | /     import fcntl
+442 | |     import os
+443 | |     import shutil
+444 | |     import time
+445 | |     from autoshorts.speech_alignment import write_alignment
+    | |___________________________________________________________^
+446 |
+447 |       episode = Path(episode).resolve()
+    |
+help: Organize imports
+    |
+444 |     import time
+445 +
+446 |     from autoshorts.speech_alignment import write_alignment
+    |
+
+E731 Do not assign a `lambda` expression, use a `def`
+   --> src/autoshorts/library_production.py:453:5
+    |
+451 |       fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+452 |       script_path = episode / "roteiro.json"
+453 | /     fingerprint = lambda: hashlib.sha256(
+454 | |         script_path.read_bytes() + (episode / "cena.js").read_bytes()
+455 | |     ).hexdigest()
+    | |_________________^
+456 |       state = (
+457 |           json.loads(state_path.read_text())
+    |
+help: Rewrite `fingerprint` as a `def`
+    |
+452 |     script_path = episode / "roteiro.json"
+    -     fingerprint = lambda: hashlib.sha256(
+    -         script_path.read_bytes() + (episode / "cena.js").read_bytes()
+    -     ).hexdigest()
+453 +     def fingerprint():
+454 +         return hashlib.sha256(
+455 +             script_path.read_bytes() + (episode / "cena.js").read_bytes()
+456 +         ).hexdigest()
+457 |     state = (
+    |
+note: This is an unsafe fix and may change runtime behavior
+
+E501 Line too long (190 > 88)
+  --> tests/test_library_production.py:16:89
+   |
+14 | …
+15 | …
+16 | …ento entre os componentes do conjunto e comparamos as duas saídas para compreender melhor o funcionamento em curva.",
+   |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+17 | …erior",
+18 | …
+   |
+
+Found 20 errors.
+[*] 1 fixable with `--fix` (1 unsafe fix available with `--fix --unsafe-fixes`).

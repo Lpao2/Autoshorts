@@ -1,0 +1,13 @@
+{
+  "profile": "expanded",
+  "expanded_automatic": true,
+  "human_review_preview": true,
+  "scene_kits_v1": true,
+  "scene_kit_selection_v2": true,
+  "editorial_overlays": true,
+  "result_first_channels": ["motor-aberto"],
+  "require_hardware_webgl": true,
+  "visual_reference": "/home/lpao/Desktop/assets/golden video model.mp4",
+  "visual_reference_sha256": "a6cc65c1d8707eaa686db5845e6404f3a09f785c4be77e4cf8c329aa6c245876",
+  "note": "V1: free editorial/asset director chooses topic and compatible admitted model; writer and reviewer use pinned manuals. Other archived modules stay preserved. Human visual review before scheduling."
+}

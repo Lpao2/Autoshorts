@@ -1,0 +1,13 @@
+[Unit]
+Description=Apply and verify covers for processed AutoShorts Shorts
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/projects/autoshorts
+EnvironmentFile=/srv/autoshorts/run/runtime.env
+EnvironmentFile=/srv/autoshorts/run/secrets.env
+Environment=AUTOSHORTS_CREDENTIALS_DIR=/srv/autoshorts/credentials
+ExecStart=/srv/projects/autoshorts/.venv/bin/python -m autoshorts.original_thumbnails
+TimeoutStartSec=180
+UMask=0077

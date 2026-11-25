@@ -1,0 +1,180 @@
+[
+  {
+    "slug": "colheita-3d",
+    "channel_id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+    "name": "Colheita 3D",
+    "namespace": "K.MPTalhaoV1",
+    "assignment_id": "C03-P1",
+    "actor_namespace": "K.MPCozyAgricultorV1",
+    "environment_mode": "outdoor",
+    "registry_resource": "C03-P1",
+    "manuals": [
+      "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C03-colheita-3d/P01-talhao-mecanizado/canal/pecas/MP-TALHAO-V1.md"
+    ],
+    "runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-talhao-v1.js",
+        "sha256": "dd0e0fd8a900f92e3effe8e8e651fa2227e91b759f3150fb56d78b1351cf5070"
+      }
+    ],
+    "actor_runtime_files": [
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-agricultor-v1.js",
+        "sha256": "47ee3a103238d10a6b5e2e6f6bd3c656506e6628804fa17e2183513c25673629"
+      },
+      {
+        "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozy-atores-nucleo-v1.js",
+        "sha256": "41df760d92d64918b02ca868be495729e7f37bde5c3840fd12e394f35bfa6314"
+      }
+    ],
+    "floor_keys": [
+      "pecas",
+      "campo",
+      "g",
+      "children",
+      1
+    ],
+    "status": "READY",
+    "targets": [
+      {
+        "id": "campo",
+        "keys": [
+          "pecas",
+          "campo"
+        ],
+        "bounds": {
+          "min": [
+            -5.775000095367432,
+            -0.36000000596046444,
+            -3.2774999994039535
+          ],
+          "max": [
+            5.775000095367432,
+            0.06250000046193599,
+            3.2774999994039535
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "trator",
+        "keys": [
+          "pecas",
+          "trator"
+        ],
+        "bounds": {
+          "min": [
+            -4.8200000119209285,
+            -0.023899998807907122,
+            -1.1100000143051147
+          ],
+          "max": [
+            -1.1624999991059302,
+            2.694999997615814,
+            1.1100000143051147
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "implemento",
+        "keys": [
+          "pecas",
+          "implemento"
+        ],
+        "bounds": {
+          "min": [
+            -4.8200000119209285,
+            0.004999988079071038,
+            -1.1100000143051147
+          ],
+          "max": [
+            -3.7199999880790706,
+            0.920000000745058,
+            1.1100000143051147
+          ]
+        },
+        "name": ""
+      },
+      {
+        "id": "sulcos",
+        "keys": [
+          "pecas",
+          "sulcos"
+        ],
+        "bounds": {
+          "min": [
+            -4.379999995231628,
+            0.0325000011920929,
+            -0.9199999991059303
+          ],
+          "max": [
+            3.1699999952316293,
+            0.0974999988079071,
+            0.9830000007599592
+          ]
+        },
+        "name": ""
+      }
+    ],
+    "model_keys": [
+      "g",
+      "versao",
+      "unidade",
+      "dimensoes",
+      "ancoras",
+      "limites",
+      "cameras",
+      "pecas",
+      "estado",
+      "indicadores",
+      "atualizar",
+      "camera",
+      "aplicarIluminacao",
+      "dispose"
+    ],
+    "actor_position": [
+      6.930000114440918,
+      0,
+      3.2774999994039535
+    ],
+    "width": 11.550000190734863,
+    "height": 3.0550000035762785,
+    "depth": 6.554999998807907,
+    "floor_coverage": [
+      {
+        "point": [
+          -1.91299202029988,
+          -0.0030000013411051185,
+          13.889780732311564
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          8.224301538999487,
+          -0.0030000013411051185,
+          11.355457342486847
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          2.4002687649333785,
+          -0.0030000013411051185,
+          23.5058080016201
+        ],
+        "inside": true
+      },
+      {
+        "point": [
+          8.943672502291795,
+          -0.0030000013411051185,
+          21.869957067280573
+        ],
+        "inside": true
+      }
+    ],
+    "errors": []
+  }
+]

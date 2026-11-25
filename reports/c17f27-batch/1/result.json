@@ -1,0 +1,13 @@
+{
+  "source_sha256": "b4ef8c68589c7197c5a4406d7e6abaf1f2d6b75570949fb2ed7cbd1a9038270d",
+  "member": "02-M02-Mecanismos-e-sistemas/M02_018_diferenciais.zip",
+  "tests": [
+    "M02_018_diferenciais/tests/kinematics.test.cjs",
+    "M02_018_diferenciais/tests/runtime.test.cjs"
+  ],
+  "returncode": 0,
+  "status": "FUNCTIONAL_PASS",
+  "production_approved": false,
+  "network": "unshared",
+  "credentials": "not mounted"
+}

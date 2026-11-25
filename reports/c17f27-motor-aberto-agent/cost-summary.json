@@ -1,0 +1,63 @@
+{
+  "completed_calls": 4,
+  "failed_requests": [
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "status": 429,
+      "automatic_retry": false
+    }
+  ],
+  "calls": [
+    {
+      "artifact": "editor-response.json",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "usage": {
+        "prompt_tokens": 2168,
+        "completion_tokens": 12702,
+        "total_tokens": 14870,
+        "cost": 0
+      },
+      "seconds": 51.09,
+      "confirmed_zero": true
+    },
+    {
+      "artifact": "response.json",
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "usage": {
+        "prompt_tokens": 689,
+        "completion_tokens": 32530,
+        "total_tokens": 33219,
+        "cost": 0
+      },
+      "seconds": 196.82,
+      "confirmed_zero": true
+    },
+    {
+      "artifact": "speech-repair-response.json",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "usage": {
+        "prompt_tokens": 275,
+        "completion_tokens": 940,
+        "total_tokens": 1215,
+        "cost": 0
+      },
+      "seconds": 3.12,
+      "confirmed_zero": true
+    },
+    {
+      "artifact": "technical-review-response.json",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "usage": {
+        "prompt_tokens": 1294,
+        "completion_tokens": 10145,
+        "total_tokens": 11439,
+        "cost": 0
+      },
+      "seconds": 41.49,
+      "confirmed_zero": true
+    }
+  ],
+  "reported_cost_usd": 0,
+  "total_tokens": 60743,
+  "paid_fallback": false
+}

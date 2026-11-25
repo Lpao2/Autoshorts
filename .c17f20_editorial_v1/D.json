@@ -1,0 +1,162 @@
+{
+  "status": "OK",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    },
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-D",
+      "state": "SETTLED",
+      "reserved_micro_usd": 316313,
+      "actual_micro_usd": 8709
+    }
+  ],
+  "model": "deepseek-v4-1-flash",
+  "max_output": 262144,
+  "limit_source": "catalogo",
+  "pricing": {
+    "input": "0.3",
+    "output": "1.2"
+  },
+  "estimated_reservation_micro_usd": 316313,
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "4.23608351"
+  },
+  "available_after_pending_micro_usd": 3665117,
+  "elapsed_seconds": 23.7,
+  "finish_reason": "stop",
+  "raw_output": "{\n  \"capa\": \"A lâmina que liga e desliga o ferro\",\n  \"cenas\": [\n    {\n      \"acao\": \"A luz do ferro apaga e acende; Cozy observa à distância, sem tocar no aparelho.\",\n      \"camera\": \"Plano médio do ferro na tábua, com a luz de ligado em destaque.\",\n      \"fatos\": [],\n      \"mostra\": \"Ferro de passar sobre a tábua, luz de ligado acesa, Cozy ao lado como observador silencioso.\",\n      \"plano\": \"ferro_ligado_desliga_sozinho\",\n      \"texto\": \"Seu ferro de passar fica ligado, esquenta, desliga sozinho e depois volta. Como ele decide a hora?\"\n    },\n    {\n      \"acao\": \"A carcaça do ferro fica translúcida e a lâmina surge no centro; as duas tiras formam um sanduíche metálico.\",\n      \"camera\": \"Zoom lento do ferro inteiro para a lâmina.\",\n      \"fatos\": [\n       1\n      ],\n      \"mostra\": \"Corte transversal estilizado de um ferro, em maquete na oficina; destaque para uma lâmina fina composta por duas tiras, uma dourada e outra cinza, presas juntas.\",\n      \"plano\": \"ferro_corte_lamina_duas_tiras\",\n      \"texto\": \"Dentro do modelo, há uma pequena lâmina feita de duas tiras de metais diferentes, coladas uma na outra.\"\n    },\n    {\n      \"acao\": \"Partículas de calor percorrem a lâmina; a tira dourada se alonga e a cinza quase não muda.\",\n      \"camera\": \"Macro lateral, sem corte.\",\n      \"fatos\": [\n       1,\n       2\n      ],\n      \"mostra\": \"A lâmina em close, com pontos de calor subindo; tira dourada cresce mais que a cinza, indicada por setas de tamanhos diferentes.\",\n      \"plano\": \"aquecimento_dilatacao_diferente\",\n      \"texto\": \"Quando o ferro aquece essa lâmina, os dois metais se dilatam, mas um se dilata mais que o outro.\"\n    },\n    {\n      \"acao\": \"A lâmina dobra lentamente para o lado cinza, como uma colher entortando.\",\n      \"camera\": \"Close frontal com leve rotação para revelar a curvatura.\",\n      \"fatos\": [\n       5\n      ],\n      \"mostra\": \"A lâmina se curva em arco; lado cinza, de menor dilatação, fica na parte interna da curva, lado dourado na externa.\",\n      \"plano\": \"lamina_enverga_para_metal_menor\",\n      \"texto\": \"Isso faz a lâmina envergar para o lado do metal que se dilatou menos.\"\n    },\n    {\n      \"acao\": \"Um parafuso prende a base; a ponta direita toca o contato e uma luz acende.\",\n      \"camera\": \"Plano médio do conjunto, com foco no ponto de contato.\",\n      \"fatos\": [\n       4\n      ],\n      \"mostra\": \"Diagrama simples: lâmina presa à esquerda, ponta direita tocando um pequeno contato metálico; fios e bateria simbólica, sem tensão doméstica.\",\n      \"plano\": \"lamina_presa_contato_fechado\",\n      \"texto\": \"A lâmina está presa numa ponta e encosta na outra num contato elétrico.\"\n    },\n    {\n      \"acao\": \"Setas percorrem o circuito fechado; a base do ferro ganha brilho térmico.\",\n      \"camera\": \"Acompanhamento lateral do fluxo até a resistência.\",\n      \"fatos\": [\n       4\n      ],\n      \"mostra\": \"Caminho da corrente marcado por setas luminosas saindo da fonte, passando pela lâmina e pelo contato; resistência aquecendo em vermelho.\",\n      \"plano\": \"corrente_passa_ferro_esquenta\",\n      \"texto\": \"Enquanto está encostada, a corrente passa e o ferro esquenta.\"\n    },\n    {\n      \"acao\": \"A lâmina curva-se para cima e a ponta se separa do contato com um clique visual.\",\n      \"camera\": \"Macro no ponto de contato, leve zoom out para mostrar a separação.\",\n      \"fatos\": [\n       4\n      ],\n      \"mostra\": \"Mesma montagem, agora com a lâmina curvada; pequeno vão aberto entre a ponta e o contato.\",\n      \"plano\": \"lamina_afasta_contato\",\n      \"texto\": \"Ao envergar, ela se afasta do contato.\"\n    },\n    {\n      \"acao\": \"As setas param e desaparecem; o brilho da resistência diminui.\",\n      \"camera\": \"Plano geral do circuito, com foco alternando entre o vão e a resistência.\",\n      \"fatos\": [\n       4\n      ],\n      \"mostra\": \"Circuito aberto, setas luminosas somem; resistência perde o vermelho.\",\n      \"plano\": \"corrente_interrompida_aquecimento_para\",\n      \"texto\": \"A corrente é interrompida. Sem corrente, o aquecimento para.\"\n    },\n    {\n      \"acao\": \"A curvatura se desfaz, a ponta encosta, a luz acende e o ciclo reinicia.\",\n      \"camera\": \"Time-lapse curto, alternando close da lâmina e plano do ferro.\",\n      \"fatos\": [\n       4\n      ],\n      \"mostra\": \"Lâmina esfriando, cor voltando ao normal; ela se endireita e toca o contato; setas reaparecem.\",\n      \"plano\": \"lamina_esfria_fecha_ciclo\",\n      \"texto\": \"A lâmina esfria, volta ao formato e encosta de novo. A corrente volta, e o ciclo recomeça.\"\n    },\n    {\n      \"acao\": \"A lâmina alterna entre tocar e afastar-se; a luz do ferro acompanha; a câmera recua para o ferro inteiro.\",\n      \"camera\": \"Recuo lento do corte para o ferro na tábua, encerrando com a lâmina pulsando.\",\n      \"fatos\": [\n       1\n      ],\n      \"mostra\": \"Ferro em uso na tábua, com corte lateral mostrando a lâmina abrindo e fechando; Cozy observa; a luz do ferro pisca em ritmo suave.\",\n      \"plano\": \"chave_sente_temperatura_piscar_mecanico\",\n      \"texto\": \"Não é mágica: é uma chave que sente a própria temperatura, a lâmina bimetálica. Por isso, um instante depois de desligar, ele já pode reaquecer: a lâmina está abrindo e fechando o caminho da eletricidade, num piscar mecânico.\"\n    }\n  ],\n  \"titulo\": \"Ferro de passar: a chave que sente o calor\"\n}",
+  "usage": {
+    "prompt_tokens": 1356,
+    "completion_tokens": 6918,
+    "total_tokens": 8274
+  },
+  "actual_micro_usd": 8709,
+  "answer": {
+    "data": {
+      "capa": "A lâmina que liga e desliga o ferro",
+      "cenas": [
+        {
+          "acao": "A luz do ferro apaga e acende; Cozy observa à distância, sem tocar no aparelho.",
+          "camera": "Plano médio do ferro na tábua, com a luz de ligado em destaque.",
+          "fatos": [],
+          "mostra": "Ferro de passar sobre a tábua, luz de ligado acesa, Cozy ao lado como observador silencioso.",
+          "plano": "ferro_ligado_desliga_sozinho",
+          "texto": "Seu ferro de passar fica ligado, esquenta, desliga sozinho e depois volta. Como ele decide a hora?"
+        },
+        {
+          "acao": "A carcaça do ferro fica translúcida e a lâmina surge no centro; as duas tiras formam um sanduíche metálico.",
+          "camera": "Zoom lento do ferro inteiro para a lâmina.",
+          "fatos": [
+            1
+          ],
+          "mostra": "Corte transversal estilizado de um ferro, em maquete na oficina; destaque para uma lâmina fina composta por duas tiras, uma dourada e outra cinza, presas juntas.",
+          "plano": "ferro_corte_lamina_duas_tiras",
+          "texto": "Dentro do modelo, há uma pequena lâmina feita de duas tiras de metais diferentes, coladas uma na outra."
+        },
+        {
+          "acao": "Partículas de calor percorrem a lâmina; a tira dourada se alonga e a cinza quase não muda.",
+          "camera": "Macro lateral, sem corte.",
+          "fatos": [
+            1,
+            2
+          ],
+          "mostra": "A lâmina em close, com pontos de calor subindo; tira dourada cresce mais que a cinza, indicada por setas de tamanhos diferentes.",
+          "plano": "aquecimento_dilatacao_diferente",
+          "texto": "Quando o ferro aquece essa lâmina, os dois metais se dilatam, mas um se dilata mais que o outro."
+        },
+        {
+          "acao": "A lâmina dobra lentamente para o lado cinza, como uma colher entortando.",
+          "camera": "Close frontal com leve rotação para revelar a curvatura.",
+          "fatos": [
+            5
+          ],
+          "mostra": "A lâmina se curva em arco; lado cinza, de menor dilatação, fica na parte interna da curva, lado dourado na externa.",
+          "plano": "lamina_enverga_para_metal_menor",
+          "texto": "Isso faz a lâmina envergar para o lado do metal que se dilatou menos."
+        },
+        {
+          "acao": "Um parafuso prende a base; a ponta direita toca o contato e uma luz acende.",
+          "camera": "Plano médio do conjunto, com foco no ponto de contato.",
+          "fatos": [
+            4
+          ],
+          "mostra": "Diagrama simples: lâmina presa à esquerda, ponta direita tocando um pequeno contato metálico; fios e bateria simbólica, sem tensão doméstica.",
+          "plano": "lamina_presa_contato_fechado",
+          "texto": "A lâmina está presa numa ponta e encosta na outra num contato elétrico."
+        },
+        {
+          "acao": "Setas percorrem o circuito fechado; a base do ferro ganha brilho térmico.",
+          "camera": "Acompanhamento lateral do fluxo até a resistência.",
+          "fatos": [
+            4
+          ],
+          "mostra": "Caminho da corrente marcado por setas luminosas saindo da fonte, passando pela lâmina e pelo contato; resistência aquecendo em vermelho.",
+          "plano": "corrente_passa_ferro_esquenta",
+          "texto": "Enquanto está encostada, a corrente passa e o ferro esquenta."
+        },
+        {
+          "acao": "A lâmina curva-se para cima e a ponta se separa do contato com um clique visual.",
+          "camera": "Macro no ponto de contato, leve zoom out para mostrar a separação.",
+          "fatos": [
+            4
+          ],
+          "mostra": "Mesma montagem, agora com a lâmina curvada; pequeno vão aberto entre a ponta e o contato.",
+          "plano": "lamina_afasta_contato",
+          "texto": "Ao envergar, ela se afasta do contato."
+        },
+        {
+          "acao": "As setas param e desaparecem; o brilho da resistência diminui.",
+          "camera": "Plano geral do circuito, com foco alternando entre o vão e a resistência.",
+          "fatos": [
+            4
+          ],
+          "mostra": "Circuito aberto, setas luminosas somem; resistência perde o vermelho.",
+          "plano": "corrente_interrompida_aquecimento_para",
+          "texto": "A corrente é interrompida. Sem corrente, o aquecimento para."
+        },
+        {
+          "acao": "A curvatura se desfaz, a ponta encosta, a luz acende e o ciclo reinicia.",
+          "camera": "Time-lapse curto, alternando close da lâmina e plano do ferro.",
+          "fatos": [
+            4
+          ],
+          "mostra": "Lâmina esfriando, cor voltando ao normal; ela se endireita e toca o contato; setas reaparecem.",
+          "plano": "lamina_esfria_fecha_ciclo",
+          "texto": "A lâmina esfria, volta ao formato e encosta de novo. A corrente volta, e o ciclo recomeça."
+        },
+        {
+          "acao": "A lâmina alterna entre tocar e afastar-se; a luz do ferro acompanha; a câmera recua para o ferro inteiro.",
+          "camera": "Recuo lento do corte para o ferro na tábua, encerrando com a lâmina pulsando.",
+          "fatos": [
+            1
+          ],
+          "mostra": "Ferro em uso na tábua, com corte lateral mostrando a lâmina abrindo e fechando; Cozy observa; a luz do ferro pisca em ritmo suave.",
+          "plano": "chave_sente_temperatura_piscar_mecanico",
+          "texto": "Não é mágica: é uma chave que sente a própria temperatura, a lâmina bimetálica. Por isso, um instante depois de desligar, ele já pode reaquecer: a lâmina está abrindo e fechando o caminho da eletricidade, num piscar mecânico."
+        }
+      ],
+      "titulo": "Ferro de passar: a chave que sente o calor"
+    },
+    "model": "deepseek-v4-1-flash",
+    "provider_id": "chatcmpl-46bae2d8350145a6bcd6f8d4cf526b86",
+    "prompt_tokens": 1356,
+    "completion_tokens": 6918,
+    "cost_micro_usd": 8709,
+    "reserved_micro_usd": 316313,
+    "payload_sha256": "bc9e8da1f76bab4ce29b0495adcf55ea73c32cbeffc239d5104aa6bbf2c6fbc2"
+  },
+  "metrics": {
+    "palavras": 162,
+    "cenas": 10,
+    "duracao_estimada_s_148ppm": 65.7,
+    "avisos": []
+  }
+}

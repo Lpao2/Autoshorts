@@ -1,0 +1,638 @@
+[
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/creative_direction.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/visual_direction.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/creative_episode.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/referencias/kit-indice.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/referencias/modelo-construcao/cena.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/narrative_policy.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/educational_policy.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/camera_editing.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/actor_direction.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/spatial_layout.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/visual_repair.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/creative_video.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/timeline_contract.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/closing_policy.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/original_cycle.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/remote_worker.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/ptbr_v03.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/visual-audit.js",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/ptbr-v03-render.cjs",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/docs/direcao-editorial-roteiro-3d-v2.md",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/docs/narrative-production.md",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/docs/chatterbox-ptbr-v03.md",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/docs/speech-quality-pt-br.md",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/reports/voice-director-v05-operacional-20261110/validacao.md",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_actor_direction.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_asset_visual_direction.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_camera_continuity.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_camera_editing.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_closing_policy.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_channels.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_commands.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_duration.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_duration_arbitrary.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_editorial.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_episode.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_identities.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_library.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_lote.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_lote_duration.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_publishing.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_remote.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_creative_venice.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_educational_policy.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_narrative_policy.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_original_cycle.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_ptbr_v03.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_shared_visual_assets.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_speech_alignment.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_speech_blocker.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_speech_candidate.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_speech_confirmation.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_speech_reservations.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_speech_tail.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_speech_validation.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_visual_catalog.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_visual_direction.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_visual_packages.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Documents/ChatGPT/Autoshorts/tests/test_visual_repair.py",
+    "same": true,
+    "exists": true,
+    "role": "source_current"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/AGENTS.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/referencias/COMO-FAZER-O-VIDEO.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/referencias/cardapio-de-cenas.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/referencias/cenarios.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/referencias/modelo-construcao/roteiro.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/referencias/modelo-de-cena/cena.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/LEIA-ME.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/exemplo/cena.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/motor/render.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/motor/kit.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/motor/local-tts.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/motor/navegador.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1afe62034a5492512e50b0b0/cena.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1afe62034a5492512e50b0b0/roteiro.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1afe62034a5492512e50b0b0/roteiro.json",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1afe62034a5492512e50b0b0/timeline.json",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1afe62034a5492512e50b0b0/testes/visual-review-evidence.json",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-1afe62034a5492512e50b0b0/testes/qa-video.json",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-706a13f4fe6acb41a6996c34/cena.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-706a13f4fe6acb41a6996c34/roteiro.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-edf614d947bf3b866aec3d75/cena.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-edf614d947bf3b866aec3d75/roteiro.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-a443bb1dd0f727485c94b15a/cena.js",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-a443bb1dd0f727485c94b15a/roteiro.md",
+    "same": true,
+    "exists": true,
+    "role": "reference_only_DO_NOT_EDIT"
+  },
+  {
+    "path": "/home/lpao/Downloads/autoshorts_melhoria_editorial_v04.py",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Downloads/autoshorts_teste_rewind_v05.py",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Downloads/autoshorts_teste_rewind_v06.py",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Downloads/autoshorts_teste_rewind_v07.py",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Downloads/autoshorts_teste_rewind_v08.py",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Downloads/autoshorts_teste_rewind_v09.py",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Downloads/autoshorts_rewind_v10.py",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Downloads/autoshorts_auditoria_rewind_narrativo_v11.py",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-141309/auditoria.txt",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-142139-735751/auditoria-temporal-v02.txt",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-144216-a22add/relatorio-replay-v05.txt",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-144927-1e3e95/relatorio-replay-v06.txt",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-150443-439aaf/relatorio-replay-v07.txt",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-151616-f87051/relatorio-rewind-v08.txt",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-153123-023953-1511006/relatorio-rewind-v09.txt",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-154454-a43275/relatorio-rewind-v10.txt",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-151616-f87051/tipos-de-rewind-v08.md",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-154454-a43275/direcao-rewind-v10.md",
+    "same": true,
+    "exists": true,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/arquivos_chatgpt/diagnostico-rewind-narrativo-v11.txt",
+    "same": false,
+    "exists": false,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Desktop/arquivos_chatgpt/roteiro-conceito-rewind-v11.md",
+    "same": false,
+    "exists": false,
+    "role": "lab_reference_not_integrated"
+  },
+  {
+    "path": "/home/lpao/Downloads/preview.mp3",
+    "same": true,
+    "exists": true,
+    "role": "reference_audio_RIGHTS_UNCONFIRMED"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-154454-a43275/efeito-rewind-v10.wav",
+    "same": true,
+    "exists": true,
+    "role": "reference_audio_RIGHTS_UNCONFIRMED"
+  },
+  {
+    "path": "/home/lpao/Desktop/assets/arquivos_chatgpt-20261110-154454-a43275/previa-rewind-v10.mp4",
+    "same": true,
+    "exists": true,
+    "role": "lab_visual_reference"
+  }
+]

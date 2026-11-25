@@ -255,3 +255,35 @@ limpeza de temporários, preservação de clipes concluídos em falha/cancelamen
 falha de substituição sem perda do arquivo anterior, GUI responsiva, recuperação
 de erro e fechamento aguardando o worker. A integração com o menu/gerenciador de
 arquivos do desktop e a revisão humana de imagem/áudio ficam para o roteiro manual.
+
+## Estado do motor na aba Produção 3D
+
+O quadro separado do motor consulta o principal a cada 5 segundos, em uma thread
+local independente das métricas SSH (que continuam a cada 5 minutos). Mostra estado
+real do serviço/timer/circuito, canal e etapa atual, tempo da tentativa, último
+resultado, último erro explicado e três vídeos concluídos. Duplo clique abre o MP4
+local. A tabela considera QA aprovado, rejeição humana e SHA256 do arquivo; hashes
+são reutilizados enquanto tamanho/data do arquivo não mudarem.
+
+A consulta usa os estados locais das últimas sete pastas diárias em
+`~/.local/state/autoshorts/original-cycle` e os relatórios dos episódios. Não chama
+IA, não inicia produção, não retoma tentativas e não modifica publicação. O estado
+Agendada/Em revisão é o último estado de entrega local; o calendário e os vídeos
+públicos consultam o publisher central. Fala já corrigida mas ainda com job falho é
+mostrada como aguardando retomada, em vez de inventar sucesso do pipeline.
+
+Abrir diretamente nesta aba:
+
+```bash
+/home/lpao/Documents/ChatGPT/Autoshorts/.venv/bin/python -m autoshorts.monitor --tab 3d
+```
+
+O quadro continua atualizando se o servidor ficar indisponível. Ao fechar a GUI,
+a consulta para e o motor de produção independente continua funcionando.
+
+A barra abaixo do título Motor 3D mostra oito marcos: Tema, Roteiro, Cena 3D,
+Narração, Render, Áudio, Validação e Entrega. Os pontos verdes representam os
+checkpoints concluídos; azul é a etapa atual e vermelho indica interrupção.
+Ela acompanha os checkpoints reais, inclusive reparos/invalidações, e não estima
+percentual de tempo restante. Quando não há execução, mantém o último ponto
+registrado ou o último vídeo concluído, com indicação de espera/pausa.

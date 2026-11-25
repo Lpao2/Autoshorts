@@ -1,0 +1,285 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "enum": [
+        "0.4.0"
+      ]
+    },
+    "pause_policy_ms": {
+      "type": "object",
+      "properties": {
+        "continuidade": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3000
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "pergunta_resposta": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3000
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "descoberta": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3000
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "contraste": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3000
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "conclusao": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3000
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "observacao_visual": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3000
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      },
+      "required": [
+        "continuidade",
+        "pergunta_resposta",
+        "descoberta",
+        "contraste",
+        "conclusao",
+        "observacao_visual"
+      ],
+      "additionalProperties": false
+    },
+    "blocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "original_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "original_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "discourse_function": {
+            "enum": [
+              "pergunta",
+              "explicacao",
+              "descoberta",
+              "contraste",
+              "conclusao",
+              "observacao_visual"
+            ]
+          },
+          "emphasis": {
+            "type": "object",
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "start": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "end": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "text",
+              "start",
+              "end",
+              "rationale"
+            ],
+            "additionalProperties": false
+          },
+          "next_transition": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "type": {
+                    "enum": [
+                      "continuidade",
+                      "pergunta_resposta",
+                      "descoberta",
+                      "contraste",
+                      "conclusao",
+                      "observacao_visual"
+                    ]
+                  },
+                  "pause_rationale": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "candidate_range_ms": {
+                    "type": "array",
+                    "items": {
+                      "type": "integer",
+                      "minimum": 0,
+                      "maximum": 3000
+                    },
+                    "minItems": 2,
+                    "maxItems": 2
+                  },
+                  "application": {
+                    "enum": [
+                      "nao_aplicada"
+                    ]
+                  },
+                  "listening_status": {
+                    "enum": [
+                      "pendente"
+                    ]
+                  }
+                },
+                "required": [
+                  "type",
+                  "pause_rationale",
+                  "candidate_range_ms",
+                  "application",
+                  "listening_status"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "segmentation": {
+            "type": "object",
+            "properties": {
+              "strategy": {
+                "enum": [
+                  "preservar_bloco"
+                ]
+              },
+              "rationale": {
+                "type": "string",
+                "minLength": 1
+              },
+              "segments": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "maxItems": 1
+              }
+            },
+            "required": [
+              "strategy",
+              "rationale",
+              "segments"
+            ],
+            "additionalProperties": false
+          },
+          "human_review": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "enum": [
+                  "pendente",
+                  "revisar",
+                  "aprovado",
+                  "rejeitado"
+                ]
+              },
+              "reviewer": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ]
+              },
+              "notes": {
+                "type": "string"
+              },
+              "audio_evaluation": {
+                "enum": [
+                  "pendente"
+                ]
+              }
+            },
+            "required": [
+              "status",
+              "reviewer",
+              "notes",
+              "audio_evaluation"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "original_text",
+          "original_sha256",
+          "discourse_function",
+          "emphasis",
+          "next_transition",
+          "segmentation",
+          "human_review"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schema_version",
+    "pause_policy_ms",
+    "blocks"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:autoshorts:voice-director:0.4.0",
+  "description": "Validacao estrutural; planner.validate verifica originais externos e invariantes entre campos."
+}

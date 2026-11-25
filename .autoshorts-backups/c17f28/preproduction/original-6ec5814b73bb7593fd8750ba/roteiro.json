@@ -1,0 +1,115 @@
+{
+  "titulo": "Como a lapiseira segura o grafite com três garras?",
+  "capa": "O segredo das três garras",
+  "idioma": "pt",
+  "cor": "#355d6b",
+  "arroba": "@eurecarapidaoficial",
+  "estilo": "redondo",
+  "fps": 30,
+  "voz": {
+    "motor": "chatterbox",
+    "id": "engenharia-alex-sintetica-v1",
+    "seed": 42,
+    "modelo": "chatterbox-ptbr-v03",
+    "versaoModelo": "e77fb51cd1af07d10f608c1e8dadaa251fe9c4dd3c1d24a2a1b798349af50dff",
+    "referencia": "engenharia-alex-sintetica-v1",
+    "acelerar": 1,
+    "limiteAceleracao": 1,
+    "velocidade": 1,
+    "voiceDirector": "voice-director-ptbr-v0.5"
+  },
+  "efeitos": {
+    "ganho": 0.12,
+    "abaixa": true
+  },
+  "direcaoVisual": {
+    "cameraMotion": "steady",
+    "background": "contextual-v2"
+  },
+  "frases": [
+    {
+      "plano": "cena_01",
+      "texto": "Esta lapiseira comum esconde uma engenharia curiosa: na ponta, um mandril de três garras segura o grafite com um aperto que aparece só por dentro.",
+      "mostra": [
+        "personagem"
+      ]
+    },
+    {
+      "plano": "cena_02",
+      "texto": "Por dentro, o corpo translúcido mostra o reservatório com grafites de reserva, a haste de grafite na base e o caminho estreito que conduz tudo até a saída da ponta.",
+      "mostra": [
+        "lapiseira"
+      ]
+    },
+    {
+      "plano": "cena_03",
+      "texto": "Perto da saída, três garras envolvem a haste e formam um apoio centralizado que a mantém firme e alinhada bem na ponta.",
+      "mostra": [
+        "lapiseira"
+      ]
+    },
+    {
+      "plano": "cena_04",
+      "texto": "Quando o botão é pressionado, ele empurra o conjunto interno e faz as três garras se afastarem de forma simétrica e coordenada.",
+      "mostra": [
+        "lapiseira"
+      ]
+    },
+    {
+      "plano": "cena_05",
+      "texto": "Esse afastamento abre um espaço temporário, e o grafite desliza pelo mandril sem ficar preso entre as garras.",
+      "mostra": [
+        "lapiseira"
+      ]
+    },
+    {
+      "plano": "cena_06",
+      "texto": "Ao soltar o botão, a mola empurra as garras de volta, e elas se fecham de novo ao redor da haste, segurando a ponta outra vez.",
+      "mostra": [
+        "lapiseira"
+      ]
+    },
+    {
+      "plano": "cena_07",
+      "texto": "No ciclo demonstrativo, cada clique concluído avança o grafite em passos pequenos até o limite de quatro posições, e depois reinicia.",
+      "mostra": [
+        "lapiseira"
+      ]
+    },
+    {
+      "plano": "cena_08",
+      "texto": "Ao lado, a caneta resolve outro problema: botão, mola e trava simplificada alternam a ponta entre exposta e recolhida.",
+      "mostra": [
+        "caneta"
+      ]
+    },
+    {
+      "plano": "cena_09",
+      "texto": "No apontador, a lógica muda outra vez: o lápis gira no próprio eixo enquanto a lâmina inclinada encontra a madeira em contato constante.",
+      "mostra": [
+        "apontador"
+      ]
+    },
+    {
+      "plano": "cena_10",
+      "texto": "O avanço lento mantém o contato, e os cavacos helicoidais apenas indicam como a madeira seria retirada a cada volta.",
+      "mostra": [
+        "apontador"
+      ]
+    },
+    {
+      "plano": "cena_11",
+      "texto": "Juntando as três peças, vemos que mandril, trava e lâmina resolvem problemas bem distintos, cada um com seu próprio movimento e contato.",
+      "mostra": [
+        "lapiseira"
+      ]
+    },
+    {
+      "plano": "cta",
+      "texto": "Se você gosta de descobrir a engenharia das pequenas coisas, siga o canal Eureca Rápida e veja os próximos mecanismos.",
+      "mostra": [
+        "personagem"
+      ]
+    }
+  ]
+}

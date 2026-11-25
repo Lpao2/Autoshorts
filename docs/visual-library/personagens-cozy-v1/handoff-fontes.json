@@ -1,0 +1,862 @@
+[
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-agricultor-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-agricultor-v1.js",
+    "bytes": 10304
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-apresentador-curioso-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-apresentador-curioso-v1.js",
+    "bytes": 11181
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-apresentadora-curiosa-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-apresentadora-curiosa-v1.js",
+    "bytes": 8294
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-astronoma-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-astronoma-v1.js",
+    "bytes": 10440
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-atleta-demonstrador-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-atleta-demonstrador-v1.js",
+    "bytes": 13388
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-atores-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-atores-nucleo-v1.js",
+    "bytes": 13136
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-aves-pequenas-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-aves-pequenas-nucleo-v1.js",
+    "bytes": 9219
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-bovinos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-bovinos-nucleo-v1.js",
+    "bytes": 11862
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-cabra-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cabra-v1.js",
+    "bytes": 6775
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-cachorro-medio-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cachorro-medio-v1.js",
+    "bytes": 6823
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-cachorro-pequeno-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cachorro-pequeno-v1.js",
+    "bytes": 11706
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-camundongo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-camundongo-v1.js",
+    "bytes": 6170
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-caninos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-caninos-nucleo-v1.js",
+    "bytes": 11215
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-caprinos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-caprinos-nucleo-v1.js",
+    "bytes": 12473
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-cavalo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cavalo-v1.js",
+    "bytes": 7039
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-coelho-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-coelho-v1.js",
+    "bytes": 6293
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-coruja-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-coruja-v1.js",
+    "bytes": 6463
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-corujas-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-corujas-nucleo-v1.js",
+    "bytes": 8114
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-cozinheira-demonstradora-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-cozinheira-demonstradora-v1.js",
+    "bytes": 10719
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-engenheira-civil-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-engenheira-civil-v1.js",
+    "bytes": 11540
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-engenheiro-mecanico-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-engenheiro-mecanico-v1.js",
+    "bytes": 12137
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-equinos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-equinos-nucleo-v1.js",
+    "bytes": 11395
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-especialista-optica-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-especialista-optica-v1.js",
+    "bytes": 10171
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-esquilo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-esquilo-v1.js",
+    "bytes": 6535
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-esquilos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-esquilos-nucleo-v1.js",
+    "bytes": 12207
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-felinos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-felinos-nucleo-v1.js",
+    "bytes": 10926
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-gato-pelo-curto-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-gato-pelo-curto-v1.js",
+    "bytes": 6941
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-gato-pelo-longo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-gato-pelo-longo-v1.js",
+    "bytes": 10611
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-geologa-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-geologa-v1.js",
+    "bytes": 10220
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-lagomorfos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-lagomorfos-nucleo-v1.js",
+    "bytes": 11679
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-lobo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-lobo-v1.js",
+    "bytes": 7750
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-lobos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-lobos-nucleo-v1.js",
+    "bytes": 13664
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-mecanica-manutencao-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-mecanica-manutencao-v1.js",
+    "bytes": 10932
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-operadora-industrial-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-operadora-industrial-v1.js",
+    "bytes": 10392
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-ovelha-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-ovelha-v1.js",
+    "bytes": 6663
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-ovinos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-ovinos-nucleo-v1.js",
+    "bytes": 11990
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-pardal-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-pardal-v1.js",
+    "bytes": 6926
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-peixes-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-peixes-nucleo-v1.js",
+    "bytes": 8710
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-pesquisadora-biomecanica-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-pesquisadora-biomecanica-v1.js",
+    "bytes": 10245
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-piloto-aeronautico-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-piloto-aeronautico-v1.js",
+    "bytes": 9869
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-porco-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-porco-v1.js",
+    "bytes": 6637
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-profissional-construcao-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-profissional-construcao-v1.js",
+    "bytes": 12105
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-profissional-mineracao-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-profissional-mineracao-v1.js",
+    "bytes": 10467
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-quelonios-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-quelonios-nucleo-v1.js",
+    "bytes": 11075
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-raposa-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-raposa-v1.js",
+    "bytes": 7708
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-raposas-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-raposas-nucleo-v1.js",
+    "bytes": 13003
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-relojoeira-inventora-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-relojoeira-inventora-v1.js",
+    "bytes": 10005
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-roedores-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-roedores-nucleo-v1.js",
+    "bytes": 11590
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-suinos-nucleo-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-suinos-nucleo-v1.js",
+    "bytes": 11377
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-tartaruga-aquatica-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-tartaruga-aquatica-v1.js",
+    "bytes": 7634
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-tecnica-eletronica-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-tecnica-eletronica-v1.js",
+    "bytes": 12681
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-tecnica-laboratorio-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-tecnica-laboratorio-v1.js",
+    "bytes": 12131
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-tecnico-alimentos-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-tecnico-alimentos-v1.js",
+    "bytes": 10089
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-tilapia-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-tilapia-v1.js",
+    "bytes": 6901
+  },
+  {
+    "path": "referencia-tecnica/canal/pecas/mp-vaca-v1.js",
+    "source": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-vaca-v1.js",
+    "bytes": 6525
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I13/l01-i13-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I13-l01-i13-apresentadora-curiosa-v1/videos/l01-i13-demo/cena.js",
+    "bytes": 5764
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I14/l01-i14-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I14-l01-i14-apresentador-curioso-v1/videos/l01-i14-demo/cena.js",
+    "bytes": 6707
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I15/l01-i15-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I15-l01-i15-tecnica-laboratorio-v1/videos/l01-i15-demo/cena.js",
+    "bytes": 10008
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I16/l01-i16-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I16-l01-i16-engenheiro-mecanico-v1/videos/l01-i16-demo/cena.js",
+    "bytes": 11892
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I17/l01-i17-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I17-l01-i17-tecnica-eletronica-v1/videos/l01-i17-demo/cena.js",
+    "bytes": 13720
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I18/l01-i18-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I18-l01-i18-engenheira-civil-v1/videos/l01-i18-demo/cena.js",
+    "bytes": 11642
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I19/l01-i19-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I19-l01-i19-profissional-construcao-v1/videos/l01-i19-demo/cena.js",
+    "bytes": 12207
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I20/l01-i20-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I20-l01-i20-mecanica-manutencao-v1/videos/l01-i20-demo/cena.js",
+    "bytes": 11639
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I21/l01-i21-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I21-l01-i21-especialista-optica-v1/videos/l01-i21-demo/cena.js",
+    "bytes": 11972
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I22/l01-i22-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I22-l01-i22-astronoma-v1/videos/l01-i22-demo/cena.js",
+    "bytes": 11086
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I23/l01-i23-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I23-l01-i23-piloto-aeronautico-v1/videos/l01-i23-demo/cena.js",
+    "bytes": 10633
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I24/l01-i24-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I24-l01-i24-operadora-industrial-v1/videos/l01-i24-demo/cena.js",
+    "bytes": 11958
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I25/l01-i25-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I25-l01-i25-agricultor-v1/videos/l01-i25-demo/cena.js",
+    "bytes": 11624
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I26/l01-i26-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I26-l01-i26-geologa-v1/videos/l01-i26-demo/cena.js",
+    "bytes": 10409
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I27/l01-i27-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I27-l01-i27-profissional-mineracao-v1/videos/l01-i27-demo/cena.js",
+    "bytes": 12072
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I28/l01-i28-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I28-l01-i28-cozinheira-demonstradora-v1/videos/l01-i28-demo/cena.js",
+    "bytes": 12593
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I29/l01-i29-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I29-l01-i29-tecnico-alimentos-v1/videos/l01-i29-demo/cena.js",
+    "bytes": 12057
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I30/l01-i30-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I30-l01-i30-pesquisadora-biomecanica-v1/videos/l01-i30-demo/cena.js",
+    "bytes": 10255
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I31/l01-i31-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I31-l01-i31-atleta-demonstrador-v1/videos/l01-i31-demo/cena.js",
+    "bytes": 8124
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I32/l01-i32-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I32-l01-i32-relojoeira-inventora-v1/videos/l01-i32-demo/cena.js",
+    "bytes": 10514
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I33/l01-i33-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/videos/l01-i33-demo/cena.js",
+    "bytes": 7516
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I34/l01-i34-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I34-l01-i34-cachorro-pequeno-v1/videos/l01-i34-demo/cena.js",
+    "bytes": 7277
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I35/l01-i35-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I35-l01-i35-gato-pelo-curto-v1/videos/l01-i35-demo/cena.js",
+    "bytes": 7412
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I36/l01-i36-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I36-l01-i36-gato-pelo-longo-v1/videos/l01-i36-demo/cena.js",
+    "bytes": 8017
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I37/l01-i37-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I37-l01-i37-cavalo-v1/videos/l01-i37-demo/cena.js",
+    "bytes": 6085
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I38/l01-i38-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I38-l01-i38-vaca-v1/videos/l01-i38-demo/cena.js",
+    "bytes": 5965
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I39/l01-i39-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I39-l01-i39-porco-v1/videos/l01-i39-demo/cena.js",
+    "bytes": 5737
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I40/l01-i40-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I40-l01-i40-ovelha-v1/videos/l01-i40-demo/cena.js",
+    "bytes": 5929
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I41/l01-i41-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I41-l01-i41-cabra-v1/videos/l01-i41-demo/cena.js",
+    "bytes": 6456
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I42/l01-i42-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I42-l01-i42-coelho-v1/videos/l01-i42-demo/cena.js",
+    "bytes": 6686
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I43/l01-i43-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I43-l01-i43-camundongo-v1/videos/l01-i43-demo/cena.js",
+    "bytes": 6875
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I44/l01-i44-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I44-l01-i44-esquilo-v1/videos/l01-i44-demo/cena.js",
+    "bytes": 7280
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I45/l01-i45-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I45-l01-i45-raposa-v1/videos/l01-i45-demo/cena.js",
+    "bytes": 7206
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I46/l01-i46-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I46-l01-i46-lobo-v1/videos/l01-i46-demo/cena.js",
+    "bytes": 7211
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I47/l01-i47-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I47-l01-i47-pardal-v1/videos/l01-i47-demo/cena.js",
+    "bytes": 6322
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I48/l01-i48-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I48-l01-i48-coruja-v1/videos/l01-i48-demo/cena.js",
+    "bytes": 7010
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I49/l01-i49-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I49-l01-i49-tilapia-v1/videos/l01-i49-demo/cena.js",
+    "bytes": 6919
+  },
+  {
+    "path": "referencia-tecnica/exemplos/L01-I50/l01-i50-demo/cena.js",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I50-l01-i50-tartaruga-aquatica-v1/videos/l01-i50-demo/cena.js",
+    "bytes": 8359
+  },
+  {
+    "path": "referencia-tecnica/integracao/actor-direction.js",
+    "source": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/actor-direction.js",
+    "bytes": 9127
+  },
+  {
+    "path": "referencia-tecnica/integracao/scene-environment.js",
+    "source": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/scene-environment.js",
+    "bytes": 12441
+  },
+  {
+    "path": "referencia-tecnica/integracao/spatial-layout.js",
+    "source": "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/spatial-layout.js",
+    "bytes": 7701
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I13.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I13-l01-i13-apresentadora-curiosa-v1/manifesto.json",
+    "bytes": 2929
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I14.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I14-l01-i14-apresentador-curioso-v1/manifesto.json",
+    "bytes": 2926
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I15.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I15-l01-i15-tecnica-laboratorio-v1/manifesto.json",
+    "bytes": 3091
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I16.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I16-l01-i16-engenheiro-mecanico-v1/manifesto.json",
+    "bytes": 3091
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I17.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I17-l01-i17-tecnica-eletronica-v1/manifesto.json",
+    "bytes": 3087
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I18.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I18-l01-i18-engenheira-civil-v1/manifesto.json",
+    "bytes": 3079
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I19.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I19-l01-i19-profissional-construcao-v1/manifesto.json",
+    "bytes": 3107
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I20.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I20-l01-i20-mecanica-manutencao-v1/manifesto.json",
+    "bytes": 2927
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I21.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I21-l01-i21-especialista-optica-v1/manifesto.json",
+    "bytes": 2927
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I22.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I22-l01-i22-astronoma-v1/manifesto.json",
+    "bytes": 2888
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I23.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I23-l01-i23-piloto-aeronautico-v1/manifesto.json",
+    "bytes": 2922
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I24.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I24-l01-i24-operadora-industrial-v1/manifesto.json",
+    "bytes": 3092
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I25.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I25-l01-i25-agricultor-v1/manifesto.json",
+    "bytes": 3053
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I26.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I26-l01-i26-geologa-v1/manifesto.json",
+    "bytes": 3041
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I27.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I27-l01-i27-profissional-mineracao-v1/manifesto.json",
+    "bytes": 3100
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I28.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I28-l01-i28-cozinheira-demonstradora-v1/manifesto.json",
+    "bytes": 3108
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I29.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I29-l01-i29-tecnico-alimentos-v1/manifesto.json",
+    "bytes": 3081
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I30.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I30-l01-i30-pesquisadora-biomecanica-v1/manifesto.json",
+    "bytes": 3108
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I31.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I31-l01-i31-atleta-demonstrador-v1/manifesto.json",
+    "bytes": 3087
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I32.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I32-l01-i32-relojoeira-inventora-v1/manifesto.json",
+    "bytes": 3092
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I33.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/manifesto.json",
+    "bytes": 3070
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I34.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I34-l01-i34-cachorro-pequeno-v1/manifesto.json",
+    "bytes": 3079
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I35.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I35-l01-i35-gato-pelo-curto-v1/manifesto.json",
+    "bytes": 3073
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I36.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I36-l01-i36-gato-pelo-longo-v1/manifesto.json",
+    "bytes": 3074
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I37.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I37-l01-i37-cavalo-v1/manifesto.json",
+    "bytes": 3039
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I38.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I38-l01-i38-vaca-v1/manifesto.json",
+    "bytes": 3030
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I39.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I39-l01-i39-porco-v1/manifesto.json",
+    "bytes": 3031
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I40.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I40-l01-i40-ovelha-v1/manifesto.json",
+    "bytes": 3035
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I41.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I41-l01-i41-cabra-v1/manifesto.json",
+    "bytes": 3037
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I42.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I42-l01-i42-coelho-v1/manifesto.json",
+    "bytes": 3047
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I43.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I43-l01-i43-camundongo-v1/manifesto.json",
+    "bytes": 3057
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I44.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I44-l01-i44-esquilo-v1/manifesto.json",
+    "bytes": 3045
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I45.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I45-l01-i45-raposa-v1/manifesto.json",
+    "bytes": 3038
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I46.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I46-l01-i46-lobo-v1/manifesto.json",
+    "bytes": 3025
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I47.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I47-l01-i47-pardal-v1/manifesto.json",
+    "bytes": 3055
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I48.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I48-l01-i48-coruja-v1/manifesto.json",
+    "bytes": 3038
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I49.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I49-l01-i49-tilapia-v1/manifesto.json",
+    "bytes": 3039
+  },
+  {
+    "path": "referencia-tecnica/manifestos/L01-I50.json",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I50-l01-i50-tartaruga-aquatica-v1/manifesto.json",
+    "bytes": 3092
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-AGRICULTOR-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I25-l01-i25-agricultor-v1/canal/pecas/MP-AGRICULTOR-V1.md",
+    "bytes": 4963
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-APRESENTADOR-CURIOSO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I14-l01-i14-apresentador-curioso-v1/canal/pecas/MP-APRESENTADOR-CURIOSO-V1.md",
+    "bytes": 6697
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-APRESENTADORA-CURIOSA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I13-l01-i13-apresentadora-curiosa-v1/canal/pecas/MP-APRESENTADORA-CURIOSA-V1.md",
+    "bytes": 6879
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-ASTRONOMA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I22-l01-i22-astronoma-v1/canal/pecas/MP-ASTRONOMA-V1.md",
+    "bytes": 6454
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-ATLETA-DEMONSTRADOR-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I31-l01-i31-atleta-demonstrador-v1/canal/pecas/MP-ATLETA-DEMONSTRADOR-V1.md",
+    "bytes": 6965
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-CABRA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I41-l01-i41-cabra-v1/canal/pecas/MP-CABRA-V1.md",
+    "bytes": 5209
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-CACHORRO-MEDIO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I33-l01-i33-cachorro-medio-v1/canal/pecas/MP-CACHORRO-MEDIO-V1.md",
+    "bytes": 6774
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-CACHORRO-PEQUENO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I34-l01-i34-cachorro-pequeno-v1/canal/pecas/MP-CACHORRO-PEQUENO-V1.md",
+    "bytes": 6264
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-CAMUNDONGO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I43-l01-i43-camundongo-v1/canal/pecas/MP-CAMUNDONGO-V1.md",
+    "bytes": 2574
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-CAVALO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I37-l01-i37-cavalo-v1/canal/pecas/MP-CAVALO-V1.md",
+    "bytes": 6321
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-COELHO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I42-l01-i42-coelho-v1/canal/pecas/MP-COELHO-V1.md",
+    "bytes": 2689
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-CORUJA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I48-l01-i48-coruja-v1/canal/pecas/MP-CORUJA-V1.md",
+    "bytes": 4216
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-COZINHEIRA-DEMONSTRADORA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I28-l01-i28-cozinheira-demonstradora-v1/canal/pecas/MP-COZINHEIRA-DEMONSTRADORA-V1.md",
+    "bytes": 7123
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-ENGENHEIRA-CIVIL-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I18-l01-i18-engenheira-civil-v1/canal/pecas/MP-ENGENHEIRA-CIVIL-V1.md",
+    "bytes": 6711
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-ENGENHEIRO-MECANICO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I16-l01-i16-engenheiro-mecanico-v1/canal/pecas/MP-ENGENHEIRO-MECANICO-V1.md",
+    "bytes": 7058
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-ESPECIALISTA-OPTICA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I21-l01-i21-especialista-optica-v1/canal/pecas/MP-ESPECIALISTA-OPTICA-V1.md",
+    "bytes": 6850
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-ESQUILO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I44-l01-i44-esquilo-v1/canal/pecas/MP-ESQUILO-V1.md",
+    "bytes": 2662
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-GATO-PELO-CURTO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I35-l01-i35-gato-pelo-curto-v1/canal/pecas/MP-GATO-PELO-CURTO-V1.md",
+    "bytes": 5443
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-GATO-PELO-LONGO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I36-l01-i36-gato-pelo-longo-v1/canal/pecas/MP-GATO-PELO-LONGO-V1.md",
+    "bytes": 5620
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-GEOLOGA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I26-l01-i26-geologa-v1/canal/pecas/MP-GEOLOGA-V1.md",
+    "bytes": 5707
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-LOBO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I46-l01-i46-lobo-v1/canal/pecas/MP-LOBO-V1.md",
+    "bytes": 5097
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-MECANICA-MANUTENCAO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I20-l01-i20-mecanica-manutencao-v1/canal/pecas/MP-MECANICA-MANUTENCAO-V1.md",
+    "bytes": 7246
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-OPERADORA-INDUSTRIAL-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I24-l01-i24-operadora-industrial-v1/canal/pecas/MP-OPERADORA-INDUSTRIAL-V1.md",
+    "bytes": 6714
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-OVELHA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I40-l01-i40-ovelha-v1/canal/pecas/MP-OVELHA-V1.md",
+    "bytes": 4203
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-PARDAL-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I47-l01-i47-pardal-v1/canal/pecas/MP-PARDAL-V1.md",
+    "bytes": 3796
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-PESQUISADORA-BIOMECANICA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I30-l01-i30-pesquisadora-biomecanica-v1/canal/pecas/MP-PESQUISADORA-BIOMECANICA-V1.md",
+    "bytes": 5825
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-PILOTO-AERONAUTICO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I23-l01-i23-piloto-aeronautico-v1/canal/pecas/MP-PILOTO-AERONAUTICO-V1.md",
+    "bytes": 7003
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-PORCO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I39-l01-i39-porco-v1/canal/pecas/MP-PORCO-V1.md",
+    "bytes": 4532
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-PROFISSIONAL-CONSTRUCAO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I19-l01-i19-profissional-construcao-v1/canal/pecas/MP-PROFISSIONAL-CONSTRUCAO-V1.md",
+    "bytes": 7426
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-PROFISSIONAL-MINERACAO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I27-l01-i27-profissional-mineracao-v1/canal/pecas/MP-PROFISSIONAL-MINERACAO-V1.md",
+    "bytes": 5729
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-RAPOSA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I45-l01-i45-raposa-v1/canal/pecas/MP-RAPOSA-V1.md",
+    "bytes": 4110
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-RELOJOEIRA-INVENTORA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I32-l01-i32-relojoeira-inventora-v1/canal/pecas/MP-RELOJOEIRA-INVENTORA-V1.md",
+    "bytes": 6369
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-TARTARUGA-AQUATICA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I50-l01-i50-tartaruga-aquatica-v1/canal/pecas/MP-TARTARUGA-AQUATICA-V1.md",
+    "bytes": 4882
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-TECNICA-ELETRONICA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I17-l01-i17-tecnica-eletronica-v1/canal/pecas/MP-TECNICA-ELETRONICA-V1.md",
+    "bytes": 6719
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-TECNICA-LABORATORIO-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I15-l01-i15-tecnica-laboratorio-v1/canal/pecas/MP-TECNICA-LABORATORIO-V1.md",
+    "bytes": 6542
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-TECNICO-ALIMENTOS-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I29-l01-i29-tecnico-alimentos-v1/canal/pecas/MP-TECNICO-ALIMENTOS-V1.md",
+    "bytes": 7513
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-TILAPIA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I49-l01-i49-tilapia-v1/canal/pecas/MP-TILAPIA-V1.md",
+    "bytes": 3413
+  },
+  {
+    "path": "referencia-tecnica/manuais/MP-VACA-V1.md",
+    "source": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I38-l01-i38-vaca-v1/canal/pecas/MP-VACA-V1.md",
+    "bytes": 3894
+  }
+]

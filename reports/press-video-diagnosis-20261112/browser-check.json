@@ -1,0 +1,74 @@
+{
+  "initial": true,
+  "during": 0.3250000000000001,
+  "final": true,
+  "audit": {
+    "required": true,
+    "passed": true,
+    "issues": [],
+    "records": [
+      {
+        "part": "base",
+        "time": 0.98,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "base",
+        "time": 1.4,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "base",
+        "time": 1.82,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "motor",
+        "time": 4.98,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "motor",
+        "time": 5.4,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "motor",
+        "time": 5.819999999999999,
+        "visible": true,
+        "position_error": 0
+      }
+    ]
+  },
+  "pixel_visibility": {
+    "lit": {
+      "visible_pixels": 366,
+      "projected_pixels": 366,
+      "visible_fraction": 1,
+      "subject_luminance": 0.560159412836173,
+      "reason": null,
+      "passed": true
+    },
+    "blocked": {
+      "visible_pixels": 0,
+      "projected_pixels": 366,
+      "visible_fraction": 0,
+      "subject_luminance": 0,
+      "reason": "occluded",
+      "passed": false
+    },
+    "unlit": {
+      "visible_pixels": 366,
+      "projected_pixels": 366,
+      "visible_fraction": 1,
+      "subject_luminance": 0,
+      "reason": "unlit",
+      "passed": false
+    }
+  }
+}

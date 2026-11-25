@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "kits": {
+    "campo-verde-dia": {
+      "titulo": "Campo verde de dia",
+      "tags": ["exterior", "rural", "dia"],
+      "seed": 53,
+      "ancoras": ["assunto", "talhao", "trilha", "cerca", "horizonte"],
+      "opcionais": ["colheita", "geologia", "pardal", "voo", "nuvens"],
+      "fontes": ["ceu", "terreno", "vegetacao", "cidade", "cerca", "decoracao-rural"]
+    },
+    "oficina-precisao-anoitecer": {
+      "titulo": "Oficina de precisão ao anoitecer",
+      "tags": ["interior", "oficina", "anoitecer"],
+      "seed": 72,
+      "ancoras": ["assunto", "parede", "janela", "armario", "fundos", "rua", "calcada"],
+      "opcionais": ["ferramentas", "armazenamento", "trafego", "pedestres"],
+      "fontes": ["ceu", "cidade", "decoracao-industrial", "decoracao-urbana"]
+    },
+    "laboratorio-materiais-dia": {
+      "titulo": "Laboratório de materiais de dia",
+      "tags": ["interior", "laboratorio", "dia"],
+      "seed": 31,
+      "ancoras": ["assunto", "janela", "telhado", "bancada", "campus", "rua", "calcada"],
+      "opcionais": ["bancada", "ventilacao", "pardal", "nuvens", "trafego", "pedestres"],
+      "fontes": ["ceu", "vegetacao", "cidade", "decoracao-industrial", "decoracao-urbana"]
+    },
+    "oficina-automotiva-dia": {
+      "titulo": "Oficina automotiva de dia",
+      "tags": ["interior", "oficina", "motor", "manutencao", "dia"],
+      "seed": 104,
+      "ancoras": ["assunto", "portao", "bancada", "elevador", "rua", "calcada"],
+      "opcionais": ["ferramentas", "elevador", "trafego", "pedestres"],
+      "fontes": ["ceu", "cidade", "ferramentas-oficina", "decoracao-industrial", "decoracao-urbana"]
+    },
+    "base-aerea-manha": {
+      "titulo": "Base aérea de manutenção pela manhã",
+      "tags": ["exterior", "aviacao", "manutencao", "manha"],
+      "seed": 38,
+      "ancoras": ["assunto", "patio", "hangar", "pista", "biruta"],
+      "opcionais": ["aeronave", "servico", "nuvens"],
+      "fontes": ["ceu", "terreno", "hangar-aeronautico", "decoracao-industrial"]
+    },
+    "canteiro-obras-dia": {
+      "titulo": "Canteiro de obras de dia",
+      "tags": ["exterior", "construcao", "estrutura", "dia"],
+      "seed": 113,
+      "ancoras": ["assunto", "tapume", "grua", "estrutura", "materiais"],
+      "opcionais": ["grua", "materiais", "nuvens"],
+      "fontes": ["ceu", "terreno", "cidade", "cerca", "canteiro", "decoracao-industrial"]
+    },
+    "bairro-residencial-manha": {
+      "titulo": "Bairro residencial pela manhã",
+      "tags": ["exterior", "residencial", "mobilidade", "manha"],
+      "seed": 62,
+      "ancoras": ["assunto", "casa", "praca", "rua", "calcada"],
+      "opcionais": ["trafego", "pedestres", "nuvens"],
+      "fontes": ["ceu", "terreno", "vegetacao", "cerca", "parque", "decoracao-urbana"]
+    },
+    "parque-energia-fim-de-tarde": {
+      "titulo": "Parque de energia ao fim da tarde",
+      "tags": ["exterior", "energia", "infraestrutura", "tarde"],
+      "seed": 88,
+      "ancoras": ["assunto", "fileiras", "inversores", "servico", "perimetro"],
+      "opcionais": ["turbina", "nuvens", "inversores"],
+      "fontes": ["ceu", "terreno", "vegetacao", "cerca", "decoracao-industrial"]
+    },
+    "linha-montagem-doca": {
+      "titulo": "Linha de montagem aberta para a doca",
+      "tags": ["semiaberto", "industria", "producao", "dia"],
+      "seed": 127,
+      "ancoras": ["assunto", "esteira", "doca", "estoque"],
+      "opcionais": ["esteira", "doca", "nuvens"],
+      "fontes": ["ceu", "cidade", "linha-producao", "decoracao-industrial"]
+    },
+    "cozinha-quintal-servico": {
+      "titulo": "Cozinha com área de serviço e quintal",
+      "tags": ["semiaberto", "residencial", "hidraulica", "dia"],
+      "seed": 45,
+      "ancoras": ["assunto", "pia", "porta", "lavanderia", "quintal"],
+      "opcionais": ["equipamentos", "lavanderia", "nuvens"],
+      "fontes": ["ceu", "vegetacao", "cerca", "cozinha"]
+    },
+    "estacao-agua-exterior": {
+      "titulo": "Estação de tratamento e bombeamento ao ar livre",
+      "tags": ["exterior", "agua", "infraestrutura", "dia"],
+      "seed": 138,
+      "ancoras": ["assunto", "tanques", "bombeamento", "passarela", "perimetro"],
+      "opcionais": ["tanques", "bombeamento", "nuvens"],
+      "fontes": ["ceu", "terreno", "vegetacao", "cerca", "tratamento-agua", "decoracao-industrial"]
+    },
+    "esquina-comercial-noite": {
+      "titulo": "Esquina comercial à noite",
+      "tags": ["exterior", "cidade", "comercio", "noite"],
+      "seed": 99,
+      "ancoras": ["assunto", "rua", "calcada", "vitrine", "esquina"],
+      "opcionais": ["trafego", "pedestres", "vitrines"],
+      "fontes": ["ceu", "terreno", "cidade", "decoracao-urbana"]
+    },
+    "estufa-agricola-manha": {
+      "titulo": "Estufa agrícola aberta pela manhã",
+      "tags": ["semiaberto", "rural", "agricultura", "manha"],
+      "seed": 64,
+      "ancoras": ["assunto", "portao", "canteiros", "ventilacao", "campo"],
+      "opcionais": ["cultivo", "ventilacao", "voo", "nuvens"],
+      "fontes": ["ceu", "terreno", "vegetacao", "estufa", "decoracao-rural"]
+    },
+    "academia-parque": {
+      "titulo": "Academia ao ar livre no parque",
+      "tags": ["exterior", "biomecanica", "esporte", "manha"],
+      "seed": 84,
+      "ancoras": ["assunto", "treino", "barras", "caminhada"],
+      "opcionais": ["equipamentos", "pedestres", "nuvens"],
+      "fontes": ["ceu", "terreno", "vegetacao", "academia", "decoracao-urbana"]
+    },
+    "sala-aula-patio": {
+      "titulo": "Sala de aula aberta para o pátio",
+      "tags": ["semiaberto", "escola", "demonstracao", "dia"],
+      "seed": 110,
+      "ancoras": ["assunto", "mesa", "quadro", "janela", "patio", "rua", "calcada"],
+      "opcionais": ["carteiras", "patio", "trafego", "pedestres", "nuvens"],
+      "fontes": ["ceu", "vegetacao", "cerca", "sala-aula", "decoracao-urbana"]
+    }
+  },
+  "montagens": [
+    {
+      "id": "01-campo-colheita",
+      "kit": "campo-verde-dia",
+      "episodio": "original-88e4896f3136735f0c23f80a",
+      "piso": "talhao",
+      "camadas": ["colheita", "pardal", "voo", "nuvens"],
+      "amostras": [1.4, 21.7, 25.5, 26.7, 60.1],
+      "trecho": [19.18, 27.98]
+    },
+    {
+      "id": "02-campo-geologia",
+      "kit": "campo-verde-dia",
+      "episodio": "original-7ba2891af576e2a766e2b90b",
+      "piso": "kit",
+      "camadas": ["geologia", "pardal", "voo", "nuvens"],
+      "amostras": [1.4, 12.3, 13.7, 17.5, 71.0],
+      "trecho": [9.52, 18.32]
+    },
+    {
+      "id": "03-oficina-cronosfera",
+      "kit": "oficina-precisao-anoitecer",
+      "episodio": "original-7388e6a7632a67527f87d008",
+      "piso": "kit",
+      "camadas": ["ferramentas", "armazenamento", "trafego", "pedestres"],
+      "amostras": [1.2, 11.6, 60.1, 79.6, 81.3, 85.5],
+      "trecho": [76.52, 85.72]
+    },
+    {
+      "id": "04-laboratorio-estrutura-viva",
+      "kit": "laboratorio-materiais-dia",
+      "episodio": "previa-movimento-estrutura-viva",
+      "piso": "kit",
+      "camadas": ["bancada", "ventilacao", "pardal", "nuvens", "trafego", "pedestres"],
+      "amostras": [1.4, 19.7, 50.0, 51.5, 70.1],
+      "trecho": [47.24, 56.24]
+    },
+    {
+      "id": "05-oficina-motor-aberto",
+      "kit": "oficina-automotiva-dia",
+      "episodio": "original-fca47eb2a6868c23e935a6bf",
+      "piso": "kit",
+      "camadas": ["ferramentas", "elevador", "trafego", "pedestres"],
+      "amostras": [1.6, 11.9, 21.5, 28.0, 65.8],
+      "trecho": [24.59, 31.99]
+    },
+    {
+      "id": "06-base-aerea-voo",
+      "kit": "base-aerea-manha",
+      "episodio": "original-56ba14c35107e35c849d6f30",
+      "piso": "kit",
+      "camadas": ["aeronave", "servico", "nuvens"],
+      "amostras": [1.5, 7.9, 33.1, 50.9, 77.7],
+      "trecho": [30.32, 37.92]
+    },
+    {
+      "id": "07-canteiro-estrutura-viva",
+      "kit": "canteiro-obras-dia",
+      "episodio": "previa-movimento-estrutura-viva",
+      "piso": "kit",
+      "camadas": ["grua", "materiais", "nuvens"],
+      "amostras": [1.4, 19.7, 49.4, 52.7, 70.1],
+      "trecho": [47.24, 54.84]
+    },
+    {
+      "id": "08-bairro-eureca",
+      "kit": "bairro-residencial-manha",
+      "episodio": "original-5d2fb2a76a38bd7811dcd4c1-foco-visual-v2",
+      "piso": "kit",
+      "camadas": ["trafego", "pedestres", "nuvens"],
+      "amostras": [2.6, 11.4, 17.5, 39.6, 78.6],
+      "trecho": [14.42, 22.02]
+    },
+    {
+      "id": "09-parque-energia",
+      "kit": "parque-energia-fim-de-tarde",
+      "episodio": "original-f62f0273f3ca0f76ab61d374-foco-visual-v2",
+      "piso": "kit",
+      "camadas": ["turbina", "nuvens", "inversores"],
+      "amostras": [2.5, 9.8, 58.2, 65.5, 68.6],
+      "trecho": [7.25, 14.85]
+    },
+    {
+      "id": "10-linha-fabrica",
+      "kit": "linha-montagem-doca",
+      "episodio": "original-29a36e39e7aecf017ed07123-foco-visual-v1",
+      "piso": "kit",
+      "camadas": ["esteira", "doca", "nuvens"],
+      "amostras": [1.5, 19.9, 22.6, 67.6],
+      "trecho": [17.42, 23.82]
+    },
+    {
+      "id": "11-cozinha-casa-em-corte",
+      "kit": "cozinha-quintal-servico",
+      "episodio": "original-bd3693cfe7aa48a5e5bf9094-smooth-floor-fix",
+      "piso": "kit",
+      "camadas": ["equipamentos", "lavanderia", "nuvens"],
+      "amostras": [2.0, 13.7, 50.0, 67.3],
+      "trecho": [10.28, 16.68]
+    },
+    {
+      "id": "12-estacao-canos-e-fluxos",
+      "kit": "estacao-agua-exterior",
+      "episodio": "original-e4c212c4d8229024b57e2530",
+      "namespace_arquivado": "MPPneumaticaV1",
+      "canal": "canos-e-fluxos",
+      "piso": "kit",
+      "camadas": ["tanques", "bombeamento", "nuvens"],
+      "amostras": [2.6, 8.4, 41.2, 50.4],
+      "trecho": [46.56, 53.36]
+    },
+    {
+      "id": "13-esquina-grana-clara",
+      "kit": "esquina-comercial-noite",
+      "episodio": "original-6760f48ea1b45124d1afc6c8-atm-fix-v3",
+      "piso": "kit",
+      "camadas": ["vitrines", "trafego", "pedestres"],
+      "amostras": [1.7, 10.7, 21.5, 83.8],
+      "trecho": [17.58, 23.98]
+    },
+    {
+      "id": "14-estufa-campo-em-camadas",
+      "kit": "estufa-agricola-manha",
+      "episodio": "original-b4e3ed0fa07bba48d723ccb6",
+      "piso": "kit",
+      "camadas": ["cultivo", "ventilacao", "voo", "nuvens"],
+      "amostras": [1.5, 11.6, 47.6, 65.4],
+      "trecho": [44.19, 50.59]
+    },
+    {
+      "id": "15-academia-biomecanica",
+      "kit": "academia-parque",
+      "episodio": "original-05926163acba12b7e173ea90",
+      "namespace_arquivado": "MPArticulacoesV1",
+      "canal": "biomecanica-em-foco",
+      "piso": "kit",
+      "camadas": ["equipamentos", "pedestres", "nuvens"],
+      "amostras": [2.4, 7.8, 30.1, 67.9],
+      "trecho": [64.92, 71.32]
+    },
+    {
+      "id": "16-sala-aula-eureca",
+      "kit": "sala-aula-patio",
+      "episodio": "original-5d2fb2a76a38bd7811dcd4c1-foco-visual-v2",
+      "piso": "kit",
+      "camadas": ["carteiras", "patio", "trafego", "pedestres", "nuvens"],
+      "amostras": [2.6, 17.5, 39.6, 78.6],
+      "trecho": [36.60, 43.00]
+    },
+    {
+      "id": "17-academia-musculos",
+      "kit": "academia-parque",
+      "episodio": "original-4624016cbdaf2ead5f323cde",
+      "piso": "kit",
+      "camadas": ["equipamentos", "pedestres", "nuvens"],
+      "pedestre": {"direction": -1, "speed": 0.53, "phase": 27.6},
+      "amostras": [1.9, 7.6, 11.1, 55.2, 83.0],
+      "trecho": [1.2, 11.6]
+    }
+  ],
+  "reutilizacao": {
+    "kits": {
+      "cozinha-quintal-servico": {"camadas": ["equipamentos", "lavanderia", "nuvens"], "limites": [8, 5.8, 5]},
+      "sala-aula-patio": {"camadas": ["carteiras", "patio", "trafego", "pedestres", "nuvens"], "limites": [8, 6, 5]},
+      "oficina-precisao-anoitecer": {"camadas": ["ferramentas", "armazenamento", "trafego", "pedestres"], "limites": [9, 6, 5.5]},
+      "laboratorio-materiais-dia": {"camadas": ["bancada", "ventilacao", "pardal", "nuvens", "trafego", "pedestres"], "limites": [10, 6.5, 6]},
+      "oficina-automotiva-dia": {"camadas": ["ferramentas", "trafego", "pedestres"], "limites": [11, 6.5, 6]},
+      "linha-montagem-doca": {"camadas": ["doca", "nuvens"], "limites": [15, 9, 8]},
+      "base-aerea-manha": {"camadas": ["servico", "nuvens"], "limites": [24, 11, 18]},
+      "canteiro-obras-dia": {"camadas": ["grua", "materiais", "nuvens"], "limites": [28, 22, 14]},
+      "campo-verde-dia": {"camadas": ["pardal", "voo", "nuvens"], "limites": [32, 9, 20]},
+      "bairro-residencial-manha": {"camadas": ["trafego", "pedestres", "nuvens"], "limites": [9, 6, 5]},
+      "parque-energia-fim-de-tarde": {"camadas": ["turbina", "nuvens", "inversores"], "limites": [24, 9, 24]},
+      "estacao-agua-exterior": {"camadas": ["tanques", "bombeamento", "nuvens"], "limites": [14, 9, 12]},
+      "estufa-agricola-manha": {"camadas": ["cultivo", "ventilacao", "voo", "nuvens"], "limites": [6, 4, 6]},
+      "academia-parque": {"camadas": ["equipamentos", "pedestres", "nuvens"], "limites": [6, 5, 5]}
+    },
+    "regras": [
+      {"canais": ["eureca-rapida"], "modelos": ["aspiradores", "lavadoras", "geladeiras", "chuveiros", "liquidificadores", "cafeteiras", "microondas", "ventiladores"], "kits": ["cozinha-quintal-servico", "sala-aula-patio"]},
+      {"canais": ["eureca-rapida"], "modelos": ["bicicletas"], "kits": ["bairro-residencial-manha", "sala-aula-patio"]},
+      {"canais": ["eureca-rapida"], "kits": ["sala-aula-patio", "oficina-precisao-anoitecer"]},
+      {"canais": ["motor-aberto"], "kits": ["oficina-automotiva-dia", "oficina-precisao-anoitecer"]},
+      {"canais": ["lente-aberta"], "kits": ["laboratorio-materiais-dia", "sala-aula-patio"]},
+      {"canais": ["campo-em-camadas"], "modelos": ["gotejamento", "aspersao"], "kits": ["estufa-agricola-manha", "campo-verde-dia"]},
+      {"canais": ["campo-em-camadas"], "kits": ["campo-verde-dia"]},
+      {"canais": ["casa-em-corte"], "kits": ["cozinha-quintal-servico"]},
+      {"canais": ["energia-em-giro"], "modelos": ["solar"], "kits": ["parque-energia-fim-de-tarde"]},
+      {"canais": ["energia-em-giro"], "kits": ["linha-montagem-doca", "laboratorio-materiais-dia"]},
+      {"canais": ["voo-por-dentro"], "kits": ["base-aerea-manha"]},
+      {"canais": ["fabrica-em-movimento"], "modelos": ["guindastes", "elevadores"], "kits": ["canteiro-obras-dia", "linha-montagem-doca"]},
+      {"canais": ["fabrica-aberta", "fabrica-em-movimento"], "kits": ["linha-montagem-doca", "oficina-automotiva-dia"]},
+      {"canais": ["estrutura-viva"], "modelos": ["vigas"], "kits": ["laboratorio-materiais-dia", "canteiro-obras-dia"]},
+      {"canais": ["estrutura-viva"], "kits": ["canteiro-obras-dia"]},
+      {"canais": ["canos-e-fluxos"], "kits": ["estacao-agua-exterior", "laboratorio-materiais-dia"]},
+      {"canais": ["biomecanica-em-foco"], "modelos": ["esqueleto", "articulacoes", "musculos"], "kits": ["academia-parque", "laboratorio-materiais-dia"]},
+      {"canais": ["biomecanica-em-foco"], "kits": ["laboratorio-materiais-dia", "sala-aula-patio"]},
+      {"canais": ["engenharia-em-3d"], "modelos": ["ferros", "fogoes", "residencial", "ar-condicionado", "refrigeracao"], "kits": ["cozinha-quintal-servico", "oficina-precisao-anoitecer"]},
+      {"canais": ["engenharia-em-3d"], "modelos": ["fechaduras", "cofres", "relogios"], "kits": ["oficina-precisao-anoitecer", "sala-aula-patio"]},
+      {"canais": ["engenharia-em-3d"], "kits": ["oficina-precisao-anoitecer", "laboratorio-materiais-dia", "linha-montagem-doca"]}
+    ]
+  },
+  "production": {
+    "colheita-3d": {
+      "K.MPTalhaoV1": "01-campo-colheita"
+    },
+    "do-fundo-da-terra": {
+      "K.MPGeologiaV1": "02-campo-geologia"
+    },
+    "cronosfera": {
+      "K.MPRelojoariaV1": "03-oficina-cronosfera"
+    },
+    "motor-aberto": {
+      "mp-m02-embreagens-v1.js@baf01cd6a436476c4daea200ade1c7d763393362ee6c55ee81747355032561f0": "05-oficina-motor-aberto"
+    },
+    "voo-por-dentro": {
+      "mp-m02-trem-pouso-v1.js@4ce9c43ab687426a74e4b45400a2eae426e8f4bb2dd5cd6d309413eed559f94c": "06-base-aerea-voo"
+    },
+    "estrutura-viva": {
+      "mp-m02123-fundacoes-v1.js@94f46fc43526a6234e3e6f33ea78ecef50f7e00fc6122004720ce7b65626333d": "07-canteiro-estrutura-viva"
+    },
+    "energia-em-giro": {
+      "mp-m02-solar-v1.js@bcaad60d1a109f25f1c405b6293caa87ee9fe262f04369e181b87439dd8d44ae": "09-parque-energia"
+    },
+    "fabrica-aberta": {
+      "K.MPUsinagemV1": "10-linha-fabrica"
+    },
+    "casa-em-corte": {
+      "mp-m02100-torneiras-v1.js@48cb3f636dd43e9c75bac0f2dd1e0f92b74fa84576edcc0d520a3da965953a51": "11-cozinha-casa-em-corte"
+    },
+    "grana-clara": {
+      "K.MPCaixaEletronicoV1": "13-esquina-grana-clara"
+    },
+    "campo-em-camadas": {
+      "mp-m02-gotejamento-v1.js@e58c5ed0367ff10e36c9a530b7dadaeced97a7fe8922b4d66432b9154287edd4": "14-estufa-campo-em-camadas"
+    },
+    "biomecanica-em-foco": {
+      "mp-m02130-musculos-v1.js@aeb4c0425f484a75e6c7084edee3496e92e7b5ba9762549fc2a23ab277ffcf22": "17-academia-musculos"
+    },
+    "eureca-rapida": {
+      "mp-m02113-bicicletas-v1.js@5e8af8a4357e86ac4e721d1aaf38bf772b48f54dfcf8b6473ab78dca1aadfe1d": "16-sala-aula-eureca"
+    }
+  }
+}

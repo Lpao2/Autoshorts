@@ -1,0 +1,339 @@
+LOTE 2 — 15 MANIPULAÇÕES + 15 MOVIMENTOS + 10 CAUSA/EFEITO + 10 TRANSIÇÕES
+
+CONTEXTO E MODO DE EXECUÇÃO
+Você constrói recursos reutilizáveis para a Máquina Preguiça 3D + AutoShorts.
+O destino final é /home/lpao/Desktop/Biblioteca-Visual-3D; o motor instalado fica em
+/home/lpao/Desktop/maquina-preguica-3d, AutoShorts em /home/lpao/Documents/ChatGPT/Autoshorts.
+Esses caminhos NÃO significam que você tem acesso a eles. No ChatGPT comum,
+trabalhe com os anexos e entregue arquivos. Nunca alegue acesso, render ou teste
+sem execução real. Não delegue a outro agente nem chame serviços pagos.
+Leia o contexto ZIP anexado: APIs e exemplos prevalecem sobre suposições.
+Se houver acesso local, leia os AGENTS.md aplicáveis antes de trabalhar.
+
+PRODUÇÃO POR ITEM
+Este é um lote de 50 itens, NÃO uma única implementação com 50 placeholders.
+Comece pelo primeiro TODO ou pelo ITEM_ATUAL que eu indicar. Entregue um ZIP por
+item completo; depois avance quando eu disser CONTINUE. Não tente caber os 50
+na mesma resposta. Caso seu ambiente permita ciclo longo autorizado, checkpoint
+cada entrega e pare em limite de execução, sem prometer continuar em background.
+Ao retomar, use o checklist e os arquivos, não reinvente os itens já entregues.
+Não pedir novamente marca, tema ou voz; o pacote deve ser compartilhável.
+Se eu anexar um item já pronto, valide e reaproveite; não o regenere sem motivo.
+
+CONTRATO TÉCNICO
+Three.js 0.160.0, globais window.THREE e window.K, extensão IIFE sem imports,
+sem bibliotecas novas. Runtime real usa WebGL/Chromium + FFmpeg em RX 590.
+Não modificar motor/, pacotes existentes, scheduler, credenciais, publicações
+ou configurações operacionais. Não ativar integração automática nesta entrega.
+Cada extensão só registra um namespace exclusivo ao carregar; não monta cena,
+não cria atores nem altera luz/câmera até ser chamada explicitamente.
+Objetos retornam controlador {g,...}; adicionar .g ao pai Three.js.
+Unidade metro, Y para cima; documentar orientação, dimensões, pivôs, apoios e
+limites. Closes movem câmera, não aumentam uma peça arbitrariamente.
+Usar somente APIs encontradas nos exemplos; código completo, sem TODOs no lugar
+de funções essenciais. Respeitar y=1137..1343 para legendas e enquadramento vertical.
+Estilo próprio, materiais e sombras legíveis, volumes com acabamento coerente com
+os PNGs da oficina aprovada. Não extrair modelos de outros canais. Não gerar
+imagens por API nem usar fundos planos para substituir um ambiente 3D.
+Recursos externos exigem origem/licença explícitas; prefira geometria procedural.
+Manter paleta e identidade parametrizáveis. Sem logo, nome de canal ou voz fixa.
+Não anexar o motor proprietário nem node_modules ao ZIP.
+
+ESTADOS E SINCRONIZAÇÃO
+Tudo depende de tempo absoluto ou progresso normalizado, não de delta acumulado.
+Buscar o mesmo instante antes/depois de outro instante deve reconstruir o mesmo
+estado. Cada ação declara começo, fim, curva temporal, pré-condições e resultado.
+Evitar reparenting irreversível; pegar/soltar e encaixar precisam reconstruir
+transformações a partir do estado de repouso e das âncoras.
+Ações serão usadas pelo roteiro assim: personagem encontra problema -> tenta ->
+consequência -> descoberta -> resolução. Movimento precisa ter função narrativa.
+Início será ligado a palavra-chave/timeline, com duração e intensidade explícitas.
+Não implementar outra geração de roteiro nem narrar uma descrição de pacote.
+
+REUTILIZAÇÃO E DEPENDÊNCIAS
+Reutilizar núcleo de rig, materiais, geometria e utilitários; não copiar uma
+implementação inteira em cada perfil. Dependências devem ser versionadas,
+explícitas no manifesto e incluídas no ZIP ou entregues separadamente quando
+forem NOVAS. Nunca referenciar uma biblioteca supostamente existente sem fornecê-la.
+Carregamento em ordem alfabética não deve quebrar uma extensão: resolver dependência
+na instanciação, depois de todos os scripts terem sido carregados.
+Perfis derivados devem produzir a aparência/atuação específica prometida, não
+serem apenas outra cor do mesmo objeto sem proporções ou comportamento próprios.
+Não instalar recursos novos em produção para demonstrar um pacote.
+
+VALIDAÇÃO HONESTA
+Se tiver o runtime: baseline dos exemplos; três PNGs (conjunto, ação, detalhe),
+abrir e corrigir as imagens; render 8–12s SEM NARRAÇÃO, música ou efeitos; inspeção
+real, FFprobe e decode FFmpeg; métricas de tempo, CPU/RSS e draw calls/triângulos.
+Se o renderizador disponível só trabalhar com voz teste, não chamar voz premium:
+produza prévia visual silenciosa com adaptação isolada, sem alterar motor/.
+Se não puder renderizar, entregue código e comandos; marque WebGL/PNG/MP4 como
+NOT_EXECUTED. Imagem produzida por IA não prova funcionamento do código.
+Testes estáticos/mocks não equivalem a render real nem aprovação estética.
+Executar testes matemáticos/contratos realmente úteis quando houver ambiente;
+conferir determinismo e estados inicial/final. Não inventar hashes ou métricas.
+
+ENTREGA E MANIFESTO PADRONIZADO — OBRIGATÓRIO
+Um ZIP por item: L01_I01_nome.zip ou L02_I01_nome.zip conforme o lote.
+Estrutura: README.md, VALIDACAO.md, manifesto.json, canal/pecas/<namespace>.js,
+canal/pecas/<MANUAL>.md, videos/<id>-demo/cena.js, roteiro.json e validacao/.
+Manifesto deve usar exatamente estes nomes, sem alternar idioma entre itens:
+{
+ "schema_version":1,"lot_id":"L01 ou L02","item_index":1,
+ "assignment_id":"ID exato da lista","package_id":"slug-unico-v1",
+ "namespace":"K.NomeUnicoV1","category":"categoria da lista","version":"1.0.0",
+ "channel_ids":[],"dependencies":[],"status":"READY_FOR_REAL_RUNTIME_TESTS",
+ "files":[{"path":"caminho/relativo","sha256":"hash calculado","bytes":123}],
+ "validation":{"static":"PASS ou NOT_EXECUTED","webgl":"NOT_EXECUTED",
+ "visual":"PENDING","production_integration":"NOT_EXECUTED"}
+}
+files deve cobrir os arquivos reais, exceto o próprio manifesto. Sem caminhos
+absolutos, ../, symlinks ou código de instalação automática. Não variar para
+id/canal_id/pacote_id/arquivo_versoes: os aliases complicaram importações anteriores.
+Para novos personagens/ações use IDs L01-I13 etc., NÃO inventar um Cxx-Pn.
+A futura importação precisa reconhecer essas categorias compartilhadas. Não
+alegar que o importador atual já aceita todos esses novos IDs.
+Atualize um checklist de progresso do lote e explique o que foi efetivamente
+executado. Se houver limitação, descreva-a objetivamente, preservando os arquivos.
+
+DIREÇÃO DO LOTE 2
+Criar ações e controladores reutilizáveis, não cenários nem 50 cenas fechadas.
+Usar personagens e âncoras do lote anterior quando disponíveis; se faltarem,
+demonstrar com um rig geométrico simples declarado como fixture, não como um
+personagem final. Não redesenhar o laboratório inteiro para cada movimento.
+
+INTERFACE COMUM DE AÇÃO
+Cada pacote expõe criar({ator, objetos, ancoras, parametros}) retornando controlador
+com aplicar(tempoLocalAbsoluto, op), duracao, limites, preCondicoes, resultado,
+capacidades e restaurar(). Documentar um descritor serializável para o futuro
+planejador: action_id, actor_id, object_ids, trigger_word, duration, intensity,
+parameters, expected_state. IDs são resolvidos a referências 3D em uma camada
+futura; não executar strings, eval ou import dinâmico vindo de roteiro.
+
+A camada de roteiro vai selecionar uma ação disponível, parametrizar e sincronizar
+com a fala. Este pacote executa a ação; não chama IA nem sintetiza áudio.
+Uma ação deve validar alcance, orientação, estado inicial e final. Se incompatível,
+retornar erro de contrato claro; não teletransportar objeto nem atravessar sólidos.
+Separar tempo da câmera, ação mecânica e atuação do personagem.
+
+MANIPULAÇÃO: definir pontos de pega, orientação de mão, apoio e liberação. Vincular
+objeto a contato durante o trecho correto com transformações derivadas do tempo.
+MOVIMENTOS: relações físicas/cinemáticas, pivôs e batentes explícitos. Sem solver
+físico novo por padrão. Se ilustrativo, declarar hipóteses, sem alegar CFD/FEM/voo real.
+CAUSA E EFEITO: parâmetros de entrada e consequência precisam corresponder; uma
+falha não pode ser apenas piscar vermelho. Comparações mantêm condições equivalentes.
+TRANSIÇÕES: revelar informação, preservar escala/continuidade e retornar ao estado
+correto. Não adicionar whoosh, brilho, confete, música ou sons.
+
+VISIBILIDADE E AUDITORIA
+Expor partes móveis reais em CENA.objetosNarrativos. Auditor atual detecta mudança
+de transformação/visibilidade; animação só em shader, textura ou vértices precisa
+de verificação específica documentada. Não colocar um objeto invisível girando
+só para passar no teste. Registrar o que deve estar visível e o instante da ação.
+Demonstração deve mostrar início/meio/fim e retorno a instante anterior.
+
+COMEÇAR: L02-I01, Pegar, transportar e soltar. Depois seguir a ordem.
+
+LISTA EXATA DO LOTE
+
+01. L02-I01 — Pegar, transportar e soltar
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Mão e objeto com pontos de pega e apoio, sem teletransporte.
+
+02. L02-I02 — Empurrar e puxar deslizante
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Objeto apoiado, mão acompanhando deslocamento e limites.
+
+03. L02-I03 — Girar botão ou seletor
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Pega, ângulo, batente e leitura do ajuste.
+
+04. L02-I04 — Acionar botão ou alavanca
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Contato, curso e retorno determinístico.
+
+05. L02-I05 — Girar manivela
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Mão segue ponto circular e braço respeita alcance.
+
+06. L02-I06 — Deslizar suporte em trilho
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Carrinho, batentes e posição final exata.
+
+07. L02-I07 — Inserir e retirar conector
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Eixo de inserção, orientação e encaixe.
+
+08. L02-I08 — Encaixar tampa ou peça
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Posição de montagem e sequência sem interpenetração.
+
+09. L02-I09 — Abrir e fechar tampa ou porta
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Pivô correto, dobradiça e limites de curso.
+
+10. L02-I10 — Rosquear e desrosquear
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Rotação vinculada ao avanço por passo de rosca.
+
+11. L02-I11 — Posicionar instrumento de medição
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Instrumento toca faces-alvo sem comprimir sólidos.
+
+12. L02-I12 — Transferir recipiente
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Pega e apoio; demonstrar conteúdo apenas se o recurso existir.
+
+13. L02-I13 — Ajustar lente e anteparo
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Personagem comanda deslocamento; coordenadas seguem o modelo óptico.
+
+14. L02-I14 — Conduzir peça à esteira
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Contato com superfície e transferência sem saltos.
+
+15. L02-I15 — Retirar e recolocar componente
+Categoria: manipulacao; destino editorial: COMPARTILHADO.
+Escopo: Desmontagem guiada e retorno aos encaixes originais.
+
+16. L02-I16 — Engrenagens acopladas
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Passo comum, raios primitivos e velocidades proporcionais.
+
+17. L02-I17 — Polias e correia
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Tangência, sentido e razão de transmissão definidos.
+
+18. L02-I18 — Coroas e corrente
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Passo, rota e relação de transmissão didáticos.
+
+19. L02-I19 — Biela, manivela e pistão
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Cinemática analítica, curso e contatos coerentes.
+
+20. L02-I20 — Came e seguidor
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Perfil e elevação, contato sem atravessar superfície.
+
+21. L02-I21 — Parafuso e porca de avanço
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Rotação, passo e deslocamento axial.
+
+22. L02-I22 — Cremalheira e pinhão
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Deslocamento linear ligado ao raio primitivo.
+
+23. L02-I23 — Válvula com mola
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Curso, sede, batentes e abertura coerentes.
+
+24. L02-I24 — Rotor de bomba
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Rotação com percurso ilustrativo separado do cálculo físico.
+
+25. L02-I25 — Esteira transportadora
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Velocidade da peça corresponde à correia quando sem escorregamento.
+
+26. L02-I26 — Braço robótico articulado
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Juntas, limites e trajetórias com pontos de pega.
+
+27. L02-I27 — Trem de pouso ou dobradiça articulada
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Sequência de articulações e travamento ilustrativo.
+
+28. L02-I28 — Articulação músculo-tendão
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Eixo, amplitude e mudança de comprimento plausíveis.
+
+29. L02-I29 — Marcha e pedalada humana
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Contatos de pés/mãos e articulações, somente com rig compatível.
+
+30. L02-I30 — Propulsão animal demonstrativa
+Categoria: movimentos-mecanismos; destino editorial: COMPARTILHADO.
+Escopo: Adaptadores separados para passo quadrúpede e nado; sem marcha universal.
+
+31. L02-I31 — Com e sem componente
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Remoção altera a função por razão física explicitada.
+
+32. L02-I32 — Caminho aberto e bloqueado
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Fluxo ilustrativo respeita as conexões e o bloqueio.
+
+33. L02-I33 — Aumentar e diminuir ajuste
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Variação de um parâmetro com consequência verificável.
+
+34. L02-I34 — Comparação antes e depois
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Mesmo enquadramento e mesmas condições relevantes.
+
+35. L02-I35 — Entrada e saída de energia
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Transformação com perdas conceituais, sem energia gratuita.
+
+36. L02-I36 — Carga e deformação
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Resposta ilustrativa limitada, sem alegar análise estrutural validada.
+
+37. L02-I37 — Desgaste e folga
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Aumento controlado de folga com efeito no movimento.
+
+38. L02-I38 — Sensor e resposta do atuador
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Evento, atraso declarado e mudança de estado.
+
+39. L02-I39 — Ajuste e formação de imagem
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Objeto, foco, anteparo e ampliação coerentes.
+
+40. L02-I40 — Falha e recuperação controlada
+Categoria: causa-efeito; destino editorial: COMPARTILHADO.
+Escopo: Causa, consequência e restauração do estado, sem caos decorativo.
+
+41. L02-I41 — Vista explodida e remontagem
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Separar pelos eixos de montagem e voltar ao repouso.
+
+42. L02-I42 — Corte interno progressivo
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Revelar interior sem alterar dimensões das peças.
+
+43. L02-I43 — Carcaça transparente
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Opacity e depthWrite sem desaparecer o mecanismo inteiro.
+
+44. L02-I44 — Conjunto para detalhe
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Câmera e alvo contínuos, sem aumentar o objeto.
+
+45. L02-I45 — Seguir percurso
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Câmera acompanha fluxo ou peça sem atravessar sólidos.
+
+46. L02-I46 — Comparação lado a lado
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Mesma escala e condições com áreas seguras.
+
+47. L02-I47 — Destaque e isolamento
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Diminuir atenção do fundo preservando relações espaciais.
+
+48. L02-I48 — Congelar e anotar
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Pausa didática, rótulos e retomada por tempo absoluto.
+
+49. L02-I49 — Mudança de escala didática
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Transição declarada macro/micro, mantendo referência visual.
+
+50. L02-I50 — Retorno ao gancho
+Categoria: transicoes-visuais; destino editorial: COMPARTILHADO.
+Escopo: Repetir composição inicial com o resultado transformado.
+
+Inicie pelo primeiro item TODO. Entregue o item completo e seu ZIP antes de avançar.

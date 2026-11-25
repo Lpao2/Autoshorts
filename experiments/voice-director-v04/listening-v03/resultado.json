@@ -1,0 +1,1826 @@
+{
+  "status": "generated_pending_listening",
+  "calls": 11,
+  "seed": 42,
+  "params": {
+    "exaggeration": 0.56,
+    "temperature": 0.8,
+    "cfg_weight": 0.45,
+    "repetition_penalty": 1.2,
+    "min_p": 0.05,
+    "top_p": 1.0
+  },
+  "language_id": "pt",
+  "device": "cpu",
+  "threads": 4,
+  "resources_sha256": {
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/ve.pt": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/t3_pt_br.safetensors": "074aaf65255eb9cb960288f7cc72e09d3b5008f6e0b14868c0d4e5b0bd7cbb6c",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/s3gen.pt": "f7abce4b196dae2d08d9296cbebc6521b046079577643b42a19a03499d08721e",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/grapheme_mtl_merged_expanded_v1.json": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf",
+    "/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e"
+  },
+  "text": "Olha para esta encosta. Quando a chuva fica forte, a água escorre morro abaixo e pode arrastar a terra. Então, por que algumas plantações resistem melhor à enxurrada? Uma parte da resposta está no terraço agrícola. Em vez de deixar a encosta como uma rampa longa, o agricultor organiza o terreno em faixas quase planas, separadas por desníveis. Isso diminui a velocidade da água e oferece mais tempo para ela se infiltrar no solo. Mas presta atenção: o terraço não faz a água desaparecer. Ele ajuda a controlar o escoamento e pode reduzir a perda de solo, desde que seja bem projetado e mantido. Sem esse cuidado, a chuva continua causando erosão. No fim, o segredo não é parar a água: é controlar por onde ela passa.",
+  "metrics": {
+    "trecho-A-1.wav": {
+      "duration_s": 6.72,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.105,
+          "duration_ms": 105.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.315,
+          "end_s": 0.365,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 0.79,
+          "end_s": 0.855,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.235,
+          "end_s": 1.71,
+          "duration_ms": 475.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.725,
+          "end_s": 2.785,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.935,
+          "end_s": 3.255,
+          "duration_ms": 320.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.695,
+          "end_s": 3.745,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.75,
+          "end_s": 5.01,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.07,
+          "end_s": 5.13,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.805,
+          "end_s": 5.895,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.185,
+          "end_s": 6.72,
+          "duration_ms": 535.0,
+          "edge": true
+        }
+      ],
+      "sha256": "e8db318413d024c69b08025b4c6d3050e1f0c607cf14c8ff6dcf011077db465a",
+      "estimated_speech_s": 4.445,
+      "acoustic_silence_s": 2.275,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 93.17735682200873
+    },
+    "trecho-A-2.wav": {
+      "duration_s": 5.32,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.435,
+          "duration_ms": 435.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.57,
+          "end_s": 0.63,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 0.905,
+          "end_s": 1.265,
+          "duration_ms": 360.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.37,
+          "end_s": 1.435,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.855,
+          "end_s": 1.925,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.095,
+          "end_s": 4.145,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.235,
+          "end_s": 5.32,
+          "duration_ms": 1085.0,
+          "edge": true
+        }
+      ],
+      "sha256": "7bf599f80fb72da8b26a486d5ba613eb901329147bfd8925a138ff82d0db1fef",
+      "estimated_speech_s": 3.095,
+      "acoustic_silence_s": 2.225,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 57.73847369400028
+    },
+    "trecho-A-3.wav": {
+      "duration_s": 11.6,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.405,
+          "duration_ms": 405.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.595,
+          "end_s": 0.675,
+          "duration_ms": 80.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.275,
+          "end_s": 1.345,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.985,
+          "end_s": 2.045,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.72,
+          "end_s": 2.79,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.02,
+          "end_s": 3.565,
+          "duration_ms": 545.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.41,
+          "end_s": 4.46,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.8,
+          "end_s": 4.865,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.985,
+          "end_s": 6.245,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.705,
+          "end_s": 6.765,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.455,
+          "end_s": 7.505,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.38,
+          "end_s": 8.43,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.72,
+          "end_s": 8.825,
+          "duration_ms": 105.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.28,
+          "end_s": 9.49,
+          "duration_ms": 210.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.645,
+          "end_s": 9.72,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 10.125,
+          "end_s": 10.2,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 11.115,
+          "end_s": 11.6,
+          "duration_ms": 485.0,
+          "edge": true
+        }
+      ],
+      "sha256": "9a51fba181a20a6b74f7ca6d40d12d748151876ee24fd76f4fe06671c7310e82",
+      "estimated_speech_s": 8.535,
+      "acoustic_silence_s": 3.065,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 118.45844803799991
+    },
+    "trecho-A-4.wav": {
+      "duration_s": 5.64,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.435,
+          "duration_ms": 435.0,
+          "edge": true
+        },
+        {
+          "start_s": 3.245,
+          "end_s": 3.3,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.515,
+          "end_s": 3.57,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.16,
+          "end_s": 4.21,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.35,
+          "end_s": 4.405,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.155,
+          "end_s": 5.64,
+          "duration_ms": 485.0,
+          "edge": true
+        }
+      ],
+      "sha256": "054fa2dc998364cf9f8e4052d48bb5a18ebc535e11384b45e574846b223731f5",
+      "estimated_speech_s": 4.365,
+      "acoustic_silence_s": 1.275,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 63.78661493999243
+    },
+    "trecho-A-5.wav": {
+      "duration_s": 10.68,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.335,
+          "duration_ms": 335.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.5,
+          "end_s": 0.565,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.415,
+          "end_s": 1.63,
+          "duration_ms": 215.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.66,
+          "end_s": 4.07,
+          "duration_ms": 410.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.595,
+          "end_s": 4.65,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.275,
+          "end_s": 5.33,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.705,
+          "end_s": 5.765,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.845,
+          "end_s": 6.105,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.18,
+          "end_s": 6.25,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.995,
+          "end_s": 7.095,
+          "duration_ms": 100.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.855,
+          "end_s": 8.105,
+          "duration_ms": 250.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.42,
+          "end_s": 8.47,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.27,
+          "end_s": 9.34,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.98,
+          "end_s": 10.03,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 10.095,
+          "end_s": 10.68,
+          "duration_ms": 585.0,
+          "edge": true
+        }
+      ],
+      "sha256": "b35ce32832968eb14f7e848cb37d50d07f60f20d5b473f8c5b2aae9a12f09c58",
+      "estimated_speech_s": 7.725,
+      "acoustic_silence_s": 2.955,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 101.24631664800108
+    },
+    "trecho-A-6.wav": {
+      "duration_s": 8.6,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.105,
+          "duration_ms": 105.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.585,
+          "end_s": 0.68,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.185,
+          "end_s": 1.56,
+          "duration_ms": 375.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.95,
+          "end_s": 2.015,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.425,
+          "end_s": 2.48,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.315,
+          "end_s": 3.99,
+          "duration_ms": 675.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.445,
+          "end_s": 4.69,
+          "duration_ms": 245.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.525,
+          "end_s": 5.58,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.29,
+          "end_s": 6.555,
+          "duration_ms": 265.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.63,
+          "end_s": 6.7,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.16,
+          "end_s": 7.25,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.705,
+          "end_s": 7.78,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.11,
+          "end_s": 8.6,
+          "duration_ms": 490.0,
+          "edge": true
+        }
+      ],
+      "sha256": "eb6aa99d0db5cb64901db5ec6994296224201fd468f3b4f27f58377b243200b8",
+      "estimated_speech_s": 5.845,
+      "acoustic_silence_s": 2.755,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 78.52851917300723
+    },
+    "A.wav": {
+      "duration_s": 48.56,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.105,
+          "duration_ms": 105.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.315,
+          "end_s": 0.365,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 0.79,
+          "end_s": 0.855,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.235,
+          "end_s": 1.71,
+          "duration_ms": 475.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.725,
+          "end_s": 2.785,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.935,
+          "end_s": 3.255,
+          "duration_ms": 320.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.695,
+          "end_s": 3.745,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.75,
+          "end_s": 5.01,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.07,
+          "end_s": 5.13,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.805,
+          "end_s": 5.895,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.185,
+          "end_s": 7.155,
+          "duration_ms": 970.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.29,
+          "end_s": 7.35,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.625,
+          "end_s": 7.985,
+          "duration_ms": 360.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.09,
+          "end_s": 8.155,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.575,
+          "end_s": 8.645,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 10.815,
+          "end_s": 10.865,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 10.955,
+          "end_s": 12.445,
+          "duration_ms": 1490.0,
+          "edge": false
+        },
+        {
+          "start_s": 12.635,
+          "end_s": 12.715,
+          "duration_ms": 80.0,
+          "edge": false
+        },
+        {
+          "start_s": 13.315,
+          "end_s": 13.385,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 14.025,
+          "end_s": 14.085,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 14.76,
+          "end_s": 14.83,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 15.06,
+          "end_s": 15.605,
+          "duration_ms": 545.0,
+          "edge": false
+        },
+        {
+          "start_s": 16.45,
+          "end_s": 16.5,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 16.84,
+          "end_s": 16.905,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 18.025,
+          "end_s": 18.285,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 18.745,
+          "end_s": 18.805,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 19.495,
+          "end_s": 19.545,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 20.42,
+          "end_s": 20.47,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 20.76,
+          "end_s": 20.865,
+          "duration_ms": 105.0,
+          "edge": false
+        },
+        {
+          "start_s": 21.32,
+          "end_s": 21.53,
+          "duration_ms": 210.0,
+          "edge": false
+        },
+        {
+          "start_s": 21.685,
+          "end_s": 21.76,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 22.165,
+          "end_s": 22.24,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 23.155,
+          "end_s": 24.075,
+          "duration_ms": 920.0,
+          "edge": false
+        },
+        {
+          "start_s": 26.885,
+          "end_s": 26.94,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 27.155,
+          "end_s": 27.21,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 27.8,
+          "end_s": 27.85,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 27.99,
+          "end_s": 28.045,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 28.795,
+          "end_s": 29.615,
+          "duration_ms": 820.0,
+          "edge": false
+        },
+        {
+          "start_s": 29.78,
+          "end_s": 29.845,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 30.695,
+          "end_s": 30.91,
+          "duration_ms": 215.0,
+          "edge": false
+        },
+        {
+          "start_s": 32.94,
+          "end_s": 33.35,
+          "duration_ms": 410.0,
+          "edge": false
+        },
+        {
+          "start_s": 33.875,
+          "end_s": 33.93,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 34.555,
+          "end_s": 34.61,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 34.985,
+          "end_s": 35.045,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 35.125,
+          "end_s": 35.385,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 35.46,
+          "end_s": 35.53,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 36.275,
+          "end_s": 36.375,
+          "duration_ms": 100.0,
+          "edge": false
+        },
+        {
+          "start_s": 37.135,
+          "end_s": 37.385,
+          "duration_ms": 250.0,
+          "edge": false
+        },
+        {
+          "start_s": 37.7,
+          "end_s": 37.75,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 38.55,
+          "end_s": 38.62,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 39.26,
+          "end_s": 39.31,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 39.375,
+          "end_s": 40.065,
+          "duration_ms": 690.0,
+          "edge": false
+        },
+        {
+          "start_s": 40.545,
+          "end_s": 40.64,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 41.145,
+          "end_s": 41.52,
+          "duration_ms": 375.0,
+          "edge": false
+        },
+        {
+          "start_s": 41.91,
+          "end_s": 41.975,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 42.385,
+          "end_s": 42.44,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 43.275,
+          "end_s": 43.95,
+          "duration_ms": 675.0,
+          "edge": false
+        },
+        {
+          "start_s": 44.405,
+          "end_s": 44.65,
+          "duration_ms": 245.0,
+          "edge": false
+        },
+        {
+          "start_s": 45.485,
+          "end_s": 45.54,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 46.25,
+          "end_s": 46.515,
+          "duration_ms": 265.0,
+          "edge": false
+        },
+        {
+          "start_s": 46.59,
+          "end_s": 46.66,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 47.12,
+          "end_s": 47.21,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 47.665,
+          "end_s": 47.74,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 48.07,
+          "end_s": 48.56,
+          "duration_ms": 490.0,
+          "edge": true
+        }
+      ],
+      "sha256": "4618604b436e5e6c3dda352c660d15449558cbb7ed458176754ad38f4aaa0db5",
+      "estimated_speech_s": 34.01,
+      "acoustic_silence_s": 14.55,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": true
+    },
+    "trecho-B-1.wav": {
+      "duration_s": 10.24,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.28,
+          "duration_ms": 280.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.52,
+          "end_s": 0.575,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.52,
+          "end_s": 1.985,
+          "duration_ms": 465.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.59,
+          "end_s": 2.64,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.765,
+          "end_s": 2.83,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.085,
+          "end_s": 3.14,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.285,
+          "end_s": 3.35,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.895,
+          "end_s": 4.965,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.35,
+          "end_s": 5.405,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.58,
+          "end_s": 5.67,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.955,
+          "end_s": 6.365,
+          "duration_ms": 410.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.49,
+          "end_s": 6.55,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.775,
+          "end_s": 7.03,
+          "duration_ms": 255.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.545,
+          "end_s": 7.61,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.64,
+          "end_s": 10.24,
+          "duration_ms": 600.0,
+          "edge": true
+        }
+      ],
+      "sha256": "a9c5e63883e3399b2849644237d3ba8d6e205a36860587b1737ea33ec18f0511",
+      "estimated_speech_s": 7.2,
+      "acoustic_silence_s": 3.04,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 94.85382826399291
+    },
+    "trecho-B-2.wav": {
+      "duration_s": 11.6,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.405,
+          "duration_ms": 405.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.595,
+          "end_s": 0.675,
+          "duration_ms": 80.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.275,
+          "end_s": 1.345,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.985,
+          "end_s": 2.045,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.72,
+          "end_s": 2.79,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.02,
+          "end_s": 3.565,
+          "duration_ms": 545.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.41,
+          "end_s": 4.46,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.8,
+          "end_s": 4.865,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.985,
+          "end_s": 6.245,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.705,
+          "end_s": 6.765,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.455,
+          "end_s": 7.505,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.38,
+          "end_s": 8.43,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.72,
+          "end_s": 8.825,
+          "duration_ms": 105.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.28,
+          "end_s": 9.49,
+          "duration_ms": 210.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.645,
+          "end_s": 9.72,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 10.125,
+          "end_s": 10.2,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 11.115,
+          "end_s": 11.6,
+          "duration_ms": 485.0,
+          "edge": true
+        }
+      ],
+      "sha256": "9a51fba181a20a6b74f7ca6d40d12d748151876ee24fd76f4fe06671c7310e82",
+      "estimated_speech_s": 8.535,
+      "acoustic_silence_s": 3.065,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 113.27347970899427
+    },
+    "trecho-B-3.wav": {
+      "duration_s": 5.64,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.435,
+          "duration_ms": 435.0,
+          "edge": true
+        },
+        {
+          "start_s": 3.245,
+          "end_s": 3.3,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.515,
+          "end_s": 3.57,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.16,
+          "end_s": 4.21,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.35,
+          "end_s": 4.405,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.155,
+          "end_s": 5.64,
+          "duration_ms": 485.0,
+          "edge": true
+        }
+      ],
+      "sha256": "054fa2dc998364cf9f8e4052d48bb5a18ebc535e11384b45e574846b223731f5",
+      "estimated_speech_s": 4.365,
+      "acoustic_silence_s": 1.275,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 63.710148246987956
+    },
+    "trecho-B-4.wav": {
+      "duration_s": 10.68,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.335,
+          "duration_ms": 335.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.5,
+          "end_s": 0.565,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.415,
+          "end_s": 1.63,
+          "duration_ms": 215.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.66,
+          "end_s": 4.07,
+          "duration_ms": 410.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.595,
+          "end_s": 4.65,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.275,
+          "end_s": 5.33,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.705,
+          "end_s": 5.765,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.845,
+          "end_s": 6.105,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.18,
+          "end_s": 6.25,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.995,
+          "end_s": 7.095,
+          "duration_ms": 100.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.855,
+          "end_s": 8.105,
+          "duration_ms": 250.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.42,
+          "end_s": 8.47,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.27,
+          "end_s": 9.34,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.98,
+          "end_s": 10.03,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 10.095,
+          "end_s": 10.68,
+          "duration_ms": 585.0,
+          "edge": true
+        }
+      ],
+      "sha256": "b35ce32832968eb14f7e848cb37d50d07f60f20d5b473f8c5b2aae9a12f09c58",
+      "estimated_speech_s": 7.725,
+      "acoustic_silence_s": 2.955,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 97.39797801099485
+    },
+    "trecho-B-5.wav": {
+      "duration_s": 8.6,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.105,
+          "duration_ms": 105.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.585,
+          "end_s": 0.68,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.185,
+          "end_s": 1.56,
+          "duration_ms": 375.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.95,
+          "end_s": 2.015,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.425,
+          "end_s": 2.48,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.315,
+          "end_s": 3.99,
+          "duration_ms": 675.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.445,
+          "end_s": 4.69,
+          "duration_ms": 245.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.525,
+          "end_s": 5.58,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.29,
+          "end_s": 6.555,
+          "duration_ms": 265.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.63,
+          "end_s": 6.7,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.16,
+          "end_s": 7.25,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.705,
+          "end_s": 7.78,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 8.11,
+          "end_s": 8.6,
+          "duration_ms": 490.0,
+          "edge": true
+        }
+      ],
+      "sha256": "eb6aa99d0db5cb64901db5ec6994296224201fd468f3b4f27f58377b243200b8",
+      "estimated_speech_s": 5.845,
+      "acoustic_silence_s": 2.755,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": false,
+      "generation_s": 69.46505386100034
+    },
+    "B.wav": {
+      "duration_s": 46.76,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.28,
+          "duration_ms": 280.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.52,
+          "end_s": 0.575,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.52,
+          "end_s": 1.985,
+          "duration_ms": 465.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.59,
+          "end_s": 2.64,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.765,
+          "end_s": 2.83,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.085,
+          "end_s": 3.14,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.285,
+          "end_s": 3.35,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.895,
+          "end_s": 4.965,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.35,
+          "end_s": 5.405,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.58,
+          "end_s": 5.67,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.955,
+          "end_s": 6.365,
+          "duration_ms": 410.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.49,
+          "end_s": 6.55,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.775,
+          "end_s": 7.03,
+          "duration_ms": 255.0,
+          "edge": false
+        },
+        {
+          "start_s": 7.545,
+          "end_s": 7.61,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 9.64,
+          "end_s": 10.645,
+          "duration_ms": 1005.0,
+          "edge": false
+        },
+        {
+          "start_s": 10.835,
+          "end_s": 10.915,
+          "duration_ms": 80.0,
+          "edge": false
+        },
+        {
+          "start_s": 11.515,
+          "end_s": 11.585,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 12.225,
+          "end_s": 12.285,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 12.96,
+          "end_s": 13.03,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 13.26,
+          "end_s": 13.805,
+          "duration_ms": 545.0,
+          "edge": false
+        },
+        {
+          "start_s": 14.65,
+          "end_s": 14.7,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 15.04,
+          "end_s": 15.105,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 16.225,
+          "end_s": 16.485,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 16.945,
+          "end_s": 17.005,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 17.695,
+          "end_s": 17.745,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 18.62,
+          "end_s": 18.67,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 18.96,
+          "end_s": 19.065,
+          "duration_ms": 105.0,
+          "edge": false
+        },
+        {
+          "start_s": 19.52,
+          "end_s": 19.73,
+          "duration_ms": 210.0,
+          "edge": false
+        },
+        {
+          "start_s": 19.885,
+          "end_s": 19.96,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 20.365,
+          "end_s": 20.44,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 21.355,
+          "end_s": 22.275,
+          "duration_ms": 920.0,
+          "edge": false
+        },
+        {
+          "start_s": 25.085,
+          "end_s": 25.14,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 25.355,
+          "end_s": 25.41,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 26.0,
+          "end_s": 26.05,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 26.19,
+          "end_s": 26.245,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 26.995,
+          "end_s": 27.815,
+          "duration_ms": 820.0,
+          "edge": false
+        },
+        {
+          "start_s": 27.98,
+          "end_s": 28.045,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 28.895,
+          "end_s": 29.11,
+          "duration_ms": 215.0,
+          "edge": false
+        },
+        {
+          "start_s": 31.14,
+          "end_s": 31.55,
+          "duration_ms": 410.0,
+          "edge": false
+        },
+        {
+          "start_s": 32.075,
+          "end_s": 32.13,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 32.755,
+          "end_s": 32.81,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 33.185,
+          "end_s": 33.245,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 33.325,
+          "end_s": 33.585,
+          "duration_ms": 260.0,
+          "edge": false
+        },
+        {
+          "start_s": 33.66,
+          "end_s": 33.73,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 34.475,
+          "end_s": 34.575,
+          "duration_ms": 100.0,
+          "edge": false
+        },
+        {
+          "start_s": 35.335,
+          "end_s": 35.585,
+          "duration_ms": 250.0,
+          "edge": false
+        },
+        {
+          "start_s": 35.9,
+          "end_s": 35.95,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 36.75,
+          "end_s": 36.82,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 37.46,
+          "end_s": 37.51,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 37.575,
+          "end_s": 38.265,
+          "duration_ms": 690.0,
+          "edge": false
+        },
+        {
+          "start_s": 38.745,
+          "end_s": 38.84,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 39.345,
+          "end_s": 39.72,
+          "duration_ms": 375.0,
+          "edge": false
+        },
+        {
+          "start_s": 40.11,
+          "end_s": 40.175,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 40.585,
+          "end_s": 40.64,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 41.475,
+          "end_s": 42.15,
+          "duration_ms": 675.0,
+          "edge": false
+        },
+        {
+          "start_s": 42.605,
+          "end_s": 42.85,
+          "duration_ms": 245.0,
+          "edge": false
+        },
+        {
+          "start_s": 43.685,
+          "end_s": 43.74,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 44.45,
+          "end_s": 44.715,
+          "duration_ms": 265.0,
+          "edge": false
+        },
+        {
+          "start_s": 44.79,
+          "end_s": 44.86,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 45.32,
+          "end_s": 45.41,
+          "duration_ms": 90.0,
+          "edge": false
+        },
+        {
+          "start_s": 45.865,
+          "end_s": 45.94,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 46.27,
+          "end_s": 46.76,
+          "duration_ms": 490.0,
+          "edge": true
+        }
+      ],
+      "sha256": "557da5d394571a9894abe2072d29c3fc7f4c2c84e980169f139a1311b928a7ba",
+      "estimated_speech_s": 33.67,
+      "acoustic_silence_s": 13.09,
+      "speech_method": "Janelas 5 ms, pico > -42 dBFS; exclui TODAS as janelas abaixo do limiar, inclusive <50 ms. Energia não comprova palavras nem distingue respiração.",
+      "valid_duration": true
+    }
+  },
+  "joins": {
+    "A": {
+      "inserted_silence_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "metrics": {
+        "duration_sec": 48.56,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -4.12,
+        "rms_dbfs": -25.43,
+        "clipped_samples": 0,
+        "sha256": "4618604b436e5e6c3dda352c660d15449558cbb7ed458176754ad38f4aaa0db5"
+      }
+    },
+    "B": {
+      "inserted_silence_ms": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "metrics": {
+        "duration_sec": 46.76,
+        "sample_rate": 24000,
+        "channels": 1,
+        "peak_dbfs": -4.12,
+        "rms_dbfs": -25.21,
+        "clipped_samples": 0,
+        "sha256": "557da5d394571a9894abe2072d29c3fc7f4c2c84e980169f139a1311b928a7ba"
+      }
+    }
+  },
+  "errors": [],
+  "human_review": "Pendente: completude verbal, agrícola/GRÍ, respirações, continuidade e naturalidade. Sem ASR e sem aprovação automática.",
+  "runtime_version": "2.6.0+cpu",
+  "previous_wavs_unchanged": true
+}

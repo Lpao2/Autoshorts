@@ -1,0 +1,5 @@
+{
+  "model": "google/gemma-4-31b-it:free",
+  "error": "HTTP 429",
+  "automatic_retry": false
+}

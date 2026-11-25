@@ -1,0 +1,73 @@
+{
+  "actors": {
+    "animals": 18,
+    "archives_duplicates": 3,
+    "humans": 20,
+    "library": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens-Cozy",
+    "total": 38,
+    "webgl_passed": 38,
+    "js_syntax_passed": 58
+  },
+  "automation_reactivated": false,
+  "branch": "codex/chatterbox-ptbr-v03-cozy",
+  "checked_at": "2026-11-09T10:05:34.367372-03:00",
+  "old_media_preserved": true,
+  "pilot": {
+    "duration": 27.95,
+    "human_review": "PENDING",
+    "path": "/home/lpao/Desktop/maquina-preguica-3d/videos/piloto-ptbr-v03-cozy-20261109/video.mp4",
+    "qa_passed": true,
+    "render_seconds": 56.38995552062988,
+    "resolution": [
+      1080,
+      1920
+    ],
+    "sample_audio": "/home/lpao/Desktop/maquina-preguica-3d/videos/piloto-ptbr-v03-cozy-20261109/testes/amostra-voz-ptbr-v03.wav",
+    "sha256": "881748316912c9953fe3644b9a59c9e5fe759bea417ab91650b992b528f11cf4"
+  },
+  "tts": {
+    "cache_resume_all_segments_reused": true,
+    "cache_resume_segment_count": 9,
+    "checkpoint_dir": "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto",
+    "device": "cpu",
+    "direction_config": "/home/lpao/Documents/ChatGPT/Autoshorts/config/production/tts-ptbr-v03.json",
+    "engine": "chatterbox",
+    "events": 6,
+    "generation_cpu_seconds": 1052.67901782,
+    "generation_seconds": 264.8076396170072,
+    "model": "chatterbox-ptbr-v03",
+    "pauses_ms": {
+      "entre_cenas": 550,
+      "pergunta_exclamacao": 710,
+      "ponto": 620,
+      "virgula": 60
+    },
+    "peak_model_rss_kib": 6900028,
+    "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913"
+  },
+  "uploaded": false,
+  "tests": {
+    "focused_passed": 153,
+    "focused_seconds": 3.62,
+    "lab_and_related_passed": 169,
+    "lab_and_related_seconds": 5.16,
+    "node_boundary_regression_passed": true,
+    "full_suite_passed": 1312,
+    "full_suite_failed": 17,
+    "full_suite_seconds": 123.96,
+    "remaining_external_failures": 16,
+    "external_areas": [
+      "GUI blueprint count (21 vs 20)",
+      "OAuth Playwright test doubles missing evaluate"
+    ],
+    "fixed_test_fixture": "creative_channels context stub now accepts visual_selection keyword",
+    "final_combined_passed": 181,
+    "final_combined_seconds": 5.08
+  },
+  "channels": {
+    "checked": 19,
+    "new_tts": 19,
+    "cozy": 19,
+    "max_context_bytes": 164138
+  }
+}

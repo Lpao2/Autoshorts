@@ -1,0 +1,73 @@
+{
+  "versao": "editorial-premise-lab-v1",
+  "tema": "Por que o snack estufa e o macarrão não?",
+  "selecionada_provisoriamente": "P1",
+  "premissas": [
+    {
+      "id": "P1",
+      "titulo": "O mistério começa no furinho",
+      "proposta": "O mesmo ponto de saída parece produzir um truque: uma massa cresce imediatamente.",
+      "motivo_para_assistir": "Entender um efeito surpreendente que já aparece no primeiro segundo.",
+      "pergunta": "O que acontece logo após a saída para o snack crescer tanto?",
+      "primeiro_quadro": "Close na matriz: porção estreita atravessa um furo e cresce fora dele, com referência fixa de tamanho.",
+      "descobertas": [
+        "A expansão ocorre depois da matriz, não por um furo que aumenta.",
+        "Na extrusão direta desse snack, calor, trabalho mecânico e água criam condições favoráveis.",
+        "A queda de pressão permite vaporização rápida de parte da água e aumento de bolhas.",
+        "Macarrão extrudado em outras condições não tem a mesma expansão imediata."
+      ],
+      "prova_visual": "Acompanhar a MESMA porção antes e depois da matriz; comparação final de amostras, explicitamente não controlada.",
+      "recompensa": "O segredo está nas condições da massa e na queda de pressão à saída — não no tamanho do furo sozinho.",
+      "ressalvas": [
+        "Representação conceitual da extrusão, sem escala real.",
+        "Snacks diretamente expandidos e massas alimentícias são processados em condições diferentes.",
+        "Não inferir vapor/temperatura/pressão numérica a partir da ilustração."
+      ],
+      "estrutura": "resultado → hipótese → causa → replay com nova informação → comparação → resposta"
+    },
+    {
+      "id": "P2",
+      "titulo": "A aposta: qual massa cresce?",
+      "proposta": "Um contraste entre dois alimentos conhecidos transforma a abertura em previsão verificável.",
+      "motivo_para_assistir": "Testar uma intuição: se os dois passam por moldes, por que só um expande na saída?",
+      "pergunta": "O formato do molde, sozinho, determina se a massa cresce?",
+      "primeiro_quadro": "Amostras de snack e macarrão em lados separados; pergunta e escolha rápida ANTES da demonstração.",
+      "descobertas": [
+        "O molde dá uma seção, mas não determina sozinho a expansão.",
+        "No snack diretamente expandido, o processamento altera a massa antes da saída.",
+        "A queda de pressão favorece formação/expansão de vapor e poros.",
+        "Na produção de macarrão, as condições visam conservar o formato na moldagem."
+      ],
+      "prova_visual": "Duas trajetórias explicitamente rotuladas como processos distintos, nunca apresentadas como teste de variável única.",
+      "recompensa": "A mesma palavra “extrusão” pode descrever resultados distintos porque as condições do processo mudam.",
+      "ressalvas": [
+        "Não afirmar “mesma máquina/mesma receita/mesma temperatura”.",
+        "Não generalizar a todos os snacks, massas ou processos.",
+        "Não apresentar comparação esquemática como ensaio experimental."
+      ],
+      "estrutura": "previsão → contraste → explicação → confirmação → resposta"
+    },
+    {
+      "id": "P3",
+      "titulo": "O truque que não é um truque",
+      "proposta": "Investigar um erro de percepção: parece que o bico infla o alimento como uma bexiga.",
+      "motivo_para_assistir": "Desmontar uma interpretação visual enganosa de forma memorável.",
+      "pergunta": "É a abertura que “infla” o snack, ou algo muda na própria massa?",
+      "primeiro_quadro": "Repetição do crescimento com enquadramento que mantém a matriz imóvel no mesmo tamanho.",
+      "descobertas": [
+        "O orifício permanece com dimensão constante.",
+        "Antes da saída a massa está quente e pressurizada no exemplo.",
+        "A expansão ocorre na massa quando a pressão diminui.",
+        "Os poros ajudam a explicar o interior leve da amostra."
+      ],
+      "prova_visual": "Contorno fixo do furo, seção porosa aparecendo na porção, close com o mesmo referencial dimensional.",
+      "recompensa": "O bico molda; a mudança de pressão e o estado da massa explicam a expansão.",
+      "ressalvas": [
+        "Os poros são ilustrações geométricas, não uma simulação físico-química.",
+        "O efeito representa um tipo de snack diretamente expandido.",
+        "Não supor que toda massa expandida o faça da mesma maneira."
+      ],
+      "estrutura": "equívoco inicial → evidência → causa → revisão da hipótese → resposta"
+    }
+  ]
+}

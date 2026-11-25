@@ -1,0 +1,16 @@
+{
+  "winners": {
+    "teste1": {
+      "winner": "Y",
+      "condition": "A: pergunta e resposta isoladas, join_pcm; alvo 710 ms; fronteira real 910 ms",
+      "source": "listening-v01/run-02/teste1-Y.wav"
+    },
+    "teste2": {
+      "winner": "Y",
+      "condition": "B: A engrenagem maior gira mais devagar. mas transmite mais torque.",
+      "source": "listening-v01/run-02/teste2-Y.wav"
+    }
+  },
+  "feedback": "Ambas ainda precisam melhorar; agrícola pronunciada incorretamente; tonicidade correta GRÍ.",
+  "premium": false
+}

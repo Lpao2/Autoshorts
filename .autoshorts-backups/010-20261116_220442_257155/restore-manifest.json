@@ -1,0 +1,12 @@
+{
+  "created": [
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/library_effects_v2.py",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/expanded-direction-v2/executor.js",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/expanded-direction-v2/admission.json",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/expanded-direction-v2/enabled.json"
+  ],
+  "originals": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/recipe_compiler.py": "e46cb6f47a2d270f5839cf18f8dac37ec96b79fb8bd077f5007a6dea50f936dd",
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/library_operations.py": "d53af5bb32ed49b69aa1c051fb20e4fd5a6090ef4d322d40f4f666fc9656ef00"
+  }
+}

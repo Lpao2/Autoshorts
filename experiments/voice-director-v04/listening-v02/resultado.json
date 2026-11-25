@@ -1,0 +1,352 @@
+{
+  "status": "generated_pending_human_listening",
+  "calls": 2,
+  "stress_review": "PENDENTE DE ESCUTA HUMANA",
+  "human_review": "PENDENTE DE ESCUTA HUMANA",
+  "premium": false,
+  "asr_used": false,
+  "original_input": "Um terraco agricola desacelera a agua e permite que parte dela se infiltre.",
+  "input": "Um terraco agrícola desacelera a agua e permite que parte dela se infiltre.",
+  "text_difference": "Somente agricola → agrícola; demais caracteres preservados. Comparação com Y não isola seed; entre novas candidatas varia somente seed.",
+  "params": {
+    "exaggeration": 0.56,
+    "temperature": 0.8,
+    "cfg_weight": 0.45,
+    "repetition_penalty": 1.2,
+    "min_p": 0.05,
+    "top_p": 1.0
+  },
+  "device": "cpu",
+  "threads": 4,
+  "language_id": "pt",
+  "target_gap_ms": 710,
+  "seeds": [
+    43,
+    44
+  ],
+  "metrics": {
+    "amostra-M.wav": {
+      "duration_s": 7.16,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.11,
+          "duration_ms": 110.0,
+          "edge": true
+        },
+        {
+          "start_s": 1.455,
+          "end_s": 1.51,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.57,
+          "end_s": 2.48,
+          "duration_ms": 910.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.16,
+          "end_s": 3.23,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.575,
+          "end_s": 4.65,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.14,
+          "end_s": 5.235,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.355,
+          "end_s": 6.42,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.54,
+          "end_s": 7.16,
+          "duration_ms": 620.0,
+          "edge": true
+        }
+      ],
+      "sha256": "492f3f67cf26c6cd25c0450707257684a6f8e469c461d69c55620d39aa9733a5"
+    },
+    "resposta-43.wav": {
+      "duration_s": 4.8,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.11,
+          "duration_ms": 110.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.915,
+          "end_s": 0.985,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.45,
+          "end_s": 2.525,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.95,
+          "end_s": 3.0,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.09,
+          "end_s": 3.185,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.315,
+          "end_s": 3.37,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.23,
+          "end_s": 4.295,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.41,
+          "end_s": 4.8,
+          "duration_ms": 390.0,
+          "edge": true
+        }
+      ],
+      "sha256": "68c7bf6ad5ee4fae0fecb199473aaa96b72ebb5757a6d3ac41374c81c19dcbbb",
+      "generation_seconds": 57.62330918200314
+    },
+    "amostra-R.wav": {
+      "duration_s": 6.97,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.11,
+          "duration_ms": 110.0,
+          "edge": true
+        },
+        {
+          "start_s": 1.455,
+          "end_s": 1.51,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.57,
+          "end_s": 2.28,
+          "duration_ms": 710.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.085,
+          "end_s": 3.155,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.62,
+          "end_s": 4.695,
+          "duration_ms": 75.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.12,
+          "end_s": 5.17,
+          "duration_ms": 50.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.26,
+          "end_s": 5.355,
+          "duration_ms": 95.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.485,
+          "end_s": 5.54,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.4,
+          "end_s": 6.465,
+          "duration_ms": 65.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.58,
+          "end_s": 6.97,
+          "duration_ms": 390.0,
+          "edge": true
+        }
+      ],
+      "sha256": "f386536a2d0f58fbdc300f40c0ea48add25b8b7695724cb6f55c64b1d7f96ebd",
+      "question_answer_boundary": {
+        "natural_ms": 580.0,
+        "inserted_ms": 130.0,
+        "total_ms": 710
+      }
+    },
+    "resposta-44.wav": {
+      "duration_s": 5.44,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.43,
+          "duration_ms": 430.0,
+          "edge": true
+        },
+        {
+          "start_s": 0.91,
+          "end_s": 0.97,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.31,
+          "end_s": 1.39,
+          "duration_ms": 80.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.955,
+          "end_s": 3.01,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.53,
+          "end_s": 3.6,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.685,
+          "end_s": 4.77,
+          "duration_ms": 85.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.895,
+          "end_s": 5.44,
+          "duration_ms": 545.0,
+          "edge": true
+        }
+      ],
+      "sha256": "3281ab02adcfc1acc371587784132bfa4d01b6dc3f6ca74e9de74c9323f4954d",
+      "generation_seconds": 60.76206421198731
+    },
+    "amostra-K.wav": {
+      "duration_s": 7.48,
+      "sample_rate": 24000,
+      "threshold_dbfs": -42,
+      "window_ms": 5,
+      "minimum_pause_ms": 50,
+      "pauses": [
+        {
+          "start_s": 0.0,
+          "end_s": 0.11,
+          "duration_ms": 110.0,
+          "edge": true
+        },
+        {
+          "start_s": 1.455,
+          "end_s": 1.51,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 1.57,
+          "end_s": 2.47,
+          "duration_ms": 900.0,
+          "edge": false
+        },
+        {
+          "start_s": 2.95,
+          "end_s": 3.01,
+          "duration_ms": 60.0,
+          "edge": false
+        },
+        {
+          "start_s": 3.35,
+          "end_s": 3.43,
+          "duration_ms": 80.0,
+          "edge": false
+        },
+        {
+          "start_s": 4.995,
+          "end_s": 5.05,
+          "duration_ms": 55.0,
+          "edge": false
+        },
+        {
+          "start_s": 5.57,
+          "end_s": 5.64,
+          "duration_ms": 70.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.725,
+          "end_s": 6.81,
+          "duration_ms": 85.0,
+          "edge": false
+        },
+        {
+          "start_s": 6.935,
+          "end_s": 7.48,
+          "duration_ms": 545.0,
+          "edge": true
+        }
+      ],
+      "sha256": "53267337bbfa80370c312bb761bd7a7cfd6ae7abe349582a568b948cfefecbda",
+      "question_answer_boundary": {
+        "natural_ms": 900.0,
+        "inserted_ms": 0,
+        "total_ms": 900.0
+      }
+    }
+  },
+  "errors": [],
+  "resources_sha256": {
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/ve.pt": "4b16d836bc598509860f6fa068165a8bb5e9ac84f05582dfcf278a5a372879f1",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/t3_pt_br.safetensors": "074aaf65255eb9cb960288f7cc72e09d3b5008f6e0b14868c0d4e5b0bd7cbb6c",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/s3gen.pt": "f7abce4b196dae2d08d9296cbebc6521b046079577643b42a19a03499d08721e",
+    "/home/lpao/tts-ptbr-lab-v021/modelos/chatterbox-ptbr-pronto/grapheme_mtl_merged_expanded_v1.json": "69632f47220a788a52ce2661d096453c5655e9bf25289d89a8d832c46ee07dbf",
+    "/home/lpao/tts-lab/referencias/engenharia-alex-sintetica-v1.wav": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e"
+  },
+  "runtime_version": "2.6.0+cpu"
+}

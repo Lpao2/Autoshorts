@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-16",
+  "current_channel": "voo-por-dentro",
+  "state": "PRODUCING",
+  "episode": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-5ff31ea55e56ce9bbba2f727",
+  "topic": "Como o leme controla a guinada?",
+  "voice_cache_count": 11,
+  "journals": {
+    "eureca-rapida": "FAILED",
+    "energia-em-giro": "FAILED",
+    "voo-por-dentro": "PRODUCING",
+    "motor-aberto": "BACKLOG",
+    "lente-aberta": "NEEDS_RECONCILIATION",
+    "grana-clara": "BACKLOG"
+  }
+}

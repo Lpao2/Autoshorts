@@ -1,0 +1,165 @@
+{
+  "status": "OK",
+  "post_attempts": 1,
+  "policy_unchanged": true,
+  "ledger": [
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-A",
+      "state": "RESERVED",
+      "reserved_micro_usd": 730966,
+      "actual_micro_usd": null
+    },
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-D",
+      "state": "SETTLED",
+      "reserved_micro_usd": 316313,
+      "actual_micro_usd": 8709
+    },
+    {
+      "call_id": "c17f20-bimetal-editorial-v1-B",
+      "state": "SETTLED",
+      "reserved_micro_usd": 64580,
+      "actual_micro_usd": 3329
+    }
+  ],
+  "model": "openai-gpt-6-luna",
+  "max_output": 128000,
+  "limit_source": "catalogo",
+  "pricing": {
+    "input": "0.1",
+    "output": "0.5"
+  },
+  "estimated_reservation_micro_usd": 64580,
+  "balances_before": {
+    "USD": "0.16",
+    "DIEM": "0",
+    "BUNDLED_CREDITS": "4.22737511"
+  },
+  "available_after_pending_micro_usd": 3656409,
+  "elapsed_seconds": 65.45,
+  "finish_reason": "stop",
+  "raw_output": "{\"capa\":\"Ferro de passar estilizado e uma lâmina bimetálica curvada, abrindo um contato. Texto: A LÂMINA QUE DESLIGA\",\"cenas\":[{\"acao\":\"Cozy observa a camisa amassada enquanto o ferro estilizado entra em quadro; a imagem congela antes de tocar o tecido.\",\"camera\":\"Plano médio da oficina, com aproximação rápida até o ferro e a camisa.\",\"fatos\":[],\"mostra\":\"Cozy pequeno ao lado de uma camisa amassada e de um ferro de passar 3D.\",\"plano\":\"gancho_camisa_ferro\",\"texto\":\"A camisa está amassada, e o ferro precisa aquecer. Como ele para antes de esquentar demais?\"},{\"acao\":\"Uma seta luminosa percorre o circuito fechado e a resistência fica avermelhada, indicando que aquece.\",\"camera\":\"Corte para um esquema ampliado; aproximação no contato fechado e na resistência.\",\"fatos\":[],\"mostra\":\"Maquete conceitual em corte, com contatos encostados, circuito simples e resistência destacada.\",\"plano\":\"circuito_fechado\",\"texto\":\"Nesta maquete, contatos encostados deixam a corrente elétrica passar pela resistência, a peça que produz o aquecimento.\"},{\"acao\":\"As duas tiras se separam visualmente e depois se unem, formando uma única lâmina.\",\"camera\":\"Vista de cima, com breve afastamento para mostrar a peça inteira.\",\"fatos\":[1],\"mostra\":\"Lâmina composta por duas tiras de metais diferentes, destacadas em cores distintas.\",\"plano\":\"duas_tiras_unidas\",\"texto\":\"O controle usa uma lâmina bimetálica: duas tiras de metais diferentes, unidas.\"},{\"acao\":\"As duas tiras se alongam com o aquecimento, uma mais que a outra; unidas, passam a curvar-se.\",\"camera\":\"Macro lateral, acompanhando o alongamento e a curvatura.\",\"fatos\":[1],\"mostra\":\"Lâmina bimetálica em corte, com setas de expansão de comprimentos diferentes.\",\"plano\":\"expansao_diferente\",\"texto\":\"Com o calor, uma tira se expande mais que a outra. Como estão unidas, essa diferença faz a lâmina se curvar.\"},{\"acao\":\"A lâmina curva sem derreter, mantendo uma ponta presa enquanto a outra se afasta do contato.\",\"camera\":\"Close lateral na ponta fixa e no espaço que surge junto ao contato.\",\"fatos\":[4,5],\"mostra\":\"Lâmina presa por uma extremidade, com a outra ponta próxima de um contato elétrico.\",\"plano\":\"ponta_abre_contato\",\"texto\":\"Ela não derrete: muda de forma. Presa por uma ponta, a outra se afasta do contato.\"},{\"acao\":\"Quando a ponta se afasta, a seta de corrente para e o brilho da resistência diminui.\",\"camera\":\"Acompanha a seta até a abertura; corte para a resistência perdendo o brilho.\",\"fatos\":[4],\"mostra\":\"Contato separado interrompendo o caminho elétrico da maquete; resistência ao lado.\",\"plano\":\"corrente_interrompida\",\"texto\":\"Ao separar os contatos, a lâmina abre o caminho elétrico. A corrente para, e a resistência deixa de aquecer.\"},{\"acao\":\"O brilho da lâmina diminui e ela começa a retornar à posição inicial.\",\"camera\":\"Plano próximo, recuando levemente para revelar o conjunto enquanto esfria.\",\"fatos\":[],\"mostra\":\"Maquete com lâmina curvada; o brilho visual do aquecimento desaparece gradualmente.\",\"plano\":\"lamina_esfriando\",\"texto\":\"Mas o ferro esfria. A lâmina também perde calor e vai voltando à posição inicial.\"},{\"acao\":\"A lâmina retorna até encostar no contato; a seta de corrente reaparece e a resistência volta a brilhar.\",\"camera\":\"Close no reencontro dos contatos, seguido de um pequeno recuo para mostrar o circuito.\",\"fatos\":[1],\"mostra\":\"Ponta da lâmina junto ao contato e circuito conceitual completo.\",\"plano\":\"contato_refechado\",\"texto\":\"No modelo, quando volta, os contatos se encostam outra vez. A corrente passa, e o aquecimento recomeça.\"},{\"acao\":\"A animação alterna entre a lâmina curvada com contato aberto e a lâmina retornada com contato fechado.\",\"camera\":\"Enquadramento dividido em duas etapas, seguido por um ciclo visual contínuo.\",\"fatos\":[1,4],\"mostra\":\"As duas posições da lâmina e o circuito alternando entre aberto e fechado.\",\"plano\":\"ciclo_completo\",\"texto\":\"Esse ciclo responde à temperatura: aquece, curva, abre; esfria, retorna, fecha. É assim que a lâmina controla o liga e desliga.\"},{\"acao\":\"A maquete se afasta e o ferro estilizado aparece ao lado da lâmina, que abre e fecha o contato uma última vez.\",\"camera\":\"Zoom out suave, encerrando no conjunto completo.\",\"fatos\":[1],\"mostra\":\"Ferro estilizado ao lado da maquete bimetálica, sem detalhes de reparo ou ligação à rede elétrica.\",\"plano\":\"resposta_visual\",\"texto\":\"A resposta é a lâmina: a mudança de temperatura a move, e ela abre ou fecha o circuito.\"}],\"titulo\":\"Como um ferro controla o aquecimento?\"}",
+  "usage": {
+    "prompt_tokens": 1247,
+    "completion_tokens": 6345,
+    "total_tokens": 7592
+  },
+  "actual_micro_usd": 3329,
+  "answer": {
+    "data": {
+      "capa": "Ferro de passar estilizado e uma lâmina bimetálica curvada, abrindo um contato. Texto: A LÂMINA QUE DESLIGA",
+      "cenas": [
+        {
+          "acao": "Cozy observa a camisa amassada enquanto o ferro estilizado entra em quadro; a imagem congela antes de tocar o tecido.",
+          "camera": "Plano médio da oficina, com aproximação rápida até o ferro e a camisa.",
+          "fatos": [],
+          "mostra": "Cozy pequeno ao lado de uma camisa amassada e de um ferro de passar 3D.",
+          "plano": "gancho_camisa_ferro",
+          "texto": "A camisa está amassada, e o ferro precisa aquecer. Como ele para antes de esquentar demais?"
+        },
+        {
+          "acao": "Uma seta luminosa percorre o circuito fechado e a resistência fica avermelhada, indicando que aquece.",
+          "camera": "Corte para um esquema ampliado; aproximação no contato fechado e na resistência.",
+          "fatos": [],
+          "mostra": "Maquete conceitual em corte, com contatos encostados, circuito simples e resistência destacada.",
+          "plano": "circuito_fechado",
+          "texto": "Nesta maquete, contatos encostados deixam a corrente elétrica passar pela resistência, a peça que produz o aquecimento."
+        },
+        {
+          "acao": "As duas tiras se separam visualmente e depois se unem, formando uma única lâmina.",
+          "camera": "Vista de cima, com breve afastamento para mostrar a peça inteira.",
+          "fatos": [
+            1
+          ],
+          "mostra": "Lâmina composta por duas tiras de metais diferentes, destacadas em cores distintas.",
+          "plano": "duas_tiras_unidas",
+          "texto": "O controle usa uma lâmina bimetálica: duas tiras de metais diferentes, unidas."
+        },
+        {
+          "acao": "As duas tiras se alongam com o aquecimento, uma mais que a outra; unidas, passam a curvar-se.",
+          "camera": "Macro lateral, acompanhando o alongamento e a curvatura.",
+          "fatos": [
+            1
+          ],
+          "mostra": "Lâmina bimetálica em corte, com setas de expansão de comprimentos diferentes.",
+          "plano": "expansao_diferente",
+          "texto": "Com o calor, uma tira se expande mais que a outra. Como estão unidas, essa diferença faz a lâmina se curvar."
+        },
+        {
+          "acao": "A lâmina curva sem derreter, mantendo uma ponta presa enquanto a outra se afasta do contato.",
+          "camera": "Close lateral na ponta fixa e no espaço que surge junto ao contato.",
+          "fatos": [
+            4,
+            5
+          ],
+          "mostra": "Lâmina presa por uma extremidade, com a outra ponta próxima de um contato elétrico.",
+          "plano": "ponta_abre_contato",
+          "texto": "Ela não derrete: muda de forma. Presa por uma ponta, a outra se afasta do contato."
+        },
+        {
+          "acao": "Quando a ponta se afasta, a seta de corrente para e o brilho da resistência diminui.",
+          "camera": "Acompanha a seta até a abertura; corte para a resistência perdendo o brilho.",
+          "fatos": [
+            4
+          ],
+          "mostra": "Contato separado interrompendo o caminho elétrico da maquete; resistência ao lado.",
+          "plano": "corrente_interrompida",
+          "texto": "Ao separar os contatos, a lâmina abre o caminho elétrico. A corrente para, e a resistência deixa de aquecer."
+        },
+        {
+          "acao": "O brilho da lâmina diminui e ela começa a retornar à posição inicial.",
+          "camera": "Plano próximo, recuando levemente para revelar o conjunto enquanto esfria.",
+          "fatos": [],
+          "mostra": "Maquete com lâmina curvada; o brilho visual do aquecimento desaparece gradualmente.",
+          "plano": "lamina_esfriando",
+          "texto": "Mas o ferro esfria. A lâmina também perde calor e vai voltando à posição inicial."
+        },
+        {
+          "acao": "A lâmina retorna até encostar no contato; a seta de corrente reaparece e a resistência volta a brilhar.",
+          "camera": "Close no reencontro dos contatos, seguido de um pequeno recuo para mostrar o circuito.",
+          "fatos": [
+            1
+          ],
+          "mostra": "Ponta da lâmina junto ao contato e circuito conceitual completo.",
+          "plano": "contato_refechado",
+          "texto": "No modelo, quando volta, os contatos se encostam outra vez. A corrente passa, e o aquecimento recomeça."
+        },
+        {
+          "acao": "A animação alterna entre a lâmina curvada com contato aberto e a lâmina retornada com contato fechado.",
+          "camera": "Enquadramento dividido em duas etapas, seguido por um ciclo visual contínuo.",
+          "fatos": [
+            1,
+            4
+          ],
+          "mostra": "As duas posições da lâmina e o circuito alternando entre aberto e fechado.",
+          "plano": "ciclo_completo",
+          "texto": "Esse ciclo responde à temperatura: aquece, curva, abre; esfria, retorna, fecha. É assim que a lâmina controla o liga e desliga."
+        },
+        {
+          "acao": "A maquete se afasta e o ferro estilizado aparece ao lado da lâmina, que abre e fecha o contato uma última vez.",
+          "camera": "Zoom out suave, encerrando no conjunto completo.",
+          "fatos": [
+            1
+          ],
+          "mostra": "Ferro estilizado ao lado da maquete bimetálica, sem detalhes de reparo ou ligação à rede elétrica.",
+          "plano": "resposta_visual",
+          "texto": "A resposta é a lâmina: a mudança de temperatura a move, e ela abre ou fecha o circuito."
+        }
+      ],
+      "titulo": "Como um ferro controla o aquecimento?"
+    },
+    "model": "openai-gpt-6-luna",
+    "provider_id": "resp_0b74878a61446250016afa323a083487d2a09c44039c3270c6",
+    "prompt_tokens": 1247,
+    "completion_tokens": 6345,
+    "cost_micro_usd": 3329,
+    "reserved_micro_usd": 64580,
+    "payload_sha256": "f35a12ffacdc8f5bc3143a5e1bb98fa6ab8cea3828e29ff390d2a7697ab50e92"
+  },
+  "metrics": {
+    "palavras": 172,
+    "cenas": 10,
+    "duracao_estimada_s_148ppm": 69.7,
+    "avisos": []
+  }
+}

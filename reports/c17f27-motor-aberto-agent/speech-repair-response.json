@@ -1,0 +1,17 @@
+{
+  "id": "gen-1794863508-fbWQzaPRt3cCiQ07IdMD",
+  "model": "baidu/ernie-5.5-flash-preview:free",
+  "provider": "Baidu",
+  "finish_reason": "stop",
+  "content": "{\"id\": \"c9\", \"text\": \"Se a estrada vira à esquerda ou à direita, o mecanismo responde do mesmo modo, apenas invertendo qual lado gira mais rápido. Sem exigir que o piloto faça nada além de girar o volante.\"}",
+  "usage": {
+    "prompt_tokens": 275,
+    "completion_tokens": 940,
+    "total_tokens": 1215,
+    "cost": 0
+  },
+  "cost_confirmed_zero": true,
+  "events": 7,
+  "elapsed_seconds": 3.12,
+  "requested_model": "baidu/ernie-5.5-flash-preview:free"
+}

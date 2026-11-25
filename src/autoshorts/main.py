@@ -43,6 +43,17 @@ def create_parser() -> argparse.ArgumentParser:
 
 
 def main() -> int:
+    if sys.argv[1:2] == ["editorial-local"]:
+        from autoshorts.local_editorial import main as local_editorial
+        return local_editorial(sys.argv[2:])
+    if sys.argv[1:2] == ["canais"]:
+        from autoshorts.creative_channels import main as channels_main
+        channels_main(sys.argv[2:])
+        return 0
+    if sys.argv[1:2] == ["criar"]:
+        from autoshorts.creative_episode import main as create_episode
+
+        return create_episode(sys.argv[2:])
     parser = create_parser()
     arguments = parser.parse_args()
 

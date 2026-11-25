@@ -1,0 +1,13 @@
+{
+  "mapping": {
+    "X": "referencia.wav",
+    "Y": "refinada.wav"
+  },
+  "method": "Permutação aleatória com SystemRandom, uma vez; fixa nos arquivos. Papéis e durações ocultos na interface.",
+  "source_stage10": {
+    "label": "Y",
+    "file": "listening-v03/A.wav",
+    "sha256": "4618604b436e5e6c3dda352c660d15449558cbb7ed458176754ad38f4aaa0db5"
+  },
+  "approved": null
+}

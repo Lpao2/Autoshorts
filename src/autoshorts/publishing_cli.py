@@ -33,6 +33,11 @@ def create_parser() -> argparse.ArgumentParser:
     parser.add_argument("--config", type=Path, default=default_automation_config_path())
     parser.add_argument("--state-db", type=Path, default=default_state_db_path())
     commands = parser.add_subparsers(dest="command", required=True)
+    from autoshorts.branding_package import add_commands
+
+    add_commands(commands)
+    rollout = commands.add_parser("branding-rollout", add_help=False)
+    rollout.add_argument("rollout_args", nargs=argparse.REMAINDER)
     commands.add_parser("audit")
     commands.add_parser("list-identities")
     commands.add_parser("list-channels")
@@ -114,8 +119,19 @@ def create_parser() -> argparse.ArgumentParser:
 
 
 def main(argv: list[str] | None = None) -> int:
+    raw = list(argv) if argv is not None else sys.argv[1:]
+    if raw[:1] == ["branding-rollout"]:
+        from autoshorts.branding_rollout import main as rollout_main
+        return rollout_main(raw[1:])
     arguments = create_parser().parse_args(argv)
     try:
+        if arguments.command in {
+            "branding-package-validate",
+            "branding-package-dry-run",
+        }:
+            from autoshorts.branding_package import run_cli
+
+            return run_cli(arguments)
         config = AutomationStore(arguments.config).load()
         with StateStore(arguments.state_db) as state:
             return _run(arguments, config, state)
@@ -161,9 +177,7 @@ def _run(arguments, config, state: StateStore) -> int:
         print(f"publications={len(state.publications())}")
         return 0
     if command == "oauth-connect":
-        service = YouTubeConnectionService(
-            config, state, FilesystemCredentialStore()
-        )
+        service = YouTubeConnectionService(config, state, FilesystemCredentialStore())
         pending = service.begin_connection(arguments.channel)
         binding = service.confirm_expected_connection(
             pending, arguments.expected_youtube_channel_id
@@ -182,17 +196,12 @@ def _run(arguments, config, state: StateStore) -> int:
             f"planned={result.planned} mapped={result.planned} "
             f"created={result.created} reused={result.reused}"
         )
-        print(
-            "missing_channel_id="
-            + (", ".join(result.missing_channel_id) or "NONE")
-        )
+        print("missing_channel_id=" + (", ".join(result.missing_channel_id) or "NONE"))
         return 0
     if command == "oauth-connect-missing":
         identities = frozenset(arguments.identity)
         items = oauth_queue(config, state, identities)
-        service = YouTubeConnectionService(
-            config, state, FilesystemCredentialStore()
-        )
+        service = YouTubeConnectionService(config, state, FilesystemCredentialStore())
         ready, skipped, mismatches = run_guided_oauth(service, items)
         current = oauth_queue(config, state, identities)
         missing = sum(item.status != "READY" for item in current)
@@ -240,9 +249,7 @@ def _run(arguments, config, state: StateStore) -> int:
         "branding-watermark",
         "branding-banner",
     }:
-        service = YouTubeBrandingService(
-            config, state, FilesystemCredentialStore()
-        )
+        service = YouTubeBrandingService(config, state, FilesystemCredentialStore())
         if command == "branding-banner":
             if not arguments.confirm_banner:
                 raise ValueError("Remote banner requires --confirm-banner.")

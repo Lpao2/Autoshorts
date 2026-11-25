@@ -1,0 +1,116 @@
+[
+  {
+    "channel": "engenharia-em-3d",
+    "context_bytes": 130136,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyEngenheiroMecanicoV1"
+  },
+  {
+    "channel": "lente-aberta",
+    "context_bytes": 149493,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyEspecialistaOpticaV1"
+  },
+  {
+    "channel": "voo-por-dentro",
+    "context_bytes": 154100,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyPilotoAeronauticoV1"
+  },
+  {
+    "channel": "campo-em-camadas",
+    "context_bytes": 152416,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyAgricultorV1"
+  },
+  {
+    "channel": "colheita-3d",
+    "context_bytes": 155059,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyAgricultorV1"
+  },
+  {
+    "channel": "casa-em-corte",
+    "context_bytes": 158449,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyEngenheiraCivilV1"
+  },
+  {
+    "channel": "estrutura-viva",
+    "context_bytes": 157313,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyProfissionalConstrucaoV1"
+  },
+  {
+    "channel": "canos-e-fluxos",
+    "context_bytes": 164138,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyEngenheiraCivilV1"
+  },
+  {
+    "channel": "cidade-por-dentro",
+    "context_bytes": 161670,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyEngenheiraCivilV1"
+  },
+  {
+    "channel": "do-fundo-da-terra",
+    "context_bytes": 161577,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyGeologaV1"
+  },
+  {
+    "channel": "biomecanica-em-foco",
+    "context_bytes": 162608,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyPesquisadoraBiomecanicaV1"
+  },
+  {
+    "channel": "prato-limpo",
+    "context_bytes": 157834,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyTecnicoAlimentosV1"
+  },
+  {
+    "channel": "cronosfera",
+    "context_bytes": 156794,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyRelojoeiraInventoraV1"
+  },
+  {
+    "channel": "fabrica-aberta",
+    "context_bytes": 152628,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyOperadoraIndustrialV1"
+  },
+  {
+    "channel": "fabrica-em-movimento",
+    "context_bytes": 160778,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyOperadoraIndustrialV1"
+  },
+  {
+    "channel": "motor-aberto",
+    "context_bytes": 153221,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyMecanicaManutencaoV1"
+  },
+  {
+    "channel": "energia-em-giro",
+    "context_bytes": 155153,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyEngenheiroMecanicoV1"
+  },
+  {
+    "channel": "grana-clara",
+    "context_bytes": 146804,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyApresentadorCuriosoV1"
+  },
+  {
+    "channel": "eureca-rapida",
+    "context_bytes": 145892,
+    "model": "chatterbox-ptbr-v03",
+    "actor": "K.MPCozyApresentadoraCuriosaV1"
+  }
+]

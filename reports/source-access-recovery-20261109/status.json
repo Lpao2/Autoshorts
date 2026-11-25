@@ -1,0 +1,14 @@
+{
+  "session_identity": "google-d",
+  "session_verified": true,
+  "manual_challenge_encountered": false,
+  "source_ids_verified": [
+    "6VesSgJGsYc",
+    "q-2PrOKHD9o"
+  ],
+  "credential_storage": "private Netscape cookie jar, mode0600; no cookie values in reports",
+  "oauth_modified": false,
+  "worker": "autoshorts-source-recovery-20261109.service",
+  "main_collector": "left running; source TRANSCRIBING, reload only at idle; no administrative restart authority confirmed",
+  "motor_timer_active": true
+}

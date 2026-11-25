@@ -1,0 +1,9 @@
+{
+  "archived": "/home/lpao/.local/state/autoshorts/original-cycle/archives/circuit-resolved-library-identifiers-1794868107920650683.json",
+  "resolved": [
+    "eureca-rapida",
+    "energia-em-giro"
+  ],
+  "remaining_provider_failure": "lente-aberta/review: uncertain transport; no replay",
+  "native_slot_guard": "reports/c17f28-recovery-hardware-guard.json"
+}

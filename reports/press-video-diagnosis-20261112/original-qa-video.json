@@ -1,0 +1,68 @@
+{
+  "educational_duration": {
+    "version": 1,
+    "complexity": "simples",
+    "target_seconds": [
+      60,
+      90
+    ],
+    "rationale": "Três relações visíveis: abrir espaço, apoiar e alinhar o disco, fechar e reabrir a ferramenta. Gravação e acionamento ficam fora da representação.",
+    "actual_seconds": 67.743,
+    "within_target": true,
+    "warning": null
+  },
+  "schema_version": 1,
+  "passed": true,
+  "checks": {
+    "visual_review_current": true,
+    "guided_assembly": true,
+    "dense_visual_layout": true,
+    "vertical_1080x1920": true,
+    "video_and_audio": true,
+    "duration_matches_timeline": true,
+    "shorts_duration": true,
+    "all_script_phrases": true,
+    "all_chatterbox": true,
+    "speech_content": true,
+    "speech_fidelity": true,
+    "cache_integrity": true,
+    "speech_qa_current": true,
+    "spoken_channel_closing": true,
+    "visible_follow_card": true,
+    "timeline_words": true,
+    "timeline_text": true,
+    "speech_present_in_final_mix": true,
+    "cover_present": true,
+    "music_mixed": true,
+    "effects_mixed": true,
+    "mix_duration": true,
+    "effects_registered": true,
+    "full_decode": true,
+    "no_black_gaps": true,
+    "audible_audio": true,
+    "not_clipping": true
+  },
+  "duration": 67.743,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "codecs": [
+    "h264",
+    "aac"
+  ],
+  "black_spans": [],
+  "mean_volume_db": -21.9,
+  "max_volume_db": -6.3,
+  "sha256": "1661adde5cb4841fcdef39d6b25fa98357a6036a193eb690d667177e61c28964",
+  "elapsed_seconds": 6.9552388609954505,
+  "speech_quality_status": "APPROVED",
+  "speech_warnings": [],
+  "visual_warnings": [],
+  "mixed_speech_warnings": [],
+  "notes": [
+    "ASR fornece evidência probabilística de cobertura e tempos.",
+    "Música e efeitos são conferidos pelos registros do mix."
+  ],
+  "quality_status": "APPROVED"
+}

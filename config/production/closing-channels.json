@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "channels": {
+    "61a07986-cb2e-591b-b328-3cab1a5139cc": {
+      "slug": "grana-clara",
+      "name": "Grana Clara",
+      "themes": {
+        "pt": "máquinas e sistemas financeiros"
+      }
+    },
+    "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb": {
+      "slug": "eureca-rapida",
+      "name": "Eureca Rápida",
+      "themes": {
+        "pt": "mecanismos dos objetos cotidianos"
+      }
+    },
+    "f748a254-9340-5ce1-8d6f-6a40abd632a2": {
+      "slug": "lente-aberta",
+      "name": "Lente Aberta",
+      "themes": {
+        "pt": "óptica e instrumentos científicos"
+      }
+    },
+    "6e1e6173-bd7b-59a3-bf34-496f201844a6": {
+      "slug": "motor-aberto",
+      "name": "Motor Aberto",
+      "themes": {
+        "pt": "motores e transmissões"
+      }
+    },
+    "8da4d031-8e02-5c10-a725-381290b6b16a": {
+      "slug": "energia-em-giro",
+      "name": "Energia em Giro",
+      "themes": {
+        "pt": "produção e transformação de energia"
+      }
+    },
+    "6b731389-e4fc-5751-a4b8-6031a2e91878": {
+      "slug": "voo-por-dentro",
+      "name": "Voo por Dentro",
+      "themes": {
+        "pt": "engenharia aeronáutica"
+      }
+    },
+    "bcaf93e9-2581-5110-a477-07b4f6c22b11": {
+      "slug": "casa-em-corte",
+      "name": "Casa em Corte",
+      "themes": {
+        "pt": "construção e funcionamento das casas"
+      }
+    },
+    "d67bbadd-70d0-59ef-ad44-dace633f1d99": {
+      "slug": "campo-em-camadas",
+      "name": "Campo em Camadas",
+      "themes": {
+        "pt": "agricultura e funcionamento do campo"
+      }
+    },
+    "47ba89eb-6a64-5a04-874c-404b74f1b7b2": {
+      "slug": "fabrica-aberta",
+      "name": "Fábrica Aberta",
+      "themes": {
+        "pt": "máquinas e processos industriais"
+      }
+    },
+    "78743dc6-1d4a-5633-858d-98b5402f35d7": {
+      "slug": "colheita-3d",
+      "name": "Colheita 3D",
+      "themes": {
+        "pt": "colheitas e plantações"
+      }
+    },
+    "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0": {
+      "slug": "prato-limpo",
+      "name": "Prato Limpo",
+      "themes": {
+        "pt": "engenharia de produção alimentícia"
+      }
+    },
+    "082c8ade-a454-5818-a986-cfaf0734bf13": {
+      "slug": "do-fundo-da-terra",
+      "name": "Do Fundo da Terra",
+      "themes": {
+        "pt": "mineração e geologia"
+      }
+    },
+    "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91": {
+      "slug": "estrutura-viva",
+      "name": "Estrutura Viva",
+      "themes": {
+        "pt": "engenharia civil e estruturas"
+      }
+    },
+    "dbe07196-ee08-5f21-ba55-54912b12a32e": {
+      "slug": "canos-e-fluxos",
+      "name": "Canos e Fluxos",
+      "themes": {
+        "pt": "hidráulica e circulação de fluidos"
+      }
+    },
+    "cd5b8926-7f43-5477-901c-ce538e964a71": {
+      "slug": "cidade-por-dentro",
+      "name": "Cidade por Dentro",
+      "themes": {
+        "pt": "infraestrutura urbana"
+      }
+    },
+    "29a3bbf5-e958-5913-bb1c-111080a0638b": {
+      "slug": "cronosfera",
+      "name": "Cronosfera",
+      "themes": {
+        "pt": "máquinas e invenções históricas"
+      }
+    },
+    "c54d4cd9-7c5a-503a-ac06-eb2b018a776d": {
+      "slug": "fabrica-em-movimento",
+      "name": "Fábrica em Movimento",
+      "themes": {
+        "pt": "automação e linhas de montagem"
+      }
+    },
+    "2db803c6-840a-5604-ab7e-a37c1e08bcf1": {
+      "slug": "biomecanica-em-foco",
+      "name": "Biomecânica em Foco",
+      "themes": {
+        "pt": "mecânica do corpo humano"
+      }
+    },
+    "45e8c122-7235-5822-ac9e-dd22b730a1fb": {
+      "slug": "tropa-pixel",
+      "name": "Tropa Pixel",
+      "themes": {
+        "pt": "mecanismos e construções voxel"
+      }
+    },
+    "80ccd65e-05e3-5b4d-b9af-52978a32d1d8": {
+      "slug": "engenharia-em-3d",
+      "name": "Engenharia em 3D",
+      "themes": {
+        "pt": "engenharia e funcionamento das máquinas"
+      }
+    }
+  }
+}

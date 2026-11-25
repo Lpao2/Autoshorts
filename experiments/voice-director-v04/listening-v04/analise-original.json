@@ -1,0 +1,1088 @@
+{
+  "asr_calls": 1,
+  "tts_calls": 0,
+  "model": "/home/lpao/.cache/huggingface/hub/models--Systran--faster-whisper-small/snapshots/536b0662742c02347bc0e980a01041f333bce120",
+  "words": [
+    {
+      "word": " Olha",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.4283721446990967
+    },
+    {
+      "word": " para",
+      "start": 0.26,
+      "end": 0.48,
+      "probability": 0.9834422469139099
+    },
+    {
+      "word": " esta",
+      "start": 0.48,
+      "end": 0.68,
+      "probability": 0.7726143598556519
+    },
+    {
+      "word": " encosta.",
+      "start": 0.68,
+      "end": 1.1,
+      "probability": 0.9956965744495392
+    },
+    {
+      "word": " Quando",
+      "start": 1.64,
+      "end": 1.82,
+      "probability": 0.9928714632987976
+    },
+    {
+      "word": " a",
+      "start": 1.82,
+      "end": 1.96,
+      "probability": 0.9953561425209045
+    },
+    {
+      "word": " chuva",
+      "start": 1.96,
+      "end": 2.14,
+      "probability": 0.9959434568881989
+    },
+    {
+      "word": " fica",
+      "start": 2.14,
+      "end": 2.36,
+      "probability": 0.9876692891120911
+    },
+    {
+      "word": " forte,",
+      "start": 2.36,
+      "end": 2.8,
+      "probability": 0.9958628416061401
+    },
+    {
+      "word": " a",
+      "start": 3.28,
+      "end": 3.36,
+      "probability": 0.9933320879936218
+    },
+    {
+      "word": " água",
+      "start": 3.36,
+      "end": 3.54,
+      "probability": 0.9969584941864014
+    },
+    {
+      "word": " escorre",
+      "start": 3.54,
+      "end": 3.92,
+      "probability": 0.9855258464813232
+    },
+    {
+      "word": " morro",
+      "start": 3.92,
+      "end": 4.24,
+      "probability": 0.6010647118091583
+    },
+    {
+      "word": " abaixo",
+      "start": 4.24,
+      "end": 4.72,
+      "probability": 0.9867268204689026
+    },
+    {
+      "word": " e",
+      "start": 4.72,
+      "end": 5.08,
+      "probability": 0.9682139754295349
+    },
+    {
+      "word": " pode",
+      "start": 5.08,
+      "end": 5.26,
+      "probability": 0.9974811673164368
+    },
+    {
+      "word": " arrastar",
+      "start": 5.26,
+      "end": 5.7,
+      "probability": 0.992378036181132
+    },
+    {
+      "word": " a",
+      "start": 5.7,
+      "end": 5.84,
+      "probability": 0.7932712435722351
+    },
+    {
+      "word": " terra.",
+      "start": 5.84,
+      "end": 6.12,
+      "probability": 0.9275428056716919
+    },
+    {
+      "word": " Então,",
+      "start": 6.98,
+      "end": 7.46,
+      "probability": 0.9913921356201172
+    },
+    {
+      "word": " por",
+      "start": 7.82,
+      "end": 8.1,
+      "probability": 0.8187699317932129
+    },
+    {
+      "word": " que",
+      "start": 8.1,
+      "end": 8.18,
+      "probability": 0.9772363901138306
+    },
+    {
+      "word": " algumas",
+      "start": 8.18,
+      "end": 8.52,
+      "probability": 0.9975489974021912
+    },
+    {
+      "word": " plantações",
+      "start": 8.52,
+      "end": 9.1,
+      "probability": 0.9911416172981262
+    },
+    {
+      "word": " resistem",
+      "start": 9.1,
+      "end": 9.74,
+      "probability": 0.9823639392852783
+    },
+    {
+      "word": " melhor",
+      "start": 9.74,
+      "end": 10.06,
+      "probability": 0.9734658002853394
+    },
+    {
+      "word": " à",
+      "start": 10.06,
+      "end": 10.26,
+      "probability": 0.669379711151123
+    },
+    {
+      "word": " enxurrada?",
+      "start": 10.26,
+      "end": 10.86,
+      "probability": 0.9539453685283661
+    },
+    {
+      "word": " Uma",
+      "start": 12.34,
+      "end": 12.58,
+      "probability": 0.9944429993629456
+    },
+    {
+      "word": " parte",
+      "start": 12.58,
+      "end": 12.94,
+      "probability": 0.9983855485916138
+    },
+    {
+      "word": " da",
+      "start": 12.94,
+      "end": 13.12,
+      "probability": 0.9861541390419006
+    },
+    {
+      "word": " resposta",
+      "start": 13.12,
+      "end": 13.44,
+      "probability": 0.9860162138938904
+    },
+    {
+      "word": " está",
+      "start": 13.44,
+      "end": 13.88,
+      "probability": 0.9954190254211426
+    },
+    {
+      "word": " no",
+      "start": 13.88,
+      "end": 14.02,
+      "probability": 0.996514618396759
+    },
+    {
+      "word": " terraço",
+      "start": 14.02,
+      "end": 14.46,
+      "probability": 0.991847425699234
+    },
+    {
+      "word": " agrícola.",
+      "start": 14.46,
+      "end": 14.98,
+      "probability": 0.988683208823204
+    },
+    {
+      "word": " E,",
+      "start": 15.64,
+      "end": 15.7,
+      "probability": 0.8303446173667908
+    },
+    {
+      "word": " vez",
+      "start": 15.72,
+      "end": 15.88,
+      "probability": 0.8010210394859314
+    },
+    {
+      "word": " de",
+      "start": 15.88,
+      "end": 16.0,
+      "probability": 0.9809417724609375
+    },
+    {
+      "word": " deixar",
+      "start": 16.0,
+      "end": 16.28,
+      "probability": 0.9250816702842712
+    },
+    {
+      "word": " encosta",
+      "start": 16.28,
+      "end": 16.78,
+      "probability": 0.8339920938014984
+    },
+    {
+      "word": " como",
+      "start": 16.78,
+      "end": 17.04,
+      "probability": 0.9764524102210999
+    },
+    {
+      "word": " uma",
+      "start": 17.04,
+      "end": 17.22,
+      "probability": 0.9865955114364624
+    },
+    {
+      "word": " rampa",
+      "start": 17.22,
+      "end": 17.52,
+      "probability": 0.914650946855545
+    },
+    {
+      "word": " longa,",
+      "start": 17.52,
+      "end": 17.96,
+      "probability": 0.9907726049423218
+    },
+    {
+      "word": " o",
+      "start": 18.32,
+      "end": 18.38,
+      "probability": 0.9977943897247314
+    },
+    {
+      "word": " agricultor",
+      "start": 18.38,
+      "end": 18.9,
+      "probability": 0.9288816650708517
+    },
+    {
+      "word": " organiza",
+      "start": 18.9,
+      "end": 19.44,
+      "probability": 0.9650128781795502
+    },
+    {
+      "word": " o",
+      "start": 19.44,
+      "end": 19.5,
+      "probability": 0.9850847125053406
+    },
+    {
+      "word": " terreno",
+      "start": 19.5,
+      "end": 19.84,
+      "probability": 0.9883584976196289
+    },
+    {
+      "word": " em",
+      "start": 19.84,
+      "end": 20.0,
+      "probability": 0.9982590079307556
+    },
+    {
+      "word": " faixas",
+      "start": 20.0,
+      "end": 20.34,
+      "probability": 0.9131224552790324
+    },
+    {
+      "word": " quase",
+      "start": 20.34,
+      "end": 20.64,
+      "probability": 0.9969096779823303
+    },
+    {
+      "word": " planas,",
+      "start": 20.64,
+      "end": 21.3,
+      "probability": 0.9767442047595978
+    },
+    {
+      "word": " separadas",
+      "start": 21.5,
+      "end": 22.06,
+      "probability": 0.9941333830356598
+    },
+    {
+      "word": " por",
+      "start": 22.06,
+      "end": 22.32,
+      "probability": 0.9940057992935181
+    },
+    {
+      "word": " desníveis.",
+      "start": 22.32,
+      "end": 22.84,
+      "probability": 0.9826474785804749
+    },
+    {
+      "word": " Isso",
+      "start": 23.88,
+      "end": 24.26,
+      "probability": 0.9766994714736938
+    },
+    {
+      "word": " diminui",
+      "start": 24.26,
+      "end": 24.78,
+      "probability": 0.9943735301494598
+    },
+    {
+      "word": " a",
+      "start": 24.78,
+      "end": 24.86,
+      "probability": 0.9970763921737671
+    },
+    {
+      "word": " velocidade",
+      "start": 24.86,
+      "end": 25.22,
+      "probability": 0.9823405742645264
+    },
+    {
+      "word": " da",
+      "start": 25.22,
+      "end": 25.64,
+      "probability": 0.9936710596084595
+    },
+    {
+      "word": " água",
+      "start": 25.64,
+      "end": 25.96,
+      "probability": 0.9972323775291443
+    },
+    {
+      "word": " e",
+      "start": 25.96,
+      "end": 26.16,
+      "probability": 0.9505633115768433
+    },
+    {
+      "word": " oferece",
+      "start": 26.16,
+      "end": 26.58,
+      "probability": 0.9951939880847931
+    },
+    {
+      "word": " mais",
+      "start": 26.58,
+      "end": 26.8,
+      "probability": 0.9992268085479736
+    },
+    {
+      "word": " tempo",
+      "start": 26.8,
+      "end": 27.08,
+      "probability": 0.9995600581169128
+    },
+    {
+      "word": " para",
+      "start": 27.08,
+      "end": 27.32,
+      "probability": 0.9954553842544556
+    },
+    {
+      "word": " ela",
+      "start": 27.32,
+      "end": 27.56,
+      "probability": 0.9548925757408142
+    },
+    {
+      "word": " se",
+      "start": 27.56,
+      "end": 27.74,
+      "probability": 0.9785599112510681
+    },
+    {
+      "word": " infiltrar",
+      "start": 27.74,
+      "end": 28.16,
+      "probability": 0.995580643415451
+    },
+    {
+      "word": " no",
+      "start": 28.16,
+      "end": 28.34,
+      "probability": 0.9392234086990356
+    },
+    {
+      "word": " solo.",
+      "start": 28.34,
+      "end": 28.7,
+      "probability": 0.73830246925354
+    },
+    {
+      "word": " Mas",
+      "start": 28.7,
+      "end": 29.7,
+      "probability": 0.10658958554267883
+    },
+    {
+      "word": " presta",
+      "start": 29.7,
+      "end": 30.08,
+      "probability": 0.892404168844223
+    },
+    {
+      "word": " atenção,",
+      "start": 30.08,
+      "end": 30.48,
+      "probability": 0.995140552520752
+    },
+    {
+      "word": " o",
+      "start": 30.94,
+      "end": 31.0,
+      "probability": 0.9913389682769775
+    },
+    {
+      "word": " terraço",
+      "start": 31.0,
+      "end": 31.38,
+      "probability": 0.9880020022392273
+    },
+    {
+      "word": " não",
+      "start": 31.38,
+      "end": 31.5,
+      "probability": 0.9968096613883972
+    },
+    {
+      "word": " faz",
+      "start": 31.5,
+      "end": 31.76,
+      "probability": 0.9968001842498779
+    },
+    {
+      "word": " a",
+      "start": 31.76,
+      "end": 31.96,
+      "probability": 0.9968384504318237
+    },
+    {
+      "word": " água",
+      "start": 31.96,
+      "end": 32.16,
+      "probability": 0.9963633418083191
+    },
+    {
+      "word": " desaparecer.",
+      "start": 32.16,
+      "end": 32.9,
+      "probability": 0.9935507476329803
+    },
+    {
+      "word": " Ele",
+      "start": 33.34,
+      "end": 33.48,
+      "probability": 0.993739128112793
+    },
+    {
+      "word": " ajuda",
+      "start": 33.48,
+      "end": 33.74,
+      "probability": 0.9960318207740784
+    },
+    {
+      "word": " a",
+      "start": 33.74,
+      "end": 33.94,
+      "probability": 0.9929094910621643
+    },
+    {
+      "word": " controlar",
+      "start": 33.94,
+      "end": 34.26,
+      "probability": 0.998498797416687
+    },
+    {
+      "word": " o",
+      "start": 34.26,
+      "end": 34.46,
+      "probability": 0.9888161420822144
+    },
+    {
+      "word": " escoamento",
+      "start": 34.46,
+      "end": 34.92,
+      "probability": 0.9606180985768636
+    },
+    {
+      "word": " e",
+      "start": 34.92,
+      "end": 35.44,
+      "probability": 0.9162557125091553
+    },
+    {
+      "word": " pode",
+      "start": 35.44,
+      "end": 35.66,
+      "probability": 0.9988641738891602
+    },
+    {
+      "word": " reduzir",
+      "start": 35.66,
+      "end": 36.22,
+      "probability": 0.9979791045188904
+    },
+    {
+      "word": " a",
+      "start": 36.22,
+      "end": 36.28,
+      "probability": 0.9987455606460571
+    },
+    {
+      "word": " perda",
+      "start": 36.28,
+      "end": 36.56,
+      "probability": 0.833418995141983
+    },
+    {
+      "word": " de",
+      "start": 36.56,
+      "end": 36.7,
+      "probability": 0.9966160655021667
+    },
+    {
+      "word": " solo,",
+      "start": 36.7,
+      "end": 37.04,
+      "probability": 0.9460158348083496
+    },
+    {
+      "word": " desde",
+      "start": 37.26,
+      "end": 37.58,
+      "probability": 0.9977933168411255
+    },
+    {
+      "word": " que",
+      "start": 37.58,
+      "end": 37.8,
+      "probability": 0.9993033409118652
+    },
+    {
+      "word": " seja",
+      "start": 37.8,
+      "end": 38.0,
+      "probability": 0.9956650137901306
+    },
+    {
+      "word": " bem",
+      "start": 38.0,
+      "end": 38.22,
+      "probability": 0.998371422290802
+    },
+    {
+      "word": " projetado",
+      "start": 38.22,
+      "end": 38.76,
+      "probability": 0.9830808937549591
+    },
+    {
+      "word": " e",
+      "start": 38.76,
+      "end": 38.86,
+      "probability": 0.9937015771865845
+    },
+    {
+      "word": " mantido.",
+      "start": 38.86,
+      "end": 39.34,
+      "probability": 0.9946173429489136
+    },
+    {
+      "word": " Sem",
+      "start": 40.02,
+      "end": 40.26,
+      "probability": 0.9913644790649414
+    },
+    {
+      "word": " esse",
+      "start": 40.26,
+      "end": 40.48,
+      "probability": 0.9245995879173279
+    },
+    {
+      "word": " cuidado,",
+      "start": 40.48,
+      "end": 41.02,
+      "probability": 0.9973753690719604
+    },
+    {
+      "word": " a",
+      "start": 41.56,
+      "end": 41.6,
+      "probability": 0.9980600476264954
+    },
+    {
+      "word": " chuva",
+      "start": 41.6,
+      "end": 41.88,
+      "probability": 0.9776414930820465
+    },
+    {
+      "word": " continua",
+      "start": 41.88,
+      "end": 42.3,
+      "probability": 0.9904550909996033
+    },
+    {
+      "word": " causando",
+      "start": 42.3,
+      "end": 42.8,
+      "probability": 0.9985385239124298
+    },
+    {
+      "word": " erosão.",
+      "start": 42.8,
+      "end": 43.22,
+      "probability": 0.9660621285438538
+    },
+    {
+      "word": " No",
+      "start": 43.9,
+      "end": 44.04,
+      "probability": 0.9952007532119751
+    },
+    {
+      "word": " fim,",
+      "start": 44.04,
+      "end": 44.3,
+      "probability": 0.9968552589416504
+    },
+    {
+      "word": " o",
+      "start": 44.7,
+      "end": 44.74,
+      "probability": 0.9975811243057251
+    },
+    {
+      "word": " segredo",
+      "start": 44.74,
+      "end": 45.22,
+      "probability": 0.9972423911094666
+    },
+    {
+      "word": " não",
+      "start": 45.22,
+      "end": 45.36,
+      "probability": 0.972035825252533
+    },
+    {
+      "word": " é",
+      "start": 45.36,
+      "end": 45.5,
+      "probability": 0.9957103729248047
+    },
+    {
+      "word": " parar",
+      "start": 45.5,
+      "end": 45.72,
+      "probability": 0.6305930614471436
+    },
+    {
+      "word": " a",
+      "start": 45.72,
+      "end": 45.9,
+      "probability": 0.9812009930610657
+    },
+    {
+      "word": " água,",
+      "start": 45.9,
+      "end": 46.2,
+      "probability": 0.9942366480827332
+    },
+    {
+      "word": " é",
+      "start": 46.54,
+      "end": 46.58,
+      "probability": 0.9954614043235779
+    },
+    {
+      "word": " controlar",
+      "start": 46.58,
+      "end": 46.98,
+      "probability": 0.9975347518920898
+    },
+    {
+      "word": " por",
+      "start": 46.98,
+      "end": 47.3,
+      "probability": 0.9959567189216614
+    },
+    {
+      "word": " onde",
+      "start": 47.3,
+      "end": 47.5,
+      "probability": 0.9964465498924255
+    },
+    {
+      "word": " ela",
+      "start": 47.5,
+      "end": 47.62,
+      "probability": 0.9900830388069153
+    },
+    {
+      "word": " passa.",
+      "start": 47.62,
+      "end": 48.0,
+      "probability": 0.996070146560669
+    }
+  ],
+  "note": "ASR indicativo; limites precisam de confirmação no silêncio real. Sem texto forçado.",
+  "silence_threshold_dbfs": -42,
+  "window_ms": 5,
+  "pauses": [
+    {
+      "start_s": 0.0,
+      "end_s": 0.105,
+      "duration_ms": 105.0
+    },
+    {
+      "start_s": 0.315,
+      "end_s": 0.365,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 0.79,
+      "end_s": 0.855,
+      "duration_ms": 65.0
+    },
+    {
+      "start_s": 1.235,
+      "end_s": 1.71,
+      "duration_ms": 475.0
+    },
+    {
+      "start_s": 2.725,
+      "end_s": 2.785,
+      "duration_ms": 60.0
+    },
+    {
+      "start_s": 2.935,
+      "end_s": 3.255,
+      "duration_ms": 320.0
+    },
+    {
+      "start_s": 3.695,
+      "end_s": 3.745,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 4.75,
+      "end_s": 5.01,
+      "duration_ms": 260.0
+    },
+    {
+      "start_s": 5.07,
+      "end_s": 5.13,
+      "duration_ms": 60.0
+    },
+    {
+      "start_s": 5.805,
+      "end_s": 5.895,
+      "duration_ms": 90.0
+    },
+    {
+      "start_s": 6.185,
+      "end_s": 7.155,
+      "duration_ms": 970.0
+    },
+    {
+      "start_s": 7.29,
+      "end_s": 7.35,
+      "duration_ms": 60.0
+    },
+    {
+      "start_s": 7.625,
+      "end_s": 7.985,
+      "duration_ms": 360.0
+    },
+    {
+      "start_s": 8.09,
+      "end_s": 8.155,
+      "duration_ms": 65.0
+    },
+    {
+      "start_s": 8.575,
+      "end_s": 8.645,
+      "duration_ms": 70.0
+    },
+    {
+      "start_s": 10.815,
+      "end_s": 10.865,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 10.955,
+      "end_s": 12.445,
+      "duration_ms": 1490.0
+    },
+    {
+      "start_s": 12.635,
+      "end_s": 12.715,
+      "duration_ms": 80.0
+    },
+    {
+      "start_s": 13.315,
+      "end_s": 13.385,
+      "duration_ms": 70.0
+    },
+    {
+      "start_s": 14.025,
+      "end_s": 14.085,
+      "duration_ms": 60.0
+    },
+    {
+      "start_s": 14.76,
+      "end_s": 14.83,
+      "duration_ms": 70.0
+    },
+    {
+      "start_s": 15.06,
+      "end_s": 15.605,
+      "duration_ms": 545.0
+    },
+    {
+      "start_s": 16.45,
+      "end_s": 16.5,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 16.84,
+      "end_s": 16.905,
+      "duration_ms": 65.0
+    },
+    {
+      "start_s": 18.025,
+      "end_s": 18.285,
+      "duration_ms": 260.0
+    },
+    {
+      "start_s": 18.745,
+      "end_s": 18.805,
+      "duration_ms": 60.0
+    },
+    {
+      "start_s": 19.495,
+      "end_s": 19.545,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 20.42,
+      "end_s": 20.47,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 20.76,
+      "end_s": 20.865,
+      "duration_ms": 105.0
+    },
+    {
+      "start_s": 21.32,
+      "end_s": 21.53,
+      "duration_ms": 210.0
+    },
+    {
+      "start_s": 21.685,
+      "end_s": 21.76,
+      "duration_ms": 75.0
+    },
+    {
+      "start_s": 22.165,
+      "end_s": 22.24,
+      "duration_ms": 75.0
+    },
+    {
+      "start_s": 23.155,
+      "end_s": 24.075,
+      "duration_ms": 920.0
+    },
+    {
+      "start_s": 26.885,
+      "end_s": 26.94,
+      "duration_ms": 55.0
+    },
+    {
+      "start_s": 27.155,
+      "end_s": 27.21,
+      "duration_ms": 55.0
+    },
+    {
+      "start_s": 27.8,
+      "end_s": 27.85,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 27.99,
+      "end_s": 28.045,
+      "duration_ms": 55.0
+    },
+    {
+      "start_s": 28.795,
+      "end_s": 29.615,
+      "duration_ms": 820.0
+    },
+    {
+      "start_s": 29.78,
+      "end_s": 29.845,
+      "duration_ms": 65.0
+    },
+    {
+      "start_s": 30.695,
+      "end_s": 30.91,
+      "duration_ms": 215.0
+    },
+    {
+      "start_s": 32.94,
+      "end_s": 33.35,
+      "duration_ms": 410.0
+    },
+    {
+      "start_s": 33.875,
+      "end_s": 33.93,
+      "duration_ms": 55.0
+    },
+    {
+      "start_s": 34.555,
+      "end_s": 34.61,
+      "duration_ms": 55.0
+    },
+    {
+      "start_s": 34.985,
+      "end_s": 35.045,
+      "duration_ms": 60.0
+    },
+    {
+      "start_s": 35.125,
+      "end_s": 35.385,
+      "duration_ms": 260.0
+    },
+    {
+      "start_s": 35.46,
+      "end_s": 35.53,
+      "duration_ms": 70.0
+    },
+    {
+      "start_s": 36.275,
+      "end_s": 36.375,
+      "duration_ms": 100.0
+    },
+    {
+      "start_s": 37.135,
+      "end_s": 37.385,
+      "duration_ms": 250.0
+    },
+    {
+      "start_s": 37.7,
+      "end_s": 37.75,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 38.55,
+      "end_s": 38.62,
+      "duration_ms": 70.0
+    },
+    {
+      "start_s": 39.26,
+      "end_s": 39.31,
+      "duration_ms": 50.0
+    },
+    {
+      "start_s": 39.375,
+      "end_s": 40.065,
+      "duration_ms": 690.0
+    },
+    {
+      "start_s": 40.545,
+      "end_s": 40.64,
+      "duration_ms": 95.0
+    },
+    {
+      "start_s": 41.145,
+      "end_s": 41.52,
+      "duration_ms": 375.0
+    },
+    {
+      "start_s": 41.91,
+      "end_s": 41.975,
+      "duration_ms": 65.0
+    },
+    {
+      "start_s": 42.385,
+      "end_s": 42.44,
+      "duration_ms": 55.0
+    },
+    {
+      "start_s": 43.275,
+      "end_s": 43.95,
+      "duration_ms": 675.0
+    },
+    {
+      "start_s": 44.405,
+      "end_s": 44.65,
+      "duration_ms": 245.0
+    },
+    {
+      "start_s": 45.485,
+      "end_s": 45.54,
+      "duration_ms": 55.0
+    },
+    {
+      "start_s": 46.25,
+      "end_s": 46.515,
+      "duration_ms": 265.0
+    },
+    {
+      "start_s": 46.59,
+      "end_s": 46.66,
+      "duration_ms": 70.0
+    },
+    {
+      "start_s": 47.12,
+      "end_s": 47.21,
+      "duration_ms": 90.0
+    },
+    {
+      "start_s": 47.665,
+      "end_s": 47.74,
+      "duration_ms": 75.0
+    },
+    {
+      "start_s": 48.07,
+      "end_s": 48.56,
+      "duration_ms": 490.0
+    }
+  ]
+}

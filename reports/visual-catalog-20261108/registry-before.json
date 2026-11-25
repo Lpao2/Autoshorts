@@ -1,0 +1,1778 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "assignment_id": "C07-P2",
+      "lot_id": "L01",
+      "item_index": 1,
+      "package_id": "c07-p2-musculos-tendoes-v1",
+      "namespace": "K.MPMusculosTendoesV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P02-musculos-e-tendoes",
+      "source_zip": "/home/lpao/Downloads/L01_I01_musculos_tendoes.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P02-musculos-e-tendoes/canal/pecas/mp-musculos-tendoes-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P02-musculos-e-tendoes/videos/c07-p2-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 51,
+          "triangles": 7474
+        },
+        {
+          "t": 5,
+          "calls": 58,
+          "triangles": 6330
+        },
+        {
+          "t": 9,
+          "calls": 64,
+          "triangles": 7630
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-01",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-musculos-tendoes-v1.js",
+          "sha256": "cca253f47f49cf681011917fc05792e957beac01e1dcb86bdf61ba714ec0be71"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P02-musculos-e-tendoes/canal/pecas/MP-MUSCULOS-TENDOES-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C07-P3",
+      "lot_id": "L01",
+      "item_index": 2,
+      "package_id": "c07-p3-laboratorio-marcha-v1",
+      "namespace": "K.MPLaboratorioMarchaV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P03-laboratorio-de-marcha",
+      "source_zip": "/home/lpao/Downloads/L01_I02_laboratorio_marcha.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P03-laboratorio-de-marcha/canal/pecas/mp-laboratorio-marcha-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P03-laboratorio-de-marcha/videos/c07-p3-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 66,
+          "triangles": 4478
+        },
+        {
+          "t": 5,
+          "calls": 51,
+          "triangles": 3326
+        },
+        {
+          "t": 9,
+          "calls": 66,
+          "triangles": 4478
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-02",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-laboratorio-marcha-v1.js",
+          "sha256": "43824dd2a32627cd05cb779ab0dfb70beedc9099dd01c79c76268acd8f8f9e53"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P03-laboratorio-de-marcha/canal/pecas/MP-LABORATORIO-MARCHA-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C07-P4",
+      "lot_id": "L01",
+      "item_index": 3,
+      "package_id": "c07-p4-movimento-esportivo-v1",
+      "namespace": "K.MPMovimentoEsportivoV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P04-movimento-esportivo",
+      "source_zip": "/home/lpao/Downloads/L01_I03_movimento_esportivo.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P04-movimento-esportivo/canal/pecas/mp-movimento-esportivo-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P04-movimento-esportivo/videos/c07-p4-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 41,
+          "triangles": 3182
+        },
+        {
+          "t": 5,
+          "calls": 78,
+          "triangles": 7952
+        },
+        {
+          "t": 9,
+          "calls": 44,
+          "triangles": 5832
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-03",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-movimento-esportivo-v1.js",
+          "sha256": "5fc27eaf4d325ad8078a02f38570a0afbdca6c7eb4a513f1942daf515ffe763a"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P04-movimento-esportivo/canal/pecas/MP-MOVIMENTO-ESPORTIVO-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C07-P5",
+      "lot_id": "L01",
+      "item_index": 4,
+      "package_id": "c07-p5-proteses-orteses-v1",
+      "namespace": "K.MPProtesesOrtesesV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P05-proteses-e-orteses",
+      "source_zip": "/home/lpao/Downloads/L01_I04_proteses_orteses.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P05-proteses-e-orteses/canal/pecas/mp-proteses-orteses-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P05-proteses-e-orteses/videos/c07-p5-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 40,
+          "triangles": 3124
+        },
+        {
+          "t": 5,
+          "calls": 66,
+          "triangles": 6408
+        },
+        {
+          "t": 9,
+          "calls": 33,
+          "triangles": 4316
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-04",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-proteses-orteses-v1.js",
+          "sha256": "43282d8588a10fc7639f46468bee36f5bea0a51b615d497b85f231074ec3c576"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C07-biomecanica-em-foco/P05-proteses-e-orteses/canal/pecas/MP-PROTESES-ORTESES-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C08-P2",
+      "lot_id": "L01",
+      "item_index": 5,
+      "package_id": "c08-p2-mina-subterranea-v1",
+      "namespace": "K.MPMinaSubterraneaV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P02-mina-subterranea",
+      "source_zip": "/home/lpao/Downloads/L01_I05_mina_subterranea.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P02-mina-subterranea/canal/pecas/mp-mina-subterranea-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P02-mina-subterranea/videos/c08-p2-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 123,
+          "triangles": 6704
+        },
+        {
+          "t": 5,
+          "calls": 116,
+          "triangles": 5164
+        },
+        {
+          "t": 9,
+          "calls": 204,
+          "triangles": 9380
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-05",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-mina-subterranea-v1.js",
+          "sha256": "7f66f966cd81ebc815c878133706b9442264e9ae0cceab1022af038fd3671213"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P02-mina-subterranea/canal/pecas/MP-MINA-SUBTERRANEA-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C08-P3",
+      "lot_id": "L01",
+      "item_index": 6,
+      "package_id": "c08-p3-mina-ceu-aberto-v1",
+      "namespace": "K.MPMinaCeuAbertoV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P03-mineracao-a-ceu-aberto",
+      "source_zip": "/home/lpao/Downloads/L01_I06_mineracao_ceu_aberto.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P03-mineracao-a-ceu-aberto/canal/pecas/mp-mina-ceu-aberto-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P03-mineracao-a-ceu-aberto/videos/c08-p3-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 133,
+          "triangles": 3960
+        },
+        {
+          "t": 5,
+          "calls": 111,
+          "triangles": 3396
+        },
+        {
+          "t": 9,
+          "calls": 77,
+          "triangles": 2376
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-06",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-mina-ceu-aberto-v1.js",
+          "sha256": "dd98628e755d9d44f303cccd34c3af13bbe9acac29c0a5a62c9a44355d8492a6"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P03-mineracao-a-ceu-aberto/canal/pecas/MP-MINA-CEU-ABERTO-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C08-P4",
+      "lot_id": "L01",
+      "item_index": 7,
+      "package_id": "c08-p4-perfuracao-sondagem-v1",
+      "namespace": "K.MPPerfuracaoSondagemV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem",
+      "source_zip": "/home/lpao/Downloads/L01_I07_perfuracao_sondagem.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem/canal/pecas/mp-perfuracao-sondagem-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P04-perfuracao-e-sondagem/videos/c08-p4-demo/cena.js"
+      ],
+      "status": "RUNTIME_FAILED",
+      "errors": [],
+      "deterministic": false,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 136,
+          "triangles": 9499
+        },
+        {
+          "t": 5,
+          "calls": 72,
+          "triangles": 6388
+        },
+        {
+          "t": 9,
+          "calls": 63,
+          "triangles": 3727
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-07",
+      "runtime_installed": false
+    },
+    {
+      "assignment_id": "C08-P5",
+      "lot_id": "L01",
+      "item_index": 8,
+      "package_id": "c08-p5-beneficiamento-mineral-v1",
+      "namespace": "K.MPBeneficiamentoMineralV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P05-beneficiamento-mineral",
+      "source_zip": "/home/lpao/Downloads/L01_I08_beneficiamento_mineral.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P05-beneficiamento-mineral/canal/pecas/mp-beneficiamento-mineral-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P05-beneficiamento-mineral/videos/c08-p5-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 117,
+          "triangles": 5476
+        },
+        {
+          "t": 5,
+          "calls": 60,
+          "triangles": 3960
+        },
+        {
+          "t": 9,
+          "calls": 57,
+          "triangles": 3260
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-08",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-beneficiamento-mineral-v1.js",
+          "sha256": "1552554307d3e849beecf28a2f0e2d4c7cc2d0f2d778e13535d3435d28642ca0"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C08-do-fundo-da-terra/P05-beneficiamento-mineral/canal/pecas/MP-BENEFICIAMENTO-MINERAL-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C09-P2",
+      "lot_id": "L01",
+      "item_index": 9,
+      "package_id": "c09-p2-observatorio-v1",
+      "namespace": "K.MPObservatorioV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P02-observatorio",
+      "source_zip": "/home/lpao/Downloads/L01_I09_observatorio.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P02-observatorio/canal/pecas/mp-observatorio-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P02-observatorio/videos/c09-p2-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 294,
+          "triangles": 44196
+        },
+        {
+          "t": 5,
+          "calls": 145,
+          "triangles": 26708
+        },
+        {
+          "t": 9,
+          "calls": 196,
+          "triangles": 33120
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-09",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-observatorio-v1.js",
+          "sha256": "366cb5e725252909a4e05552d5001bb1901d9a99ea57ddd0db9365184126a319"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P02-observatorio/canal/pecas/MP-OBSERVATORIO-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C09-P3",
+      "lot_id": "L01",
+      "item_index": 10,
+      "package_id": "c09-p3-camera-em-corte-v1",
+      "namespace": "K.MPCameraCorteV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P03-camera-em-corte",
+      "source_zip": "/home/lpao/Downloads/L01_I10_camera_em_corte.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P03-camera-em-corte/canal/pecas/mp-camera-corte-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P03-camera-em-corte/videos/c09-p3-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 83,
+          "triangles": 6836
+        },
+        {
+          "t": 5,
+          "calls": 72,
+          "triangles": 6592
+        },
+        {
+          "t": 9,
+          "calls": 66,
+          "triangles": 6500
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-10",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-camera-corte-v1.js",
+          "sha256": "fe80ae22595ccce59c9d81ddfe6eaa2f772ea72d5c4abd150b2b105431112fc8"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P03-camera-em-corte/canal/pecas/MP-CAMERA-CORTE-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C09-P4",
+      "lot_id": "L01",
+      "item_index": 11,
+      "package_id": "c09-p4-microscopia-v1",
+      "namespace": "K.MPMicroscopiaV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P04-microscopia",
+      "source_zip": "/home/lpao/Downloads/L01_I11_microscopia.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P04-microscopia/canal/pecas/mp-microscopia-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P04-microscopia/videos/c09-p4-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 69,
+          "triangles": 9268
+        },
+        {
+          "t": 5,
+          "calls": 48,
+          "triangles": 6850
+        },
+        {
+          "t": 9,
+          "calls": 62,
+          "triangles": 8134
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-11",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-microscopia-v1.js",
+          "sha256": "97bd1a744f3e66665df144f598afb41367d7fff02af033ba0a54fa2bc995848a"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P04-microscopia/canal/pecas/MP-MICROSCOPIA-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "C09-P5",
+      "lot_id": "L01",
+      "item_index": 12,
+      "package_id": "c09-p5-prismas-fibras-v1",
+      "namespace": "K.MPPrismasFibrasV1",
+      "dependencies": [],
+      "category": "cenarios-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras",
+      "source_zip": "/home/lpao/Downloads/L01_I12_prismas_fibras.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras/canal/pecas/mp-prismas-fibras-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Canais/C09-lente-aberta/P05-prismas-e-fibras/videos/c09-p5-demo/cena.js"
+      ],
+      "status": "RUNTIME_FAILED",
+      "errors": [],
+      "deterministic": false,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 14,
+          "triangles": 1248
+        },
+        {
+          "t": 5,
+          "calls": 23,
+          "triangles": 1224
+        },
+        {
+          "t": 9,
+          "calls": 66,
+          "triangles": 2464
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-12",
+      "runtime_installed": false
+    },
+    {
+      "assignment_id": "L01-I13",
+      "lot_id": "L01",
+      "item_index": 13,
+      "package_id": "l01-i13-apresentadora-curiosa-v1",
+      "namespace": "K.MPApresentadoraCuriosaV1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "version": "1.0.0",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js"
+        }
+      ],
+      "category": "personagens",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I13-l01-i13-apresentadora-curiosa-v1",
+      "source_zip": "/home/lpao/Downloads/L01_I13_apresentadora_curiosa.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I13-l01-i13-apresentadora-curiosa-v1/canal/pecas/mp-apresentadora-curiosa-v1.js",
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I13-l01-i13-apresentadora-curiosa-v1/canal/pecas/mp-atores-nucleo-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I13-l01-i13-apresentadora-curiosa-v1/videos/l01-i13-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 32,
+          "triangles": 9440
+        },
+        {
+          "t": 5,
+          "calls": 14,
+          "triangles": 3036
+        },
+        {
+          "t": 9,
+          "calls": 28,
+          "triangles": 5452
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-13",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-apresentadora-curiosa-v1.js",
+          "sha256": "7593d3b3698adc2dc18a4676e3821ac2b4df16347d4e313512ebf51a0dddf46c"
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I13-l01-i13-apresentadora-curiosa-v1/canal/pecas/MP-APRESENTADORA-CURIOSA-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "L01-I14",
+      "lot_id": "L01",
+      "item_index": 14,
+      "package_id": "l01-i14-apresentador-curioso-v1",
+      "namespace": "K.MPApresentadorCuriosoV1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "version": "1.0.0",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js"
+        }
+      ],
+      "category": "personagens",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I14-l01-i14-apresentador-curioso-v1",
+      "source_zip": "/home/lpao/Downloads/L01_I14_apresentador_curioso.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I14-l01-i14-apresentador-curioso-v1/canal/pecas/mp-apresentador-curioso-v1.js",
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I14-l01-i14-apresentador-curioso-v1/canal/pecas/mp-atores-nucleo-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I14-l01-i14-apresentador-curioso-v1/videos/l01-i14-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 47,
+          "triangles": 9704
+        },
+        {
+          "t": 5,
+          "calls": 23,
+          "triangles": 3008
+        },
+        {
+          "t": 9,
+          "calls": 25,
+          "triangles": 3676
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-14",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-apresentador-curioso-v1.js",
+          "sha256": "88f13e767c119515ffccfb8bead10e3ca206fc2891de979df14e3b3287647383"
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I14-l01-i14-apresentador-curioso-v1/canal/pecas/MP-APRESENTADOR-CURIOSO-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "L01-I15",
+      "lot_id": "L01",
+      "item_index": 15,
+      "package_id": "l01-i15-tecnica-laboratorio-v1",
+      "namespace": "K.MPTecnicaLaboratorioV1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "version": "1.0.0",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js"
+        }
+      ],
+      "category": "personagens",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I15-l01-i15-tecnica-laboratorio-v1",
+      "source_zip": "/home/lpao/Downloads/L01_I15_tecnica_laboratorio.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I15-l01-i15-tecnica-laboratorio-v1/canal/pecas/mp-atores-nucleo-v1.js",
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I15-l01-i15-tecnica-laboratorio-v1/canal/pecas/mp-tecnica-laboratorio-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I15-l01-i15-tecnica-laboratorio-v1/videos/l01-i15-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 30,
+          "triangles": 1988
+        },
+        {
+          "t": 5,
+          "calls": 30,
+          "triangles": 1988
+        },
+        {
+          "t": 9,
+          "calls": 37,
+          "triangles": 3508
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-15",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-tecnica-laboratorio-v1.js",
+          "sha256": "e9226228bef3e820ab45d7ad2d78187a04c7e70bb2da2196c236a1701b55a505"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I15-l01-i15-tecnica-laboratorio-v1/canal/pecas/MP-TECNICA-LABORATORIO-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "L01-I16",
+      "lot_id": "L01",
+      "item_index": 16,
+      "package_id": "l01-i16-engenheiro-mecanico-v1",
+      "namespace": "K.MPEngenheiroMecanicoV1",
+      "dependencies": [
+        {
+          "namespace": "K.MPAtoresNucleoV1",
+          "version": "1.0.0",
+          "path": "canal/pecas/mp-atores-nucleo-v1.js"
+        }
+      ],
+      "category": "personagens",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I16-l01-i16-engenheiro-mecanico-v1",
+      "source_zip": "/home/lpao/Downloads/L01_I16_engenheiro_mecanico.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I16-l01-i16-engenheiro-mecanico-v1/canal/pecas/mp-atores-nucleo-v1.js",
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I16-l01-i16-engenheiro-mecanico-v1/canal/pecas/mp-engenheiro-mecanico-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I16-l01-i16-engenheiro-mecanico-v1/videos/l01-i16-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 74,
+          "triangles": 2760
+        },
+        {
+          "t": 5,
+          "calls": 48,
+          "triangles": 2028
+        },
+        {
+          "t": 9,
+          "calls": 94,
+          "triangles": 3000
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L01-16",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-engenheiro-mecanico-v1.js",
+          "sha256": "fb74e9dd0d39c0667f5ed7c81dd2caf95bac48d78640a7fdbfb18be8c483c230"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I16-l01-i16-engenheiro-mecanico-v1/canal/pecas/MP-ENGENHEIRO-MECANICO-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "L02-I01",
+      "lot_id": "L02",
+      "item_index": 1,
+      "package_id": "l02-i01-pegar-transportar-soltar-v1",
+      "namespace": "K.MPPegarTransportarSoltarV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I01-l02-i01-pegar-transportar-soltar-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I01_pegar_transportar_soltar.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I01-l02-i01-pegar-transportar-soltar-v1/canal/pecas/mp-pegar-transportar-soltar-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I01-l02-i01-pegar-transportar-soltar-v1/videos/l02-i01-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 52,
+          "triangles": 2390
+        },
+        {
+          "t": 5,
+          "calls": 52,
+          "triangles": 2390
+        },
+        {
+          "t": 9,
+          "calls": 52,
+          "triangles": 2390
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-01",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-pegar-transportar-soltar-v1.js",
+          "sha256": "cc6eeca057dad01b024f3d7f5757a92f6d9d4de0a26620a696cd1d472401fa69"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I01-l02-i01-pegar-transportar-soltar-v1/canal/pecas/MP-PEGAR-TRANSPORTAR-SOLTAR-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I02",
+      "lot_id": "L02",
+      "item_index": 2,
+      "package_id": "l02-i02-empurrar-puxar-deslizante-v1",
+      "namespace": "K.MPEmpurrarPuxarDeslizanteV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I02-l02-i02-empurrar-puxar-deslizante-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I02_empurrar_puxar_deslizante.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I02-l02-i02-empurrar-puxar-deslizante-v1/canal/pecas/mp-empurrar-puxar-deslizante-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I02-l02-i02-empurrar-puxar-deslizante-v1/videos/l02-i02-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 81,
+          "triangles": 3190
+        },
+        {
+          "t": 5,
+          "calls": 81,
+          "triangles": 3190
+        },
+        {
+          "t": 9,
+          "calls": 81,
+          "triangles": 3190
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-02",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-empurrar-puxar-deslizante-v1.js",
+          "sha256": "ece4a38e50da9c7b842315fa0542e8b3b3fad1888a4ddd96538e85290c97c022"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I02-l02-i02-empurrar-puxar-deslizante-v1/canal/pecas/MP-EMPURRAR-PUXAR-DESLIZANTE-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I03",
+      "lot_id": "L02",
+      "item_index": 3,
+      "package_id": "l02-i03-girar-botao-seletor-v1",
+      "namespace": "K.MPGirarBotaoSeletorV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I03-l02-i03-girar-botao-seletor-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I03_girar_botao_seletor.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I03-l02-i03-girar-botao-seletor-v1/canal/pecas/mp-girar-botao-seletor-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I03-l02-i03-girar-botao-seletor-v1/videos/l02-i03-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 84,
+          "triangles": 5158
+        },
+        {
+          "t": 5,
+          "calls": 84,
+          "triangles": 5158
+        },
+        {
+          "t": 9,
+          "calls": 84,
+          "triangles": 5158
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-03",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-girar-botao-seletor-v1.js",
+          "sha256": "30fba4783695a584d8f04d47990fa0b1fb3476e71b8244a4506263bbe6cb5317"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I03-l02-i03-girar-botao-seletor-v1/canal/pecas/MP-GIRAR-BOTAO-SELETOR-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I04",
+      "lot_id": "L02",
+      "item_index": 4,
+      "package_id": "l02-i04-acionar-botao-alavanca-v1",
+      "namespace": "K.MPAcionarBotaoAlavancaV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I04-l02-i04-acionar-botao-alavanca-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I04_acionar_botao_alavanca.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I04-l02-i04-acionar-botao-alavanca-v1/canal/pecas/mp-acionar-botao-alavanca-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I04-l02-i04-acionar-botao-alavanca-v1/videos/l02-i04-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 80,
+          "triangles": 5922
+        },
+        {
+          "t": 5,
+          "calls": 80,
+          "triangles": 5922
+        },
+        {
+          "t": 9,
+          "calls": 80,
+          "triangles": 5922
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-04",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-acionar-botao-alavanca-v1.js",
+          "sha256": "3ac9665e5bf814c222a1efa5d28ac921a778c2c8fdaa9f68753e310536472f7d"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I04-l02-i04-acionar-botao-alavanca-v1/canal/pecas/MP-ACIONAR-BOTAO-ALAVANCA-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I05",
+      "lot_id": "L02",
+      "item_index": 5,
+      "package_id": "l02-i05-girar-manivela-v1",
+      "namespace": "K.MPGirarManivelaV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I05-l02-i05-girar-manivela-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I05_girar_manivela.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I05-l02-i05-girar-manivela-v1/canal/pecas/mp-girar-manivela-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I05-l02-i05-girar-manivela-v1/videos/l02-i05-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 62,
+          "triangles": 3582
+        },
+        {
+          "t": 5,
+          "calls": 62,
+          "triangles": 3582
+        },
+        {
+          "t": 9,
+          "calls": 62,
+          "triangles": 3582
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-05",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-girar-manivela-v1.js",
+          "sha256": "375e51892b5c599ca27582602e9202daa48b6fcb6c2cc2de4af986c735c8fa5c"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I05-l02-i05-girar-manivela-v1/canal/pecas/MP-GIRAR-MANIVELA-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I06",
+      "lot_id": "L02",
+      "item_index": 6,
+      "package_id": "l02-i06-deslizar-suporte-trilho-v1",
+      "namespace": "K.MPDeslizarSuporteTrilhoV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I06-l02-i06-deslizar-suporte-trilho-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I06_deslizar_suporte_trilho.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I06-l02-i06-deslizar-suporte-trilho-v1/canal/pecas/mp-deslizar-suporte-trilho-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I06-l02-i06-deslizar-suporte-trilho-v1/videos/l02-i06-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 111,
+          "triangles": 3842
+        },
+        {
+          "t": 5,
+          "calls": 111,
+          "triangles": 3842
+        },
+        {
+          "t": 9,
+          "calls": 111,
+          "triangles": 3842
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-06",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-deslizar-suporte-trilho-v1.js",
+          "sha256": "35a1280a11c040167205fe334d6e5c1601c65a03b040bbf69df03ce40efd87f9"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I06-l02-i06-deslizar-suporte-trilho-v1/canal/pecas/MP-DESLIZAR-SUPORTE-TRILHO-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I07",
+      "lot_id": "L02",
+      "item_index": 7,
+      "package_id": "l02-i07-inserir-retirar-conector-v1",
+      "namespace": "K.MPInserirRetirarConectorV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I07-l02-i07-inserir-retirar-conector-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I07_inserir_retirar_conector.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I07-l02-i07-inserir-retirar-conector-v1/canal/pecas/mp-inserir-retirar-conector-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I07-l02-i07-inserir-retirar-conector-v1/videos/l02-i07-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 64,
+          "triangles": 2782
+        },
+        {
+          "t": 5,
+          "calls": 64,
+          "triangles": 2782
+        },
+        {
+          "t": 9,
+          "calls": 64,
+          "triangles": 2782
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-07",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-inserir-retirar-conector-v1.js",
+          "sha256": "2a6e9a78fc1d44faa1c81997faee0d038fc3720e02ac595a12c98458e08658ee"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I07-l02-i07-inserir-retirar-conector-v1/canal/pecas/MP-INSERIR-RETIRAR-CONECTOR-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I08",
+      "lot_id": "L02",
+      "item_index": 8,
+      "package_id": "l02-i08-encaixar-tampa-peca-v1",
+      "namespace": "K.MPEncaixarTampaPecaV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I08-l02-i08-encaixar-tampa-peca-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I08_encaixar_tampa_peca.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I08-l02-i08-encaixar-tampa-peca-v1/canal/pecas/mp-encaixar-tampa-peca-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I08-l02-i08-encaixar-tampa-peca-v1/videos/l02-i08-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 59,
+          "triangles": 2834
+        },
+        {
+          "t": 5,
+          "calls": 59,
+          "triangles": 2834
+        },
+        {
+          "t": 9,
+          "calls": 59,
+          "triangles": 2834
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-08",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-encaixar-tampa-peca-v1.js",
+          "sha256": "b6933306fecc1073ad2400d37b7e78b35736adf8aa7a05834df5193a572ec080"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I08-l02-i08-encaixar-tampa-peca-v1/canal/pecas/MP-ENCAIXAR-TAMPA-PECA-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I09",
+      "lot_id": "L02",
+      "item_index": 9,
+      "package_id": "l02-i09-abrir-fechar-dobradica-v1",
+      "namespace": "K.MPAbrirFecharDobradicaV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I09-l02-i09-abrir-fechar-dobradica-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I09_abrir_fechar_tampa_porta.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I09-l02-i09-abrir-fechar-dobradica-v1/canal/pecas/mp-abrir-fechar-dobradica-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I09-l02-i09-abrir-fechar-dobradica-v1/videos/l02-i09-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 70,
+          "triangles": 3086
+        },
+        {
+          "t": 5,
+          "calls": 63,
+          "triangles": 2898
+        },
+        {
+          "t": 9,
+          "calls": 68,
+          "triangles": 2958
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-09",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-abrir-fechar-dobradica-v1.js",
+          "sha256": "b017b670d3fcf39eda3cc254e0266c95efb591dd1f0694066d1480319db34ca1"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I09-l02-i09-abrir-fechar-dobradica-v1/canal/pecas/MP-ABRIR-FECHAR-DOBRADICA-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I10",
+      "lot_id": "L02",
+      "item_index": 10,
+      "package_id": "l02-i10-rosquear-desrosquear-v1",
+      "namespace": "K.MPRosquearDesrosquearV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I10-l02-i10-rosquear-desrosquear-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I10_rosquear_desrosquear.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I10-l02-i10-rosquear-desrosquear-v1/canal/pecas/mp-rosquear-desrosquear-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I10-l02-i10-rosquear-desrosquear-v1/videos/l02-i10-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 52,
+          "triangles": 9006
+        },
+        {
+          "t": 5,
+          "calls": 52,
+          "triangles": 9006
+        },
+        {
+          "t": 9,
+          "calls": 52,
+          "triangles": 9006
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-10",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-rosquear-desrosquear-v1.js",
+          "sha256": "0affe0bc3cced4457f988d87bfd8132685eee66f51da09bd233468b8379a16e2"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I10-l02-i10-rosquear-desrosquear-v1/canal/pecas/MP-ROSQUEAR-DESROSQUEAR-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I11",
+      "lot_id": "L02",
+      "item_index": 11,
+      "package_id": "l02-i11-posicionar-instrumento-v1",
+      "namespace": "K.MPPosicionarInstrumentoV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I11-l02-i11-posicionar-instrumento-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I11_posicionar_instrumento_medicao.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I11-l02-i11-posicionar-instrumento-v1/canal/pecas/mp-posicionar-instrumento-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I11-l02-i11-posicionar-instrumento-v1/videos/l02-i11-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 57,
+          "triangles": 1742
+        },
+        {
+          "t": 5,
+          "calls": 65,
+          "triangles": 2150
+        },
+        {
+          "t": 9,
+          "calls": 64,
+          "triangles": 1898
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-11",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-posicionar-instrumento-v1.js",
+          "sha256": "30e34ccd90164b83f11e8951089f1b7a7d0094e0569473b1a486f3cff4193c40"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I11-l02-i11-posicionar-instrumento-v1/canal/pecas/MP-POSICIONAR-INSTRUMENTO-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I12",
+      "lot_id": "L02",
+      "item_index": 12,
+      "package_id": "l02-i12-transferir-recipiente-v1",
+      "namespace": "K.MPTransferirRecipienteV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I12-l02-i12-transferir-recipiente-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I12_transferir_recipiente.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I12-l02-i12-transferir-recipiente-v1/canal/pecas/mp-transferir-recipiente-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I12-l02-i12-transferir-recipiente-v1/videos/l02-i12-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 60,
+          "triangles": 3266
+        },
+        {
+          "t": 5,
+          "calls": 61,
+          "triangles": 3618
+        },
+        {
+          "t": 9,
+          "calls": 60,
+          "triangles": 3266
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-12",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-transferir-recipiente-v1.js",
+          "sha256": "3718dfbbbc933fb008b133b38f560c1be922c320c43f282dceea336e1c541061"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I12-l02-i12-transferir-recipiente-v1/canal/pecas/MP-TRANSFERIR-RECIPIENTE-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I13",
+      "lot_id": "L02",
+      "item_index": 13,
+      "package_id": "l02-i13-ajustar-lente-anteparo-v1",
+      "namespace": "K.MPAjustarLenteAnteparoV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I13-l02-i13-ajustar-lente-anteparo-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I13_ajustar_lente_anteparo.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I13-l02-i13-ajustar-lente-anteparo-v1/canal/pecas/mp-ajustar-lente-anteparo-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I13-l02-i13-ajustar-lente-anteparo-v1/videos/l02-i13-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 63,
+          "triangles": 3314
+        },
+        {
+          "t": 5,
+          "calls": 63,
+          "triangles": 3314
+        },
+        {
+          "t": 9,
+          "calls": 64,
+          "triangles": 3566
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-13",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-ajustar-lente-anteparo-v1.js",
+          "sha256": "35023e7f30037330e06bb372f3c93a0b7c31a7abf2d752c9eacf98518fe328a8"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I13-l02-i13-ajustar-lente-anteparo-v1/canal/pecas/MP-AJUSTAR-LENTE-ANTEPARO-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I14",
+      "lot_id": "L02",
+      "item_index": 14,
+      "package_id": "l02-i14-conduzir-peca-esteira-v1",
+      "namespace": "K.MPConduzirPecaEsteiraV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I14-l02-i14-conduzir-peca-esteira-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I14_conduzir_peca_esteira.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I14-l02-i14-conduzir-peca-esteira-v1/canal/pecas/mp-conduzir-peca-esteira-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I14-l02-i14-conduzir-peca-esteira-v1/videos/l02-i14-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 69,
+          "triangles": 2594
+        },
+        {
+          "t": 5,
+          "calls": 69,
+          "triangles": 2594
+        },
+        {
+          "t": 9,
+          "calls": 63,
+          "triangles": 2406
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-14",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-conduzir-peca-esteira-v1.js",
+          "sha256": "d1b2bd7ffaed4f68e5369f3423fcc4be4583c415082391d88cfbed76960c8a9c"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I14-l02-i14-conduzir-peca-esteira-v1/canal/pecas/MP-CONDUZIR-PECA-ESTEIRA-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I15",
+      "lot_id": "L02",
+      "item_index": 15,
+      "package_id": "l02-i15-retirar-recolocar-componente-v1",
+      "namespace": "K.MPRetirarRecolocarComponenteV1",
+      "dependencies": [],
+      "category": "manipulacao",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I15-l02-i15-retirar-recolocar-componente-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I15_retirar_recolocar_componente.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I15-l02-i15-retirar-recolocar-componente-v1/canal/pecas/mp-retirar-recolocar-componente-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I15-l02-i15-retirar-recolocar-componente-v1/videos/l02-i15-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 57,
+          "triangles": 2254
+        },
+        {
+          "t": 5,
+          "calls": 58,
+          "triangles": 2606
+        },
+        {
+          "t": 9,
+          "calls": 57,
+          "triangles": 2254
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-15",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-retirar-recolocar-componente-v1.js",
+          "sha256": "bc3e4ab17b5b5d0417ac0bf97b40ce77e1e62e6b90eb08650dcff027d1c7b92f"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I15-l02-i15-retirar-recolocar-componente-v1/canal/pecas/MP-RETIRAR-RECOLOCAR-COMPONENTE-V1.md"
+      ],
+      "hand_adapter_required": true
+    },
+    {
+      "assignment_id": "L02-I16",
+      "lot_id": "L02",
+      "item_index": 16,
+      "package_id": "l02-i16-engrenagens-acopladas-v1",
+      "namespace": "K.MPEngrenagensAcopladasV1",
+      "dependencies": [],
+      "category": "movimentos-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I16-l02-i16-engrenagens-acopladas-v1",
+      "source_zip": "/home/lpao/Downloads/L02_I16_engrenagens_acopladas.zip",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I16-l02-i16-engrenagens-acopladas-v1/canal/pecas/mp-engrenagens-acopladas-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I16-l02-i16-engrenagens-acopladas-v1/videos/l02-i16-demo/cena.js"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 49,
+          "triangles": 8730
+        },
+        {
+          "t": 5,
+          "calls": 49,
+          "triangles": 8730
+        },
+        {
+          "t": 9,
+          "calls": 49,
+          "triangles": 8730
+        }
+      ],
+      "namespaceCount": 36,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/lotes-atuacao-2026-11-07/L02-16",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-engrenagens-acopladas-v1.js",
+          "sha256": "ce301b4532d7b0fad062f991a0a6addd6916e0826fb12da7ac6910f94127b2b3"
+        }
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I16-l02-i16-engrenagens-acopladas-v1/canal/pecas/MP-ENGRENAGENS-ACOPLADAS-V1.md"
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "L01-I20",
+      "lot_id": "L01",
+      "item_index": 20,
+      "package_id": "l01-i20-mecanica-manutencao-v1",
+      "namespace": "K.MPMecanicaManutencaoV1",
+      "category": "personagens",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I20-l01-i20-mecanica-manutencao-v1",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I20-l01-i20-mecanica-manutencao-v1/canal/pecas/mp-atores-nucleo-v1.js",
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I20-l01-i20-mecanica-manutencao-v1/canal/pecas/mp-mecanica-manutencao-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I20-l01-i20-mecanica-manutencao-v1/videos/l01-i20-demo/cena.js"
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Personagens/L01-I20-l01-i20-mecanica-manutencao-v1/canal/pecas/MP-MECANICA-MANUTENCAO-V1.md"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 45,
+          "triangles": 3416
+        },
+        {
+          "t": 5,
+          "calls": 34,
+          "triangles": 1408
+        },
+        {
+          "t": 9,
+          "calls": 70,
+          "triangles": 6508
+        }
+      ],
+      "namespaceCount": 38,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/testes-videos-lotes-2026-11-07/L01-20",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-atores-nucleo-v1.js",
+          "sha256": "1c763fa502c8f7b0f71d2062b6fe7eb4595028bd18b8a4c00e0927022d446a54"
+        },
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-mecanica-manutencao-v1.js",
+          "sha256": "4d5921becb340e254cae0cde6ead961614cdef46bc82feb78120776a2e0bcfa5"
+        }
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "L02-I17",
+      "lot_id": "L02",
+      "item_index": 17,
+      "package_id": "l02-i17-polias-correia-v1",
+      "namespace": "K.MPPoliasCorreiaV1",
+      "category": "movimentos-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I17-l02-i17-polias-correia-v1",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I17-l02-i17-polias-correia-v1/canal/pecas/mp-polias-correia-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I17-l02-i17-polias-correia-v1/videos/l02-i17-demo/cena.js"
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I17-l02-i17-polias-correia-v1/canal/pecas/MP-POLIAS-CORREIA-V1.md"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 59,
+          "triangles": 5294
+        },
+        {
+          "t": 5,
+          "calls": 58,
+          "triangles": 5282
+        },
+        {
+          "t": 9,
+          "calls": 59,
+          "triangles": 5294
+        }
+      ],
+      "namespaceCount": 38,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/testes-videos-lotes-2026-11-07/L02-17",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-polias-correia-v1.js",
+          "sha256": "f9c063a155453bd26fa315573ef1e9093a001f1ec1e57848fe0bd627a1f0f4bd"
+        }
+      ],
+      "hand_adapter_required": false
+    },
+    {
+      "assignment_id": "L02-I19",
+      "lot_id": "L02",
+      "item_index": 19,
+      "package_id": "l02-i19-biela-manivela-pistao-v1",
+      "namespace": "K.MPBielaManivelaPistaoV1",
+      "category": "movimentos-mecanismos",
+      "root": "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I19-l02-i19-biela-manivela-pistao-v1",
+      "extensions": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I19-l02-i19-biela-manivela-pistao-v1/canal/pecas/mp-biela-manivela-pistao-v1.js"
+      ],
+      "demos": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I19-l02-i19-biela-manivela-pistao-v1/videos/l02-i19-demo/cena.js"
+      ],
+      "manuals": [
+        "/home/lpao/Desktop/Biblioteca-Visual-3D/Acoes/L02-I19-l02-i19-biela-manivela-pistao-v1/canal/pecas/MP-BIELA-MANIVELA-PISTAO-V1.md"
+      ],
+      "status": "RUNTIME_PASS",
+      "errors": [],
+      "deterministic": true,
+      "samples": [
+        {
+          "t": 1,
+          "calls": 52,
+          "triangles": 3198
+        },
+        {
+          "t": 5,
+          "calls": 52,
+          "triangles": 3198
+        },
+        {
+          "t": 9,
+          "calls": 52,
+          "triangles": 3198
+        }
+      ],
+      "namespaceCount": 38,
+      "preview_folder": "/home/lpao/Desktop/Biblioteca-Visual-3D/Relatorios/testes-videos-lotes-2026-11-07/L02-19",
+      "runtime_installed": true,
+      "runtime_files": [
+        {
+          "path": "/home/lpao/Desktop/maquina-preguica-3d/canal/pecas/mp-biela-manivela-pistao-v1.js",
+          "sha256": "4ffe3a144294f6dd79e0a1417da7f8d9d1cfa853bf64fb043cc119013f0424b7"
+        }
+      ],
+      "hand_adapter_required": false
+    }
+  ]
+}

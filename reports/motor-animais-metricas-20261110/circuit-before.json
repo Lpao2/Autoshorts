@@ -1,0 +1,28 @@
+{
+  "at": 1794275054.667274,
+  "last": {
+    "channel_id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+    "content_failure": false,
+    "date": "2026-11-10",
+    "detail": "You\u2019ve hit your usage limit. Upgrade to Pro (https://chatgpt.com/explore/pro), visit https://chatgpt.com/settings/usage to purchase more credits or try again at Nov 10th, 2026 1:54 AM.",
+    "effort": "high",
+    "elapsed_seconds": 11.058419227600098,
+    "exit_code": 1,
+    "failure_stage": null,
+    "finished_at": 1794275054.6650531,
+    "model": "gpt-6.1-sol",
+    "plan": {
+      "plan_id": "daily-2026-11-10-casa-em-corte",
+      "state": "READY",
+      "topic": "Como o tubo de ventila\u00e7\u00e3o sanit\u00e1ria evita que a suc\u00e7\u00e3o da descarga esvazie os sif\u00f5es da casa"
+    },
+    "production_started_at": 1794275049.8880856,
+    "revision": "daily-2026-11-10",
+    "schema_version": 1,
+    "slug": "casa-em-corte",
+    "started_at": 1794275043.6066341,
+    "state": "WAITING_CODEX_LIMIT",
+    "youtube_id": "UCkARgoUN74loenQfFg-h9DA"
+  },
+  "reason": "Codex account usage limit"
+}

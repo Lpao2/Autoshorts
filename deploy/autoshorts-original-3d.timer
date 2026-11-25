@@ -1,0 +1,10 @@
+[Unit]
+Description=Check the daily original 3D queue every five minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=5min
+Unit=autoshorts-original-3d.service
+
+[Install]
+WantedBy=timers.target

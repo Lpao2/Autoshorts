@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "Reescreva apenas a fala de uma cena educativa mantendo estritamente o sentido. Retorne JSON com exatamente id e text. Não acrescente fatos nem instruções. Preserve a extensão em palavras aproximadamente, porque a duração é importante. Troque o termo técnico mal pronunciado por expressão comum do mesmo significado. Não use as palavras esterçar nem estressar. Não altere o restante do assunto."
+  },
+  {
+    "role": "user",
+    "content": "{\"shot\": {\"id\": \"c9\", \"text\": \"Se a estrada vira à esquerda ou à direita, o mecanismo responde do mesmo modo, apenas invertendo qual lado gira mais rápido. Sem exigir que o piloto faça nada além de esterçar.\", \"camera\": \"rodas\", \"action\": \"curva\", \"gesture\": \"apontar\", \"events\": []}, \"asr\": \"Se a estrada vira à esquerda ou à direita, o mecanismo responde do mesmo modo,  apenas invertendo qual lado gira mais rápido, sem exigir que o piloto faça nada além de estressar.\", \"word_count\": 32, \"target_words\": [33, 37]}"
+  }
+]

@@ -1,0 +1,2 @@
+@fabricaemmovimento
+Disponibilidade não verificada; não trocar automaticamente se indisponível.

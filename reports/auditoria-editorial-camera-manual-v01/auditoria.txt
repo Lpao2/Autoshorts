@@ -1,0 +1,430 @@
+AUDITORIA MANUAL AUTOSHORTS — ROTEIRO, CAMERA E 3D
+Executado em: 2026-11-10T14:04:08-03:00
+REPO: /home/lpao/Documents/ChatGPT/Autoshorts
+MAQUINA: /home/lpao/Desktop/maquina-preguica-3d
+Somente leitura dos projetos. Saidas em reports/.
+
+=== EPISODIOS COM VIDEO.MP4 (5 MAIS RECENTES) ===
+original-1afe62034a5492512e50b0b0 | 101.951000s | 45.8 MiB | roteiro=True | cena=True
+original-d9c0f05d65f330364a551f2d | 74.391000s | 33.0 MiB | roteiro=True | cena=True
+original-c9b34eebce32a1306758e536 | 77.593000s | 13.1 MiB | roteiro=True | cena=True
+original-b6b44a55ef4bb406f4fbac56 | 99.386000s | 34.5 MiB | roteiro=True | cena=True
+original-75a0590d3568b2d7545dab97 | 95.709000s | 15.0 MiB | roteiro=True | cena=True
+
+=== EPISODIO SELECIONADO ===
+PASTA: /home/lpao/Desktop/maquina-preguica-3d/videos/original-1afe62034a5492512e50b0b0
+VIDEO: /home/lpao/Desktop/maquina-preguica-3d/videos/original-1afe62034a5492512e50b0b0/video.mp4
+FFPROBE: {"programs": [], "streams": [{"codec_type": "video", "width": 1080, "height": 1920, "r_frame_rate": "60/1"}, {"codec_type": "audio", "r_frame_rate": "0/0"}], "format": {"duration": "101.951000"}}
+TITULO: Por que o snack estufa e o macarrão não?
+CHAVES: ambienteAutoShorts, annotations, arroba, audioPolicy, bibliotecaVisual, canalAutoShorts, capa, cor, didatica, direcaoVisual, duracaoAlvoSegundos, efeitos, encerramentoAutoShorts, espacoSeguro, estilo, fps, frases, idioma, layoutSeguro, narrativa, notasTecnicas, reservaCTASegundos, schema_version, titulo, transitions, trilha, voz
+NARRATIVA.estrutura: resultado_processo
+NARRATIVA.perguntaCentral: Por que um snack pode expandir na saída da extrusora, enquanto o macarrão mantém o desenho?
+NARRATIVA.respostaSimples: A rosca empurra a massa pela matriz; no snack diretamente expandido, a queda de pressão permite que parte da água vaporize e amplie bolhas. A produção de macarrão costuma evitar essa expansão intensa.
+NARRATIVA.gancho: Uma porção de massa atravessa uma abertura pequena e aumenta de tamanho.
+NARRATIVA.desfecho: O snack apresenta uma estrutura expandida; o macarrão preserva melhor o desenho da matriz.
+TOTAL FRASES: 12
+
+FRASE 1 [gancho]
+  texto: Esta massa sai por um furo pequeno e aumenta de tamanho. Por que o snack estufa, enquanto o macarrão mantém o formato?
+  funcaoNarrativa: gancho
+  mudancaVisual: A porção aumenta radialmente depois de cruzar a saída.
+  camera: abertura: oblíqua frontal incluindo saída, porção, amostras e guia
+  mostra: ['matriz', 'porcao_snack', 'amostra_snack', 'amostra_macarrao', 'personagem']
+  acao: Acompanhar uma porção estreita atravessar a matriz e expandir fora dela.
+  objetoMovel: porcao_snack
+  personagemObrigatorio: True
+  intencaoVocal: curiosidade
+
+FRASE 2 [entrada]
+  texto: Nesta representação conceitual, farinha e água entram pelo funil, caindo sobre uma peça em espiral dentro do cilindro.
+  funcaoNarrativa: observacao
+  mudancaVisual: Grãos e gotas descem para o interior do cilindro.
+  camera: alimentacao: aproximação elevada incluindo funil, gotas, grãos e destino
+  mostra: ['funil', 'farinha', 'agua', 'carcaca']
+  acao: Mostrar os ingredientes descendo pela garganta até o começo da rosca.
+  objetoMovel: ['farinha01', 'farinha02', 'farinha03', 'farinha04', 'agua01', 'agua02', 'agua03']
+  intencaoVocal: explicacao
+
+FRASE 3 [transporte]
+  texto: Ao girar, essa rosca arrasta a mistura para a saída. A parede impede que o material simplesmente gire junto.
+  funcaoNarrativa: descoberta
+  mudancaVisual: A rosca gira enquanto a mistura progride em direção à matriz.
+  camera: interior: perfil oblíquo diante do corte didático
+  mostra: ['rosca', 'carcaca', 'massa01']
+  acao: Relacionar giro da hélice, parede estacionária e avanço axial dos marcadores.
+  objetoMovel: ['rosca', 'massa01']
+  intencaoVocal: descoberta
+
+FRASE 4 [trabalho_calor]
+  texto: Enquanto avança, a massa é amassada e aquecida: recebe calor do cilindro e também do trabalho mecânico da rosca.
+  funcaoNarrativa: explicacao
+  mudancaVisual: O material avança da região clara para a região dourada junto às faixas aquecidas.
+  camera: interior: continuar a trajetória de toda a demonstração
+  mostra: ['rosca', 'carcaca', 'aquecimento', 'massa01']
+  acao: Manter o transporte e mostrar a mudança gradual de cor do material ao longo do cilindro.
+  objetoMovel: ['rosca', 'massa01']
+  intencaoVocal: explicacao
+
+FRASE 5 [massa_transformada]
+  texto: No snack deste exemplo, isso cozinha a mistura e modifica o amido, deixando a massa deformável.
+  funcaoNarrativa: consequencia
+  mudancaVisual: O marcador dourado chega à região anterior à matriz.
+  camera: interior: continuar sem reiniciar o movimento
+  mostra: ['rosca', 'massa01']
+  acao: Acompanhar o alimento transformado até a extremidade final da rosca.
+  objetoMovel: ['rosca', 'massa01']
+  intencaoVocal: explicacao
+
+FRASE 6 [resistencia_matriz]
+  texto: A saída estreita oferece resistência. A rosca continua empurrando, e a pressão aumenta antes dessa abertura, chamada matriz.
+  funcaoNarrativa: descoberta
+  mudancaVisual: A porção deixa o cilindro e atravessa o orifício menor.
+  camera: saida: aproximar pela frente e pelo lado da saída
+  mostra: ['matriz', 'porcao_snack']
+  acao: Mostrar a diferença entre o espaço do cilindro e a passagem central da matriz.
+  objetoMovel: porcao_snack
+  intencaoVocal: descoberta
+
+FRASE 7 [agua_pressurizada]
+  texto: Lá dentro, a pressão elevada ajuda a manter a água líquida, mesmo com a massa quente.
+  funcaoNarrativa: explicacao
+  mudancaVisual: A porção passa pelo trecho estreito sem expansão intensa a montante.
+  camera: saida: continuar mantendo interior e exterior reconhecíveis
+  mostra: ['matriz', 'porcao_snack']
+  acao: Acompanhar o trecho ainda estreito antes da expansão exterior.
+  objetoMovel: porcao_snack
+  intencaoVocal: explicacao
+
+FRASE 8 [expansao]
+  texto: Quando a massa sai, a pressão cai. Parte da água vira vapor rapidamente, e as bolhas se expandem, abrindo espaços.
+  funcaoNarrativa: descoberta
+  mudancaVisual: A seção cresce e seus vazios ficam maiores fora da matriz.
+  camera: saida: continuar em ângulo que revele os vazios da porção
+  mostra: ['matriz', 'porcao_snack']
+  acao: Expandir radialmente a porção e seus vazios somente depois da passagem pela face externa.
+  objetoMovel: porcao_snack
+  intencaoVocal: descoberta
+
+FRASE 9 [estrutura_snack]
+  texto: Essa expansão aumenta o volume. A estrutura se firma ao esfriar; a crocância também depende da secagem.
+  funcaoNarrativa: consequencia
+  mudancaVisual: Sem mudança: observar a estrutura porosa já formada, sem simular secagem ou resfriamento.
+  camera: amostra: close oblíquo da seção apoiada
+  mostra: ['amostra_snack']
+  acao: observar
+  intencaoVocal: explicacao
+
+FRASE 10 [massa_macarrao]
+  texto: Já no macarrão, a massa costuma ser moldada em condições mais suaves, evitando essa expansão intensa.
+  funcaoNarrativa: explicacao
+  mudancaVisual: Sem mudança: observar os fios densos e a matriz alternativa como resultado de outro processo.
+  camera: massas: deslocamento contínuo para os fios na mesma bandeja
+  mostra: ['amostra_macarrao', 'matriz_massas']
+  acao: observar
+  intencaoVocal: contraste
+
+FRASE 11 [desenho_saida]
+  texto: A matriz define o desenho da saída, mas o formato final também depende do comportamento da massa.
+  funcaoNarrativa: explicacao
+  mudancaVisual: Sem mudança: observar a correspondência entre passagens da matriz e fios moldados.
+  camera: massas: continuar com os três furos e os fios alinhados visíveis
+  mostra: ['matriz_massas', 'amostra_macarrao']
+  acao: observar
+  intencaoVocal: explicacao
+
+FRASE 12 [conclusao]
+  texto: Extrusar é empurrar a massa através da matriz. O snack cresce com a expansão; o macarrão preserva melhor o desenho. Gostou do conteúdo e quer saber mais sobre engenharia de produção alimentícia? Segue a gente!
+  funcaoNarrativa: conclusao
+  mudancaVisual: O enquadramento reúne os dois resultados e o apresentador, mantendo-os durante o convite acrescentado pelo produtor.
+  camera: resultado: recuo contínuo incluindo amostras, matriz e guia; topo livre para cartão nativo
+  mostra: ['matriz', 'amostra_snack', 'amostra_macarrao', 'personagem']
+  acao: Reunir os resultados enquanto o guia explica a relação e retorna ao repouso.
+  personagemObrigatorio: True
+  intencaoVocal: explicacao
+
+direcaoVisual: {"acting": "beats", "actorContinuity": "physical", "actorFacing": "presentation-v2", "annotations": "readable-v1", "background": "contextual-v2", "cameraMotion": "steady", "cameraPath": "shot-anchors-v1", "editing": "motivated", "lightingPreset": "depth", "transitions": "continuous-v1", "version": 1}
+
+transitions: "continuous-v1"
+
+TIMELINE [timeline.json]
+Chaves: frases, processamento_voz, total, cta, capa, estilo, roteiro, graphics, sons
+  total: 101.950687
+
+EVIDENCIA [qa-video.json]
+Chaves: educational_duration, schema_version, passed, checks, duration, resolution, codecs, black_spans, mean_volume_db, max_volume_db, sha256, elapsed_seconds, speech_quality_status, speech_warnings, visual_warnings, mixed_speech_warnings, notes, quality_status
+  passed: True
+  duration: 101.951
+
+EVIDENCIA [editorial-direction.json]
+Chaves: channel_id, direction_version, educational_policy, narrative_version, schema_version, structure
+  structure: resultado_processo
+
+=== FICHA VISUAL (PRIMEIRAS 90 LINHAS) ===
+001: A CONCEITO
+002: Pergunta central: por que um snack pode expandir ao sair da extrusora, enquanto o macarrão preserva o desenho?
+003: Resposta simples: a rosca empurra a massa pela matriz; no snack diretamente expandido, a queda de pressão permite a vaporização de parte da água e o crescimento de bolhas. A extrusão de macarrão costu
+004: Estrutura: resultado_processo. Relações necessárias: transporte pela rosca contra a parede; transformação termomecânica; comportamento da massa na saída. O guia observa o resultado na abertura e apres
+005: Complexidade: complexa. Orçamento pretendido: 100–115 s, incluindo 8 s reservados ao convite do produtor. A duração depende do TTS medido, sem aceleração adicional.
+006: 
+007: B INVENTÁRIO E GEOMETRIA
+008: Unidade: metro; +Y vertical, +Z voltado ao público; extrusão em +X. Usar uma única instância real de K.MPLeiteV1, escala 1, deslocada para z=-3. A linha de leite permanece estacionária como equipament
+009: Modelo complementar: extrusora conceitual explicitamente identificada, construída com Three.js e primitivas documentadas. Comprimento do cilindro L=2,70; entrada X=-1,50; saída X=1,20; eixo Y=1,45, Z=
+010: rosca: eixo de raio 0,055 e hélice radial contínua até raio 0,205, passo 0,31, entre X=-1,46 e X=1,16. Pivô no eixo longitudinal; rotação negativa em X, coerente com avanço em +X da hélice modelada. F
+011: funil: raio superior 0,30, inferior 0,085, altura 0,38; centro em X=-1,15, Y=1,89. Garganta encostada ao cilindro, sem tubo atravessando parede intacta.
+012: matriz: placa anular entre X=1,20 e X=1,34, raio externo 0,25 e passagem central de raio 0,060; concentricidade derivada do mesmo eixo. A porção de massa atravessa essa passagem.
+013: base_extrusora: skid 3,65×0,18×0,86, com fundo em Y=0. Dois apoios sob o cilindro terminam exatamente em Y=1,20, tangenciando sua parte inferior.
+014: farinha e agua: grupos de marcadores pequenos, com trajetórias dentro do funil. Seus filhos móveis têm IDs próprios. massa01 a massa08: marcadores de material nos canais da rosca, sempre dentro do cil
+015: porcao_snack: volume de massa com pequenos vazios geométricos, atravessando a matriz; raio inicial 0,055, comprimento 0,16 e expansão radial máxima de 2,3 vezes. A expansão intencional recebe declaraç
+016: amostra_snack: seção porosa estática apoiada na bandeja; amostra_macarrao: fios densos apoiados na mesma bandeja. matriz_massas: placa com três passagens reais, exposta junto aos fios como alternativa
+017: bandeja: superfície horizontal real, centro [1,0.99,0.94], dimensões 1,90×0,10×0,52; topo Y=1,04. Amostras e matriz alternativa recebem apoios declarados sobre essa superfície.
+018: personagem: controlador K.MPCozyTecnicoAlimentosV1, figurino de processamento, escala 1. Composição lateral por Box3 e beside, fora da frente da máquina. Pés apoiados pelo ambiente seguro. Sem marcha,
+019: Encaixes, alturas e limites são derivados das constantes compartilhadas. A escala permanece idêntica em todos os planos. Aproximações são feitas exclusivamente pela câmera.
+020: Teste dos substantivos: farinha, água, mistura, espiral/rosca, cilindro, massa, matriz, bolhas, snack e macarrão têm representação registrada. Amido é explicado como transformação do material; não há 
+021: 
+022: C ROTEIRO E FICHAS
+023: PLANO 1 [gancho]
+024: Fala: Esta massa sai por um furo pequeno e aumenta de tamanho. Por que o snack estufa, enquanto o macarrão mantém o formato?
+025: Função: gancho com consequência concreta. Visíveis: matriz, porcao_snack, amostras e personagem. Fenômeno: expansão após a saída. Ação causal: uma porção atravessa o furo e cresce radialmente fora del
+026: 
+027: PLANO 2 [entrada]
+028: Fala: Nesta representação conceitual, farinha e água entram pelo funil, caindo sobre uma peça em espiral dentro do cilindro.
+029: Função: observação da entrada. Visíveis: funil, farinha, agua e começo da rosca. Fenômeno: alimentação. Ação causal: grãos e gotas descem pela garganta até os canais. Gatilhos: “farinha” e “água”. Est
+030: 
+031: PLANO 3 [transporte]
+032: Fala: Ao girar, essa rosca arrasta a mistura para a saída. A parede impede que o material simplesmente gire junto.
+033: Função: descoberta mecânica. Visíveis: rosca, carcaça e massa01. Fenômeno: avanço axial com resistência da parede à rotação conjunta. Ação causal: hélice gira; marcadores avançam entre suas voltas. Ga
+034: 
+035: PLANO 4 [trabalho_calor]
+036: Fala: Enquanto avança, a massa é amassada e aquecida: recebe calor do cilindro e também do trabalho mecânico da rosca.
+037: Função: explicação da transformação. Visíveis: rosca, carcaça, aquecimento e massa01. Fenômeno: trabalho mecânico e aquecimento combinados. Ação causal: o mesmo transporte continua; o material assume 
+038: 
+039: PLANO 5 [massa_transformada]
+040: Fala: No snack deste exemplo, isso cozinha a mistura e modifica o amido, deixando a massa deformável.
+041: Função: consequência no alimento. Visíveis: rosca e marcadores de massa na região final. Fenômeno: extrusão com cozimento neste exemplo específico. Ação causal: continuidade do trabalho e do transport
+042: 
+043: PLANO 6 [resistencia_matriz]
+044: Fala: A saída estreita oferece resistência. A rosca continua empurrando, e a pressão aumenta antes dessa abertura, chamada matriz.
+045: Função: descoberta da restrição. Visíveis: ponta da rosca, matriz e porcao_snack. Fenômeno: resistência da matriz ao escoamento e pressão a montante. Ação causal: material avança para uma passagem men
+046: 
+047: PLANO 7 [agua_pressurizada]
+048: Fala: Lá dentro, a pressão elevada ajuda a manter a água líquida, mesmo com a massa quente.
+049: Função: explicação da condição anterior à saída. Visíveis: matriz, ponta da rosca e porcao_snack ainda estreita. Fenômeno: estado da água sob pressão. Ação causal: a porção permanece pequena antes de 
+050: 
+051: PLANO 8 [expansao]
+052: Fala: Quando a massa sai, a pressão cai. Parte da água vira vapor rapidamente, e as bolhas se expandem, abrindo espaços.
+053: Função: descoberta principal. Visíveis: matriz e porcao_snack. Fenômeno: expansão direta após queda de pressão. Ação causal: a mesma porção cruza a face de saída e aumenta radialmente, ampliando seus 
+054: 
+055: PLANO 9 [estrutura_snack]
+056: Fala: Essa expansão aumenta o volume. A estrutura se firma ao esfriar; a crocância também depende da secagem.
+057: Função: consequência e limite da demonstração. Visíveis: amostra_snack e bandeja. Fenômeno: resultado poroso; resfriamento e secagem não simulados. Ação: sem mudança; observar os vazios da amostra apo
+058: 
+059: PLANO 10 [massa_macarrao]
+060: Fala: Já no macarrão, a massa costuma ser moldada em condições mais suaves, evitando essa expansão intensa.
+061: Função: comparação explicativa. Visíveis: amostra_macarrao e matriz_massas. Fenômeno: formação de fios com expansão limitada. Ação: sem mudança; observar amostra densa e desenho das passagens. Gatilho
+062: 
+063: PLANO 11 [desenho_saida]
+064: Fala: A matriz define o desenho da saída, mas o formato final também depende do comportamento da massa.
+065: Função: explicação da relação forma/material. Visíveis: matriz_massas e amostra_macarrao. Fenômeno: correspondência entre passagens e fios. Ação: sem mudança; observar os três orifícios e três fios al
+066: 
+067: PLANO 12 [conclusao]
+068: Fala: Extrusar é empurrar a massa através da matriz. O snack cresce com a expansão; o macarrão preserva melhor o desenho. Gostou do conteúdo e quer saber mais sobre engenharia de produção alimentícia?
+069: Função: conclusão causal que responde ao gancho. Visíveis: matriz, amostra_snack, amostra_macarrao e personagem. Fenômeno: resultados distintos ligados às condições do material. Ação: funcionamento di
+070: 
+071: D NOTAS TÉCNICAS
+072: O pacote fornecido não contém extrusora: somente seu cenário industrial e sua iluminação são reutilizados. O mecanismo complementar é uma representação conceitual feita com geometria simples permitida
+073: Os marcadores de ingredientes e massa indicam percursos. As porções na saída são amostras espaciais do fluxo contínuo, não peças cortadas. A ampliação dos vazios demonstra expansão, sem resolver nucle
+074: Usar luz real do pacote, materiais PBR e sombras de contato; não criar outro rig. Uma etiqueta por vez, exceto a breve identificação de valores ilustrativos na entrada. Voz local imposta pelo perfil; 
+075: Câmera contínua, sete grupos de tomada com objetivos diferentes, sem cortes estratégicos. Mesma tomada conserva exatamente o identificador shot e usa progresso absoluto de todo o grupo. Não ocultar o 
+076: 
+077: E VALIDAÇÃO
+078: Autoria: 12 blocos, uma pergunta respondida, comparação tecnicamente delimitada e conclusão anterior à CTA. IDs de fala, fichas e funções de plano correspondem. Movimento declarado somente para objeto
+
+### cena.js (107 linhas, 12 correspondencias)
+0005: D.x1=D.x0+D.L;
+0006: let pack,actor,track,room,blocks=[],BM={},O={},shots={},labels={},model,tray;
+0007: const P={};
+0008: const ids=['gancho','entrada','transporte','trabalho_calor','massa_transformada','resistencia_matriz','agua_pressurizada','expansao','estrutura_snack','massa_macarrao','desenho_saida','conclusao'];
+0009: const shotFor={gancho:'abertura',entrada:'alimentacao',transporte:'interior',trabalho_calor:'interior',massa_transformada:'interior',resistencia_matriz:'saida',agua_pressurizada:'saida_pressurizada',expansao:'saida_expansao',estrutura_snack
+0010: const mod=(a,b)=>((a%b)+b)%b;
+0051:  for(let i=0;i<3;i++){const q=mod(tc*.50+i/3,1);O['agua'+String(i+1).padStart(2,'0')].position.set(-1.15+.035*(i-1),2.25-.60*q,-.035);}
+0052:  for(let i=0;i<8;i++){const x=D.x0+.07+mod(tc*.13+i*(D.L-.14)/8,D.L-.14),a=2*Math.PI*(x-(D.x0+.04))/D.pitch-w*tc+Math.PI;const o=O['massa'+String(i+1).padStart(2,'0')];o.position.set(x,D.y+.125*Math.cos(a),.125*Math.sin(a));o.material.color
+0053:  const start=word('gancho','aumenta',.30),q=mod((tc-start+2.1)/7,1),x=D.x1-.22+q*1.02;
+0056: }
+0057: function cameraFor(id,tc){const name=shotFor[id]||'resultado',s=shots[name];const p=smooth((tc-s.start)/Math.max(.1,s.end-s.start));const dir=s.a.map((v,i)=>v+(s.b[i]-v)*p);K.direcaoVisualV1.fitCamera(K.camera,[s.bounds],{direction:dir,rect
+0058: function show(id,tc){cameraFor(id,tc);if(id==='conclusao'&&tc>=block(id).inicio+5.5)return;labels[id].em({tela:[540,350]},tc-block(id).inicio);if(id==='entrada')labels.valores.em({tela:[540,445]},tc-block(id).inicio);}
+0059: ids.forEach(id=>{P[id]=(B,tc)=>show(id,tc);});
+0060: P.cartao=(B,tc)=>cameraFor('conclusao',tc);P.capa=(B,tc)=>cameraFor('gancho',tc);
+0061: function montar(timeline){
+0062:  pack=K.MPLeiteV1.criar({posicao:[0,0,-3],escala:1,vazaoLh:0,velocidade:.25,iluminacao:{principal:2,preenchimento:1.25,recorte:1.2,ambiente:.9}});
+0063:  pack.pecas.indicadores.g.visible=false;pack.atualizar(0);
+0081:  window.CENA.objetosNarrativos=O;
+0082:  window.CENA.cameraObstacles=solids.map(s=>s[1]);
+0083:  const head=actor.g.position.clone().add(new T.Vector3(1.1,1.8,5));
+0087:  const portionEnvelope=new T.Box3(new T.Vector3(D.x1-.24,D.y-.145,-.15),new T.Vector3(D.x1+.97,D.y+.145,.15));portionEnvelope.applyMatrix4(model.matrixWorld);
+0088:  const define=(name,first,last,items,a,b)=>{shots[name]={start:block(first).inicio,end:block(last).ate,bounds:envelope(items),a,b};};
+0089:  define('abertura','gancho','gancho',[O.matriz,portionEnvelope,O.amostra_snack,O.amostra_macarrao,actorBox],[.36,.24,1],[.42,.26,1]);
+0101:  const reasons={abertura:'Comparar a abertura estreita com o resultado expandido e o guia.',alimentacao:'Mostrar o percurso completo dos ingredientes até a rosca.',interior:'Relacionar parede, hélice e avanço do material sem trocar o lado.'
+0102:  const plans={};ids.forEach(id=>{const shot=shotFor[id],hold=['estrutura_snack','massa_macarrao','desenho_saida'].includes(id);plans[id]={shot,intent:hold?'manter':(['entrada','transporte','resistencia_matriz'].includes(id)?'aproximar':'con
+0103: }
+0104: function cena(tc,t,plano){pack.atualizar(0);pack.aplicarIluminacao();animate(tc);track.apply(tc);const B=K.blocoEm(blocks,tc),id=plano||B.plano||'conclusao';(P[id]||P.conclusao)(B,tc);}
+0105: function capa(){pack.atualizar(0);pack.aplicarIluminacao();const tc=block('gancho').inicio;animate(tc);track.apply(tc);cameraFor('gancho',tc);}
+0106: window.CENA={montar,cena,capa,planos:P,atoresNarrativos:{},objetosNarrativos:{}};
+0107: })();
+QUADROS GERADOS: /home/lpao/Documents/ChatGPT/Autoshorts/reports/auditoria-editorial-camera-manual-v01/quadros-episodio.jpg
+
+=== POLITICAS E IMPLEMENTACOES ATUAIS ===
+
+### camera_editing.py (225 linhas, 12 correspondencias)
+0005: 
+0006: STATIC = "câmera parada:"
+0007: SAME = "mesma câmera da frase "
+0008: ACTOR = "personagem parado:"
+0056:     """A similar frame across two anchors is valid only with a checked smooth path."""
+0057:     continuity = audit.get("camera_continuity") or {}
+0058:     if continuity.get("anchored") is not True:
+0098:             return None
+0099:         editing = audit["camera_editing"]
+0100:         if editing.get("version") != 1:
+0156:                         if (
+0157:                             not isinstance(plan.get("shot"), str)
+0158:                             or not plan["shot"].strip()
+0159:                             or plan.get("intent")
+0160:                             not in {"manter", "continuar", "aproximar", "corte"}
+0161:                             or not isinstance(plan.get("reason"), str)
+0172:                             if (
+0173:                                 plan.get("hold") is not True
+0174:                                 or plan["intent"] not in {"manter", "continuar"}
+0183:                                 return None
+0184:                             previous = plans[phrases[i - 1]["plano"]]["shot"]
+0185:                             if previous != plan["shot"] and not _smooth_group_change(
+0186:                                 audit, previous, plan["shot"]
+0187:                             ):
+0219:     evidence = root / "testes/visual-review-evidence.json"
+0220:     if evidence.exists() and json.loads(evidence.read_text()).get("camera_editorial"):
+0221:         from autoshorts.visual_repair import assert_review
+
+### visual_direction.py (190 linhas, 52 correspondencias)
+0001: """Compact camera/light controls for newly authored scenes."""
+0002: 
+0042: Se a altura em si não fica legível, planejar close estável que mostre a relação,
+0043: sem ampliar arbitrariamente a imagem óptica nem acrescentar bounce de câmera. Não usar
+0044: linewidth como solução: linhas WebGL frequentemente permanecem com 1px. Destacar
+0059: quando a expansão é o fenômeno explicado, com limites e dimensões plausíveis.
+0060: CÂMERA E LUZ v1 — controles locais disponíveis nas novas cenas:
+0061: Produção define direcaoVisual.cameraMotion='steady': remove só a respiração
+0062: procedural do renderer redondo, mantendo materiais e luzes desse estilo.
+0063: COMPOSIÇÃO VERTICAL: fitCamera integra a aproximação e inclinação superior
+0064: na pose planejada, usando o envelope fixo passado pelo plano. O FOV resultante
+0065: entra na interpolação contínua; não refazer zoom/altura por quadro a partir de
+0066: mãos, partículas ou objetos que mudam de visibilidade. Isso causava tremida.
+0067: K.enquadrar/K.filmar recebem compensação de espaço superior no planejamento nativo.
+0068: Controles: direcaoVisual.framingZoom=1.10 e portraitBias={pitchDegrees:2.5,
+0069: liftRatio:.015}. Zeros desabilitam a compensação vertical. Não chamar portraitBias
+0070: manualmente por quadro: o produtor já compõe as poses; não duplicar o ajuste.
+0071: CÂMERA EXPLICATIVA: escolher pelo que precisa ficar compreensível, não pelo ator.
+0072: Em cada grupo de tomada declarar no scene_plan: relação que precisa aparecer,
+0073: ângulo escolhido e por que revela a causa. Mostrar entrada de movimento -> caminho
+0074: -> saída/resultado. Não ficar o vídeo todo em frontal ou conjunto ornamental.
+0075: Use vista elevada/por cima quando a relação é trajetória no plano, disposição ou
+0076: giro de alavanca (prensa: acompanhar arco da barra e avanço do fuso). Para descida,
+0078: sobrepor peças. Escolher uma principal e uma complementar quando necessárias.
+0079: Há K.direcaoVisualV1.explainPose(camera,[bounds],{view:'overhead'|'oblique'|'front'|
+0080: 'profile',rect:[...],fov:...}); aceita direction explícita para eixos locais girados.
+0083: MONTAGEM — PADRÃO CONTÍNUO OBRIGATÓRIO NAS NOVAS AUTORIAS:
+0084: O roteiro recebe transitions='continuous-v1'. A camada local interpola a câmera
+0085: entre os enquadramentos em torno da passagem de frase (1,2s quando há espaço),
+0087: do quadro anterior, não adiciona bounce e não usa crossfade de imagens.
+0088: No mesmo ambiente/mecanismo, mudança de estado NÃO é motivo para corte: abrir
+0089: uma tampa, trocar a amostra, iniciar o giro, revelar uma camada ou voltar ao conjunto
+0090: pedem aproximação, deslocamento ou afastamento suaves. Animar também a mudança
+0091: física durante esse movimento, sem teletransportar/ocultar peças por trocar a frase.
+0092: Nova informação e novo identificador de plano, por si sós, não justificam um corte.
+0093: Estas regras prevalecem sobre referências antigas que pedem câmera/corte diferente
+0094: em cada frase. Planejar perguntas visuais e grupos de tomadas, com personagem
+0096: 
+0097: CORTES ESTRATÉGICOS são exceções. Registrar CENA.cameraEditing.cuts com:
+0098: {time:inicioDaFrase,kind:'strategic',category:'tempo_local',
+0100: Categorias: tempo_local (elipse real), revelacao_oculta (interior inacessível por
+0101: movimento livre), comparacao_incompativel (comparação que perderia orientação num
+0102: voo), trajeto_obstruido (sólidos impedem uma trajetória segura).
+... 34 correspondencias omitidas
+
+### spatial_layout.py (62 linhas, 3 correspondencias)
+0024: Exponha todos os protagonistas reais em CENA.atoresNarrativos. Declare pares de
+0025: cada ator com móveis, máquinas e sólidos próximos de sua trajetória. Não registre
+0026: o cenário inteiro como um sólido: registre os grupos sólidos relevantes por parte.
+0038: // não o tamanho da máquina; não aumentar esse limite para esconder uma origem errada.
+0039: // Depois do ajuste: conferir olhar, alcance e reenquadrar a câmera incluindo o ator.
+0040: // K.boneco pode registrar sua raiz na fábrica. Nesse caso usar um novo Group pai
+0053: Não usar beside se ator precisa caminhar por entre móveis; planejar caminho livre.
+0054: Se o movimento/alvo não cabe no alcance do rig, trocar por apresentação sem contato
+0055: ou uma composição segura; nunca alongar membros nem inventar IK. Não chamar beside
+
+### creative_direction.py (163 linhas, 15 correspondencias)
+0089: permite observar um resultado. Nenhuma fórmula obriga tentativa, falha, montagem,
+0090: comparação, rewind ou personagem em todos os blocos. Peças não entram em catálogo:
+0091: mostre-as quando sua função for necessária para entender a ideia principal.
+0093: IMAGEM E FALA: 'observe esta engrenagem' exige engrenagem visível; 'começa a girar'
+0094: exige início/movimento perceptível naquele trecho. Mostre a consequência antes
+0095: de outro conceito. Use câmera contínua quando ajudar, aproximações, corte didático,
+0096: transparência e destaque legíveis. Um bloco não obriga corte/enquadramento novo.
+0097: A câmera acompanha a descoberta. Pode haver pausa real para observar: use hold
+0098: com motivo concreto. Não inventar movimento para cumprir porcentagem de animação.
+0099: Só usar assets e APIs fornecidos; simplificações identificadas preservam a causa.
+0100: 
+0101: COMPARAÇÃO/REWIND: opcionais, apenas quando esclarecem. Compare condições coerentes,
+0102: preferencialmente mudando uma configuração/função/estado. Sem catástrofe inventada.
+0118: estado inicial/final, ação simples ou ausência do guia, intenção/deslocamento de
+0119: câmera e tempo/condição de observação. 'Sem mudança' é válido quando útil: explicar
+0120: por que observar esse estado. Registrar limitações relevantes sem inventar ação.
+0133: GEOMETRIA: inclua no inventário uma unidade de escala e dimensões relativas das
+0134: peças importantes, eixos, pontos de encaixe, pivôs e limites de movimento.
+0135: Derive encaixes das mesmas constantes: furo/eixo concêntricos, folga pequena,
+0137: Não dimensione cada peça isoladamente por palpite. Preserve a escala relativa
+0138: entre planos; obtenha close com câmera, não aumentando uma peça arbitrariamente.
+0139: Uma vista explodida separa peças nos eixos de montagem e volta às posições-base;
+0140: identifique-a visualmente. Corte didático remove parte da carcaça sem mudar a
+0141: geometria interna. Simplificação visual não pode inverter a função do mecanismo.
+0150: Mantenha cores, orientação e posição relativa para reconhecer a mesma peça.
+0151: Mudar o estado do mesmo mecanismo pede transição de câmera. Cortes ficam para
+0152: elipse real, revelação inacessível ou trajetória obstruída, com motivo declarado;
+0153: evite órbita decorativa, câmera atravessando sólidos e personagem bloqueando a ação.
+0154: Setas e partículas mostram fluxo, força ou calor com direção e significado estáveis;
+0160: Efeitos sonoros sintéticos continuam desligados; não adicione sons para imitar as
+0161: referências. Use apenas mecanismos/câmeras/iluminação suportados pelos exemplos.
+0162: 
+
+### educational_policy.py (164 linhas, 8 correspondencias)
+0016: a termos raros dispensáveis. Não acumular vocabulário técnico em uma só frase.
+0017: Corte conceitos secundários. Não infantilizar nem usar analogia fisicamente falsa;
+0018: uma demonstração direta da própria máquina também é uma âncora concreta válida.
+0020: causa, aplicação e conclusão breve respondendo ao começo. Mostrar a utilidade da
+0021: peça: o que muda com/sem ela, apenas quando tecnicamente correto. Rewind opcional,
+0022: claramente ilustrativo, com voz avançando e estados determinísticos.
+0034: O produtor acrescenta e sincroniza o convite; não duplicá-lo na fala autorada.
+0035: Não aumentar a complexidade visual apenas para reter; manter clareza e movimento
+0036: com propósito. Manter alvos60–90s simples /90–120s complexos, incluindo convite.
+0049: justificar complexo. A duração real é medida após TTS e registrada no QA.
+0050: CÂMERA shot-anchors-v1: frases da mesma demonstração compartilham exatamente o
+0051: mesmo cameraEditing.plans[id].shot. Planejar poucos grupos com objetivo claro.
+0052: Uma trajetória lenta e de sentido único por grupo; manter personagem e mecanismo
+0053: seguros em todo o trajeto. Não reiniciar de/ate a cada frase, oscilar, fazer zoom
+0054: in/out automático nem alternar lados sem necessidade. Trocar grupo quando o foco
+0055: didático realmente muda; corte só com justificativa estratégica suportada.
+0056: """
+
+### narrative_policy.py (174 linhas, 4 correspondencias)
+0029: precisa de fato estar visível, com acaoPersonagem concreta. Nos demais blocos pode
+0030: estar fora do enquadramento. Se houver movimento físico relevante, declarar
+0031: objetoMovel como ID real ou lista não vazia de IDs em CENA.objetosNarrativos,
+0033: A revisão mede essas declarações: não marcar objeto estático como móvel nem dizer
+0034: que um ator está presente se ele não aparece. Pausa de observação usa hold:true,
+0035: intenção manter/continuar e razão concreta em cameraEditing.plans ou na frase.
+0036: Expor atores reais em CENA.atoresNarrativos e apoios físicos. A presença no mundo
+0039: Ficha PLANO N [id_exato] em scene_plan vincula a Fala exata ao JSON e cena.js.
+0040: Campos legados camera/acao/mostra continuam obrigatórios; acao:'observar' é válido
+0041: numa observação, sem inventar gesto. Programar estados por tempo absoluto.
+
+=== DOCUMENTOS DISPONIVEIS ===
+docs/direcao-editorial-roteiro-3d-v2.md SIM
+docs/narrative-production.md SIM

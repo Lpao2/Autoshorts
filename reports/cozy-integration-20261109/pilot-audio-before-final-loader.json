@@ -1,0 +1,540 @@
+{
+  "frases": [
+    {
+      "frase": 1,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/a34086e95ae0bcaf7a09aaa3531354f6ffef9e0258530d9fa8c3848e9a0a8b71.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Por que duas engrenagens giram diferente?",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949:curiosidade",
+        "processing": 2,
+        "key": "8c9a0dd21574cbc6b6333f8de270b0470ce515e7734ec6737ce134ea474c152c",
+        "generated_at": "2026-11-09T12:43:11.448Z",
+        "elapsed_seconds": 44.17,
+        "raw_seconds": 2.92,
+        "duration": 2.92,
+        "request_id": "b1c90d8335f6410fa430ca81bb16ce6a",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949",
+        "sha256": "973e379c0bda051a69139ff502b01434716b713e1c230d86a21a878f9d2b078a",
+        "raw_sha256": "5dc6aaf0c9e2448273c1c99077bee15b2e1e9a0956a0bd4c37d32fea49671068",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/piloto-ptbr-v03-cozy-20261109/narracao/chatterbox/8c9a0dd21574cbc6b6333f8de270b0470ce515e7734ec6737ce134ea474c152c.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Por que duas engrenagens giram diferente?",
+        "texto_voz": "Por que duas engrenagens giram diferente?",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Por",
+            "falado": "Por"
+          },
+          {
+            "indice": 1,
+            "original": "que",
+            "falado": "que"
+          },
+          {
+            "indice": 2,
+            "original": "duas",
+            "falado": "duas"
+          },
+          {
+            "indice": 3,
+            "original": "engrenagens",
+            "falado": "engrenagens"
+          },
+          {
+            "indice": 4,
+            "original": "giram",
+            "falado": "giram"
+          },
+          {
+            "indice": 5,
+            "original": "diferente?",
+            "falado": "diferente?"
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 2,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/8a7b3f809b74462b00758404a68dca8146fd00534a5e59caa58a21ea09c2c881.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Mas existe uma troca.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949:contraste",
+        "processing": 2,
+        "key": "758cc5eac4225798db2143c058d6b081b591a2d11509b95b26d2bb19591a807c",
+        "generated_at": "2026-11-09T12:54:46.216Z",
+        "elapsed_seconds": 20.614,
+        "raw_seconds": 1.76,
+        "duration": 1.76,
+        "request_id": "7a4636c74fe34df394b55caad3a79ec7",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949",
+        "sha256": "3c69a73900f0112a428c3209c69decc82619ae569b4d59c9cda16ca980e397db",
+        "raw_sha256": "63579fb72b39e7b9a3b6ffaf427ba6a93dacd7803ab638a1432187581d35ab4d",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/piloto-ptbr-v03-cozy-20261109/narracao/chatterbox/758cc5eac4225798db2143c058d6b081b591a2d11509b95b26d2bb19591a807c.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Mas existe uma troca.",
+        "texto_voz": "Mas existe uma troca.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Mas",
+            "falado": "Mas"
+          },
+          {
+            "indice": 1,
+            "original": "existe",
+            "falado": "existe"
+          },
+          {
+            "indice": 2,
+            "original": "uma",
+            "falado": "uma"
+          },
+          {
+            "indice": 3,
+            "original": "troca.",
+            "falado": "troca."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 3,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/72544251719c0e0aac6951a1fecebefbd32585cb79c9e1ba10e369781ae120a4.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Esta tem doze dentes, enquanto a maior tem vinte e quatro.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949:explicacao",
+        "processing": 2,
+        "key": "8a6f15aadf7ef07fc4d910939145fb5ad8f11596a839fec486c7c0775060d19b",
+        "generated_at": "2026-11-09T12:44:03.265Z",
+        "elapsed_seconds": 51.812,
+        "raw_seconds": 4.64,
+        "duration": 4.64,
+        "request_id": "2c490db95097487187653e0541b90266",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949",
+        "sha256": "69a841793143accdb46f6c902d44685149a027acfacaa5f80118f43cea2f7c39",
+        "raw_sha256": "467148dccad54a239660b4605b76a9e5f09dd2627104d7f762fd4eae29275f4a",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/piloto-ptbr-v03-cozy-20261109/narracao/chatterbox/8a6f15aadf7ef07fc4d910939145fb5ad8f11596a839fec486c7c0775060d19b.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Esta tem doze dentes, enquanto a maior tem vinte e quatro.",
+        "texto_voz": "Esta tem doze dentes, enquanto a maior tem vinte e quatro.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Esta",
+            "falado": "Esta"
+          },
+          {
+            "indice": 1,
+            "original": "tem",
+            "falado": "tem"
+          },
+          {
+            "indice": 2,
+            "original": "doze",
+            "falado": "doze"
+          },
+          {
+            "indice": 3,
+            "original": "dentes,",
+            "falado": "dentes,"
+          },
+          {
+            "indice": 4,
+            "original": "enquanto",
+            "falado": "enquanto"
+          },
+          {
+            "indice": 5,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 6,
+            "original": "maior",
+            "falado": "maior"
+          },
+          {
+            "indice": 7,
+            "original": "tem",
+            "falado": "tem"
+          },
+          {
+            "indice": 8,
+            "original": "vinte",
+            "falado": "vinte"
+          },
+          {
+            "indice": 9,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 10,
+            "original": "quatro.",
+            "falado": "quatro."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 4,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/a21731a6c46cd93557a74baae6e2597a0b6fc39ccd9bf6827ebf548058a5f780.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "A rotação cai de cento e vinte rotações por minuto para sessenta rotações por minuto, porém o tórque aumenta.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949:contraste",
+        "processing": 2,
+        "key": "d2f1f7bf6381cfeaa240544facc17013f29f77d723078acbe46601142ff1a36d",
+        "generated_at": "2026-11-09T12:45:17.587Z",
+        "elapsed_seconds": 74.32,
+        "raw_seconds": 7.92,
+        "duration": 7.92,
+        "request_id": "f3d53dc1bc4b4463ab8bc8aebba19464",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949",
+        "sha256": "3208fcc30f6e7b0a8efaaa979a7b8d772f2fe56ba710a6a9d556a2bbf4f27903",
+        "raw_sha256": "2770a48e4f28183898dc8beab2815cafeb0bf78d06c6ac30f92408c13682efb0",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/piloto-ptbr-v03-cozy-20261109/narracao/chatterbox/d2f1f7bf6381cfeaa240544facc17013f29f77d723078acbe46601142ff1a36d.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "A rotação cai de 120 RPM para 60 RPM, porém o torque aumenta.",
+        "texto_voz": "A rotação cai de cento e vinte rotações por minuto para sessenta rotações por minuto, porém o tórque aumenta.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "A",
+            "falado": "A"
+          },
+          {
+            "indice": 1,
+            "original": "rotação",
+            "falado": "rotação"
+          },
+          {
+            "indice": 2,
+            "original": "cai",
+            "falado": "cai"
+          },
+          {
+            "indice": 3,
+            "original": "de",
+            "falado": "de"
+          },
+          {
+            "indice": 4,
+            "original": "120",
+            "falado": "cento e vinte"
+          },
+          {
+            "indice": 5,
+            "original": "RPM",
+            "falado": "rotações por minuto"
+          },
+          {
+            "indice": 6,
+            "original": "para",
+            "falado": "para"
+          },
+          {
+            "indice": 7,
+            "original": "60",
+            "falado": "sessenta"
+          },
+          {
+            "indice": 8,
+            "original": "RPM,",
+            "falado": "rotações por minuto,"
+          },
+          {
+            "indice": 9,
+            "original": "porém",
+            "falado": "porém"
+          },
+          {
+            "indice": 10,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 11,
+            "original": "torque",
+            "falado": "tórque"
+          },
+          {
+            "indice": 12,
+            "original": "aumenta.",
+            "falado": "aumenta."
+          }
+        ],
+        "alterado": true,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 5,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/4f3145f56ba0f0cace74166fddc4ae3838c120eb3ce3e641a79566c251d73b58.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Isso desconsidera as perdas do mecanismo.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949:explicacao",
+        "processing": 2,
+        "key": "04f723f8d82475ae1048613bb49ce2b8b7e2e1f297e9c07622dd8ab6349ce62c",
+        "generated_at": "2026-11-09T12:55:13.283Z",
+        "elapsed_seconds": 27.039,
+        "raw_seconds": 2.96,
+        "duration": 2.96,
+        "request_id": "5a7586f038b54ba7bd551a941a79faee",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949",
+        "sha256": "02c9f369ba5bc0feaa8ad424077adcaf68b0e4e72a3e2a9c3c9d1957506f7d15",
+        "raw_sha256": "8edefb81ff1a4065cb56a06677d2bbf9f87667f30b3378f1c325107bb05df3cd",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/piloto-ptbr-v03-cozy-20261109/narracao/chatterbox/04f723f8d82475ae1048613bb49ce2b8b7e2e1f297e9c07622dd8ab6349ce62c.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Isso desconsidera as perdas do mecanismo.",
+        "texto_voz": "Isso desconsidera as perdas do mecanismo.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Isso",
+            "falado": "Isso"
+          },
+          {
+            "indice": 1,
+            "original": "desconsidera",
+            "falado": "desconsidera"
+          },
+          {
+            "indice": 2,
+            "original": "as",
+            "falado": "as"
+          },
+          {
+            "indice": 3,
+            "original": "perdas",
+            "falado": "perdas"
+          },
+          {
+            "indice": 4,
+            "original": "do",
+            "falado": "do"
+          },
+          {
+            "indice": 5,
+            "original": "mecanismo.",
+            "falado": "mecanismo."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 6,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/8180cefa3389c6274f9be4fae691cbf1ddc5baf9a2ffd581f5e975c745216d2b.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "É uma troca inteligente! Menos velocidade, mais força para mover a carga.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949:descoberta",
+        "processing": 2,
+        "key": "76a84dd175ca10104f4a02f4848df7aed6de594f07eabc9539c7d910d50f4132",
+        "generated_at": "2026-11-09T12:46:21.476Z",
+        "elapsed_seconds": 63.886,
+        "raw_seconds": 6.44,
+        "duration": 6.44,
+        "request_id": "a2124e8658f84b6aa84fdbc5fc4a1e8b",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "cf1908956545643236cb7a4ffb7e6ee8f45c680d57978c84522cd19bead36949",
+        "sha256": "b737f1805d5bcab707949a449bcab2eafee6befecd9fd659f062383ebf3cd7ba",
+        "raw_sha256": "30e1377f7bf494c75957b217b99f8ffdbfcf43e6f6cbec6f1739cf29fe7e2c6f",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/piloto-ptbr-v03-cozy-20261109/narracao/chatterbox/76a84dd175ca10104f4a02f4848df7aed6de594f07eabc9539c7d910d50f4132.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "É uma troca inteligente! Menos velocidade, mais força para mover a carga.",
+        "texto_voz": "É uma troca inteligente! Menos velocidade, mais força para mover a carga.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "É",
+            "falado": "É"
+          },
+          {
+            "indice": 1,
+            "original": "uma",
+            "falado": "uma"
+          },
+          {
+            "indice": 2,
+            "original": "troca",
+            "falado": "troca"
+          },
+          {
+            "indice": 3,
+            "original": "inteligente!",
+            "falado": "inteligente!"
+          },
+          {
+            "indice": 4,
+            "original": "Menos",
+            "falado": "Menos"
+          },
+          {
+            "indice": 5,
+            "original": "velocidade,",
+            "falado": "velocidade,"
+          },
+          {
+            "indice": 6,
+            "original": "mais",
+            "falado": "mais"
+          },
+          {
+            "indice": 7,
+            "original": "força",
+            "falado": "força"
+          },
+          {
+            "indice": 8,
+            "original": "para",
+            "falado": "para"
+          },
+          {
+            "indice": 9,
+            "original": "mover",
+            "falado": "mover"
+          },
+          {
+            "indice": 10,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 11,
+            "original": "carga.",
+            "falado": "carga."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    }
+  ]
+}

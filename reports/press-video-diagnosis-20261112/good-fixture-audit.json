@@ -1,0 +1,320 @@
+{
+  "schema_version": 1,
+  "subject_pixels": [
+    {
+      "plan": "base",
+      "time": 2,
+      "objects": [
+        {
+          "id": "base_real",
+          "visible_pixels": 804,
+          "projected_pixels": 804,
+          "visible_fraction": 1,
+          "subject_luminance": 0.19210248561116025,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "plan": "base",
+      "time": 3.2,
+      "objects": [
+        {
+          "id": "base_real",
+          "visible_pixels": 804,
+          "projected_pixels": 804,
+          "visible_fraction": 1,
+          "subject_luminance": 0.19210248561116025,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "plan": "motor",
+      "time": 4.8,
+      "objects": [
+        {
+          "id": "base_real",
+          "visible_pixels": 804,
+          "projected_pixels": 804,
+          "visible_fraction": 1,
+          "subject_luminance": 0.19210248561116025,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "plan": "motor",
+      "time": 6,
+      "objects": [
+        {
+          "id": "base_real",
+          "visible_pixels": 655,
+          "projected_pixels": 804,
+          "visible_fraction": 0.8146766169154229,
+          "subject_luminance": 0.18640069091453432,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        },
+        {
+          "id": "motor_real",
+          "visible_pixels": 365,
+          "projected_pixels": 365,
+          "visible_fraction": 1,
+          "subject_luminance": 0.5641520945474084,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "plan": "motor",
+      "time": 7.2,
+      "objects": [
+        {
+          "id": "base_real",
+          "visible_pixels": 658,
+          "projected_pixels": 804,
+          "visible_fraction": 0.818407960199005,
+          "subject_luminance": 0.18654000357589903,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        },
+        {
+          "id": "motor_real",
+          "visible_pixels": 365,
+          "projected_pixels": 365,
+          "visible_fraction": 1,
+          "subject_luminance": 0.5663512694063929,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "plan": "final",
+      "time": 8.4,
+      "objects": [
+        {
+          "id": "base_real",
+          "visible_pixels": 660,
+          "projected_pixels": 804,
+          "visible_fraction": 0.8208955223880597,
+          "subject_luminance": 0.18663331907308436,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        },
+        {
+          "id": "motor_real",
+          "visible_pixels": 363,
+          "projected_pixels": 363,
+          "visible_fraction": 1,
+          "subject_luminance": 0.5851389272403179,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "plan": "final",
+      "time": 9,
+      "objects": [
+        {
+          "id": "base_real",
+          "visible_pixels": 656,
+          "projected_pixels": 804,
+          "visible_fraction": 0.8159203980099502,
+          "subject_luminance": 0.18644784552845584,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        },
+        {
+          "id": "motor_real",
+          "visible_pixels": 363,
+          "projected_pixels": 363,
+          "visible_fraction": 1,
+          "subject_luminance": 0.5856299767730786,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "plan": "final",
+      "time": 9.6,
+      "objects": [
+        {
+          "id": "base_real",
+          "visible_pixels": 660,
+          "projected_pixels": 804,
+          "visible_fraction": 0.8208955223880597,
+          "subject_luminance": 0.18663331907308436,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        },
+        {
+          "id": "motor_real",
+          "visible_pixels": 363,
+          "projected_pixels": 363,
+          "visible_fraction": 1,
+          "subject_luminance": 0.5957021941338522,
+          "measurable": true,
+          "reason": null,
+          "passed": true
+        }
+      ]
+    }
+  ],
+  "assembly": {
+    "required": true,
+    "passed": true,
+    "issues": [],
+    "records": [
+      {
+        "part": "base",
+        "time": 0.98,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "base",
+        "time": 1.4,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "base",
+        "time": 1.82,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "motor",
+        "time": 4.98,
+        "visible": false,
+        "position_error": 0
+      },
+      {
+        "part": "motor",
+        "time": 5.4,
+        "visible": true,
+        "position_error": 0
+      },
+      {
+        "part": "motor",
+        "time": 5.819999999999999,
+        "visible": true,
+        "position_error": 0
+      }
+    ]
+  },
+  "camera_editing": null,
+  "camera_continuity": null,
+  "transition_checks": [],
+  "timeline_plans": [
+    {
+      "plan": "base",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "motor",
+      "tail": false,
+      "required_actor": false
+    },
+    {
+      "plan": "final",
+      "tail": false,
+      "required_actor": false
+    }
+  ],
+  "acting": [],
+  "closing_card": {
+    "required": false,
+    "passed": false
+  },
+  "object_motion": [
+    {
+      "plan": "base",
+      "targets": {
+        "base_real": {
+          "distinct_transforms": 5
+        }
+      }
+    },
+    {
+      "plan": "motor",
+      "targets": {
+        "motor_real": {
+          "distinct_transforms": 12
+        }
+      }
+    },
+    {
+      "plan": "final",
+      "targets": {
+        "motor_real": {
+          "distinct_transforms": 15
+        }
+      }
+    }
+  ],
+  "object_visibility": [
+    {
+      "plan": "base",
+      "objects": [
+        "base_real"
+      ],
+      "samples": 11,
+      "all_visible": true
+    },
+    {
+      "plan": "motor",
+      "objects": [
+        "base_real",
+        "motor_real"
+      ],
+      "samples": 12,
+      "all_visible": true
+    },
+    {
+      "plan": "final",
+      "objects": [
+        "base_real",
+        "motor_real"
+      ],
+      "samples": 12,
+      "all_visible": true
+    }
+  ],
+  "contract_adjustments": [],
+  "passed": true,
+  "frames": 45,
+  "failures": [],
+  "errors": [],
+  "deterministic": true,
+  "bounded_camera_drift": false,
+  "warnings": [],
+  "determinism_differences": [],
+  "layout_stats": {
+    "version": 1,
+    "movedText": 0,
+    "unresolved": [],
+    "cameras": []
+  }
+}

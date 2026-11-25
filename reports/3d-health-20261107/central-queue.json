@@ -1,0 +1,691 @@
+[
+  {
+    "channel_id": "dbe07196-ee08-5f21-ba55-54912b12a32e",
+    "name": "Canos e Fluxos",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "19:20"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCkk5QMiMICKlF6zLdQoul2w",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-05T14:17:04.244545+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "78743dc6-1d4a-5633-858d-98b5402f35d7",
+    "name": "Colheita 3D",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "12:40"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UClQWWPnEM94GAM0Rqo4W-yQ",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-04T04:32:12.147204+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "bcaf93e9-2581-5110-a477-07b4f6c22b11",
+    "name": "Casa em Corte",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "18:30"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCkARgoUN74loenQfFg-h9DA",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-05T14:17:07.666638+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "61a07986-cb2e-591b-b328-3cab1a5139cc",
+    "name": "Grana Clara",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "12:00"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCnPVVz0pFpN0qSJc7mSrr5Q",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-07T15:00:12.670017+00:00"
+    },
+    "publications": [
+      {
+        "id": 379,
+        "title": "Como a contadora separa uma cédula por vez?",
+        "status": "PUBLISHED",
+        "published_at": "2026-11-07T15:00:23.202267+00:00",
+        "remote_video_id": "IbnfbaFjWcM",
+        "last_error": null,
+        "created_at": "2026-11-06T17:23:31.525356+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/original-b067f4f9082897c8b16cad07/video.mp4",
+        "job_id": 386,
+        "job_state": "COMPLETED",
+        "resolved_publish_at": "2026-11-07T15:00:00+00:00",
+        "timezone": "America/Sao_Paulo",
+        "job_error": null,
+        "manifest_matches": true
+      }
+    ]
+  },
+  {
+    "channel_id": "8da4d031-8e02-5c10-a725-381290b6b16a",
+    "name": "Energia em Giro",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "18:10"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCXEER2imtvon7vcx_ZoglXQ",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-06T21:10:12.490284+00:00"
+    },
+    "publications": [
+      {
+        "id": 380,
+        "title": "Como a água faz uma turbina Francis girar?",
+        "status": "PUBLISHED",
+        "published_at": "2026-11-06T21:10:24.349123+00:00",
+        "remote_video_id": "OQAfDVS1u9Y",
+        "last_error": null,
+        "created_at": "2026-11-06T17:24:51.080748+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/original-210a0aea0f94ed829e0f3fa8/video.mp4",
+        "job_id": 387,
+        "job_state": "COMPLETED",
+        "resolved_publish_at": "2026-11-06T21:10:00+00:00",
+        "timezone": "America/Sao_Paulo",
+        "job_error": null,
+        "manifest_matches": true
+      }
+    ]
+  },
+  {
+    "channel_id": "2db803c6-840a-5604-ab7e-a37c1e08bcf1",
+    "name": "Biomecânica em Foco",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "20:00"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCzPnvGtL8FDIVHZBA_kJVvQ",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-02T23:01:06.085188+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "082c8ade-a454-5818-a986-cfaf0734bf13",
+    "name": "Do Fundo da Terra",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "19:00"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UClfUJMVhOvDcupmf9K4iNUw",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-05T10:28:05.663316+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "f748a254-9340-5ce1-8d6f-6a40abd632a2",
+    "name": "Lente Aberta",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "12:20"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UC7YrH40Ty-POs_ld6_yPNNA",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-07T15:20:14.012595+00:00"
+    },
+    "publications": [
+      {
+        "id": 382,
+        "title": "Como os prismas desviram a imagem no binóculo?",
+        "status": "PUBLISHED",
+        "published_at": "2026-11-07T15:20:24.576244+00:00",
+        "remote_video_id": "9k5vtXS18k0",
+        "last_error": null,
+        "created_at": "2026-11-06T17:39:35.259837+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/original-9a7228d04f31e27e1c23b18c/video.mp4",
+        "job_id": 389,
+        "job_state": "COMPLETED",
+        "resolved_publish_at": "2026-11-07T15:20:00+00:00",
+        "timezone": "America/Sao_Paulo",
+        "job_error": null,
+        "manifest_matches": true
+      }
+    ]
+  },
+  {
+    "channel_id": "6e1e6173-bd7b-59a3-bf34-496f201844a6",
+    "name": "Motor Aberto",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "18:00"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCtHbRd3N4O36l8AbQJ3Yc2g",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-05T20:18:52.611464+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "c54d4cd9-7c5a-503a-ac06-eb2b018a776d",
+    "name": "Fábrica em Movimento",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "19:50"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UClRX0-L7gjxHQrq7Lh-1XRQ",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-02T15:09:34.166059+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "6b731389-e4fc-5751-a4b8-6031a2e91878",
+    "name": "Voo por Dentro",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "18:20"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCbCDnAqnIMTz3KwClxufpEg",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-02T16:18:51.407931+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "0a9cdbc0-b2e8-5d97-a21f-89c0a3cd0a91",
+    "name": "Estrutura Viva",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "19:10"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCFCdFDM4AS12Olr0dKn2Htg",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-02T15:51:18.739753+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "8e1686fc-99f5-5319-9e1d-ed2ae5093bc0",
+    "name": "Prato Limpo",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "12:30"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCE4sLIf4piaMjIXeDj5eRqg",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-03T12:24:53.270765+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "47ba89eb-6a64-5a04-874c-404b74f1b7b2",
+    "name": "Fábrica Aberta",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "18:50"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UC6CGDaSCgky7hHlLtWdwINA",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-03T12:22:45.290025+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "29a3bbf5-e958-5913-bb1c-111080a0638b",
+    "name": "Cronosfera",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "19:40"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCEfdvicqIBbwpS25MAfVMNQ",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-02T07:04:45.923863+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "07d55f2d-007e-59cb-a6e7-fc8c9400c9cb",
+    "name": "Eureca Rápida",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "12:10"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCwIclRNC6kcv6_fgi5OKn_Q",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-07T15:10:50.321059+00:00"
+    },
+    "publications": [
+      {
+        "id": 381,
+        "title": "Como o gatilho do borrifador transforma água em gotas?",
+        "status": "PUBLISHED",
+        "published_at": "2026-11-07T15:10:59.364793+00:00",
+        "remote_video_id": "79U_WBgHVAI",
+        "last_error": null,
+        "created_at": "2026-11-06T17:29:15.000252+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/original-954ca05ce00e35ed7e2240f6/video.mp4",
+        "job_id": 388,
+        "job_state": "COMPLETED",
+        "resolved_publish_at": "2026-11-07T15:10:00+00:00",
+        "timezone": "America/Sao_Paulo",
+        "job_error": null,
+        "manifest_matches": true
+      },
+      {
+        "id": 378,
+        "title": "Como o gatilho do borrifador transforma água em gotas?",
+        "status": "READY_FOR_REVIEW",
+        "published_at": null,
+        "remote_video_id": null,
+        "last_error": null,
+        "created_at": "2026-11-06T15:14:23.155051+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/original-498dc6b1aab4a41840824b0a/video.mp4",
+        "job_id": null,
+        "job_state": null,
+        "resolved_publish_at": null,
+        "timezone": null,
+        "job_error": null,
+        "manifest_matches": true
+      }
+    ]
+  },
+  {
+    "channel_id": "d67bbadd-70d0-59ef-ad44-dace633f1d99",
+    "name": "Campo em Camadas",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "18:40"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCE67-JtfcT9f18-_NKfKVmg",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-03T12:24:53.765293+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "45e8c122-7235-5822-ac9e-dd22b730a1fb",
+    "name": "Tropa Pixel",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "20:10"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCHme58OWkPOJFeuiYnk7X9w",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-03T03:10:46.031266+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "cd5b8926-7f43-5477-901c-ce538e964a71",
+    "name": "Cidade por Dentro",
+    "enabled": true,
+    "production": {
+      "enabled": true,
+      "recipes": [
+        "original-3d"
+      ],
+      "review_policy": "automatic_after_validation",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": true,
+      "posting_windows": [
+        "19:30"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UClOOYes179TOuea0IJFMlcA",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-05T14:08:09.100096+00:00"
+    },
+    "publications": []
+  },
+  {
+    "channel_id": "80ccd65e-05e3-5b4d-b9af-52978a32d1d8",
+    "name": "Engenharia em 3D",
+    "enabled": true,
+    "production": {
+      "enabled": false,
+      "recipes": [
+        "engrenagens-14"
+      ],
+      "review_policy": "human",
+      "videos_per_week": 7
+    },
+    "posting": {
+      "daily_limit": 1,
+      "enabled": false,
+      "posting_windows": [
+        "19:00"
+      ],
+      "timezone": "America/Sao_Paulo"
+    },
+    "binding": {
+      "youtube_channel_id": "UCBQp-H6k8qxvtQOwMIWizYg",
+      "status": "CONNECTED",
+      "last_verified_at": "2026-11-05T14:08:14.533083+00:00"
+    },
+    "publications": [
+      {
+        "id": 367,
+        "title": "Como encontrar estrelas e focar seu telescópio?",
+        "status": "PUBLISHED",
+        "published_at": "2026-11-05T13:46:37.420226+00:00",
+        "remote_video_id": "jbpT9602f44",
+        "last_error": null,
+        "created_at": "2026-11-05T13:46:06.036138+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/original-3065e8951275fc60cbc01d86/video.mp4",
+        "job_id": null,
+        "job_state": null,
+        "resolved_publish_at": null,
+        "timezone": null,
+        "job_error": null,
+        "manifest_matches": true
+      },
+      {
+        "id": 353,
+        "title": "Por que engrenagens trocam velocidade por força?",
+        "status": "READY_FOR_REVIEW",
+        "published_at": null,
+        "remote_video_id": null,
+        "last_error": null,
+        "created_at": "2026-11-04T20:43:27.810735+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/mp3d-script-a3b67d07d364ca047aedf220/video.mp4",
+        "job_id": null,
+        "job_state": null,
+        "resolved_publish_at": null,
+        "timezone": null,
+        "job_error": null,
+        "manifest_matches": true
+      },
+      {
+        "id": 352,
+        "title": "[P0.3 teste] Engrenagens — produção remota",
+        "status": "READY_FOR_REVIEW",
+        "published_at": null,
+        "remote_video_id": null,
+        "last_error": null,
+        "created_at": "2026-11-04T18:07:41.292520+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/p03-engrenagens-producao-v2/video.mp4",
+        "job_id": null,
+        "job_state": null,
+        "resolved_publish_at": null,
+        "timezone": null,
+        "job_error": null,
+        "manifest_matches": true
+      },
+      {
+        "id": 351,
+        "title": "[Teste Chatterbox] Como funcionam as engrenagens? | Engenharia em 3D",
+        "status": "READY_FOR_REVIEW",
+        "published_at": null,
+        "remote_video_id": null,
+        "last_error": null,
+        "created_at": "2026-11-04T17:55:06.719822+00:00",
+        "video_path": "/srv/autoshorts/data/worker-deliveries/mp3d-engrenagens-chatterbox-teste-v1/video.mp4",
+        "job_id": null,
+        "job_state": null,
+        "resolved_publish_at": null,
+        "timezone": null,
+        "job_error": null,
+        "manifest_matches": true
+      }
+    ]
+  }
+]

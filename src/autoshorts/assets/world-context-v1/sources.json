@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "file": "mp-cobertura-visual-v1.js",
+      "sha256": "3ed7f3ed9633e11d272e2ca5ff3614999c86597d02691d24f150d2ae5b5e38f0",
+      "archive_entry": "01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A09-clima-atmosfera-v1.zip!/A09-clima-atmosfera-v1/dependencias/mp-cobertura-visual-v1.js"
+    },
+    {
+      "file": "mp-atmosfera-v1.js",
+      "sha256": "c999ad631afaa1dae1881192944b717bff41236f4f51c67b9b64e7a0bf84fac0",
+      "archive_entry": "01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A09-clima-atmosfera-v1.zip!/A09-clima-atmosfera-v1/canal/pecas/mp-atmosfera-v1.js"
+    },
+    {
+      "file": "mp-terreno-continuo-v1.js",
+      "sha256": "26ce077090bf19622910cc3d3f92aae903ad747e0a021ab39d8510e601a8ec50",
+      "archive_entry": "01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A09-clima-atmosfera-v1.zip!/A09-clima-atmosfera-v1/dependencias/mp-terreno-continuo-v1.js"
+    },
+    {
+      "file": "mp-savana-v1.js",
+      "sha256": "b30ac4b4a4669438786c979f152172fbd0249f79ef11f982c267d08ce294a759",
+      "source_catalog_id": "mp-savana-v1.js@b30ac4b4a4669438786c979f152172fbd0249f79ef11f982c267d08ce294a759"
+    },
+    {
+      "file": "mp-cidade-v1.js",
+      "sha256": "f316976f6a69d9cd075241cf98e5944751c2a84013a8f08ade74656317ead2ea",
+      "source": "/home/lpao/Desktop/assets/AutoShorts-Biblioteca-Expandida-v1/objects/f316976f6a69d9cd075241cf98e5944751c2a84013a8f08ade74656317ead2ea/mp-cidade-v1.js"
+    },
+    {
+      "file": "mp-vegetacao-modular-v1.js",
+      "sha256": "32b47a1a2c0d700cf1b9ee650ad1a9d7392daec1e0f7eee530ca112c4f42e2f6",
+      "archive_entry": "01-M01-Cenarios-e-ambientes/A-Ambientes-gerais/A09-clima-atmosfera-v1.zip!/A09-clima-atmosfera-v1/dependencias/mp-vegetacao-modular-v1.js"
+    }
+  ]
+}

@@ -1,0 +1,1757 @@
+{
+  "frases": [
+    {
+      "frase": 1,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/93c4a187af0b39600f1c1f36c527858eaa35fb8295a27c5343ffc9943741a071.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "A esteira continua andando, mas o empurrador precisa desviar esta peça sem atingir a que vem atrás.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:curiosidade",
+        "processing": 2,
+        "key": "c92ebbd9317d1a42d2bf1068a971c90eaae538c0ebc9f1f840791987b57dc55c",
+        "generated_at": "2026-11-09T22:05:43.588Z",
+        "elapsed_seconds": 56.51,
+        "raw_seconds": 7.12,
+        "duration": 7.12,
+        "request_id": "3e78b95f34d14ac4b7f7fc85c98d79f2",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "bdc7a2c9e81400298441d217bba82346ab6405cf537e3d5ba9b8b367435d4fb8",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "curiosidade",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "107321d6f20f2da4d69c86d58f7244af8b626d22e48d9f9a19aec006ba9fb97c",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/c92ebbd9317d1a42d2bf1068a971c90eaae538c0ebc9f1f840791987b57dc55c.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "A esteira continua andando, mas o empurrador precisa desviar esta peça sem atingir a que vem atrás.",
+        "texto_voz": "A esteira continua andando, mas o empurrador precisa desviar esta peça sem atingir a que vem atrás.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "A",
+            "falado": "A"
+          },
+          {
+            "indice": 1,
+            "original": "esteira",
+            "falado": "esteira"
+          },
+          {
+            "indice": 2,
+            "original": "continua",
+            "falado": "continua"
+          },
+          {
+            "indice": 3,
+            "original": "andando,",
+            "falado": "andando,"
+          },
+          {
+            "indice": 4,
+            "original": "mas",
+            "falado": "mas"
+          },
+          {
+            "indice": 5,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 6,
+            "original": "empurrador",
+            "falado": "empurrador"
+          },
+          {
+            "indice": 7,
+            "original": "precisa",
+            "falado": "precisa"
+          },
+          {
+            "indice": 8,
+            "original": "desviar",
+            "falado": "desviar"
+          },
+          {
+            "indice": 9,
+            "original": "esta",
+            "falado": "esta"
+          },
+          {
+            "indice": 10,
+            "original": "peça",
+            "falado": "peça"
+          },
+          {
+            "indice": 11,
+            "original": "sem",
+            "falado": "sem"
+          },
+          {
+            "indice": 12,
+            "original": "atingir",
+            "falado": "atingir"
+          },
+          {
+            "indice": 13,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 14,
+            "original": "que",
+            "falado": "que"
+          },
+          {
+            "indice": 15,
+            "original": "vem",
+            "falado": "vem"
+          },
+          {
+            "indice": 16,
+            "original": "atrás.",
+            "falado": "atrás."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 2,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/01d9cd81fbf32373187f0c9df9f9a4115a23b018953c94bc72c784358a378340.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "O segredo começa antes: aqui, o portal representa uma inspeção por câmera, com informações da peça simuladas.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:explicacao",
+        "processing": 2,
+        "key": "adb5fa9de83f5416bd8d0791beb8d7b77ef172b88658a964c374b041f76f8ada",
+        "generated_at": "2026-11-09T22:06:55.773Z",
+        "elapsed_seconds": 72.183,
+        "raw_seconds": 8.2,
+        "duration": 8.2,
+        "request_id": "93839d6a965f445c8ab501a074ccead8",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "0d899281ef98b7d03279d4ac5e730352e2df591a2a42cf577fe6fa18eeedfaf6",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "explicacao",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "bcc6e596607ad43707150dc365d11b85cb767c18919437ef594daa3012f0c640",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/adb5fa9de83f5416bd8d0791beb8d7b77ef172b88658a964c374b041f76f8ada.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "O segredo começa antes: aqui, o portal representa uma inspeção por câmera, com informações da peça simuladas.",
+        "texto_voz": "O segredo começa antes: aqui, o portal representa uma inspeção por câmera, com informações da peça simuladas.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "O",
+            "falado": "O"
+          },
+          {
+            "indice": 1,
+            "original": "segredo",
+            "falado": "segredo"
+          },
+          {
+            "indice": 2,
+            "original": "começa",
+            "falado": "começa"
+          },
+          {
+            "indice": 3,
+            "original": "antes:",
+            "falado": "antes:"
+          },
+          {
+            "indice": 4,
+            "original": "aqui,",
+            "falado": "aqui,"
+          },
+          {
+            "indice": 5,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 6,
+            "original": "portal",
+            "falado": "portal"
+          },
+          {
+            "indice": 7,
+            "original": "representa",
+            "falado": "representa"
+          },
+          {
+            "indice": 8,
+            "original": "uma",
+            "falado": "uma"
+          },
+          {
+            "indice": 9,
+            "original": "inspeção",
+            "falado": "inspeção"
+          },
+          {
+            "indice": 10,
+            "original": "por",
+            "falado": "por"
+          },
+          {
+            "indice": 11,
+            "original": "câmera,",
+            "falado": "câmera,"
+          },
+          {
+            "indice": 12,
+            "original": "com",
+            "falado": "com"
+          },
+          {
+            "indice": 13,
+            "original": "informações",
+            "falado": "informações"
+          },
+          {
+            "indice": 14,
+            "original": "da",
+            "falado": "da"
+          },
+          {
+            "indice": 15,
+            "original": "peça",
+            "falado": "peça"
+          },
+          {
+            "indice": 16,
+            "original": "simuladas.",
+            "falado": "simuladas."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 3,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/e28ca62a18362069186b79d8f5aea2b69079563b516826c4e19ebe70ee0af2a6.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Na linha real, o sistema analisa a imagem e decide qual peça deve sair; enxergar e empurrar são etapas diferentes.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:explicacao",
+        "processing": 2,
+        "key": "606c89f1899cfcf9169ad268bc77403da5d671e0325d0b8b2028705c79d87b13",
+        "generated_at": "2026-11-09T22:07:48.394Z",
+        "elapsed_seconds": 52.619,
+        "raw_seconds": 8.24,
+        "duration": 8.24,
+        "request_id": "d9c291f2e5c54e0e824ae21ff29c9813",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "758e501284b652c6238495f05c64c68e1919a55b076515f7de37833d62d4646a",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "explicacao",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "34129c19e18fa7dc7e421a5ec95fb089f8b0b65dc706026011f56b62ba4916d2",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/606c89f1899cfcf9169ad268bc77403da5d671e0325d0b8b2028705c79d87b13.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Na linha real, o sistema analisa a imagem e decide qual peça deve sair; enxergar e empurrar são etapas diferentes.",
+        "texto_voz": "Na linha real, o sistema analisa a imagem e decide qual peça deve sair; enxergar e empurrar são etapas diferentes.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Na",
+            "falado": "Na"
+          },
+          {
+            "indice": 1,
+            "original": "linha",
+            "falado": "linha"
+          },
+          {
+            "indice": 2,
+            "original": "real,",
+            "falado": "real,"
+          },
+          {
+            "indice": 3,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 4,
+            "original": "sistema",
+            "falado": "sistema"
+          },
+          {
+            "indice": 5,
+            "original": "analisa",
+            "falado": "analisa"
+          },
+          {
+            "indice": 6,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 7,
+            "original": "imagem",
+            "falado": "imagem"
+          },
+          {
+            "indice": 8,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 9,
+            "original": "decide",
+            "falado": "decide"
+          },
+          {
+            "indice": 10,
+            "original": "qual",
+            "falado": "qual"
+          },
+          {
+            "indice": 11,
+            "original": "peça",
+            "falado": "peça"
+          },
+          {
+            "indice": 12,
+            "original": "deve",
+            "falado": "deve"
+          },
+          {
+            "indice": 13,
+            "original": "sair;",
+            "falado": "sair;"
+          },
+          {
+            "indice": 14,
+            "original": "enxergar",
+            "falado": "enxergar"
+          },
+          {
+            "indice": 15,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 16,
+            "original": "empurrar",
+            "falado": "empurrar"
+          },
+          {
+            "indice": 17,
+            "original": "são",
+            "falado": "são"
+          },
+          {
+            "indice": 18,
+            "original": "etapas",
+            "falado": "etapas"
+          },
+          {
+            "indice": 19,
+            "original": "diferentes.",
+            "falado": "diferentes."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 4,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/02ccd8e39a26d9682f61163e5ab70235252dc2855b61ef7818403d3241c5294f.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Essa decisão precisa continuar ligada à mesma peça, mesmo depois que ela deixa a área de inspeção.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:descoberta",
+        "processing": 2,
+        "key": "93935d0cc06c7feef7dff7fb910476b4d2baab92dcebc9f2d004b20dd90a5634",
+        "generated_at": "2026-11-09T22:08:44.126Z",
+        "elapsed_seconds": 55.73,
+        "raw_seconds": 7.04,
+        "duration": 7.04,
+        "request_id": "64434d92204846a5bb78b2f1dd8f6d97",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "e897c4ae07e8a8fe46beead530002e6f0d2af53b09e5e9e9422e648891bf7592",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "descoberta",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "84c9401140df1a5c2807dfdcfb47606bf06c74259a95c95c8a3d31f5a9eba75c",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/93935d0cc06c7feef7dff7fb910476b4d2baab92dcebc9f2d004b20dd90a5634.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Essa decisão precisa continuar ligada à mesma peça, mesmo depois que ela deixa a área de inspeção.",
+        "texto_voz": "Essa decisão precisa continuar ligada à mesma peça, mesmo depois que ela deixa a área de inspeção.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Essa",
+            "falado": "Essa"
+          },
+          {
+            "indice": 1,
+            "original": "decisão",
+            "falado": "decisão"
+          },
+          {
+            "indice": 2,
+            "original": "precisa",
+            "falado": "precisa"
+          },
+          {
+            "indice": 3,
+            "original": "continuar",
+            "falado": "continuar"
+          },
+          {
+            "indice": 4,
+            "original": "ligada",
+            "falado": "ligada"
+          },
+          {
+            "indice": 5,
+            "original": "à",
+            "falado": "à"
+          },
+          {
+            "indice": 6,
+            "original": "mesma",
+            "falado": "mesma"
+          },
+          {
+            "indice": 7,
+            "original": "peça,",
+            "falado": "peça,"
+          },
+          {
+            "indice": 8,
+            "original": "mesmo",
+            "falado": "mesmo"
+          },
+          {
+            "indice": 9,
+            "original": "depois",
+            "falado": "depois"
+          },
+          {
+            "indice": 10,
+            "original": "que",
+            "falado": "que"
+          },
+          {
+            "indice": 11,
+            "original": "ela",
+            "falado": "ela"
+          },
+          {
+            "indice": 12,
+            "original": "deixa",
+            "falado": "deixa"
+          },
+          {
+            "indice": 13,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 14,
+            "original": "área",
+            "falado": "área"
+          },
+          {
+            "indice": 15,
+            "original": "de",
+            "falado": "de"
+          },
+          {
+            "indice": 16,
+            "original": "inspeção.",
+            "falado": "inspeção."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 5,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/00b6c6c69672bf31c54f8060a1bc73b9e0bdcd2478a11f7a94b3b57ac8dc5816.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Enquanto a esteira avança, o controle acompanha quanto falta para a peça alcançar o empurrador.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:explicacao",
+        "processing": 2,
+        "key": "a94be965c4c59518947d79ee80d9285f74be2a9cefa61b7eff1917396c9f299c",
+        "generated_at": "2026-11-09T22:09:39.421Z",
+        "elapsed_seconds": 55.293,
+        "raw_seconds": 6.84,
+        "duration": 6.84,
+        "request_id": "aa70915ff8034ec9b42528dc019e5399",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "6c0bf0f298a637e3174f78e7bbc1e03fcf4f4767f5d5e8d11413f8cc111ca11e",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "explicacao",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "bbbd430f26ee0a9f0affbc29d360fd3fc43764cca51cd6fa59c5e2846fc07e0c",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/a94be965c4c59518947d79ee80d9285f74be2a9cefa61b7eff1917396c9f299c.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Enquanto a esteira avança, o controle acompanha quanto falta para a peça alcançar o empurrador.",
+        "texto_voz": "Enquanto a esteira avança, o controle acompanha quanto falta para a peça alcançar o empurrador.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Enquanto",
+            "falado": "Enquanto"
+          },
+          {
+            "indice": 1,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 2,
+            "original": "esteira",
+            "falado": "esteira"
+          },
+          {
+            "indice": 3,
+            "original": "avança,",
+            "falado": "avança,"
+          },
+          {
+            "indice": 4,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 5,
+            "original": "controle",
+            "falado": "controle"
+          },
+          {
+            "indice": 6,
+            "original": "acompanha",
+            "falado": "acompanha"
+          },
+          {
+            "indice": 7,
+            "original": "quanto",
+            "falado": "quanto"
+          },
+          {
+            "indice": 8,
+            "original": "falta",
+            "falado": "falta"
+          },
+          {
+            "indice": 9,
+            "original": "para",
+            "falado": "para"
+          },
+          {
+            "indice": 10,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 11,
+            "original": "peça",
+            "falado": "peça"
+          },
+          {
+            "indice": 12,
+            "original": "alcançar",
+            "falado": "alcançar"
+          },
+          {
+            "indice": 13,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 14,
+            "original": "empurrador.",
+            "falado": "empurrador."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 6,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/03767414582286b749b2e22692805fe68c1b5d9af7bcafefb65925b7985df6e0.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Com velocidade constante e sem escorregamento, distância e velocidade permitem prever essa chegada.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:explicacao",
+        "processing": 2,
+        "key": "7cac21180ca24058ac24d22f075aea44dffd6923ff1a11214c3587e7acaf6ce3",
+        "generated_at": "2026-11-09T22:10:37.700Z",
+        "elapsed_seconds": 58.277,
+        "raw_seconds": 7.44,
+        "duration": 7.44,
+        "request_id": "bdbc7327609240e3acdd9979695e9f8f",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "63c3f92ca116951a217222c126fbaffd2b593557e4efaa5fcf27c9e3e6fa72ee",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "explicacao",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "fedeb99f7e80a7132d7faa39364683e6dcef6baa98a336d04a8881c2414a8834",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/7cac21180ca24058ac24d22f075aea44dffd6923ff1a11214c3587e7acaf6ce3.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Com velocidade constante e sem escorregamento, distância e velocidade permitem prever essa chegada.",
+        "texto_voz": "Com velocidade constante e sem escorregamento, distância e velocidade permitem prever essa chegada.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Com",
+            "falado": "Com"
+          },
+          {
+            "indice": 1,
+            "original": "velocidade",
+            "falado": "velocidade"
+          },
+          {
+            "indice": 2,
+            "original": "constante",
+            "falado": "constante"
+          },
+          {
+            "indice": 3,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 4,
+            "original": "sem",
+            "falado": "sem"
+          },
+          {
+            "indice": 5,
+            "original": "escorregamento,",
+            "falado": "escorregamento,"
+          },
+          {
+            "indice": 6,
+            "original": "distância",
+            "falado": "distância"
+          },
+          {
+            "indice": 7,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 8,
+            "original": "velocidade",
+            "falado": "velocidade"
+          },
+          {
+            "indice": 9,
+            "original": "permitem",
+            "falado": "permitem"
+          },
+          {
+            "indice": 10,
+            "original": "prever",
+            "falado": "prever"
+          },
+          {
+            "indice": 11,
+            "original": "essa",
+            "falado": "essa"
+          },
+          {
+            "indice": 12,
+            "original": "chegada.",
+            "falado": "chegada."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 7,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/cca1039c1da6903dc8cea377ebb4ab7905ac0b227cc4f48e048457f85e7ee1eb.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "O comando precisa sair um pouco antes: a válvula libera o ar, e o cilindro leva tempo para responder.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:descoberta",
+        "processing": 2,
+        "key": "2bcd231ca6c6282c879424824777bff4819c890ea7f1b0fe42c0ba9c9517a658",
+        "generated_at": "2026-11-09T22:11:34.127Z",
+        "elapsed_seconds": 56.425,
+        "raw_seconds": 6.96,
+        "duration": 6.96,
+        "request_id": "dbffb03172be471e90d78e398300d7fe",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "4bade5383ca7d05007dfdb770653c4f0c484e1a1a51dfcec7473e01421e5eb40",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "descoberta",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "5973afadf50298143d17bff3a7555184637819f504a7b1c20f803d2dbce57ffc",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/2bcd231ca6c6282c879424824777bff4819c890ea7f1b0fe42c0ba9c9517a658.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "O comando precisa sair um pouco antes: a válvula libera o ar, e o cilindro leva tempo para responder.",
+        "texto_voz": "O comando precisa sair um pouco antes: a válvula libera o ar, e o cilindro leva tempo para responder.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "O",
+            "falado": "O"
+          },
+          {
+            "indice": 1,
+            "original": "comando",
+            "falado": "comando"
+          },
+          {
+            "indice": 2,
+            "original": "precisa",
+            "falado": "precisa"
+          },
+          {
+            "indice": 3,
+            "original": "sair",
+            "falado": "sair"
+          },
+          {
+            "indice": 4,
+            "original": "um",
+            "falado": "um"
+          },
+          {
+            "indice": 5,
+            "original": "pouco",
+            "falado": "pouco"
+          },
+          {
+            "indice": 6,
+            "original": "antes:",
+            "falado": "antes:"
+          },
+          {
+            "indice": 7,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 8,
+            "original": "válvula",
+            "falado": "válvula"
+          },
+          {
+            "indice": 9,
+            "original": "libera",
+            "falado": "libera"
+          },
+          {
+            "indice": 10,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 11,
+            "original": "ar,",
+            "falado": "ar,"
+          },
+          {
+            "indice": 12,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 13,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 14,
+            "original": "cilindro",
+            "falado": "cilindro"
+          },
+          {
+            "indice": 15,
+            "original": "leva",
+            "falado": "leva"
+          },
+          {
+            "indice": 16,
+            "original": "tempo",
+            "falado": "tempo"
+          },
+          {
+            "indice": 17,
+            "original": "para",
+            "falado": "para"
+          },
+          {
+            "indice": 18,
+            "original": "responder.",
+            "falado": "responder."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 8,
+      "engine": "chatterbox",
+      "cache": false,
+      "wav": "narracao/ptbr-v03-boundaries/6ca0bee6e1d003b4c015e9f58a06883600f4c723cfb9467312cf458abea4d3d0.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.75,
+          "temperature": 0.5,
+          "cfg_weight": 0.7,
+          "seed": 45
+        },
+        "text": "Na chegada, o ar move a haste, e a palheta empurra a peça para a calha lateral: é a ejeção pneumática.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:descoberta",
+        "processing": 2,
+        "key": "58adefd9a3d475871a9ba9d7a060ed887ee4874cd53baa359f897a2c68d94110",
+        "generated_at": "2026-11-09T22:22:11.875Z",
+        "elapsed_seconds": 64.263,
+        "raw_seconds": 7.96,
+        "duration": 7.96,
+        "request_id": "42076606bdd74ba8b2829972b5542f86",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "9644919b37167e0a68ec56afd5f64a08f0c264e5b10b3b3d580ed25005687602",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "descoberta",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "2af639344166e000f9e81e1ac3bcdd1d0680ddc36359394cd68c2739f9a21ee5",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/58adefd9a3d475871a9ba9d7a060ed887ee4874cd53baa359f897a2c68d94110.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Na chegada, o ar move a haste, e a palheta empurra a peça para a calha lateral: é a ejeção pneumática.",
+        "texto_voz": "Na chegada, o ar move a haste, e a palheta empurra a peça para a calha lateral: é a ejeção pneumática.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Na",
+            "falado": "Na"
+          },
+          {
+            "indice": 1,
+            "original": "chegada,",
+            "falado": "chegada,"
+          },
+          {
+            "indice": 2,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 3,
+            "original": "ar",
+            "falado": "ar"
+          },
+          {
+            "indice": 4,
+            "original": "move",
+            "falado": "move"
+          },
+          {
+            "indice": 5,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 6,
+            "original": "haste,",
+            "falado": "haste,"
+          },
+          {
+            "indice": 7,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 8,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 9,
+            "original": "palheta",
+            "falado": "palheta"
+          },
+          {
+            "indice": 10,
+            "original": "empurra",
+            "falado": "empurra"
+          },
+          {
+            "indice": 11,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 12,
+            "original": "peça",
+            "falado": "peça"
+          },
+          {
+            "indice": 13,
+            "original": "para",
+            "falado": "para"
+          },
+          {
+            "indice": 14,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 15,
+            "original": "calha",
+            "falado": "calha"
+          },
+          {
+            "indice": 16,
+            "original": "lateral:",
+            "falado": "lateral:"
+          },
+          {
+            "indice": 17,
+            "original": "é",
+            "falado": "é"
+          },
+          {
+            "indice": 18,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 19,
+            "original": "ejeção",
+            "falado": "ejeção"
+          },
+          {
+            "indice": 20,
+            "original": "pneumática.",
+            "falado": "pneumática."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 9,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/9ce25e333b37b69f4123095fe51c78c21a3f81648e606d667ae10f822b1c795c.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Depois, a haste recua e libera a passagem para a próxima peça, que continua seu caminho.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:explicacao",
+        "processing": 2,
+        "key": "a52d938ab77a345ebe5ead9b2cb4440fe887ef05fa2fd672bd8e80bc3b961469",
+        "generated_at": "2026-11-09T22:13:30.309Z",
+        "elapsed_seconds": 54.259,
+        "raw_seconds": 6.52,
+        "duration": 6.52,
+        "request_id": "f4e7e7d0ef78419ca284eeb6d37383ca",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "8fd4248f0273c01729c4ab9ba325a3c97824110deebae2fb6dc2b90d12cf6363",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "explicacao",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "3e74ba689bd24702ba0ee9b39269832349091f76634d344552c2f629db8e9237",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/a52d938ab77a345ebe5ead9b2cb4440fe887ef05fa2fd672bd8e80bc3b961469.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Depois, a haste recua e libera a passagem para a próxima peça, que continua seu caminho.",
+        "texto_voz": "Depois, a haste recua e libera a passagem para a próxima peça, que continua seu caminho.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Depois,",
+            "falado": "Depois,"
+          },
+          {
+            "indice": 1,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 2,
+            "original": "haste",
+            "falado": "haste"
+          },
+          {
+            "indice": 3,
+            "original": "recua",
+            "falado": "recua"
+          },
+          {
+            "indice": 4,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 5,
+            "original": "libera",
+            "falado": "libera"
+          },
+          {
+            "indice": 6,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 7,
+            "original": "passagem",
+            "falado": "passagem"
+          },
+          {
+            "indice": 8,
+            "original": "para",
+            "falado": "para"
+          },
+          {
+            "indice": 9,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 10,
+            "original": "próxima",
+            "falado": "próxima"
+          },
+          {
+            "indice": 11,
+            "original": "peça,",
+            "falado": "peça,"
+          },
+          {
+            "indice": 12,
+            "original": "que",
+            "falado": "que"
+          },
+          {
+            "indice": 13,
+            "original": "continua",
+            "falado": "continua"
+          },
+          {
+            "indice": 14,
+            "original": "seu",
+            "falado": "seu"
+          },
+          {
+            "indice": 15,
+            "original": "caminho.",
+            "falado": "caminho."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 10,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/2ffbe1bc42f2656ef9e3d4d0fc61edfd560b79cb3385e603c0ebed34a2caeffb.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Se a velocidade variar ou a peça escorregar, aquela previsão pode falhar; a linha real precisa acompanhar o deslocamento de cada peça.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:alerta",
+        "processing": 2,
+        "key": "09d93296547f96669c2479e8655d4b09e9d2dd1c8a1805ded77bc38558878647",
+        "generated_at": "2026-11-09T22:14:40.023Z",
+        "elapsed_seconds": 69.712,
+        "raw_seconds": 9.76,
+        "duration": 9.76,
+        "request_id": "dcfc0b14d4b3454c9b05b27d885805fa",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "18609312f561c7e2ecd4f85a0dbda71f0f2b3ea212e130e2ba0550788981ce51",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "alerta",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "46c341f331183eb55cc53fdfc1eab43b427c723e9f703e877f7d88f66f78cc87",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/09d93296547f96669c2479e8655d4b09e9d2dd1c8a1805ded77bc38558878647.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Se a velocidade variar ou a peça escorregar, aquela previsão pode falhar; a linha real precisa acompanhar o deslocamento de cada peça.",
+        "texto_voz": "Se a velocidade variar ou a peça escorregar, aquela previsão pode falhar; a linha real precisa acompanhar o deslocamento de cada peça.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Se",
+            "falado": "Se"
+          },
+          {
+            "indice": 1,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 2,
+            "original": "velocidade",
+            "falado": "velocidade"
+          },
+          {
+            "indice": 3,
+            "original": "variar",
+            "falado": "variar"
+          },
+          {
+            "indice": 4,
+            "original": "ou",
+            "falado": "ou"
+          },
+          {
+            "indice": 5,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 6,
+            "original": "peça",
+            "falado": "peça"
+          },
+          {
+            "indice": 7,
+            "original": "escorregar,",
+            "falado": "escorregar,"
+          },
+          {
+            "indice": 8,
+            "original": "aquela",
+            "falado": "aquela"
+          },
+          {
+            "indice": 9,
+            "original": "previsão",
+            "falado": "previsão"
+          },
+          {
+            "indice": 10,
+            "original": "pode",
+            "falado": "pode"
+          },
+          {
+            "indice": 11,
+            "original": "falhar;",
+            "falado": "falhar;"
+          },
+          {
+            "indice": 12,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 13,
+            "original": "linha",
+            "falado": "linha"
+          },
+          {
+            "indice": 14,
+            "original": "real",
+            "falado": "real"
+          },
+          {
+            "indice": 15,
+            "original": "precisa",
+            "falado": "precisa"
+          },
+          {
+            "indice": 16,
+            "original": "acompanhar",
+            "falado": "acompanhar"
+          },
+          {
+            "indice": 17,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 18,
+            "original": "deslocamento",
+            "falado": "deslocamento"
+          },
+          {
+            "indice": 19,
+            "original": "de",
+            "falado": "de"
+          },
+          {
+            "indice": 20,
+            "original": "cada",
+            "falado": "cada"
+          },
+          {
+            "indice": 21,
+            "original": "peça.",
+            "falado": "peça."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 11,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/a30fe6546f4eac66f259ad235828603b6a1b541473521d6f9a5247e2b66b3df6.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Aqui, os movimentos são programados: não estamos calculando pressão do ar nem analisando imagens de uma câmera real.",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:explicacao",
+        "processing": 2,
+        "key": "53d3edfd7087e2e9744a60576c488e0d4304dd76be4183f56a55048c28d0757c",
+        "generated_at": "2026-11-09T22:15:28.135Z",
+        "elapsed_seconds": 48.11,
+        "raw_seconds": 7.32,
+        "duration": 7.32,
+        "request_id": "efe657432ed04b12892d17519c71a691",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "4a6381b8fb4c2da0580be36b8403f1db8332fc4ba22c99e10e21aa5b4ce1f814",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "explicacao",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "ec1364ae64cb990fd7779fb1239d0a93d512848c9f8a31acf1b103058dc49579",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/53d3edfd7087e2e9744a60576c488e0d4304dd76be4183f56a55048c28d0757c.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Aqui, os movimentos são programados: não estamos calculando pressão do ar nem analisando imagens de uma câmera real.",
+        "texto_voz": "Aqui, os movimentos são programados: não estamos calculando pressão do ar nem analisando imagens de uma câmera real.",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Aqui,",
+            "falado": "Aqui,"
+          },
+          {
+            "indice": 1,
+            "original": "os",
+            "falado": "os"
+          },
+          {
+            "indice": 2,
+            "original": "movimentos",
+            "falado": "movimentos"
+          },
+          {
+            "indice": 3,
+            "original": "são",
+            "falado": "são"
+          },
+          {
+            "indice": 4,
+            "original": "programados:",
+            "falado": "programados:"
+          },
+          {
+            "indice": 5,
+            "original": "não",
+            "falado": "não"
+          },
+          {
+            "indice": 6,
+            "original": "estamos",
+            "falado": "estamos"
+          },
+          {
+            "indice": 7,
+            "original": "calculando",
+            "falado": "calculando"
+          },
+          {
+            "indice": 8,
+            "original": "pressão",
+            "falado": "pressão"
+          },
+          {
+            "indice": 9,
+            "original": "do",
+            "falado": "do"
+          },
+          {
+            "indice": 10,
+            "original": "ar",
+            "falado": "ar"
+          },
+          {
+            "indice": 11,
+            "original": "nem",
+            "falado": "nem"
+          },
+          {
+            "indice": 12,
+            "original": "analisando",
+            "falado": "analisando"
+          },
+          {
+            "indice": 13,
+            "original": "imagens",
+            "falado": "imagens"
+          },
+          {
+            "indice": 14,
+            "original": "de",
+            "falado": "de"
+          },
+          {
+            "indice": 15,
+            "original": "uma",
+            "falado": "uma"
+          },
+          {
+            "indice": 16,
+            "original": "câmera",
+            "falado": "câmera"
+          },
+          {
+            "indice": 17,
+            "original": "real.",
+            "falado": "real."
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    },
+    {
+      "frase": 12,
+      "engine": "chatterbox",
+      "cache": true,
+      "wav": "narracao/ptbr-v03-boundaries/88185f5e08e1ce4974f1e0d8b4d17f487941e16f2e1c5bd8d854397897d3ba23.wav",
+      "metadata": {
+        "engine": "chatterbox",
+        "cfg": {
+          "model": "chatterbox-ptbr-v03",
+          "voice": "engenharia-alex-sintetica-v1",
+          "speed": 1,
+          "exaggeration": 0.5,
+          "temperature": 0.8,
+          "cfg_weight": 0.5,
+          "seed": 42
+        },
+        "text": "Então, acertar a peça depende de juntar a decisão da inspeção, o avanço da esteira e o tempo de resposta do empurrador. Gostou do conteúdo e quer saber mais sobre automação e linhas de montagem? Segue a gente!",
+        "reference": "b3f29f19df3f0fa551ed01fb76e0c56e112e6378e83dc54d2724ff858517ee2e",
+        "version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913:explicacao",
+        "processing": 2,
+        "key": "1c66453fb4a3b390a6c97c3bc8a68fd71a75761666adfffb544fd90ea308c480",
+        "generated_at": "2026-11-09T22:17:04.027Z",
+        "elapsed_seconds": 95.89,
+        "raw_seconds": 14.535,
+        "duration": 14.535,
+        "request_id": "b5e6fdc7d88740fe97285c1adad0b198",
+        "actual_engine": "chatterbox",
+        "actual_model_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "sha256": "37fe5bc8bc570f939233fcff024752a1fe2a3f87afefe75c6edc3f02f5f5915a",
+        "synthesis_policy": "ptbr-v03 per-segment profiles; cfg numeric parameters are transport fields, not applied globally",
+        "declared_intent": "explicacao",
+        "direction_version": "62a386678e8aa416779c28a2c31dabac26576e576455d70a78d916419e206913",
+        "raw_sha256": "e345d86b4b0589914b2f3dca0d1751bcbf067af1d4b251787c4d49cad9737fdf",
+        "boundary_added_ms": 0,
+        "native_gap_ms": 100,
+        "target_gap_ms": 550,
+        "source_wav": "/home/lpao/Desktop/maquina-preguica-3d/videos/original-0200a64a5df3d439444b0025/narracao/chatterbox/1c66453fb4a3b390a6c97c3bc8a68fd71a75761666adfffb544fd90ea308c480.wav"
+      },
+      "fallback_reason": null,
+      "preparacao": {
+        "versao": 1,
+        "original": "Então, acertar a peça depende de juntar a decisão da inspeção, o avanço da esteira e o tempo de resposta do empurrador. Gostou do conteúdo e quer saber mais sobre automação e linhas de montagem? Segue a gente!",
+        "texto_voz": "Então, acertar a peça depende de juntar a decisão da inspeção, o avanço da esteira e o tempo de resposta do empurrador. Gostou do conteúdo e quer saber mais sobre automação e linhas de montagem? Segue a gente!",
+        "tokens": [
+          {
+            "indice": 0,
+            "original": "Então,",
+            "falado": "Então,"
+          },
+          {
+            "indice": 1,
+            "original": "acertar",
+            "falado": "acertar"
+          },
+          {
+            "indice": 2,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 3,
+            "original": "peça",
+            "falado": "peça"
+          },
+          {
+            "indice": 4,
+            "original": "depende",
+            "falado": "depende"
+          },
+          {
+            "indice": 5,
+            "original": "de",
+            "falado": "de"
+          },
+          {
+            "indice": 6,
+            "original": "juntar",
+            "falado": "juntar"
+          },
+          {
+            "indice": 7,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 8,
+            "original": "decisão",
+            "falado": "decisão"
+          },
+          {
+            "indice": 9,
+            "original": "da",
+            "falado": "da"
+          },
+          {
+            "indice": 10,
+            "original": "inspeção,",
+            "falado": "inspeção,"
+          },
+          {
+            "indice": 11,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 12,
+            "original": "avanço",
+            "falado": "avanço"
+          },
+          {
+            "indice": 13,
+            "original": "da",
+            "falado": "da"
+          },
+          {
+            "indice": 14,
+            "original": "esteira",
+            "falado": "esteira"
+          },
+          {
+            "indice": 15,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 16,
+            "original": "o",
+            "falado": "o"
+          },
+          {
+            "indice": 17,
+            "original": "tempo",
+            "falado": "tempo"
+          },
+          {
+            "indice": 18,
+            "original": "de",
+            "falado": "de"
+          },
+          {
+            "indice": 19,
+            "original": "resposta",
+            "falado": "resposta"
+          },
+          {
+            "indice": 20,
+            "original": "do",
+            "falado": "do"
+          },
+          {
+            "indice": 21,
+            "original": "empurrador.",
+            "falado": "empurrador."
+          },
+          {
+            "indice": 22,
+            "original": "Gostou",
+            "falado": "Gostou"
+          },
+          {
+            "indice": 23,
+            "original": "do",
+            "falado": "do"
+          },
+          {
+            "indice": 24,
+            "original": "conteúdo",
+            "falado": "conteúdo"
+          },
+          {
+            "indice": 25,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 26,
+            "original": "quer",
+            "falado": "quer"
+          },
+          {
+            "indice": 27,
+            "original": "saber",
+            "falado": "saber"
+          },
+          {
+            "indice": 28,
+            "original": "mais",
+            "falado": "mais"
+          },
+          {
+            "indice": 29,
+            "original": "sobre",
+            "falado": "sobre"
+          },
+          {
+            "indice": 30,
+            "original": "automação",
+            "falado": "automação"
+          },
+          {
+            "indice": 31,
+            "original": "e",
+            "falado": "e"
+          },
+          {
+            "indice": 32,
+            "original": "linhas",
+            "falado": "linhas"
+          },
+          {
+            "indice": 33,
+            "original": "de",
+            "falado": "de"
+          },
+          {
+            "indice": 34,
+            "original": "montagem?",
+            "falado": "montagem?"
+          },
+          {
+            "indice": 35,
+            "original": "Segue",
+            "falado": "Segue"
+          },
+          {
+            "indice": 36,
+            "original": "a",
+            "falado": "a"
+          },
+          {
+            "indice": 37,
+            "original": "gente!",
+            "falado": "gente!"
+          }
+        ],
+        "alterado": false,
+        "avisos": []
+      }
+    }
+  ]
+}
