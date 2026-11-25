@@ -1,16 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
 arq=${1:?uso: legenda ARQUIVO.txt}
-slug=$(basename "$(dirname "$arq")")
+slug=$("${AUTOSHORTS_PY:?wrapper precisa definir AUTOSHORTS_PY}" \
+  -m autoshorts.creative.profiles -- "$(basename "$(dirname "$arq")")")
 log="$HOME/autoshorts-postados/$slug/publicacao.log"
-nome=${slug#*-}
 perso="$HOME/.config/autoshorts/personalidade-$slug.txt"
 if [ ! -f "$perso" ]; then
-  for cand in "$HOME"/.config/autoshorts/personalidade-*"$nome".txt; do
-    [ -f "$cand" ] && perso=$cand && break
-  done
+  echo "Personalidade ausente: $(basename "$perso")" >&2
+  exit 2
 fi
-[ -f "$perso" ] || perso="$HOME/.config/autoshorts/personalidade-generico.txt"
 pub() { awk -F"\t" '$4 == "PUBLICADO" && $3 != "-"' "$log" 2>/dev/null || true; }
 n=$(pub | wc -l)
 case "$slug" in

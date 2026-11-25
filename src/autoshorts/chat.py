@@ -14,6 +14,7 @@ from pathlib import Path
 
 from playwright.sync_api import sync_playwright
 
+from autoshorts.creative.profiles import canonical_slug, personality_path
 from autoshorts.execution import is_server, python_argv
 
 CONF = Path.home() / ".config/autoshorts"
@@ -33,14 +34,7 @@ def trava_abaixo(texto):
 
 
 def persona(slug):
-    caminho = CONF / f"personalidade-{slug}.txt"
-    if not caminho.exists():
-        for cand in CONF.glob(f"personalidade-*{slug.split('-', 1)[-1]}.txt"):
-            caminho = cand
-            break
-    if not caminho.exists():
-        caminho = CONF / "personalidade-generico.txt"
-    return caminho.read_text(encoding="utf-8").strip()
+    return personality_path(CONF, slug).read_text(encoding="utf-8").strip()
 
 
 def atraso(texto):
@@ -151,6 +145,13 @@ def main(argv):
     ap.add_argument("--ensaio", action="store_true")
     ap.add_argument("--headless", action="store_true")
     a = ap.parse_args(argv)
+    try:
+        a.modelo = canonical_slug(a.modelo)
+        perso = persona(a.modelo)
+    except (OSError, ValueError) as exc:
+        ap.error(str(exc))
+    if a.modelo != "01-morena-olho-azul":
+        ap.error("Este chat ainda usa a sessão do perfil 01.")
     a.headless = a.headless or is_server()
 
     trava = LOCK.open("w")
@@ -162,7 +163,6 @@ def main(argv):
 
     pasta = HIST / a.modelo
     pasta.mkdir(parents=True, exist_ok=True)
-    perso = persona(a.modelo)
     hoje = date.today().isoformat()
     respondidos = 0
 
