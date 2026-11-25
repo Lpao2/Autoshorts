@@ -3,7 +3,12 @@ import argparse, fcntl, json, os, re, subprocess, sys, time
 from pathlib import Path
 from autoshorts.creative.identities import atomic_json
 from autoshorts.creative.profiles import canonical_slug
-from autoshorts.privacy_runtime import restore_session, screenshot_path, session_paths
+from autoshorts.privacy_runtime import (
+    restore_session,
+    save_session,
+    screenshot_path,
+    session_paths,
+)
 from autoshorts.execution import is_server
 from playwright.sync_api import sync_playwright
 
@@ -216,6 +221,7 @@ def main():
             return 3
         page.wait_for_selector(sel["sel_arquivo"], state="attached", timeout=30000)
         page.wait_for_selector(sel["sel_legenda"], state="attached", timeout=30000)
+        save_session(ctx, sessao)
         page.set_input_files(sel["sel_arquivo"], [str(f) for f in arquivos])
         obtidas = esperar_uploads(page, len(arquivos))
         print(f"uploads: {obtidas}/{len(arquivos)}", flush=True)

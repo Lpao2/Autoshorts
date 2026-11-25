@@ -8,10 +8,15 @@ from urllib.parse import urlsplit
 
 from playwright.sync_api import Error, TimeoutError, sync_playwright
 
-from autoshorts.creative.identities import INITIAL, atomic_json
+from autoshorts.creative.identities import INITIAL
 from autoshorts.creative.profiles import canonical_slug
 from autoshorts.execution import is_server
-from autoshorts.privacy_runtime import profile_lock, restore_session, session_paths
+from autoshorts.privacy_runtime import (
+    profile_lock,
+    restore_session,
+    save_session,
+    session_paths,
+)
 
 CONFIG = Path.home() / ".config/autoshorts"
 
@@ -73,7 +78,7 @@ def open_profile(chromium, profile, snapshot, selectors, *, headless, url):
             input("Faça login manualmente e pressione Enter para verificar e salvar. ")
         status = composer_status(page, selectors)
         if status == "AUTENTICADA":
-            atomic_json(snapshot, context.storage_state())
+            save_session(context, snapshot)
         return status
 
 

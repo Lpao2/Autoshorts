@@ -16,7 +16,7 @@ from playwright.sync_api import sync_playwright
 
 from autoshorts.creative.profiles import canonical_slug, personality_path
 from autoshorts.execution import is_server, python_argv
-from autoshorts.privacy_runtime import restore_session, session_paths
+from autoshorts.privacy_runtime import restore_session, save_session, session_paths
 
 CONF = Path.home() / ".config/autoshorts"
 LOCK = CONF / "postar.lock"
@@ -166,6 +166,7 @@ def main(argv):
             print(f"Sessão expirada. Use abrir-privacy --modelo {a.modelo}.")
             ctx.close()
             return 3
+        save_session(ctx, sessao)
 
         for indice, nome in salas(page):
             if respondidos >= LIMITE_CICLO:

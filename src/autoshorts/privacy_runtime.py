@@ -7,7 +7,7 @@ import tempfile
 from contextlib import contextmanager
 from pathlib import Path
 
-from autoshorts.creative.identities import INITIAL
+from autoshorts.creative.identities import INITIAL, atomic_json
 from autoshorts.creative.profiles import canonical_slug
 
 
@@ -26,6 +26,9 @@ def session_paths(slug, config):
 def restore_session(context, snapshot):
     if not snapshot.is_file():
         return
+    if hasattr(context, "set_storage_state"):
+        context.set_storage_state(snapshot)
+        return
     state = json.loads(snapshot.read_text(encoding="utf-8"))
     if state.get("cookies"):
         context.add_cookies(state["cookies"])
@@ -34,8 +37,13 @@ def restore_session(context, snapshot):
             "(() => { const origins = %s;"
             " const entry = origins.find(x => x.origin === location.origin);"
             " for (const {name, value} of entry?.localStorage || [])"
+            " if (localStorage.getItem(name) === null)"
             " localStorage.setItem(name, value); })()" % json.dumps(state["origins"])
         )
+
+
+def save_session(context, snapshot):
+    atomic_json(snapshot, context.storage_state(indexed_db=True))
 
 
 def screenshot_path(name="post-ensaio.png"):
