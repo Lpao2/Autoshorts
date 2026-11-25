@@ -1,10 +1,41 @@
 """Shared profile exclusion and portable operational screenshots."""
 
 import fcntl
+import json
 import os
 import tempfile
 from contextlib import contextmanager
 from pathlib import Path
+
+from autoshorts.creative.identities import INITIAL
+from autoshorts.creative.profiles import canonical_slug
+
+
+def session_paths(slug, config):
+    slug = canonical_slug(slug)
+    profile = config / f"perfil-{slug}"
+    snapshot = config / f"sessao-privacy-{slug}.json"
+    legacy = config / "sessao-privacy.json"
+    if slug == INITIAL[0] and not snapshot.exists() and legacy.is_file():
+        snapshot = legacy
+    if profile.is_symlink() or snapshot.is_symlink():
+        raise ValueError("O perfil e a sessão precisam ter caminhos próprios.")
+    return profile, snapshot
+
+
+def restore_session(context, snapshot):
+    if not snapshot.is_file():
+        return
+    state = json.loads(snapshot.read_text(encoding="utf-8"))
+    if state.get("cookies"):
+        context.add_cookies(state["cookies"])
+    if state.get("origins"):
+        context.add_init_script(
+            "(() => { const origins = %s;"
+            " const entry = origins.find(x => x.origin === location.origin);"
+            " for (const {name, value} of entry?.localStorage || [])"
+            " localStorage.setItem(name, value); })()" % json.dumps(state["origins"])
+        )
 
 
 def screenshot_path(name="post-ensaio.png"):
