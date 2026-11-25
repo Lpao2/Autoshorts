@@ -115,8 +115,8 @@ class ModelLibrary:
         return validate_identity(self.read(slug))
 
 
-def prepare_config(config, library):
-    card = library.active()
+def prepare_config(config, library, *, slug=None):
+    card = library.active() if slug is None else validate_identity(library.read(slug))
     config = dict(config)
     # Materialize the shared duration contract without duplicating default logic.
     config["duration"] = duration_plan(config)[0]

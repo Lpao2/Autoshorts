@@ -14,6 +14,7 @@ from pathlib import Path
 
 from autoshorts.creative.durations import duration_plan, normalize_duration, duracao_efetiva
 from autoshorts.creative.identities import check_slug
+from autoshorts.creative.profiles import canonical_slug
 from autoshorts.execution import prefix, shell_argv, transfer_argv
 from autoshorts.creative.remote.common import atomic_write
 
@@ -242,6 +243,21 @@ def remote_helper(module, *arguments, payload=None):
         capture_output=True,
         text=True,
     )
+
+
+def planejar_perfil(argv):
+    parser = argparse.ArgumentParser(
+        prog="desktop_commands planejar-perfil",
+        description="Validar ficha e prompt no servidor e cotar um vídeo.",
+    )
+    parser.add_argument("slug", type=canonical_slug)
+    args = parser.parse_args(argv)
+    result = remote_helper("profile_plan", args.slug)
+    if result.returncode:
+        print("Falha ao validar ficha, prompt ou cotação no servidor.", file=sys.stderr)
+    else:
+        print(result.stdout.strip())
+    return result.returncode
 
 
 def run_video_job(remote, marker="VIDEO_READY", *, private_values=()):
@@ -845,12 +861,13 @@ def main():
         "video",
         "imagem",
         "modelo",
+        "planejar-perfil",
         "sortear",
         "lote",
         "dia",
     ):
         print(
-            "Uso: desktop_commands {prompt|video|imagem|modelo|sortear|lote|dia} ...",
+            "Uso: desktop_commands {prompt|video|imagem|modelo|planejar-perfil|sortear|lote|dia} ...",
             file=sys.stderr,
         )
         return 2
@@ -860,6 +877,7 @@ def main():
             "video": video,
             "imagem": imagem,
             "modelo": modelo,
+            "planejar-perfil": planejar_perfil,
             "sortear": sortear,
             "lote": lote,
             "dia": dia,
