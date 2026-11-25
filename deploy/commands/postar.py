@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 import argparse, fcntl, json, os, re, subprocess, sys, time
 from pathlib import Path
-from autoshorts.privacy_runtime import screenshot_path
+from autoshorts.creative.identities import atomic_json
+from autoshorts.creative.profiles import canonical_slug
+from autoshorts.privacy_runtime import restore_session, screenshot_path, session_paths
 from autoshorts.execution import is_server
 from playwright.sync_api import sync_playwright
 
 CONF = Path.home() / ".config/autoshorts"
-PERFIL, SEL = CONF / "perfil-01-morena-olho-azul", CONF / "privacy-seletores.json"
+SEL = CONF / "privacy-seletores.json"
 FILA, HIST = Path.home() / "autoshorts-fila", Path.home() / "autoshorts-postados"
-PEND = CONF / "pendente-revisao.json"
-SESS = CONF / "sessao-privacy.json"
 MIDIAS = (".png", ".jpg", ".jpeg", ".mp4", ".mov", ".webm")
 
 
@@ -82,7 +82,8 @@ def marcar_pago(page, sel):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("slug")
+    ap.add_argument("slug", type=canonical_slug)
+    ap.add_argument("--dry-run", action="store_true", help="Exibe o plano sem executar.")
     ap.add_argument("--ensaio", action="store_true")
     ap.add_argument("--nao-gerar", action="store_true")
     ap.add_argument("--reconciliar", action="store_true")
@@ -91,6 +92,20 @@ def main():
     ap.add_argument("--pago", dest="pago", action="store_true", default=None)
     ap.add_argument("--gratis", dest="pago", action="store_false")
     a = ap.parse_args()
+    try:
+        perfil, sessao = session_paths(a.slug, CONF)
+    except ValueError as exc:
+        ap.error(str(exc))
+    if a.dry_run:
+        print(json.dumps({
+            "slug": a.slug,
+            "perfil": perfil.name,
+            "sessao": sessao.name,
+            "perfil_presente": perfil.is_dir(),
+            "sessao_salva": sessao.is_file(),
+            "plano_presente": (CONF / f"plano-{a.slug}.json").is_file(),
+        }, ensure_ascii=False))
+        return 0
     a.headless = a.headless or is_server()
     if a.pago is None:
         try:
@@ -98,17 +113,26 @@ def main():
         except (OSError, ValueError):
             a.pago = True
 
+    pendente = CONF / f"pendente-revisao-{a.slug}.json"
+    if a.pendente or a.reconciliar:
+        legado = CONF / "pendente-revisao.json"
+        if not pendente.exists() and legado.exists():
+            if json.loads(legado.read_text()).get("slug") == a.slug:
+                pendente = legado
     if a.pendente:
-        print(PEND.read_text() if PEND.exists() else "sem pendente")
+        print(pendente.read_text() if pendente.exists() else "sem pendente")
         return 2
     if a.reconciliar:
-        if not PEND.exists():
+        if not pendente.exists():
             print("nada a reconciliar")
             return 0
-        d = json.loads(PEND.read_text())
+        d = json.loads(pendente.read_text())
+        if d.get("slug") != a.slug:
+            print("O pendente pertence a outro perfil.")
+            return 2
         log = HIST / d["slug"] / "publicacao.log"
         if log.exists() and "PUBLICADO" in log.read_text():
-            PEND.unlink()
+            pendente.unlink()
             print("pendente ja publicado; removido")
             return 0
         destino = FILA / d["slug"]
@@ -120,10 +144,13 @@ def main():
                 if origem.exists():
                     origem.replace(destino / suf)
                     voltaram += 1
-        PEND.unlink()
+        pendente.unlink()
         print(f"{voltaram} arquivos devolvidos a fila")
         return 0
 
+    if not (perfil.is_dir() or sessao.is_file()):
+        print(f"Perfil {a.slug} sem sessão. Use abrir-privacy --modelo {a.slug}.")
+        return 3
     lock = (CONF / "postar.lock").open("w")
     try:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
@@ -176,28 +203,15 @@ def main():
 
     with sync_playwright() as p:
         ctx = p.chromium.launch_persistent_context(
-            user_data_dir=str(PERFIL), headless=a.headless, viewport={"width": 1400, "height": 900},
+            user_data_dir=str(perfil), headless=a.headless, viewport={"width": 1400, "height": 900},
             args=["--no-sandbox", "--disable-blink-features=AutomationControlled"],
         )
-        estado = json.loads(SESS.read_text()) if SESS.exists() else {}
-        if estado.get("cookies"):
-            try:
-                ctx.add_cookies(estado["cookies"])
-            except Exception:
-                pass
-        if estado.get("origins"):
-            script = (
-                "(() => { const d = %s;"
-                " const o = d.find(x => x.origin === location.origin);"
-                " if (o) for (const [k, v] of o.localStorage) localStorage.setItem(k, v); })()"
-                % json.dumps(estado["origins"])
-            )
-            ctx.add_init_script(script)
+        restore_session(ctx, sessao)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         page.goto(sel["url_composer"], wait_until="domcontentloaded", timeout=60000)
         page.wait_for_timeout(4000)
         if page.query_selector(sel["sel_login"]):
-            print("sessão expirada; rode abrir-navegador")
+            print(f"Sessão expirada. Use abrir-privacy --modelo {a.slug}.")
             reg(a.slug, "-", "SESSAO_EXPIRADA")
             return 3
         page.wait_for_selector(sel["sel_arquivo"], state="attached", timeout=30000)
@@ -252,7 +266,7 @@ def main():
                 reg(a.slug, legenda, "PAGO_FALHOU")
                 print(f"nao marcou pago: {exc}")
                 return 11
-        shot = screenshot_path()
+        shot = screenshot_path(f"post-ensaio-{a.slug}.png")
         page.screenshot(path=str(shot), full_page=True)
         print(f"composer preenchido com {len(arquivos)} arquivos; print em {shot}")
         if a.ensaio:
@@ -264,7 +278,7 @@ def main():
             page.get_by_role("button", name=re.compile(sel["publicar"]["texto"])).first.click()
             page.wait_for_selector(sel["sucesso"], timeout=180000)
         except Exception as exc:
-            PEND.write_text(json.dumps({"slug": a.slug, "arquivos": [f.name for f in arquivos], "erro": str(exc)[:300]}, ensure_ascii=False, indent=2))
+            atomic_json(pendente, {"slug": a.slug, "arquivos": [f.name for f in arquivos], "erro": str(exc)[:300]})
             reg(a.slug, legenda, "PENDENTE")
             print(f"falhou após anexar: {exc}")
             return 5

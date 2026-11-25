@@ -16,10 +16,9 @@ from playwright.sync_api import sync_playwright
 
 from autoshorts.creative.profiles import canonical_slug, personality_path
 from autoshorts.execution import is_server, python_argv
+from autoshorts.privacy_runtime import restore_session, session_paths
 
 CONF = Path.home() / ".config/autoshorts"
-PERFIL = CONF / "perfil-01-morena-olho-azul"
-SESS = CONF / "sessao-privacy.json"
 LOCK = CONF / "postar.lock"
 HIST = Path.home() / "autoshorts-chat"
 URL = "https://privacy.com.br/chat"
@@ -70,21 +69,6 @@ for _ in range(2):
         input=payload, capture_output=True, text=True, timeout=180,
     )
     return (r.stdout or "").strip()
-
-
-def preparar(ctx):
-    estado = json.loads(SESS.read_text()) if SESS.exists() else {}
-    if estado.get("cookies"):
-        try:
-            ctx.add_cookies(estado["cookies"])
-        except Exception:
-            pass
-    if estado.get("origins"):
-        ctx.add_init_script(
-            "(() => { const d = %s; const o = d.find(x => x.origin === location.origin);"
-            " if (o) for (const [k, v] of o.localStorage) localStorage.setItem(k, v); })()"
-            % json.dumps(estado["origins"])
-        )
 
 
 def salas(page):
@@ -148,10 +132,12 @@ def main(argv):
     try:
         a.modelo = canonical_slug(a.modelo)
         perso = persona(a.modelo)
+        perfil, sessao = session_paths(a.modelo, CONF)
     except (OSError, ValueError) as exc:
         ap.error(str(exc))
-    if a.modelo != "01-morena-olho-azul":
-        ap.error("Este chat ainda usa a sessão do perfil 01.")
+    if not (perfil.is_dir() or sessao.is_file()):
+        print(f"Perfil {a.modelo} sem sessão. Use abrir-privacy --modelo {a.modelo}.")
+        return 3
     a.headless = a.headless or is_server()
 
     trava = LOCK.open("w")
@@ -168,16 +154,16 @@ def main(argv):
 
     with sync_playwright() as p:
         ctx = p.chromium.launch_persistent_context(
-            user_data_dir=str(PERFIL), headless=a.headless,
+            user_data_dir=str(perfil), headless=a.headless,
             viewport={"width": 1400, "height": 900},
             args=["--no-sandbox", "--disable-blink-features=AutomationControlled"],
         )
-        preparar(ctx)
+        restore_session(ctx, sessao)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
         page.goto(URL, wait_until="domcontentloaded", timeout=90000)
         page.wait_for_selector(".vac-room-item", timeout=60000)
         if page.locator("input[type=password]").count():
-            print("sessao expirada; rode abrir-navegador")
+            print(f"Sessão expirada. Use abrir-privacy --modelo {a.modelo}.")
             ctx.close()
             return 3
 
