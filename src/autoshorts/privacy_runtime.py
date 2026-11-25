@@ -6,6 +6,7 @@ import os
 import tempfile
 from contextlib import contextmanager
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from autoshorts.creative.identities import INITIAL, atomic_json
 from autoshorts.creative.profiles import canonical_slug
@@ -42,8 +43,21 @@ def restore_session(context, snapshot):
         )
 
 
-def save_session(context, snapshot):
-    atomic_json(snapshot, context.storage_state(indexed_db=True))
+def _privacy_domain(host):
+    return host == "privacy.com.br" or host.endswith(".privacy.com.br")
+
+
+def save_session(context, snapshot, *, privacy_only=False):
+    state = context.storage_state(indexed_db=True)
+    if privacy_only:
+        state = {
+            "cookies": [c for c in state["cookies"] if _privacy_domain(c["domain"])],
+            "origins": [
+                origin for origin in state["origins"]
+                if _privacy_domain(urlsplit(origin["origin"]).hostname or "")
+            ],
+        }
+    atomic_json(snapshot, state)
 
 
 def screenshot_path(name="post-ensaio.png"):
