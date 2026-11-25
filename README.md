@@ -119,13 +119,20 @@ Scheduling & idempotent YouTube publishing
 
 ## Current status
 
-AutoShorts currently supports the complete production lifecycle: ingestion,
+The public edition covers the YouTube clips workflow, including ingestion,
 transcription, analysis, candidate selection, rendering, captions, branding,
 review, scheduling, publishing, recovery, and post-publication retention.
 
-The current state schema is **31**, backed by **525 automated tests** covering the
-domain, persistence, GUI, media pipeline, AI integrations, branding, OAuth,
-provisioning, scheduler, publishing, orchestration, and recovery.
+| Workflow | What it does | Availability |
+| --- | --- | --- |
+| YouTube clips | Turns authorized long-form videos into reviewed and scheduled Shorts | Public portfolio edition |
+| Original 3D Shorts | Builds original videos from scripts, reusable 3D assets, and scene direction | Private deployment |
+| Creative media | Combines media generation, captions, scheduling, and browser-based publishing | Private pilot validated in dry runs |
+
+The public edition uses state schema **31**, with **525 automated tests**
+covering the domain, persistence, GUI, media pipeline, AI integrations,
+branding, OAuth, provisioning, scheduler, publishing, orchestration, and
+recovery.
 
 ## Quick start
 
@@ -168,8 +175,9 @@ git diff --check
 This public repository is the sanitized portfolio edition of AutoShorts.
 
 Credentials, OAuth tokens, browser profiles, cookies, production databases,
-private channel configuration, and generated media are never versioned. The
-private repository contains the active operational history and deployment state.
+private channel configuration, and generated media stay in the operating
+environment. A separate private repository holds deployment code and
+operational documentation.
 
 ## Author
 
