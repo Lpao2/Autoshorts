@@ -23,6 +23,7 @@ from autoshorts import library_demonstration as _demo
 from autoshorts import library_visual_focus as _focus
 from autoshorts import library_composition_v2 as _composition
 from autoshorts import library_motion_v1 as _camera_motion
+from autoshorts import library_vfx_v1 as _vfx
 from autoshorts import library_part_motion as _motion
 from autoshorts import library_presentation as _presentation
 from autoshorts import library_cover as _cover
@@ -401,6 +402,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
     composition = _composition.prepare(out) if visual_focus else False
     if composition:
         _camera_motion.prepare(out)
+        _vfx.prepare(out)
     question_cover = presentation and _cover.prepare(out) == _cover.QUESTION_VERSION
     from autoshorts.library_didactic_v2 import enabled as inspection_enabled
     if inspection_enabled(out) and not visual_focus:
@@ -960,6 +962,11 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
     )
     if camera_motion_version == _camera_motion.VERSION:
         scene = _camera_motion.apply(scene, plan["shots"])
+    vfx_version = previous.get("vfx_version", 0) if previous is not None else (
+        _vfx.VERSION if _vfx.enabled(ai) else 0
+    )
+    if vfx_version == _vfx.VERSION:
+        scene = _vfx.apply(scene, plan["shots"])
     effect_gain = {0: 0.12, 1: 0.40, 2: 0.45}[scene_effects]
     script = {
         "titulo": plan["title"],
@@ -1046,6 +1053,8 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
         build["composition_anchors"] = composition_anchors
     if camera_motion_version:
         build["motion_version"] = camera_motion_version
+    if vfx_version:
+        build["vfx_version"] = vfx_version
     if cover_portrait:
         build["cover_delivery_version"] = 1
         build["cover_portrait_version"] = cover_portrait
