@@ -924,6 +924,9 @@ def run_native(episode, machine):
     duration_range = episode_length(
         build.get("demonstration"), build.get("editorial_format"), writing_version=build.get("writing_version", 0),
     ).duration
+    from autoshorts.delivery_tempo import scaled_duration
+
+    duration_range = scaled_duration(duration_range, episode)
     build["script"] = script
     build["alignment_sha256"] = hashlib.sha256(
         (episode / alignment).read_bytes()

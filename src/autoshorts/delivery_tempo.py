@@ -54,6 +54,23 @@ def stretch(source: Path, tempo) -> Path:
     return dest
 
 
+def episode_tempo(episode):
+    """Pace the episode's narration actually used; 1 for natural or pre-tempo episodes."""
+    path = Path(episode) / "testes/v03-boundaries.json"
+    if not path.is_file():
+        return 1
+    tempos = {row.get("metadata", {}).get("delivery_tempo", 1) for row in json.loads(path.read_text())["rows"]}
+    if len(tempos) != 1:
+        raise ValueError("Mixed delivery tempo in one narration")
+    return tempos.pop()
+
+
+def scaled_duration(duration_range, episode):
+    """Duration targets were set for natural speech; the word budget is what stays fixed."""
+    tempo = episode_tempo(episode)
+    return tuple(round(limit / tempo, 3) for limit in duration_range)
+
+
 def boundaries(spec):
     tempo = tempo_for(spec)
     rows = spec["rows"]

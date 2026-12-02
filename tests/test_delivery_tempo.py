@@ -22,3 +22,17 @@ def test_tempo_shortens_speech_deterministically_and_keeps_identity(tmp_path):
     assert [ptbr_v03.sha(r["wav"]) for r in fast] == [ptbr_v03.sha(r["wav"]) for r in again]
     with pytest.raises(ValueError):
         delivery_tempo.boundaries(dict(rows=rows, target_ms=550, threshold=-42, tempo=2))
+
+
+def test_duration_targets_follow_the_episode_tempo(tmp_path):
+    import json
+
+    assert delivery_tempo.scaled_duration((45, 65), tmp_path) == (45, 65)
+    (tmp_path / "testes").mkdir()
+    rows = [{"wav": "a.wav", "metadata": {"delivery_tempo": 1.2}}, {"wav": "b.wav", "metadata": {"delivery_tempo": 1.2}}]
+    (tmp_path / "testes/v03-boundaries.json").write_text(json.dumps({"rows": rows}))
+    assert delivery_tempo.scaled_duration((45, 65), tmp_path) == (37.5, 54.167)
+    rows[1]["metadata"]["delivery_tempo"] = 1
+    (tmp_path / "testes/v03-boundaries.json").write_text(json.dumps({"rows": rows}))
+    with pytest.raises(ValueError):
+        delivery_tempo.episode_tempo(tmp_path)
