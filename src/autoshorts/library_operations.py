@@ -22,6 +22,7 @@ from autoshorts import library_models_v1 as _models
 from autoshorts import library_demonstration as _demo
 from autoshorts import library_visual_focus as _focus
 from autoshorts import library_composition_v2 as _composition
+from autoshorts import library_motion_v1 as _camera_motion
 from autoshorts import library_part_motion as _motion
 from autoshorts import library_presentation as _presentation
 from autoshorts import library_cover as _cover
@@ -398,6 +399,8 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
     presentation = _presentation.prepare(out)
     visual_focus = _focus.prepare(out) if presentation else False
     composition = _composition.prepare(out) if visual_focus else False
+    if composition:
+        _camera_motion.prepare(out)
     question_cover = presentation and _cover.prepare(out) == _cover.QUESTION_VERSION
     from autoshorts.library_didactic_v2 import enabled as inspection_enabled
     if inspection_enabled(out) and not visual_focus:
@@ -952,6 +955,11 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
     composition_anchors = None
     if composition_version == _composition.VERSION:
         scene, composition_anchors = _composition.apply(scene)
+    camera_motion_version = previous.get("motion_version", 0) if previous is not None else (
+        _camera_motion.VERSION if _camera_motion.enabled(ai) else 0
+    )
+    if camera_motion_version == _camera_motion.VERSION:
+        scene = _camera_motion.apply(scene, plan["shots"])
     effect_gain = {0: 0.12, 1: 0.40, 2: 0.45}[scene_effects]
     script = {
         "titulo": plan["title"],
@@ -1036,6 +1044,8 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
     if composition_version:
         build["composition_version"] = composition_version
         build["composition_anchors"] = composition_anchors
+    if camera_motion_version:
+        build["motion_version"] = camera_motion_version
     if cover_portrait:
         build["cover_delivery_version"] = 1
         build["cover_portrait_version"] = cover_portrait
