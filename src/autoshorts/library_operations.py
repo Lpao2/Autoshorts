@@ -26,6 +26,7 @@ from autoshorts import library_motion_v1 as _camera_motion
 from autoshorts import library_vfx_v1 as _vfx
 from autoshorts import library_xray_v1 as _xray
 from autoshorts import library_long_form_v1 as _long_form
+from autoshorts import library_build_loop_v1 as _build_loop
 from autoshorts import library_part_motion as _motion
 from autoshorts import library_presentation as _presentation
 from autoshorts import library_cover as _cover
@@ -263,7 +264,7 @@ def validate_native(plan, descriptor, *, demonstration=None, editorial_format=No
     if any(s.get("gesture") not in gestures for s in plan.get("shots", [])):
         raise ValueError("Unknown actor gesture capability")
     validate(
-        _effects_v1.base_plan(_scene_comp.base_plan(_cozy.base_plan(_mouth.base_plan(plan)))),
+        _effects_v1.base_plan(_scene_comp.base_plan(_cozy.base_plan(_mouth.base_plan(_build_loop.base_plan(plan))))),
         camera_choices=("ator", "conjunto", "detalhe", "cta"),
         action_choices=_demo.action_choices(demonstration, opening=writing_version == 5 or opening_result is not None),
         require_mechanism=False,
@@ -279,6 +280,7 @@ def validate_native(plan, descriptor, *, demonstration=None, editorial_format=No
     _scene_comp.validate(plan, descriptor)
     _cozy.validate(plan, descriptor)
     _mouth.validate(plan, descriptor)
+    _build_loop.validate(plan, descriptor)
     _demo.validate_shots(plan["shots"], demonstration)
     if writing_version == 5 or opening_result is not None:
         expected = opening_result if opening_result is not None else _demo.opening_result(demonstration, None)
@@ -406,6 +408,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         _camera_motion.prepare(out)
         _vfx.prepare(out)
         _xray.prepare(out)
+        _build_loop.prepare(out)
     question_cover = presentation and _cover.prepare(out) == _cover.QUESTION_VERSION
     from autoshorts.library_didactic_v2 import enabled as inspection_enabled
     if inspection_enabled(out) and not visual_focus:
@@ -733,6 +736,10 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         system += _xray.WRITING
     if editorial_format == "long":
         creative_review += _long_form.REVIEW
+    if _build_loop.enabled(out):
+        system += _build_loop.WRITING
+        creative_review += _build_loop.REVIEW
+        context["construcao"] = _build_loop.context(descriptor)
     messages = [
         {"role": "system", "content": system},
         {"role": "user", "content": json.dumps(context, ensure_ascii=False)},
@@ -934,7 +941,7 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
             opening_proof = {"target": first["target"], "camera": first["camera"], "action": first["id"]}
     part_motion = _motion.enabled(ai)
     scene = compile_native_library_plan(
-        plan, descriptor, branding, presentation=presentation, cast=selected_cast,
+        _build_loop.base_plan(plan), descriptor, branding, presentation=presentation, cast=selected_cast,
         didactic=didactic, demonstration=demonstration, visual_focus=visual_focus,
         cover_portrait=cover_portrait, presenter_hook=presenter_hook, background=background,
         opening_proof=opening_proof,
@@ -981,6 +988,11 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
     )
     if xray_version == _xray.VERSION:
         scene = _xray.apply(scene, plan["shots"])
+    build_loop_version = previous.get("build_loop_version", 0) if previous is not None else (
+        _build_loop.VERSION if _build_loop.enabled(ai) and _build_loop.FIELD in plan else 0
+    )
+    if build_loop_version == _build_loop.VERSION:
+        scene = _build_loop.apply(scene, plan, descriptor)
     effect_gain = {0: 0.12, 1: 0.40, 2: 0.45}[scene_effects]
     script = {
         "titulo": plan["title"],
@@ -1006,6 +1018,8 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
             for i, s in enumerate(plan["shots"])
         ],
     }
+    if build_loop_version == _build_loop.VERSION:
+        _build_loop.game_events(script, plan)
     if presentation == 3 and (demonstration or {}).get("steps") and _demo.body_start(plan["shots"]) == 2:
         script["direcaoVisual"]["rewindAfter"] = plan["shots"][1]["id"]
     if scene_effects == 2:
@@ -1071,6 +1085,8 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
         build["vfx_version"] = vfx_version
     if xray_version:
         build["xray_version"] = xray_version
+    if build_loop_version:
+        build["build_loop_version"] = build_loop_version
     if cover_portrait:
         build["cover_delivery_version"] = 1
         build["cover_portrait_version"] = cover_portrait

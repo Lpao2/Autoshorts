@@ -18,15 +18,19 @@
   r.toneMapping = T.ACESFilmicToneMapping;
   r.toneMappingExposure = LOOK.exposure;
   const draw = r.render.bind(r);
+  // The Máquina writes the canvas filter every frame (none, or the grayscale of a
+  // "falha" freeze); the grade is appended to it so game effects keep working.
+  const GRADE = 'saturate(1.16) contrast(1.12) brightness(1.01)';
   r.render = function (scene, camera) {
    scale(K.sol, LOOK.key);
    scale(K.hemi, LOOK.fill);
    scale(K.contra, LOOK.rim);
+   const current = (K.canvas.style.filter || '').replace(GRADE, '').trim();
+   K.canvas.style.filter = (current && current !== 'none' ? current + ' ' : '') + GRADE;
    return draw(scene, camera);
   };
   const style = document.createElement('style');
-  style.textContent = '.redondo canvas,#palco>canvas{filter:saturate(1.16) contrast(1.12) brightness(1.01)!important}'
-   + '.vinheta{background:radial-gradient(ellipse 78% 62% at 50% 44%,transparent 52%,rgba(6,10,24,.46) 100%)!important}';
+  style.textContent = '.vinheta{background:radial-gradient(ellipse 78% 62% at 50% 44%,transparent 52%,rgba(6,10,24,.46) 100%)!important}';
   document.head.appendChild(style);
  }
  if (K.renderer) install();

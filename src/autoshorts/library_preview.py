@@ -92,7 +92,10 @@ def produce(slug):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("slug", help="channel slug, e.g. motor-aberto")
+    parser.add_argument("--monta", action="store_true", help="test the build-loop format (você monta errando)")
     args = parser.parse_args()
+    if args.monta:
+        os.environ["AUTOSHORTS_BUILD_LOOP"] = "1"
     print(json.dumps(produce(args.slug), ensure_ascii=False, indent=2))
 
 
