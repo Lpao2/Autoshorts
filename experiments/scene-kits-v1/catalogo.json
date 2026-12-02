@@ -300,6 +300,8 @@
       "academia-parque": {"camadas": ["equipamentos", "pedestres", "nuvens"], "limites": [6, 5, 5]}
     },
     "regras": [
+      {"canais": ["grana-clara"], "kits": ["oficina-precisao-anoitecer", "bairro-residencial-manha"]},
+      {"canais": ["prato-limpo"], "kits": ["linha-montagem-doca"]},
       {"canais": ["eureca-rapida"], "modelos": ["aspiradores", "lavadoras", "geladeiras", "chuveiros", "liquidificadores", "cafeteiras", "microondas", "ventiladores"], "kits": ["cozinha-quintal-servico", "sala-aula-patio"]},
       {"canais": ["eureca-rapida"], "modelos": ["bicicletas"], "kits": ["bairro-residencial-manha", "sala-aula-patio"]},
       {"canais": ["eureca-rapida"], "kits": ["sala-aula-patio", "oficina-precisao-anoitecer"]},
