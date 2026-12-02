@@ -21,6 +21,7 @@ from autoshorts import library_creative_v1 as _creative
 from autoshorts import library_models_v1 as _models
 from autoshorts import library_demonstration as _demo
 from autoshorts import library_visual_focus as _focus
+from autoshorts import library_composition_v2 as _composition
 from autoshorts import library_part_motion as _motion
 from autoshorts import library_presentation as _presentation
 from autoshorts import library_cover as _cover
@@ -396,6 +397,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         context["editorial_asset_decision"] = director_decision
     presentation = _presentation.prepare(out)
     visual_focus = _focus.prepare(out) if presentation else False
+    composition = _composition.prepare(out) if visual_focus else False
     question_cover = presentation and _cover.prepare(out) == _cover.QUESTION_VERSION
     from autoshorts.library_didactic_v2 import enabled as inspection_enabled
     if inspection_enabled(out) and not visual_focus:
@@ -714,6 +716,9 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
     elif assembly_intro:
         system += _creative.ASSEMBLY_INTRO_WRITING
         creative_review += _creative.ASSEMBLY_INTRO_REVIEW
+    if composition:
+        system += _composition.WRITING
+        creative_review += _composition.REVIEW
     messages = [
         {"role": "system", "content": system},
         {"role": "user", "content": json.dumps(context, ensure_ascii=False)},
@@ -941,6 +946,12 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
 
             sounds = with_action_sounds(sounds)
         scene += "\n;\n" + depth + "\n;\n" + sounds
+    composition_version = previous.get("composition_version", 0) if previous is not None else (
+        _composition.VERSION if _composition.enabled(ai) else 0
+    )
+    composition_anchors = None
+    if composition_version == _composition.VERSION:
+        scene, composition_anchors = _composition.apply(scene)
     effect_gain = {0: 0.12, 1: 0.40, 2: 0.45}[scene_effects]
     script = {
         "titulo": plan["title"],
@@ -1022,6 +1033,9 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
         build["scene_selection"] = scene_selection
     if visual_focus:
         build["visual_focus_version"] = 1
+    if composition_version:
+        build["composition_version"] = composition_version
+        build["composition_anchors"] = composition_anchors
     if cover_portrait:
         build["cover_delivery_version"] = 1
         build["cover_portrait_version"] = cover_portrait
