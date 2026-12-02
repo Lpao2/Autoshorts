@@ -6,6 +6,7 @@
   "scene_kit_selection_v2": true,
   "editorial_overlays": true,
   "result_first_channels": ["motor-aberto"],
+  "long_form_v1": true,
   "require_hardware_webgl": true,
   "visual_reference": "/home/lpao/Desktop/assets/golden video model.mp4",
   "visual_reference_sha256": "a6cc65c1d8707eaa686db5845e6404f3a09f785c4be77e4cf8c329aa6c245876",

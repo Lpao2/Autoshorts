@@ -22,9 +22,14 @@ FLEXIBLE_LENGTH = EpisodeLength((55, 120), (5, 14), (150, 285))
 EXTENDED_LENGTH = EpisodeLength((90, 120), (6, 14), (250, 305))
 BRIEF_LENGTH = EpisodeLength((45, 65), (4, 6), (115, 160))
 MEDIUM_LENGTH = EpisodeLength((65, 90), (5, 8), (170, 225))
+# Natural-speech seconds; run_native divides by the delivery tempo, so at 1.2x the
+# finished episode lands between 120 and 160 seconds.
+LONG_LENGTH = EpisodeLength((144, 192), (10, 16), (360, 480))
 
 
 def episode_length(demonstration, editorial_format=None, *, writing_version=0):
+    if editorial_format == "long":
+        return LONG_LENGTH
     steps = (demonstration or {}).get("steps")
     if writing_version == 5 and steps:
         # The question, opening result, and conclusion surround the verified

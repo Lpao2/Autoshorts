@@ -12,6 +12,15 @@ from autoshorts.library_operations import validate_native
 from autoshorts.recipe_compiler import compile_native_library_plan
 
 
+@pytest.fixture(autouse=True)
+def _base_format_heuristic(monkeypatch):
+    """These tests cover the per-demonstration format choice; long_form_v1 overrides it."""
+    from autoshorts import library_runtime_policy as runtime
+
+    original = runtime.settings
+    monkeypatch.setattr(runtime, "settings", lambda: {**original(), "long_form_v1": False})
+
+
 def plan():
     text = (
         "Observe como o movimento passa por este componente do sistema e chega "

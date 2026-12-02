@@ -25,6 +25,7 @@ from autoshorts import library_composition_v2 as _composition
 from autoshorts import library_motion_v1 as _camera_motion
 from autoshorts import library_vfx_v1 as _vfx
 from autoshorts import library_xray_v1 as _xray
+from autoshorts import library_long_form_v1 as _long_form
 from autoshorts import library_part_motion as _motion
 from autoshorts import library_presentation as _presentation
 from autoshorts import library_cover as _cover
@@ -436,6 +437,8 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
             )
         elif editorial_format == "medium":
             pacing += "Mire em 180 a 215 palavras e divida o tempo entre as mudanças que a cena mostra. "
+        elif editorial_format == "long":
+            pacing += _long_form.WRITING
         elif editorial_format:
             pacing += "Escolha a duração pelos passos que vale mostrar. Use mais tempo só quando houver uma etapa ou comparação indispensável. "
         else:
@@ -728,6 +731,8 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         creative_review += _composition.REVIEW
     if _xray.enabled(out):
         system += _xray.WRITING
+    if editorial_format == "long":
+        creative_review += _long_form.REVIEW
     messages = [
         {"role": "system", "content": system},
         {"role": "user", "content": json.dumps(context, ensure_ascii=False)},

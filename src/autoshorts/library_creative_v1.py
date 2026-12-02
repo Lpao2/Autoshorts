@@ -340,6 +340,8 @@ def policy(slug,out,descriptor,*,demonstration=None):
         form = 'brief'
     from .library_runtime_policy import settings
 
+    if settings().get("long_form_v1") is True:
+        form = 'long'
     result_first = slug in settings().get("result_first_channels", ())
     row={'version':1,'hook_version':7 if result_first else 6,'writing_version':5 if result_first else 4,'channel':slug,
          'descriptor_sha256':digest(descriptor),'openings':list(opening_choices(descriptor)),
