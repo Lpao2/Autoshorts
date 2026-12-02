@@ -49,7 +49,7 @@ if(fs.existsSync(scriptPath)){
    const dir=path.join(root,'testes');fs.mkdirSync(dir,{recursive:true});
    const gaps=(spec,file)=>{
     native.atomic(file,JSON.stringify(spec));
-    const output=cp.execFileSync(python,['-m','autoshorts.ptbr_v03','gaps',file],{cwd:repo,maxBuffer:4*1024*1024,encoding:'utf8'});
+    const output=cp.execFileSync(python,['-m','autoshorts.delivery_tempo','gaps',file],{cwd:repo,maxBuffer:4*1024*1024,encoding:'utf8'});
     return JSON.parse(output);
    };
    const adjusted=gaps(spec,path.join(dir,'v03-boundary-input.json'));

@@ -78,5 +78,6 @@
       "continuidade": 0
     },
     "internal_pause_edits": false
-  }
+  },
+  "delivery_tempo": 1.2
 }
