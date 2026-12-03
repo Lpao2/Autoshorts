@@ -51,7 +51,8 @@
    const m = Array.isArray(n.material) ? n.material[0] : n.material;
    if (!color && n.isMesh && m?.color) color = m.color.getHex();
   });
-  return color ?? K.cores?.aguaClara ?? 0x9fd8ff;
+  // No liquid in the model: what escapes is dust or debris, not water.
+  return color ?? (CFG.liquid ? (K.cores?.aguaClara ?? 0x9fd8ff) : 0x8c867c);
  }
 
  function makeLeak() {

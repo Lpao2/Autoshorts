@@ -41,7 +41,12 @@ WRITING = (
     "absurda e concreta do problema. Depois, de 4 a 6 ciclos, cada um em duas cenas seguidas: "
     "(1) \"Mas…\": falta uma peça e algo dá errado na tela; (2) \"Então você coloca…\": a peça "
     "entra e a fala termina em \"Esse é o <nome>\" ou \"Essa é a <nome>\". Invente uma consequência "
-    "engraçada própria do tema que volte a cada falha. Declare os ciclos em buildLoop: na cena de "
+    "engraçada própria do tema que volte a cada falha. Escreva como quem conta uma história, com "
+    "frases que correm e ligam causa e consequência (\"o motor gira, mas a fruta continua lá, "
+    "olhando pra você\"), nunca frases telegráficas de três palavras em sequência. Câmera: na cena "
+    "de falha, mostre a peça que falha; na cena de conserto, mostre a peça que entra, ou um conjunto "
+    "admitido que a contenha; nunca use como câmera uma peça que ainda não entrou, fora da própria "
+    "cena de falha dela. Declare os ciclos em buildLoop: na cena de "
     "falha, {\"shot_id\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?}}; tipo é um de "
     + ", ".join(FAILURES) + "; alvo é a peça visível que sofre a falha e precisa aparecer na câmera "
     "da cena; origem é a peça ausente de onde o líquido escapa (vaza, espirra); nativa é uma das "
@@ -149,20 +154,23 @@ def sanitize(plan, descriptor, repairs):
             kept.append({"shot_id": item["shot_id"], "entra": e})
         else:
             repairs.append("drop_build_cycle:shape:" + str(item.get("shot_id")))
-    # A part framed by a regular shot before it enters would vanish on camera: drop its cycle.
-    failing = {k["shot_id"] for k in kept if "falha" in k}
     shots = plan.get("shots", [])
-    for k in [k for k in kept if "entra" in k]:
-        index = order[k["shot_id"]]
-        if any(s.get("target") == k["entra"]["alvo"] and s.get("id") not in failing for s in shots[1:index]):
-            kept.remove(k); repairs.append("drop_build_cycle:early_part:" + k["shot_id"])
-    # A failure must be fixed in the very next shot, or the rewind has nothing to restore.
-    entering = {k["shot_id"] for k in kept if "entra" in k}
-    for k in [k for k in kept if "falha" in k]:
-        index = order[k["shot_id"]]
-        following = shots[index + 1]["id"] if index + 1 < len(shots) else None
-        if following not in entering:
-            kept.remove(k); repairs.append("drop_build_cycle:unfixed:" + k["shot_id"])
+    changed = True
+    while changed:  # each rule can expose the other; stop when both hold
+        changed = False
+        # A part framed by a regular shot before it enters would vanish on camera: drop its cycle.
+        failing = {k["shot_id"] for k in kept if "falha" in k}
+        for k in [k for k in kept if "entra" in k]:
+            index = order[k["shot_id"]]
+            if any(s.get("target") == k["entra"]["alvo"] and s.get("id") not in failing for s in shots[1:index]):
+                kept.remove(k); repairs.append("drop_build_cycle:early_part:" + k["shot_id"]); changed = True
+        # A failure must be fixed in the very next shot, or the rewind has nothing to restore.
+        entering = {k["shot_id"] for k in kept if "entra" in k}
+        for k in [k for k in kept if "falha" in k]:
+            index = order[k["shot_id"]]
+            following = shots[index + 1]["id"] if index + 1 < len(shots) else None
+            if following not in entering:
+                kept.remove(k); repairs.append("drop_build_cycle:unfixed:" + k["shot_id"]); changed = True
     kept.sort(key=lambda k: order[k["shot_id"]])
     if kept:
         plan[FIELD] = kept
