@@ -294,15 +294,17 @@ def enforce_skeleton(plan, out, repairs):
     plan[FIELD] = json.loads(json.dumps(sk["buildLoop"]))
 
 
-def xray_shots(plan):
-    """X-ray stops once the outer casing is in place, so the ending shows the whole product."""
+def xray_shots(plan, version=1):
+    """Once the outer casing is in place the ending shows the whole product. X-ray v1 stops there (camera
+    'fechado'); v2 marks those shots closed instead: nothing opens, but a covered target is still revealed."""
     cycles = plan.get(FIELD, [])
     order = {s["id"]: i for i, s in enumerate(plan["shots"])}
     shell = next((order[c["shot_id"]] for c in cycles if "entra" in c and SHELL.search(c["entra"]["alvo"])), None)
     last_machine = max((i for i, s in enumerate(plan["shots"]) if s["camera"] in ("detalhe", "conjunto")), default=None)
     start = shell if shell is not None else last_machine
-    return [{**s, "camera": "fechado"} if start is not None and i >= start and s["camera"] in ("detalhe", "conjunto") else s
-            for i, s in enumerate(plan["shots"])]
+    late = {i for i, s in enumerate(plan["shots"]) if start is not None and i >= start and s["camera"] in ("detalhe", "conjunto")}
+    mark = {"camera": "fechado"} if version == 1 else {"closed": True}
+    return [{**s, **mark} if i in late else s for i, s in enumerate(plan["shots"])]
 
 
 def switched_on():

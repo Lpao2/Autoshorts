@@ -1009,8 +1009,9 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
     build_loop_version = previous.get("build_loop_version", 0) if previous is not None else (
         _build_loop.VERSION if _build_loop.enabled(ai) and _build_loop.FIELD in plan else 0
     )
-    if xray_version == _xray.VERSION:
-        scene = _xray.apply(scene, _build_loop.xray_shots(plan) if build_loop_version else plan["shots"])
+    if xray_version in (1, _xray.VERSION):
+        xray_plan = _build_loop.xray_shots(plan, xray_version) if build_loop_version else plan["shots"]
+        scene = _xray.apply(scene, xray_plan, xray_version)
     if build_loop_version == _build_loop.VERSION:
         scene = _build_loop.apply(scene, plan, descriptor)
     effect_gain = {0: 0.12, 1: 0.40, 2: 0.45}[scene_effects]

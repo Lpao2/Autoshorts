@@ -138,6 +138,11 @@ def test_skeleton_frames_small_parts_wide_and_ends_on_the_casing():
     bl.validate(plan, MICRO)
     closed = [s["id"] for s in bl.xray_shots(plan) if s["camera"] == "fechado"]
     assert closed == ["conserto_4", "fecho"]
+    # X-ray v2 keeps the camera of those shots and marks them closed: only a covered target is revealed.
+    v2 = bl.xray_shots(plan, 2)
+    assert [s["id"] for s in v2 if s.get("closed")] == ["conserto_4", "fecho"]
+    assert [(s["camera"], s["target"]) for s in v2] == [(s["camera"], s["target"]) for s in plan["shots"]]
+    assert bl.xray_shots(plan, 1) == bl.xray_shots(plan)
 
 
 def test_skeleton_is_enforced_when_the_writer_keeps_its_ids(tmp_path):
