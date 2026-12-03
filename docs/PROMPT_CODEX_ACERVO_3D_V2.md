@@ -647,8 +647,10 @@ drenagem e redutores). Com eles prontos, os primitivos podem sair da produção.
 ### Lote 9 — Reposição dos modelos que saíram da produção (8 itens)
 
 Estes oito foram tirados das escolhas da produção por serem primitivos ou do estilo antigo, e os assuntos deles
-continuam caindo na pauta. Cada um substitui um modelo antigo, que pode ser lido só para entender o assunto
-(está em `src/autoshorts/assets/expanded-models-v1/` e na pasta da Máquina, só leitura). O visual é o deste
+continuam caindo na pauta. Cada um substitui um modelo antigo, que pode ser lido só para entender o assunto. Para achar o
+antigo, procure o nome dele nas bundles, por exemplo `grep -l M02AspersaoV1 src/autoshorts/assets/expanded-models-v1/bundles/*.js`
+(os outros: `M02PivoV1`, `M02BombeamentoRuralV1`, `M02RelesV1`, `M02EmbreagensV1`, `M02CardanV1`,
+`M02ArticulacoesV1`, `ConfortoTermicoV1`). Leia sem alterar. O visual é o deste
 documento, não o do antigo.
 
 - **M020 Aspersor de impacto** (Campo em Camadas): braço batendo e girando aos pulos, jato em arco com gotas
