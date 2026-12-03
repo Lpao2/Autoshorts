@@ -209,8 +209,20 @@ aberto até o plano. Responda no relatório:
 - **Tempos do `demo`.** Mantenha a sequência e os tempos dos protótipos: `parado` 1.4 s, `olhar` 2.2 s,
   `andar` 2.8 s e `especial` 2.8 s, nessa ordem. As fotos da prévia são tiradas nesses tempos. Ações extras
   ficam fora do `demo`.
-- **Aves e peixes.** Ave troca as patas dianteiras por `asa_d` e `asa_e`. Peixe nada na altura `y` entre 0.4 e
-  0.8 sobre uma pedra ou planta de apoio que toca o chão e tem `nadadeira_d`, `nadadeira_e` e `cauda`.
+- **Bichos que não são de quatro patas.** As quatro ações continuam obrigatórias. Os nomes das partes e o
+  sentido de `andar` mudam assim:
+  - **ave de duas patas** (galinha, pintinho): `pata_te`/`pata_td` são as pernas e `asa_d`/`asa_e` ocupam o
+    lugar das dianteiras. `andar` alterna as pernas com a cabeça indo e voltando;
+  - **ave de poleiro** (arara, coruja): `andar` é dar passinhos de lado no poleiro, com as asas meio abertas
+    para equilibrar;
+  - **abelha**: `pata_*` são as patinhas e `asa_d`/`asa_e` batem sempre. `andar` é voar no lugar, num oito
+    pequeno acima da flor;
+  - **formiga**: seis patas, com `pata_md`/`pata_me` a mais no meio. `andar` usa a passada em tripé (três patas
+    por vez);
+  - **peixe**: nada na altura `y` entre 0.4 e 0.8, sobre uma pedra ou planta de apoio que toca o chão, e tem
+    `nadadeira_d`, `nadadeira_e` e `cauda` no lugar das patas. `andar` é nadar no lugar, com o corpo ondulando e
+    a cauda batendo;
+  - **preguiça**: `andar` é escalar o galho bem devagar, uma mão depois da outra.
 
 **Contrato do animal.**
 
@@ -609,7 +621,7 @@ Tipo 3).
 - **A14 Tilápia:** nada sobre uma pedra; especial, abrir e fechar as guelras.
 - **A15 Coruja:** num galho; especial, girar a cabeça e piscar um olho de cada vez.
 
-### Lote 8 — Máquinas restantes (9 itens; números do v1)
+### Lote 8 — Máquinas restantes dos canais críticos (13 itens)
 
 - **M003 Trem de pouso retrátil:** amortecedor óleo-pneumático em corte, atuador e porta do compartimento.
 - **M004 Hélice de passo variável:** cubo em corte, contrapesos e governador.
@@ -620,3 +632,38 @@ Tipo 3).
 - **M011 Prensa hidráulica:** cilindro em corte, pistão e manômetro.
 - **M014 Nacele eólica em corte:** cubo e pás, multiplicadora, freio, gerador e anemômetro.
 - **M015 Turbina Francis em corte:** caracol, distribuidor e rotor, com a água girando.
+- **M016 Caldeira e turbina a vapor em corte** (Energia em Giro): fornalha, tubos de água virando vapor, a
+  turbina de pás girando e o condensador devolvendo a água.
+- **M017 Filtro de água em corte** (Canos e Fluxos): camadas de areia e carvão, sujeira se acumulando por cima
+  e um manômetro de cada lado mostrando a diferença de pressão subir. Tem também a lavagem em contracorrente.
+- **M018 Drenagem de chuva em corte** (Canos e Fluxos): grelha segurando folhas, caixa de passagem com areia no
+  fundo e o cano levando a água embora.
+- **M019 Redutor de engrenagens em corte** (Fábrica Aberta): pinhão e coroa, eixos de entrada e saída girando
+  em velocidades diferentes, óleo e rolamentos.
+
+Os itens M016 a M019 cobrem os assuntos que hoje só têm modelos primitivos nesses canais (vapor, filtragem,
+drenagem e redutores). Com eles prontos, os primitivos podem sair da produção.
+
+### Lote 9 — Reposição dos modelos que saíram da produção (8 itens)
+
+Estes oito foram tirados das escolhas da produção por serem primitivos ou do estilo antigo, e os assuntos deles
+continuam caindo na pauta. Cada um substitui um modelo antigo, que pode ser lido só para entender o assunto
+(está em `src/autoshorts/assets/expanded-models-v1/` e na pasta da Máquina, só leitura). O visual é o deste
+documento, não o do antigo.
+
+- **M020 Aspersor de impacto** (Campo em Camadas): braço batendo e girando aos pulos, jato em arco com gotas
+  caindo, válvula que muda o alcance e o círculo molhado no chão.
+- **M021 Pivô central, trecho em escala** (Campo em Camadas): duas torres com rodas, a treliça com os bicos e o
+  motor de cada torre. Enquadre de perto: o antigo ficava minúsculo ao longe.
+- **M022 Bombeamento rural** (Campo em Camadas): bomba submersa em corte num poço, cano subindo até a caixa
+  d'água elevada e a boia desligando a bomba.
+- **M023 Relé eletromecânico em corte** (Engenharia em 3D): bobina, núcleo, armadura que bate, contatos com uma
+  faísca pequena e os dois circuitos, o fraco e o forte, com lâmpada.
+- **M024 Embreagem em corte** (Motor Aberto): volante, disco, platô com as molas e o pedal com o garfo, mostrando
+  quando está acoplada e desacoplada.
+- **M025 Eixo cardan** (Motor Aberto): duas cruzetas e o eixo deslizante, girando com os eixos em ângulo, e um
+  marcador mostrando a velocidade que oscila.
+- **M026 Joelho em corte** (Biomecânica em Foco): fêmur, tíbia e patela com cartilagem, ligamentos e o músculo
+  puxando pelo tendão. Use cores de anatomia suaves (osso creme, músculo coral fosco, ligamento branco suave).
+- **M027 Parede e janela em corte** (Casa em Corte): parede com isolamento contra parede sem, vidro duplo contra
+  simples, setas de calor entrando e dois termômetros.
