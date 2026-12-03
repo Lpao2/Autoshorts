@@ -3,7 +3,7 @@
 // Loads the episode the way motor/render.js does (same page, kit, engine extras, cena.js and timeline.json),
 // plays every detalhe/conjunto shot from its start to 55% of it (10 frames per second) and casts rays from the
 // camera to points spread over the target: "visivel" is the share of those points not covered by an opaque
-// surface of the machine (faded covers count as open; scenery and actors are left out). Writes <out-dir>/visibilidade.json, and one JPEG per shot with --fotos. Never writes to the episode.
+// surface of the target's own model (faded covers count as open; scenery, kits and actors are left out). Writes <out-dir>/visibilidade.json, and one JPEG per shot with --fotos. Never writes to the episode.
 const fs = require('node:fs'), path = require('node:path');
 const machine = '/home/lpao/Desktop/maquina-preguica-3d';
 const args = process.argv.slice(2);
@@ -48,10 +48,11 @@ fs.mkdirSync(outDir, { recursive: true });
         if (!target?.isObject3D) return { erro: 'alvo ausente' };
         const opaque = (o) => { const ms = [].concat(o.material); return ms.some(x => x && x.visible !== false && x.opacity >= .5); };
         const own = []; target.traverseVisible(n => { if (n.isMesh) own.push(n); });
-        // Scenery and actors are not the x-ray's business: only the machine's own surfaces count as covers.
+        // Only the machine's own surfaces count as covers (what the x-ray may fade): scenery, kits and actors don't.
         const actors = Object.values(CENA.atoresNarrativos || {});
-        const outside = (n) => { for (let p = n; p; p = p.parent) if (p.name === 'autoshorts-selected-scenery' || String(p.name).startsWith('autoshorts-kit:') || actors.includes(p)) return true; return false; };
-        const mine = new Set(own), all = []; K.scene.traverseVisible(n => { if (n.isMesh && !n.isInstancedMesh && !outside(n)) all.push(n); });
+        let model = target; while (model.parent && model.parent !== K.scene) model = model.parent;
+        const outside = (n) => { for (let p = n; p; p = p.parent) if (actors.includes(p)) return true; return false; };
+        const mine = new Set(own), all = []; model.traverseVisible(n => { if (n.isMesh && !n.isInstancedMesh && !outside(n)) all.push(n); });
         const eye = K.camera.position, ray = new T.Raycaster(), dir = new T.Vector3(), ndc = new T.Vector3(), v = new T.Vector3(), c = new T.Vector3(), b = new T.Box3();
         let seen = 0, open = 0; const covers = new Map();
         for (const mesh of own) {
@@ -69,7 +70,7 @@ fs.mkdirSync(outDir, { recursive: true });
           xray: window.AUTOSHORTS_XRAY_FRAME || null };
       }, alvo);
       result.push({ i: i + 1, id: r.id || tl.frases[i].id, plano: r.plano, alvo, t: +t.toFixed(2), ...m });
-      if (args.includes('--fotos')) await page.screenshot({ path: path.join(outDir, `${String(i + 1).padStart(2, '0')}-${alvo}.jpg`), type: 'jpeg', quality: 80 });
+      if (args.includes('--fotos')) await page.screenshot({ path: path.join(outDir, `${String(i + 1).padStart(2, '0')}-${alvo}.jpg`), type: 'jpeg', quality: 80, timeout: 120000 });
     }
     fs.writeFileSync(path.join(outDir, 'visibilidade.json'), JSON.stringify(result, null, 1));
     for (const r of result) console.log(String(r.i).padStart(2), r.plano.padEnd(9), String(r.alvo).padEnd(20), 'visível', r.visivel, r.cobre?.length ? 'coberto por ' + r.cobre.join(', ') : '');
