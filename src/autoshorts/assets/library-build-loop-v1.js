@@ -54,6 +54,7 @@
  K.prepararJogo = function () {
   const result = prepareGame.apply(this, arguments);
   if (Number.isFinite(CFG.pauseHold)) for (const e of K.eventosJogo || []) if (e.tipo === 'pausa') e.fim = Math.min(e.fim, e.ini + CFG.pauseHold);
+  if (CFG.sfx?.falhou) for (const e of K.eventosJogo || []) if (e.tipo === 'falha') K.som(CFG.sfx.falhou, Math.max(0, e.ini - 0.05), 0.5);
   return result;
  };
 
@@ -231,8 +232,8 @@
    e.moved = true;
    showGhost(e, smooth(x * 1.4), time);
   }
-  K.som('estalo', burstAt, 0.55);
-  K.som('whoosh', burstAt + 0.05, 0.5);
+  K.som(CFG.sfx?.burst || 'estalo', burstAt, 0.55);
+  K.som(CFG.sfx?.whoosh || 'whoosh', burstAt + 0.05, 0.5);
  }
  // The failure waits for the burst in the shot that opens with it.
  const failStart = seg => (seg === burstSeg ? burstEnd : seg.start) + CFG.failDelay;
@@ -388,7 +389,7 @@
    if (!s.entra) continue;
    const part = object(s.entra.alvo);
    if (!part) { console.warn('build loop: parte ausente ' + s.entra.alvo); continue; }
-   K.entraNo(s.id, part, s.entra.tipo || 'encaixa', {noGancho: true});
+   K.entraNo(s.id, part, s.entra.tipo || 'encaixa', CFG.sfx?.entra ? {noGancho: true, som: CFG.sfx.entra} : {noGancho: true});
    let at = null;
    if (s.entra.nome) {
     const words = timeline.frases[s.index].palavras || [], key = norm(s.entra.nome.split(/\s+/).pop());
@@ -456,11 +457,18 @@
    const start = failStart(seg), tempo = tc - start, target = object(seg.falha.alvo);
    if (seg.falha.tipo === 'vaza') runLeak(seg, tempo);
    else if (seg.falha.tipo === 'espirra') { runSplash(seg, tempo); if (target) K.falhar(target, 'treme', tempo, {forca: 0.35, som: false}); }
-   else if (target && K.FALHAS.includes(seg.falha.tipo)) K.falhar(target, seg.falha.tipo, tempo, {forca: seg.falha.forca ?? 1, dur: 0.6});
-   if (seg.falha.tipo === 'vaza' && tempo >= 0) K.som('esguicho', start, 0.6);
-   if (seg.falha.tipo === 'espirra' && tempo >= 0) K.som('respingo', start, 0.7);
+   else if (target && K.FALHAS.includes(seg.falha.tipo)) {
+    const som = CFG.sfx?.falha?.[seg.falha.tipo];
+    K.falhar(target, seg.falha.tipo, tempo, som ? {forca: seg.falha.forca ?? 1, dur: 0.6, som} : {forca: seg.falha.forca ?? 1, dur: 0.6});
+   }
+   if (seg.falha.tipo === 'vaza' && tempo >= 0) { K.som('esguicho', start, 0.6); if (CFG.sfx?.vaza) K.som(CFG.sfx.vaza, start + 0.35, 0.55); }
+   if (seg.falha.tipo === 'espirra' && tempo >= 0) { K.som('respingo', start, 0.7); if (CFG.sfx?.espirra) K.som(CFG.sfx.espirra, start, 0.45); }
   }
-  if (finale != null && tc >= finale) { K.som('brilho', finale, 0.9); K.som('whoosh', Math.max(0, finale - 0.25), 0.5); }
+  if (finale != null && tc >= finale - 2) {
+   K.som('brilho', finale, 0.9);
+   if (CFG.sfx) { K.som(CFG.sfx.virada, Math.max(0, finale - 1.8), 0.6); K.som(CFG.sfx.liga, finale + 0.1, 0.65); }
+   else K.som('whoosh', Math.max(0, finale - 0.25), 0.5);
+  }
   showMeter(seg, tc, time);
   showTitle(time);
   return result;

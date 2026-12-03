@@ -86,6 +86,7 @@ WRITING = (
     "com outras palavras; nunca repita uma frase inteira. Sem metáforas abstratas como vazio, destino ou alma. Feche com tudo "
     "funcionando junto, um \"é por isso que…\" ligado ao dia a dia e uma pergunta para os comentários. "
     "Nunca peça like, inscrição, para seguir o canal ou para comentar antes das duas últimas cenas. "
+    "Na fala, chame cada peça pelo nome em português, nunca pelo id técnico (compressor0, mancalEntrada). "
     "A cena final liga de volta ao gancho numa frase curta e convida a seguir, sem frases genéricas. "
     "title e cover falam do efeito que o público reconhece ou de um número surpreendente, sem jargão que "
     "confunda (o revolver do microscópio parece arma; prefira \"Como o microscópio aumenta 400 vezes?\")."
@@ -137,6 +138,39 @@ CHAIN_SYSTEM = (
 )
 
 
+def spoken(part_id):
+    """How a model id is said aloud: mancalEntrada -> mancal entrada, compressor0 -> compressor."""
+    words = re.sub(r"([a-zà-ú])([A-Z])", r"\1 \2", str(part_id)).replace("_", " ").replace("-", " ")
+    words = re.sub(r"\d+", " ", words)
+    words = [w for w in words.split() if not (len(w) == 1 and w.isupper())]
+    return " ".join(words).lower() or str(part_id)
+
+
+def technical_ids(descriptor):
+    """Target ids that are not plain words and must never reach the narration."""
+    return sorted((t["id"] for t in descriptor.get("targets", []) if not re.fullmatch(r"[a-zà-ú]+", str(t["id"]))),
+                  key=len, reverse=True)
+
+
+NUMBERS = ("um", "dois", "três", "quatro", "cinco", "seis", "sete", "oito", "nove", "dez")
+
+
+def speak_ids(text, ids, names=None):
+    names = dict(names or {})
+    # Numbered siblings stay distinct, in their own order: compressor0, compressor1 -> compressor um, compressor dois.
+    groups = {}
+    for part_id in ids:
+        groups.setdefault(spoken(part_id), []).append(part_id)
+    for base, members in groups.items():
+        if 1 < len(members) <= len(NUMBERS):
+            ranked = sorted(members, key=lambda m: [int(n) for n in re.findall(r"\d+", m)] or [0])
+            for rank, part_id in enumerate(ranked):
+                names.setdefault(part_id, base + " " + NUMBERS[rank])
+    for part_id in ids:
+        text = re.sub(r"\b" + re.escape(part_id) + r"\b", names.get(part_id) or spoken(part_id), text)
+    return text
+
+
 def chain_messages(context):
     keep = ("editorial_asset_decision", "targets", "camera_target_capabilities", "construcao", "source_manual",
             "supported_animation")
@@ -182,8 +216,17 @@ def parse_chain(content, descriptor, capabilities):
     cycles = [c for c in cycles if c["falha"]["alvo"]]
     if not 3 <= len(cycles) <= 6:
         return None
-    return {"gancho": str(chain.get("gancho") or "")[:200], "piada": str(chain.get("piada", ""))[:200], "ciclos": cycles[:6],
-            "fecho": str(chain.get("fecho", ""))[:300], "admitted": {k: sorted(v) for k, v in admitted.items()}}
+    # The planner writes about parts by id; the writer copies it, and the voice would read "compressor0".
+    ids = technical_ids(descriptor)
+    names = {c["peca"]: c["nome"] for c in cycles if c["nome"] != c["peca"]}
+    for c in cycles:
+        if c["nome"] == c["peca"]:
+            c["nome"] = spoken(c["peca"])[:24]
+        for key in ("problema", "conserto", "fato"):
+            c[key] = speak_ids(c[key], ids, names)
+    plain = {k: speak_ids(str(chain.get(k) or ""), ids, names) for k in ("gancho", "piada", "fecho")}
+    return {"gancho": plain["gancho"][:200], "piada": plain["piada"][:200], "ciclos": cycles[:6],
+            "fecho": plain["fecho"][:300], "admitted": {k: sorted(v) for k, v in admitted.items()}}
 
 
 def _camera_for(part, admitted, sizes, largest, fallback):
@@ -310,6 +353,28 @@ CALL = re.compile(
     r"\bnos coment[aá]rios|^curtiu\b", re.I)
 
 
+def scrub_ids(plan, descriptor, repairs):
+    ids = technical_ids(descriptor)
+    if not ids:
+        return
+    names = {c["entra"]["alvo"]: c["entra"]["nome"] for c in plan.get(FIELD, []) or []
+             if isinstance(c, dict) and isinstance(c.get("entra"), dict) and c["entra"].get("nome")}
+    for key in ("title", "cover"):
+        if isinstance(plan.get(key), str):
+            plan[key] = speak_ids(plan[key], ids, names)
+    for shot in plan.get("shots", []) if isinstance(plan.get("shots"), list) else []:
+        if not isinstance(shot, dict) or not isinstance(shot.get("text"), str):
+            continue
+        text = speak_ids(shot["text"], ids, names)
+        if text == shot["text"]:
+            continue
+        shot["text"] = text
+        if isinstance(shot.get("events"), list):
+            shot["events"] = [e for e in shot["events"] if not isinstance(e, dict) or len(re.findall(
+                r"\b" + re.escape(str(e.get("word", ""))) + r"\b", text, re.I)) == 1]
+        repairs.append("speak_part_ids:" + str(shot.get("id")))
+
+
 def scrub_calls(plan, repairs):
     shots = plan.get("shots") if isinstance(plan.get("shots"), list) else []
     for shot in shots[:-2]:
@@ -383,6 +448,7 @@ def sanitize(plan, descriptor, repairs, out=None):
     """Keep only coherent cycles; a bad cycle never costs the whole episode."""
     if out is not None and (Path(out) / RULES_MARKER).exists():
         scrub_calls(plan, repairs)
+        scrub_ids(plan, descriptor, repairs)
     enforce_skeleton(plan, out, repairs)
     if FIELD not in plan:
         return
@@ -510,6 +576,11 @@ def apply(scene, plan, descriptor):
         "liquid": _role(descriptor, LIQUID),
         **TUNING,
     }
+    from .library_operations import MACHINE
+    from .library_sfx_m2 import scene_config
+    sounds = scene_config(MACHINE)
+    if sounds:
+        config["sfx"] = sounds
     scene = scene.replace(ADAPTER, CLOCK)
     runtime = (ASSETS / "library-build-loop-v1.js").read_text().replace(
         "__LIBRARY_BUILD_LOOP__", json.dumps(config, ensure_ascii=True, separators=(",", ":")))

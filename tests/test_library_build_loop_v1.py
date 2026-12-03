@@ -223,3 +223,25 @@ def test_scene_config_carries_framing_meter_and_short_pause():
     assert config["shots"][0]["camera"] == "ator" and config["shots"][1]["target"] == "copo"
     assert config["pauseHold"] < 2 and set(config["cuts"]["views"]) == {"hero", "wide", "close"}
     assert config["meter"]["done"]
+
+
+def test_model_ids_never_reach_the_narration(tmp_path):
+    descriptor = {"targets": [{"id": i} for i in ("base", "eixo", "mancalEntrada", "compressor0", "estatorC0", "compressor1")]}
+    plan_ = {"title": "Por que o compressor0 gira?", "cover": "c", "shots": [
+        {"id": "gancho", "text": "Você monta a turbina e o compressor0 tomba?", "events": [{"word": "compressor0", "label": "X"}]},
+        {"id": "falha_1", "text": "O eixo pende sem mancalEntrada e raspa no compressor1.", "events": []},
+        {"id": "conserto_1", "text": "O mancalEntrada segura o eixo. Esse é o mancal de entrada.", "events": []},
+        {"id": "cta", "text": "Siga o canal.", "events": []}],
+        "buildLoop": [{"shot_id": "falha_1", "falha": {"tipo": "treme", "alvo": "eixo"}},
+                      {"shot_id": "conserto_1", "entra": {"alvo": "mancalEntrada", "tipo": "encaixa", "nome": "mancal de entrada"}}]}
+    (tmp_path / bl.RULES_MARKER).write_text("{}")
+    repairs = []
+    bl.sanitize(plan_, descriptor, repairs, tmp_path)
+    text = " ".join(s["text"] for s in plan_["shots"]) + plan_["title"]
+    assert not any(i in text for i in ("compressor0", "compressor1", "mancalEntrada"))
+    assert "compressor um tomba" in plan_["shots"][0]["text"] and plan_["shots"][0]["events"] == []
+    assert "sem mancal de entrada e raspa no compressor dois" in plan_["shots"][1]["text"]
+    raw = json.loads(chain_json())
+    raw["ciclos"][0]["problema"] = "sem cavidade o motor_prato para"
+    chain = bl.parse_chain(json.dumps(raw), {"targets": MICRO["targets"]}, CAPS)
+    assert "motor_prato" not in json.dumps(chain, ensure_ascii=False).replace('"motor_prato"', "")
