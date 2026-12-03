@@ -149,3 +149,35 @@ def test_skeleton_is_enforced_when_the_writer_keeps_its_ids(tmp_path):
     bl.sanitize(plan, MICRO, repairs, tmp_path)
     assert plan["buildLoop"] == sk["buildLoop"]
     assert plan["shots"][2]["camera"] == sk["shots"][2]["camera"]
+
+
+def test_early_calls_to_action_are_scrubbed_only_in_opted_in_episodes(tmp_path):
+    def shots():
+        return {"shots": [
+            {"id": "cena_01", "text": "Você monta o microscópio e só vê um ponto claro no meio da lâmina?", "events": []},
+            {"id": "cena_05", "text": "Então você coloca o condensador. Ele junta a luz na amostra. Curtiu essa luz? "
+                                      "Deixe seu like e vamos montar o resto.",
+             "events": [{"word": "condensador", "label": "C"}, {"word": "like", "label": "L"}]},
+            {"id": "fecho", "text": "É por isso que a imagem cresce. Comente qual peça você colocaria primeiro.", "events": []},
+            {"id": "cta", "text": "Siga o canal para mais.", "events": []},
+        ]}
+    plain = shots()
+    bl.sanitize(plain, DESCRIPTOR, [], tmp_path)
+    assert "like" in plain["shots"][1]["text"]
+    (tmp_path / bl.CALL_MARKER).write_text("{}")
+    p, repairs = shots(), []
+    bl.sanitize(p, DESCRIPTOR, repairs, tmp_path)
+    assert p["shots"][1]["text"] == "Então você coloca o condensador. Ele junta a luz na amostra."
+    assert p["shots"][1]["events"] == [{"word": "condensador", "label": "C"}]
+    assert "Comente" in p["shots"][2]["text"] and "Siga" in p["shots"][3]["text"]
+    assert repairs == ["drop_early_call_to_action:cena_05"]
+
+
+def test_new_episodes_opt_into_the_scrub_and_refusals_are_recognised(tmp_path, monkeypatch):
+    monkeypatch.setenv("AUTOSHORTS_BUILD_LOOP", "1")
+    assert bl.prepare(tmp_path) and (tmp_path / bl.CALL_MARKER).exists()
+    refusal = RuntimeError("Remote AI request failed: Traceback...\nautoshorts.ai_openrouter.RateLimited: "
+                           "OpenRouter HTTP 429 upstream_provider_shared_pool; nenhuma repetição automática.")
+    assert bl.refused(refusal)
+    assert not bl.refused(RuntimeError("Agent checkpoint needs inspection: build-chain"))
+    assert not bl.refused(ValueError("not json"))

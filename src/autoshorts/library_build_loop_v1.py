@@ -23,6 +23,8 @@ from .library_archive import write_json
 
 VERSION = 1
 MARKER = "build-loop-v1.json"
+# Episodes opted in after the call to action moved to the end only (see scrub_calls).
+CALL_MARKER = "cta-end-v1.json"
 FIELD = "buildLoop"
 ASSETS = Path(__file__).with_name("assets")
 BUNDLES = ASSETS / "expanded-models-v1" / "bundles"
@@ -64,12 +66,15 @@ WRITING = (
     "use exatamente esses ids, câmeras e alvos, nessa ordem, escreva a fala de cada cena a partir do papel "
     "dela e copie roteiro_base.buildLoop para buildLoop. A piada volta a cada falha, sempre concreta e "
     "com outras palavras; nunca repita uma frase inteira. Sem metáforas abstratas como vazio, destino ou alma. Feche com tudo "
-    "funcionando junto, um \"é por isso que…\" ligado ao dia a dia e uma pergunta para os comentários."
+    "funcionando junto, um \"é por isso que…\" ligado ao dia a dia e uma pergunta para os comentários. "
+    "Nunca peça like, inscrição, para seguir o canal ou para comentar antes das duas últimas cenas."
 )
 REVIEW = (
     " VOCÊ MONTA: confira se cada conserto resolve exatamente a falha da cena anterior, se nenhuma frase "
     "se repete igual, se a piada é concreta e varia, e se cada falha acontece numa peça que a câmera da cena mostra, se o "
-    "conserto vem na cena seguinte e termina com o nome da peça, e se buildLoop aponta as cenas certas."
+    "conserto vem na cena seguinte e termina com o nome da peça, e se buildLoop aponta as cenas certas. "
+    "Tire qualquer pedido de like, inscrição, para seguir o canal ou para comentar que apareça antes "
+    "das duas últimas cenas."
 )
 
 
@@ -258,7 +263,43 @@ def prepare(out):
     if any(Path(out).glob("writer-*.json")) or (Path(out) / "plan-written.json").exists():
         return False
     write_json(Path(out) / MARKER, {"version": VERSION})
+    write_json(Path(out) / CALL_MARKER, {"version": 1})
     return True
+
+
+def refused(error):
+    """An OpenRouter refusal before any stream (429 from the free pool, or the quota).
+
+    The chain planner is what keeps the free writer coherent, so a refusal sends the episode
+    back to the queue like any other refused role, instead of writing without the plan."""
+    from .library_rate_recovery import terminal_detail
+    return terminal_detail(str(error)).startswith("autoshorts.ai_openrouter.RateLimited: ")
+
+
+# Asking for a like halfway through breaks the story the viewer is following. Free writers do
+# it anyway, so whole sentences that ask are taken out of every scene before the last two.
+CALL = re.compile(
+    r"\blike\b|\binscrev|\bativ\w* o sino|\b(sig[ae]|segue) (o canal|a gente)|"
+    r"\bcompartilh\w* (esse|este) (v[ií]deo|epis[oó]dio)|\bcomente\b|\bcomenta a[ií]|"
+    r"\bnos coment[aá]rios|^curtiu\b", re.I)
+
+
+def scrub_calls(plan, repairs):
+    shots = plan.get("shots") if isinstance(plan.get("shots"), list) else []
+    for shot in shots[:-2]:
+        text = shot.get("text") if isinstance(shot, dict) else None
+        if not isinstance(text, str):
+            continue
+        sentences = re.split(r"(?<=[.!?…])\s+", text.strip())
+        kept = [x for x in sentences if not CALL.search(x.strip())]
+        if len(kept) == len(sentences) or len(" ".join(kept)) < 40:
+            continue
+        shot["text"] = " ".join(kept)
+        # Highlights must still point at a word that is said exactly once.
+        if isinstance(shot.get("events"), list):
+            shot["events"] = [e for e in shot["events"] if not isinstance(e, dict) or len(re.findall(
+                r"\b" + re.escape(str(e.get("word", ""))) + r"\b", shot["text"], re.I)) == 1]
+        repairs.append("drop_early_call_to_action:" + str(shot.get("id")))
 
 
 def native_failures(descriptor):
@@ -291,6 +332,8 @@ SYNONYMS = {"vazamento": "vaza", "vazar": "vaza", "escorre": "vaza", "espirrar":
 
 def sanitize(plan, descriptor, repairs, out=None):
     """Keep only coherent cycles; a bad cycle never costs the whole episode."""
+    if out is not None and (Path(out) / CALL_MARKER).exists():
+        scrub_calls(plan, repairs)
     enforce_skeleton(plan, out, repairs)
     if FIELD not in plan:
         return
