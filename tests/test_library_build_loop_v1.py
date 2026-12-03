@@ -164,7 +164,7 @@ def test_early_calls_to_action_are_scrubbed_only_in_opted_in_episodes(tmp_path):
     plain = shots()
     bl.sanitize(plain, DESCRIPTOR, [], tmp_path)
     assert "like" in plain["shots"][1]["text"]
-    (tmp_path / bl.CALL_MARKER).write_text("{}")
+    (tmp_path / bl.RULES_MARKER).write_text("{}")
     p, repairs = shots(), []
     bl.sanitize(p, DESCRIPTOR, repairs, tmp_path)
     assert p["shots"][1]["text"] == "Então você coloca o condensador. Ele junta a luz na amostra."
@@ -175,9 +175,51 @@ def test_early_calls_to_action_are_scrubbed_only_in_opted_in_episodes(tmp_path):
 
 def test_new_episodes_opt_into_the_scrub_and_refusals_are_recognised(tmp_path, monkeypatch):
     monkeypatch.setenv("AUTOSHORTS_BUILD_LOOP", "1")
-    assert bl.prepare(tmp_path) and (tmp_path / bl.CALL_MARKER).exists()
+    assert bl.prepare(tmp_path) and (tmp_path / bl.RULES_MARKER).exists()
     refusal = RuntimeError("Remote AI request failed: Traceback...\nautoshorts.ai_openrouter.RateLimited: "
                            "OpenRouter HTTP 429 upstream_provider_shared_pool; nenhuma repetição automática.")
     assert bl.refused(refusal)
     assert not bl.refused(RuntimeError("Agent checkpoint needs inspection: build-chain"))
     assert not bl.refused(ValueError("not json"))
+
+
+def test_failures_move_off_parts_that_are_still_ghosts(tmp_path):
+    descriptor = {"targets": [{"id": i} for i in ("base", "amostra", "iluminador", "condensador", "platina")]}
+    shots = [{"id": f"cena_0{i}", "camera": "detalhe", "target": t} for i, t in
+             enumerate(["base", "amostra", "iluminador", "platina", "condensador", "amostra", "platina", "base"], 1)]
+    loop = [
+        {"shot_id": "cena_02", "falha": {"tipo": "apaga", "alvo": "amostra"}},
+        {"shot_id": "cena_03", "entra": {"alvo": "iluminador", "tipo": "surge", "nome": "iluminador"}},
+        {"shot_id": "cena_04", "falha": {"tipo": "treme", "alvo": "platina"}},
+        {"shot_id": "cena_05", "entra": {"alvo": "condensador", "tipo": "encaixa", "nome": "condensador"}},
+        {"shot_id": "cena_06", "falha": {"tipo": "tomba", "alvo": "amostra"}},
+        {"shot_id": "cena_07", "entra": {"alvo": "platina", "tipo": "desliza", "nome": "platina"}},
+    ]
+    p = {"shots": [dict(s) for s in shots], "buildLoop": [json.loads(json.dumps(c)) for c in loop]}
+    bl.sanitize(p, descriptor, [], tmp_path)
+    assert p["buildLoop"][2]["falha"]["alvo"] == "platina"  # old episodes keep their plan
+    (tmp_path / bl.RULES_MARKER).write_text("{}")
+    p, repairs = {"shots": [dict(s) for s in shots], "buildLoop": [json.loads(json.dumps(c)) for c in loop]}, []
+    bl.sanitize(p, descriptor, repairs, tmp_path)
+    assert p["buildLoop"][2]["falha"]["alvo"] == "base" and "retarget_build_failure:cena_04" in repairs
+    assert [c["falha"]["alvo"] for c in p["buildLoop"] if "falha" in c] == ["amostra", "base", "amostra"]
+
+
+def test_chain_carries_hook_and_facts_into_the_skeleton():
+    raw = json.loads(chain_json())
+    raw["gancho"] = "Esse micro-ondas gira o prato 5 vezes por minuto."
+    for c in raw["ciclos"]:
+        c["fato"] = "gira a 5 rpm"
+    chain = bl.parse_chain(json.dumps(raw), MICRO, CAPS)
+    sk = bl.skeleton(chain, CONTEXT)
+    assert sk["shots"][0]["papel"].endswith("5 vezes por minuto.")
+    assert "Fato: gira a 5 rpm" in next(s for s in sk["shots"] if s["id"] == "conserto_1")["papel"]
+
+
+def test_scene_config_carries_framing_meter_and_short_pause():
+    p = plan()
+    scene = bl.apply("x={update(t){model.atualizar(t);}}", p, DESCRIPTOR)
+    config = json.loads(scene.split("const CFG = ", 1)[1].split(";\n", 1)[0])
+    assert config["shots"][0]["camera"] == "ator" and config["shots"][1]["target"] == "copo"
+    assert config["pauseHold"] < 2 and set(config["cuts"]["views"]) == {"hero", "wide", "close"}
+    assert config["meter"]["done"]

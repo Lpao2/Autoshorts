@@ -7,8 +7,12 @@
    length instead of freezing at the end of long episodes.
    The hook shows the finished machine; the first machine shot opens on it whole, then the
    missing parts fly off ("DESMONTOU!") and each leaves a blue holographic outline (a
-   ghost) where it goes, until it lands there in its own shot. So nothing vanishes unexplained, and what is already in
-   place never floats in the air: it sits inside the outline of what is still to come. */
+   ghost) where it goes, until it lands there in its own shot. So nothing vanishes
+   unexplained, and what is already in place never floats in the air: it sits inside the
+   outline of what is still to come.
+   Pacing: the hook opens full screen on the finished machine, long shots cut to a new
+   framing at sentence breaks (whole machine, close on the part, back), the ⏸ after each
+   rewind stays only a moment, and a meter counts the parts until "FUNCIONANDO". */
 ;(function () {
  'use strict';
  const T = window.THREE;
@@ -16,6 +20,8 @@
  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
  const clamp = x => Math.max(0, Math.min(1, x));
  let segments = [], api = null, leak = null, splash = null, title = null, entrances = [], hook = null, burstSeg = null, burstAt = null, burstEnd = null, layout = null;
+ let cutsBySeg = new Map(), poses = new Map(), boxes = new Map(), meter = null, finale = null;
+ const PEOPLE = ['ator', 'cta'], SPECIAL = ['personagem', 'esquerda', 'direita', 'mecanismo'];
  const ENTRY = {cai: 0.7, desliza: 0.55, encaixa: 0.4, cresce: 0.45, gira: 0.85, sobe: 0.6, surge: 0.3};
  const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 
@@ -43,6 +49,13 @@
    return {falha: native};
   },
  });
+
+ const prepareGame = K.prepararJogo;
+ K.prepararJogo = function () {
+  const result = prepareGame.apply(this, arguments);
+  if (Number.isFinite(CFG.pauseHold)) for (const e of K.eventosJogo || []) if (e.tipo === 'pausa') e.fim = Math.min(e.fim, e.ini + CFG.pauseHold);
+  return result;
+ };
 
  function bottomOf(obj) {
   obj.updateWorldMatrix(true, true);
@@ -233,6 +246,123 @@
   return 1 - clamp((tc - landed) / CFG.ghost.fadeOut);
  }
 
+ // ---- Framing: hero hook, and new angles at sentence breaks in long shots ----
+ function sentenceStarts(frase) {
+  const tokens = String(frase?.texto || '').split(/\s+/).filter(Boolean), words = frase?.palavras || [];
+  if (!tokens.length || tokens.length !== words.length) return [];
+  const out = [];
+  tokens.forEach((tok, i) => { if (/[.!?…]["”']?$/.test(tok) && words[i + 1]) out.push(words[i + 1].inicio); });
+  return out;
+ }
+ function homeBoxes() {
+  boxes = new Map();
+  const whole = new T.Box3();
+  for (const [id, o] of Object.entries(CENA.objetosNarrativos || {})) {
+   if (SPECIAL.includes(id) || !o?.isObject3D) continue;
+   o.updateWorldMatrix(true, true);
+   const b = new T.Box3().setFromObject(o);
+   if (b.isEmpty()) continue;
+   boxes.set(id, b); whole.union(b);
+  }
+  if (!whole.isEmpty()) boxes.set('*', whole);
+ }
+ function planCuts(timeline) {
+  cutsBySeg = new Map();
+  const C = CFG.cuts;
+  if (!C) return;
+  for (const s of segments) {
+   if (s === hook) { cutsBySeg.set(s.index, [{at: s.start, view: 'hero'}]); continue; }
+   if (PEOPLE.includes(s.camera)) continue;
+   const list = [{at: s.start, view: s === burstSeg ? 'wide' : 'orig'}];
+   let last = s.start;
+   if (s === burstSeg) { last = Math.max(burstEnd + 0.6, s.start + C.settle); list.push({at: last, view: 'orig'}); }
+   let k = 0;
+   for (const at of sentenceStarts(timeline.frases[s.index])) {
+    if (at < last + C.min || at > s.end - C.tail) continue;
+    list.push({at, view: C.order[k++ % C.order.length]});
+    last = at;
+   }
+   cutsBySeg.set(s.index, list);
+  }
+ }
+ function viewPose(view, s) {
+  const key = s.index + ':' + view;
+  if (poses.has(key)) return poses.get(key);
+  const spec = CFG.cuts?.views?.[view], V = K.direcaoVisualV1;
+  const focus = s.falha?.alvo || s.entra?.alvo || s.target;
+  const box = view === 'close' ? (boxes.get(focus) || boxes.get(s.target)) : boxes.get('*');
+  let pose = null;
+  if (spec && V && box) {
+   const side = view === 'hero' ? 1 : (s.index % 2 ? -1 : 1);
+   try {
+    pose = V.planPose(K.camera, [box], {direction: [spec.direction[0] * side, spec.direction[1], spec.direction[2]],
+     rect: spec.rect, fov: spec.fov, maxDistance: 250});
+   } catch (e) { pose = null; }
+  }
+  poses.set(key, pose);
+  return pose;
+ }
+ function applyFraming(seg, tc) {
+  const list = cutsBySeg.get(seg.index);
+  if (!list) return;
+  let cut = list[0];
+  for (const c of list) if (tc >= c.at) cut = c;
+  if (cut.view === 'orig') return;
+  const pose = viewPose(cut.view, seg);
+  if (pose) K.direcaoVisualV1.transition(K.camera, pose, pose, 1);
+ }
+ // The hook's picture-in-picture repeats the machine the hero shot already fills the screen with.
+ function insetHidden(hidden) {
+  for (const el of K.palco.querySelectorAll('.autoshorts-opening-preview')) el.style.visibility = hidden ? 'hidden' : '';
+ }
+
+ // ---- Assembly meter: how many parts are in, which one just failed, and the finish ----
+ function makeMeter() {
+  const css = document.createElement('style');
+  css.textContent = '.monta-medidor{position:absolute;right:34px;top:40px;z-index:12;display:none;padding:16px 24px 18px;'
+   + 'border-radius:24px;background:rgba(17,20,26,.84);transform-origin:100% 0;box-shadow:0 6px 18px rgba(0,0,0,.28)}'
+   + '.monta-medidor .monta-texto{display:block;white-space:nowrap;color:#fff;font:800 36px/1.1 Montserrat,"Arial Black",sans-serif;letter-spacing:.5px}'
+   + '.monta-medidor .monta-barra{display:flex;gap:8px;margin-top:12px}'
+   + '.monta-medidor .monta-seg{display:block;height:14px;flex:1;min-width:30px;border-radius:7px;background:rgba(255,255,255,.22)}'
+   + '.monta-medidor .monta-seg.ok{background:#3ad46b}.monta-medidor .monta-seg.falha{background:#ff4b3a}';
+  document.head.appendChild(css);
+  const el = document.createElement('div'); el.className = 'monta-medidor';
+  el.innerHTML = '<span class="monta-texto"></span><span class="monta-barra"></span>';
+  K.palco.appendChild(el);
+  return el;
+ }
+ function installedAt(e, seg, tc) {
+  if (!seg || seg.index > e.shot) return true;
+  if (seg.index < e.shot) return false;
+  const rewind = K.tl?.frases?.[seg.index]?.reb || 0;
+  return tc >= seg.start + rewind + (ENTRY[e.tipo] || 0.5);
+ }
+ function showMeter(seg, tc, time) {
+  if (!meter) return;
+  const total = entrances.length;
+  if (!seg || !total || seg === hook || (burstAt != null && tc < burstAt) || seg.camera === 'cta') { meter.style.display = 'none'; return; }
+  const done = entrances.filter(e => installedAt(e, seg, tc)).length;
+  const failing = seg.falha && tc >= failStart(seg) ? entrances.find(e => e.shot === seg.index + 1) : null;
+  const bar = meter.querySelector('.monta-barra');
+  if (bar.childElementCount !== total) bar.innerHTML = '<i class="monta-seg"></i>'.repeat(total);
+  const order = [...entrances].sort((a, b) => a.shot - b.shot);
+  [...bar.children].forEach((el, i) => {
+   el.className = 'monta-seg' + (installedAt(order[i], seg, tc) ? ' ok' : order[i] === failing && Math.sin(time * 9) > -0.3 ? ' falha' : '');
+  });
+  const label = meter.querySelector('.monta-texto');
+  let text = CFG.meter.label + ' ' + done + '/' + total, pop = 1;
+  if (failing) text = CFG.meter.failed;
+  if (done === total) {
+   const at = finale ?? 0, d = tc - at;
+   text = CFG.meter.done;
+   pop = d >= 0 && d < 0.25 ? 1 + 0.25 * Math.sin((d / 0.25) * Math.PI) : 1;
+  }
+  label.textContent = text;
+  label.style.color = failing ? '#ff7a6b' : done === total ? '#5cf08a' : '#fff';
+  meter.style.transform = `scale(${pop.toFixed(3)})`;
+  meter.style.display = 'block';
+ }
+
  function showTitle(time) {
   title.style.display = 'none';
   for (const e of titles()) {
@@ -268,7 +398,7 @@
    entrances.push({part, shot: s.index, tipo: s.entra.tipo || 'encaixa', nome: s.entra.nome ? s.entra.nome.toUpperCase() : null, at,
     ghost: ghostOf(part), moved: false});
   }
-  hook = segments[0]?.id === 'gancho' ? segments[0] : null;
+  hook = segments[0] && !segments[0].entra && !segments[0].falha && (CFG.cuts || segments[0].id === 'gancho') ? segments[0] : null;
   burstSeg = hook && segments[1] ? segments[1] : null;
   layout = null;
   const flying = burstSeg ? entrances.filter(e => e.shot > burstSeg.index).sort((a, b) => b.shot - a.shot) : [];
@@ -277,6 +407,12 @@
   burstEnd = burstSeg ? burstAt + (flying.length - 1) * CFG.burst.stagger + CFG.burst.flight : null;
   entrances.forEach(e => { e.flyAt = null; });
   flying.forEach((e, i) => { e.flyAt = burstAt + i * CFG.burst.stagger; });
+  homeBoxes();
+  poses = new Map();
+  planCuts(timeline);
+  const lastIn = [...entrances].sort((a, b) => b.shot - a.shot)[0];
+  finale = CFG.meter && lastIn ? segments[lastIn.shot].start + (timeline.frases[lastIn.shot].reb || CFG.rewind || 0.8) + (ENTRY[lastIn.tipo] || 0.5) : null;
+  if (!meter && CFG.meter) meter = makeMeter();
   leak = makeLeak();
   splash = [23, 29, 31, 37].map(seed => K.respingo(seed, liquidColor(), 26));
   if (!title) {
@@ -297,12 +433,16 @@
   const time = K.t ?? t;
   if (cover) {
    if (title) title.style.display = 'none';
+   if (meter) meter.style.display = 'none';
+   insetHidden(false);
    for (const e of entrances) { if (e.moved) home(e); showGhost(e, 0, time); }
    return result;
   }
   const seg = segmentAt(tc);
   for (const e of entrances) if (e.moved) home(e);
-  if (seg && seg === hook) entrances.forEach(e => showGhost(e, 0, time));
+  if (seg) applyFraming(seg, tc);
+  insetHidden(seg === hook && cutsBySeg.get(seg.index)?.[0]?.view === 'hero' && !!viewPose('hero', seg));
+  if (seg && seg === hook) entrances.forEach(e => { e.part.visible = true; showGhost(e, 0, time); });
   else if (seg) {
    for (const e of entrances) {
     // The native model may reset visibility inside its own update; parts stay out until their shot.
@@ -320,6 +460,8 @@
    if (seg.falha.tipo === 'vaza' && tempo >= 0) K.som('esguicho', start, 0.6);
    if (seg.falha.tipo === 'espirra' && tempo >= 0) K.som('respingo', start, 0.7);
   }
+  if (finale != null && tc >= finale) { K.som('brilho', finale, 0.9); K.som('whoosh', Math.max(0, finale - 0.25), 0.5); }
+  showMeter(seg, tc, time);
   showTitle(time);
   return result;
  };

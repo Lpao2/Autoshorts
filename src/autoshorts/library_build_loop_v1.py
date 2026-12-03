@@ -23,8 +23,9 @@ from .library_archive import write_json
 
 VERSION = 1
 MARKER = "build-loop-v1.json"
-# Episodes opted in after the call to action moved to the end only (see scrub_calls).
-CALL_MARKER = "cta-end-v1.json"
+# Episodes opted in to the second set of rules: no early call to action (scrub_calls) and
+# failures retargeted away from parts that are not installed yet.
+RULES_MARKER = "build-loop-rules-v2.json"
 FIELD = "buildLoop"
 ASSETS = Path(__file__).with_name("assets")
 BUNDLES = ASSETS / "expanded-models-v1" / "bundles"
@@ -37,6 +38,19 @@ TUNING = {
     # unexplained and what stays never floats in the air.
     "burst": {"hold": 0.45, "flight": 0.55, "stagger": 0.08, "title": "DESMONTOU!"},
     "ghost": {"color": 0x2aa8ff, "fill": 0.14, "edge": 1.0, "angle": 35, "fadeOut": 0.35},
+    # The ⏸ after each rewind: one beat, or the viewer thinks the video froze.
+    "pauseHold": 1.2, "rewind": 0.8,
+    # Long shots cut to a new framing at sentence breaks (at least "min" seconds apart, never in
+    # the last "tail" seconds); the hook is a full-screen hero shot of the finished machine.
+    "cuts": {
+        "min": 2.4, "tail": 1.4, "settle": 2.6, "order": ["wide", "close", "orig"],
+        "views": {
+            "hero": {"direction": [0.42, 0.3, 1], "rect": [0.03, 0.2, 0.97, 0.67], "fov": 40},
+            "wide": {"direction": [0.62, 0.45, 1], "rect": [0.03, 0.11, 0.97, 0.65], "fov": 42},
+            "close": {"direction": [0.38, 0.18, 1], "rect": [0.12, 0.17, 0.88, 0.55], "fov": 34},
+        },
+    },
+    "meter": {"label": "MONTAGEM", "failed": "FALHOU ✗", "done": "FUNCIONANDO ✓"},
 }
 ADAPTER = "update(t){model.atualizar(t);}"
 CLOCK = ("update(t){const c=window.AutoShortsModelClockV1;"
@@ -46,10 +60,14 @@ LIQUID = re.compile(r"liquido|líquido|agua|água|fluido|oleo|óleo|suco|leite",
 
 WRITING = (
     " FORMATO VOCÊ MONTA (prevalece sobre a estrutura anterior): conte como se o espectador "
-    "estivesse construindo a máquina e errando. Gancho em segunda pessoa com uma consequência "
-    "absurda e concreta do problema. Depois, de 4 a 6 ciclos, cada um em duas cenas seguidas: "
+    "estivesse construindo a máquina e errando. Gancho em segunda pessoa que abre com o número ou o "
+    "fato mais surpreendente do tema (quanto aumenta, quanto gira, quanto esquenta) e uma consequência "
+    "absurda e concreta do problema. Depois, de 5 a 6 ciclos (4 só se faltarem peças), cada um em duas cenas seguidas: "
     "(1) \"Mas…\": falta uma peça e algo dá errado na tela; (2) \"Então você coloca…\": a peça "
-    "entra e a fala termina em \"Esse é o <nome>\" ou \"Essa é a <nome>\". Invente uma consequência "
+    "entra, a fala traz um fato concreto dela (um número, uma medida ou um detalhe do manual) e termina em "
+    "\"Esse é o <nome>\" ou \"Essa é a <nome>\". Cada cena tem de 25 a 45 palavras: o tamanho do vídeo vem "
+    "de mais ciclos, nunca de repetir a mesma ideia com outras palavras; nada de frases de enchimento como "
+    "\"você espera e nada muda\", \"parece flutuar\" ou palavras soltas como \"mesmo\" e \"ali\" no fim. Invente uma consequência "
     "engraçada própria do tema que volte a cada falha. Escreva como quem conta uma história, com "
     "frases que correm e ligam causa e consequência (\"o motor gira, mas a fruta continua lá, "
     "olhando pra você\"), nunca frases telegráficas de três palavras em sequência. Câmera: na cena "
@@ -67,14 +85,18 @@ WRITING = (
     "dela e copie roteiro_base.buildLoop para buildLoop. A piada volta a cada falha, sempre concreta e "
     "com outras palavras; nunca repita uma frase inteira. Sem metáforas abstratas como vazio, destino ou alma. Feche com tudo "
     "funcionando junto, um \"é por isso que…\" ligado ao dia a dia e uma pergunta para os comentários. "
-    "Nunca peça like, inscrição, para seguir o canal ou para comentar antes das duas últimas cenas."
+    "Nunca peça like, inscrição, para seguir o canal ou para comentar antes das duas últimas cenas. "
+    "A cena final liga de volta ao gancho numa frase curta e convida a seguir, sem frases genéricas. "
+    "title e cover falam do efeito que o público reconhece ou de um número surpreendente, sem jargão que "
+    "confunda (o revolver do microscópio parece arma; prefira \"Como o microscópio aumenta 400 vezes?\")."
 )
 REVIEW = (
     " VOCÊ MONTA: confira se cada conserto resolve exatamente a falha da cena anterior, se nenhuma frase "
     "se repete igual, se a piada é concreta e varia, e se cada falha acontece numa peça que a câmera da cena mostra, se o "
     "conserto vem na cena seguinte e termina com o nome da peça, e se buildLoop aponta as cenas certas. "
     "Tire qualquer pedido de like, inscrição, para seguir o canal ou para comentar que apareça antes "
-    "das duas últimas cenas."
+    "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto traz um fato "
+    "concreto, se o gancho abre com o fato mais surpreendente e se title e cover não usam jargão que confunda."
 )
 
 
@@ -98,11 +120,13 @@ EXAMPLE = (
 
 CHAIN_SYSTEM = (
     "Você planeja um vídeo no formato VOCÊ MONTA: o espectador constrói a máquina e erra. Responda só JSON: "
-    "{\"piada\": \"consequência concreta e engraçada do tema que volta a cada falha, com variações\", "
+    "{\"gancho\": \"frase de abertura em segunda pessoa com o número ou fato mais surpreendente do tema\", "
+    "\"piada\": \"consequência concreta e engraçada do tema que volta a cada falha, com variações\", "
     "\"ciclos\": [{\"problema\": \"o que dá errado sem a peça, numa frase concreta\", \"peca\": \"id da peça que "
     "resolve\", \"nome\": \"como a fala chama a peça\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?}, "
-    "\"conserto\": \"como a peça resolve exatamente esse problema\"}], \"fecho\": \"frase é por isso que… que "
-    "responde à pergunta do tema\"}. De 4 a 6 ciclos, cada um resolvendo um problema físico real que o espectador "
+    "\"conserto\": \"como a peça resolve exatamente esse problema\", \"fato\": \"um número, medida ou "
+    "detalhe concreto dessa peça, do manual\"}], \"fecho\": \"frase é por isso que… que "
+    "responde à pergunta do tema\"}. De 5 a 6 ciclos (4 só se faltarem peças), cada um resolvendo um problema físico real que o espectador "
     "entende, todos ligados à pergunta do tema; o primeiro ciclo é o problema mais básico. Cada peca é um id de "
     "targets, usado uma vez só. falha.tipo é um de tipos_de_falha; falha.alvo é uma peça que já está montada e "
     "visível naquele momento (nunca a peça ausente nem uma que só entra depois); origem é a peça ausente de onde o "
@@ -148,7 +172,7 @@ def parse_chain(content, descriptor, capabilities):
         used.add(part)
         cycles.append({"problema": str(c.get("problema", ""))[:300], "peca": part,
                        "nome": str(c.get("nome") or part)[:24], "falha": f,
-                       "conserto": str(c.get("conserto", ""))[:300]})
+                       "conserto": str(c.get("conserto", ""))[:300], "fato": str(c.get("fato") or "")[:160]})
     # A failing part must already be installed: not this cycle's part nor a later one.
     later = set()
     for c in reversed(cycles):
@@ -158,7 +182,7 @@ def parse_chain(content, descriptor, capabilities):
     cycles = [c for c in cycles if c["falha"]["alvo"]]
     if not 3 <= len(cycles) <= 6:
         return None
-    return {"piada": str(chain.get("piada", ""))[:200], "ciclos": cycles[:6],
+    return {"gancho": str(chain.get("gancho") or "")[:200], "piada": str(chain.get("piada", ""))[:200], "ciclos": cycles[:6],
             "fecho": str(chain.get("fecho", ""))[:300], "admitted": {k: sorted(v) for k, v in admitted.items()}}
 
 
@@ -187,7 +211,8 @@ def skeleton(chain, context):
              {"camera": "conjunto", "target": shells[0] if shells else main})
     fallback = {"camera": "conjunto", "target": main}
     host = shells[0] if shells else main
-    shots = [{"id": "gancho", "camera": "ator", "target": host, "papel": "gancho"}]
+    hook = chain.get("gancho")
+    shots = [{"id": "gancho", "camera": "ator", "target": host, "papel": "gancho" + (": " + hook if hook else "")}]
     if len(chain["ciclos"]) == 3:
         shots.append({"id": "cena_resposta", **fallback, "papel": "resposta curta à pergunta"})
     loop = []
@@ -196,7 +221,8 @@ def skeleton(chain, context):
         fix = _camera_for(c["peca"], admitted, sizes, largest, fallback)
         a, b = f"falha_{n}", f"conserto_{n}"
         shots.append({"id": a, **fail, "papel": "falha: " + c["problema"]})
-        shots.append({"id": b, **fix, "papel": f"conserto: {c['conserto']} Termine com 'Esse é o/Essa é a {c['nome']}'."})
+        fact = f" Fato: {c['fato']}" if c.get("fato") else ""
+        shots.append({"id": b, **fix, "papel": f"conserto: {c['conserto']}{fact} Termine com 'Esse é o/Essa é a {c['nome']}'."})
         loop.append({"shot_id": a, "falha": c["falha"]})
         loop.append({"shot_id": b, "entra": {"alvo": c["peca"], "tipo": "encaixa", "nome": c["nome"]}})
     shots.append({"id": "fecho", **close, "papel": "tudo funcionando junto; " + chain["fecho"]})
@@ -263,7 +289,7 @@ def prepare(out):
     if any(Path(out).glob("writer-*.json")) or (Path(out) / "plan-written.json").exists():
         return False
     write_json(Path(out) / MARKER, {"version": VERSION})
-    write_json(Path(out) / CALL_MARKER, {"version": 1})
+    write_json(Path(out) / RULES_MARKER, {"version": 1})
     return True
 
 
@@ -302,6 +328,29 @@ def scrub_calls(plan, repairs):
         repairs.append("drop_early_call_to_action:" + str(shot.get("id")))
 
 
+def _failures_on_installed_parts(kept, shots, order, descriptor, repairs):
+    """A part still to come is only a ghost: it cannot shake, leak or heat up on screen.
+
+    The failure moves to the shot's own subject or to the base, whichever is already in;
+    with neither, the cycle loses its failure and the part simply enters."""
+    base = _role(descriptor, BASE)
+    for k in [k for k in kept if "falha" in k]:
+        index = order[k["shot_id"]]
+        later = {e["entra"]["alvo"] for e in kept if "entra" in e and order[e["shot_id"]] > index}
+        if k["falha"]["alvo"] not in later:
+            continue
+        target = shots[index].get("target")
+        for candidate in (target, base):
+            if candidate and candidate not in later and candidate in {t["id"] for t in descriptor["targets"]}:
+                k["falha"]["alvo"] = candidate
+                k["falha"].pop("nativa", None)
+                repairs.append("retarget_build_failure:" + k["shot_id"])
+                break
+        else:
+            kept.remove(k)
+            repairs.append("drop_build_cycle:ghost_failure:" + k["shot_id"])
+
+
 def native_failures(descriptor):
     """Failure states the selected model declares in its own code, if any."""
     model = descriptor.get("expanded_model_id")
@@ -332,7 +381,7 @@ SYNONYMS = {"vazamento": "vaza", "vazar": "vaza", "escorre": "vaza", "espirrar":
 
 def sanitize(plan, descriptor, repairs, out=None):
     """Keep only coherent cycles; a bad cycle never costs the whole episode."""
-    if out is not None and (Path(out) / CALL_MARKER).exists():
+    if out is not None and (Path(out) / RULES_MARKER).exists():
         scrub_calls(plan, repairs)
     enforce_skeleton(plan, out, repairs)
     if FIELD not in plan:
@@ -385,6 +434,8 @@ def sanitize(plan, descriptor, repairs, out=None):
             if following not in entering:
                 kept.remove(k); repairs.append("drop_build_cycle:unfixed:" + k["shot_id"]); changed = True
     kept.sort(key=lambda k: order[k["shot_id"]])
+    if out is not None and (Path(out) / RULES_MARKER).exists():
+        _failures_on_installed_parts(kept, shots, order, descriptor, repairs)
     if kept:
         plan[FIELD] = kept
     else:
@@ -452,7 +503,8 @@ def apply(scene, plan, descriptor):
     """Attach the runtime and the looping model clock; returns the scene."""
     by_shot = {item["shot_id"]: item for item in plan.get(FIELD, [])}
     config = {
-        "shots": [{"id": s["id"], "entra": by_shot.get(s["id"], {}).get("entra"),
+        "shots": [{"id": s["id"], "camera": s.get("camera"), "target": s.get("target"),
+                   "entra": by_shot.get(s["id"], {}).get("entra"),
                    "falha": by_shot.get(s["id"], {}).get("falha")} for s in plan["shots"]],
         "base": _role(descriptor, BASE),
         "liquid": _role(descriptor, LIQUID),
