@@ -22,10 +22,10 @@
   actors.push({id, rig, action, duration, phase});
  }
 
- function birds(x, z, ground) {
-  addActor('MPCozyPardalV1', x, ground(x, z), z, -.45, 'bicar_solo', 1.2);
-  addActor('MPCozyPardalV1', x + .7, ground(x + .7, z + .45), z + .45, .5, 'inclinar_cabeca', 2.6);
- }
+ // Style review 2026-12-03: the library sparrow and cow are blob-built and clash with the
+ // blocky cast (the cow's hooves even float under its legs), so the background stays
+ // without perched animals; fences, props and distant flying birds keep it inhabited.
+ function birds() {}
 
  function pasture(box, ground) {
   const x = box.getCenter(new T.Vector3()).x + 3;
@@ -35,9 +35,6 @@
    pontos: [[x-5.5,z+3], [x+5.5,z+3], [x+5.5,z-3], [x-5.5,z-3]],
    fechado: true, superficie: {altura: ground}, sombras: false,
   });
-  addActor('MPCozyVacaV1', x-1.9, ground(x-1.9,z+.45), z+.45, .7, 'atencao', .5);
-  addActor('MPCozyVacaV1', x+2, ground(x+2,z-.7), z-.7, -1.05, 'mover_cauda', 3.5);
-  birds(x - 3.5, z + 3.7, ground);
   const props = K.MPDecoracaoRuralV1.criarLote({
    scene: K.scene, lod: 'baixo', sombras: false,
    itens: [
