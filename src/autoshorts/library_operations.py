@@ -741,12 +741,18 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         creative_review += _build_loop.REVIEW
         context["construcao"] = _build_loop.context(descriptor)
         # A small free model plans a causal chain far better than it improvises one while writing.
-        try:
-            chain_response = agent_checkpoint(out, "build-chain", _build_loop.chain_messages(context), FREE_MODEL)
-            chain = _build_loop.parse_chain(
-                chain_response["content"], descriptor, context.get("camera_target_capabilities"))
-        except Exception:
-            chain = None
+        # Planned only before the writer: a cached script never gets a chain it did not see.
+        # A refusal (429) sends the episode back to the queue instead of writing without it.
+        chain = None
+        if not (out / "writer-response.json").exists():
+            try:
+                chain_response = agent_checkpoint(out, "build-chain", _build_loop.chain_messages(context), FREE_MODEL)
+                chain = _build_loop.parse_chain(
+                    chain_response["content"], descriptor, context.get("camera_target_capabilities"))
+            except Exception as error:
+                if _build_loop.refused(error):
+                    raise
+                chain = None
         if chain:
             base = _build_loop.skeleton(chain, context)
             _build_loop.save_skeleton(out, base)
