@@ -11,6 +11,12 @@ from autoshorts.library_runtime_policy import require_renderer
 from autoshorts.library_runtime_policy import preview_warnings
 
 
+@pytest.fixture(autouse=True)
+def _no_style_retirement(monkeypatch, tmp_path_factory):
+    """These tests pin the director contract itself, not the shipped style review."""
+    monkeypatch.setattr(models, "RETIRED", tmp_path_factory.mktemp("retired") / "none.json")
+
+
 @pytest.mark.parametrize(("rewind", "last_spoken_end", "can_rewind"), [
     (False, 4.36, False), (True, 3.71, True), (True, 4.36, True), (True, 4.72, False),
 ])

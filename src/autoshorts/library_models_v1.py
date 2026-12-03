@@ -7,6 +7,23 @@ MACHINE=Path.home()/'Desktop/maquina-preguica-3d'
 CAT_SHA='89f608267151ed713619e4133ac283c7d8eddada3f67821c12f91808866d1433'
 BASE_SHA='9ee1f84c4291f19ef4c959a6ea5d1f74db13ac3adea4d1adbd3a922bff7076db'
 MARKER='expanded-model-selection-v1.json'
+# Style review (reports/revisao-modelos-3d-20261203): primitive models and old dark-bench
+# native mechanisms leave new choices. Outside the pinned catalog, so it never changes the
+# identity of a model already chosen.
+RETIRED = ROOT / 'retired-v1.json'
+
+
+def retirement(rows, slug):
+    """Rows still offered to the director and whether the channel's native model is."""
+    try:
+        value = json.loads(RETIRED.read_text())
+    except (OSError, ValueError):
+        return rows, True
+    retired = set(value.get('models', ()))
+    kept = [r for r in rows if r['descriptor']['expanded_model_id'] not in retired]
+    if not kept:
+        return rows, True
+    return kept, slug not in set(value.get('native_channels', ()))
 
 
 class EditorialProofError(ValueError):
@@ -96,6 +113,10 @@ def descriptor_for_plan(slug,out,history,native,*,commissioned_demo=None,prefer_
     cat=catalog()
     rows=[r for r in cat['models'].values() if r['descriptor']['slug']==slug]
     request_path = out / 'asset-director-request.json'
+    # Retirement applies to new offers only; a saved request keeps exactly what it offered.
+    native_offered = True
+    if not request_path.is_file():
+        rows, native_offered = retirement(rows, slug)
     if commissioned_demo is None and prefer_construction:
         if request_path.is_file():
             context = next((json.loads(message['content']) for message in json.loads(request_path.read_text())
@@ -219,6 +240,15 @@ def descriptor_for_plan(slug,out,history,native,*,commissioned_demo=None,prefer_
             'native_model':{'provides_setting':owns_site(native),'targets':[t['id'] for t in native.get('targets',())]},
             'demonstration_contract':6,'editorial_proof_contract':1,'pacing_evidence_contract':1, **scenery,
             **({'commission': commission} if commission else {})},ensure_ascii=False)}]
+    if not native_offered:
+        messages[0]['content'] = (messages[0]['content']
+            .replace('"model_id":"ID literal ou native"', '"model_id":"ID literal de candidates"')
+            .replace('Use native para o mecanismo padrão se nenhum listado servir. ',
+                     'Escolha sempre um dos modelos de candidates. '))
+        offer = json.loads(messages[1]['content'])
+        offer.pop('native_model', None)
+        offer.pop('native_compatible_kits', None)
+        messages[1]['content'] = json.dumps(offer, ensure_ascii=False)
     response=agent_checkpoint(out,'asset-director',messages,FREE_MODEL)
     decision,_=normalize(response['content'], repair_split_object=True)
     request=json.loads(request_path.read_text())
@@ -269,6 +299,8 @@ def descriptor_for_plan(slug,out,history,native,*,commissioned_demo=None,prefer_
                               decision.get('demonstration_id') != commissioned_demo):
         raise ValueError('Asset director did not select the commissioned demonstration')
     r=next((r for r in rows if r['descriptor']['expanded_model_id']==decision['model_id']),None)
+    if decision['model_id'] == 'native' and not native_offered:
+        raise ValueError('Asset director selected a retired native mechanism')
     if r is None and decision['model_id'] != 'native':
         raise ValueError('Asset director selected unavailable model')
     descriptor = r['descriptor'] if r else native
