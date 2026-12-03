@@ -190,11 +190,18 @@ criar({ THREE, escala, posicao, rotacaoY }) → {
   g, grupo,
   partes: { chao, estrutura, fundo, objetos, luzes, movimento },   // THREE.Group cada um
   palco: { centro: [0, 0, 0], raio: 3 },
-  ancoras: { figurante_1: [x, 0, z], figurante_2: [x, 0, z] },     // 2 a 4 pontos livres no chão, fora do palco,
-                                                                   // onde um figurante pode trabalhar (com |x| ≤ 6)
+  ancoras: { figurante_1: [x, 0, z], figurante_2: [x, 0, z] },     // 2 a 4 pontos livres no chão, um de cada lado,
+                                                                   // fora do quadro plano e inteiros no aberto:
+                                                                   // |x| perto de 4,7 e z perto de −8 (veja abaixo)
   atualizar(t), descartar()
 }
 ```
+
+**Âncoras de figurante.** O quadro de produção é vertical e estreito: ao lado da máquina não cabe uma pessoa inteira.
+Por isso o figurante fica fora do quadro `plano` e aparece inteiro no `aberto`. A conta: com a câmera do plano em
+z = 11, a meia largura vista é 0,193 × (11 − z); com a do aberto em x = 5 e z = 21, é 0,193 × (21 − z), centrada em
+x ≈ 0,2. Some 0,45 de meia largura do corpo. Na prática, |x| perto de 4,7 e z perto de −8, num ponto sem nenhum
+objeto (0,9 × 0,7 de chão livre até 2,1 de altura). Nunca deixe o figurante cortado na borda do quadro.
 
 **Verificação.** Rode a prévia com a máquina-protótipo mais próxima do tema no palco, para julgar o
 enquadramento:
@@ -623,7 +630,12 @@ cabeça. Inclua uma `nadar` extra, com só a cabeça e o lombo acima de um plano
 - osciloscópio com onda andando;
 - ferramentas e peças.
 
-### Retrabalho dos lotes 1 a 5 (faça antes do lote 6)
+### Retrabalho dos lotes 1 a 5 (feito em 03/12, não refaça)
+
+Já feito fora do Codex, junto com o refino do lote 6 (cores, cabelo e capacetes das pessoas), as orelhas do gato e
+as âncoras de todos os fundos. Veja `reports/acervo-3d/retrabalho.md` e `retrabalho-folha.jpg`. Siga da fila a
+partir de onde parou. A lista abaixo fica como registro do que foi pedido.
+
 
 Revisão humana das folhas dos lotes 1 a 5. Os fundos F01, F02, F03, F04, F08, F09, F12 e F15 estão aprovados.
 Os animais e as máquinas M001, M005, M009, M012 e M013 também estão aprovados. Refaça estes, seguindo as regras

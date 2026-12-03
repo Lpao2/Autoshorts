@@ -30,7 +30,7 @@ fs.mkdirSync(outDir, { recursive: true });
     await page.setContent(render.match(/const PAGINA = `([\s\S]*?)`;/)[1]);
     for (const s of ['node_modules/three/build/three.min.js', 'motor/kit.js']) await page.addScriptTag({ path: path.join(machine, s) });
     await page.addScriptTag({ path: path.resolve(modelFile) });
-    for (const e of extras) await page.addScriptTag({ path: e.file });
+    for (const file of new Set(extras.map(e => e.file))) if (file !== path.resolve(modelFile)) await page.addScriptTag({ path: file }); // cada arquivo uma vez
     await page.evaluate(([ns, tipo, extras]) => {
       const T = window.THREE;
       K.init();
