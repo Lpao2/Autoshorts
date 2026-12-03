@@ -1,6 +1,6 @@
 // Render a standalone prototype model with the Máquina's own kit (sky, lights, tone), for review.
 // Never touches episodes, voice or publishing.
-//   node tools/prototype_preview.cjs <model.js> <Namespace> <out-dir> [--video] [--tipo maquina|ator|animal|cenario]
+//   node tools/prototype_preview.cjs <model.js> <Namespace> <out-dir> [--video] [--tipo maquina|pessoa|animal|fundo]
 //        [--com <outro.js>:<Namespace>[:x,y,z[:escala[:rotacaoY]]]]   (repeatable; extra models placed in the scene)
 // maquina/ator: writes <Namespace>-heroi.png, -frente.png and -corte.png (ator: -perfil.png), framed on the model.
 // cenario: writes -plano.png (the production framing, vertical), -aberto.png and -alto.png.
@@ -11,9 +11,9 @@ const fs = require('node:fs'), path = require('node:path'), cp = require('node:c
 const machine = '/home/lpao/Desktop/maquina-preguica-3d';
 const args = process.argv.slice(2);
 const [modelFile, ns, outDir] = args;
-if (!modelFile || !ns || !outDir) { console.error('uso: prototype_preview.cjs <model.js> <Namespace> <out-dir> [--video] [--tipo maquina|ator|animal|cenario] [--com arq.js:NS[:x,y,z[:escala[:rotY]]]]'); process.exit(2); }
+if (!modelFile || !ns || !outDir) { console.error('uso: prototype_preview.cjs <model.js> <Namespace> <out-dir> [--video] [--tipo maquina|pessoa|animal|fundo] [--com arq.js:NS[:x,y,z[:escala[:rotY]]]]'); process.exit(2); }
 const opt = (name) => { const i = args.indexOf(name); return i > 0 ? args[i + 1] : undefined; };
-const tipo = opt('--tipo') || 'maquina';
+const tipo = ({ pessoa: 'ator', fundo: 'cenario' })[opt('--tipo')] || opt('--tipo') || 'maquina'; // pessoa = ator, fundo = cenario
 const extras = args.flatMap((a, i) => a === '--com' ? [args[i + 1]] : []).map((spec) => {
   const [file, extraNs, pos, escala, rot] = spec.split(':');
   return { file: path.resolve(file), ns: extraNs, posicao: pos ? pos.split(',').map(Number) : [0, 0, 0],

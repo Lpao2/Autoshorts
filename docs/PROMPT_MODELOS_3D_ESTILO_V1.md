@@ -1,5 +1,8 @@
 # Prompt: novos modelos 3D no estilo AutoShorts (v1, 03/12/2026)
 
+> **Substituído por `docs/PROMPT_CODEX_ACERVO_3D_V2.md`**, que cobre fundos, animais, pessoas e máquinas e traz a fila
+> de prioridade. Use o v2; este fica só como histórico.
+
 Cole este documento inteiro para a IA que vai produzir os modelos. Ela trabalha dentro do
 repositório `/home/lpao/Documents/ChatGPT/Autoshorts` e pode ler os arquivos citados.
 

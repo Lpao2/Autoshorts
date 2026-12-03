@@ -208,7 +208,7 @@
     for (const [x, z] of [[-.45, -.3], [.45, -.3], [-.45, .3], [.45, .3]]) cil(carrinho, P.escuro, .08, .08, .1, x, .1, z, 10).rotation.x = Math.PI / 2;
     for (let i = 0; i < 3; i++) { const p = cil(G.objetos, P.escuro, .55, .55, .35, 11.5, .18 + i * .36, -4.5, 20); p.scale.set(1, 1, 1); box(G.objetos, 0x4b5150, .5, .36, .5, 11.5, .18 + i * .36, -4.5, .1); }
     const escada = grp(G.objetos, 'escada', 3.4, 0, -11.2);
-    for (const s of [-1, 1]) { const l = box(escada, P.amarelo, .1, 3.6, .1, 0, 1.75, s * .5, .03); l.rotation.x = s * .18; }
+    for (const s of [-1, 1]) { const l = box(escada, P.amarelo, .1, 3.6, .1, 0, 1.82, s * .5, .03); l.rotation.x = s * .18; }
     for (let i = 0; i < 6; i++) box(escada, P.amarelo, .08, .06, 1 - i * .1, 0, .4 + i * .55, 0, .02);
     for (const [x, z, s] of [[12, -11, 1.2], [13.3, -11.2, .9], [12.5, -11, .8]]) box(G.objetos, 0xc9a26b, s, s, s, x, s / 2 + (s === .8 ? 1.2 : 0), z, .06);
 
@@ -263,8 +263,8 @@
       box(G.estrutura, 0xd6eef7, 2.3, 1.9, .5, x, 6.6, Z + .02, .02, { emissive: 0xd6eef7, emissiveIntensity: .8 }, false);
       box(G.estrutura, P.petroleo, .08, 1.9, .52, x, 6.6, Z + .02, .01, {}, false);
       box(G.estrutura, P.petroleo, 2.3, .08, .52, x, 6.6, Z + .02, .01, {}, false);
-      const f = O.pronto(G.luzes, new T.BoxGeometry(2.1, 9, .05), 0xfff3d6, { transparent: true, opacity: .045, emissive: 0xfff3d6, emissiveIntensity: 1, depthWrite: false, side: T.DoubleSide }, false);
-      f.position.set(x + 1.5, 4, Z + 3.2); f.rotation.set(-.85, 0, .25); fachos.push(f);
+      const f = O.pronto(G.luzes, new T.BoxGeometry(2.1, 7, .05), 0xfff3d6, { transparent: true, opacity: .045, emissive: 0xfff3d6, emissiveIntensity: 1, depthWrite: false, side: T.DoubleSide }, false);
+      f.position.set(x + 1.2, 4.6, Z + 2.5); f.rotation.set(-.85, 0, .25); fachos.push(f);
     }
 
     // Tubulação: dois coletores na parede do fundo, descidas para duas bombas, flanges e registros.
@@ -372,13 +372,13 @@
     for (const x of [-6, 0, 6]) {
       box(G.fundo, P.petroleo, 3.4, 1.4, .6, x, 10.6, Zr + .4, .1, {}, false);
       box(G.fundo, 0xa9b1ab, .8, 11, 1.4, x - 2.1, 5.5, Zr + .6, .1, {}, false);
-      box(G.fundo, 0x8fcbe6, 3, 10.4, .12, x, 5.0, Zr + 1.05, .04, { emissive: 0x6fb4d6, emissiveIntensity: .35 }, false); // lâmina d'água
+      box(G.fundo, 0x8fcbe6, 3, 10.4, .12, x, 5.25, Zr + 1.05, .04, { emissive: 0x6fb4d6, emissiveIntensity: .35 }, false); // lâmina d'água
       for (let i = 0; i < 12; i++) {
         const f = box(G.movimento, 0xf4fbff, .16 + (i % 3) * .06, 1.8, .08, x - 1.25 + ((i * 7) % 12) * .22, 9, Zr + 1.15, .04,
           { emissive: 0xffffff, emissiveIntensity: .5 }, false);
         quedas.push({ f, x, i });
       }
-      box(G.fundo, 0xe9f4fa, 3.6, .8, 2.2, x, .3, Zr + 2.2, .3, { transparent: true, opacity: .7, emissive: 0xcfe8f2, emissiveIntensity: .3 }, false); // espuma
+      box(G.fundo, 0xe9f4fa, 3.6, .8, 2.2, x, .42, Zr + 2.2, .3, { transparent: true, opacity: .7, emissive: 0xcfe8f2, emissiveIntensity: .3 }, false); // espuma
     }
     box(G.fundo, 0xa9b1ab, .8, 11, 1.4, 8.1, 5.5, Zr + .6, .1, {}, false);
     // Casa de força ao pé da represa.
