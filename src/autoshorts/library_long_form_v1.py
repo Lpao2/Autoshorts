@@ -6,7 +6,7 @@ the viewer can see; the reviewer cuts anything that repeats or pads.
 """
 
 WRITING = (
-    "FORMATO LONGO (2 a 2min40 no vídeo final): mire em 380 a 440 palavras. Não estique uma "
+    "FORMATO LONGO (2 a 2min40 no vídeo final): mire em 420 a 470 palavras. Não estique uma "
     "ideia só; encadeie descobertas. Estrutura: gancho com o fato mais surpreendente; resposta "
     "curta logo no começo para quem já quer saber; depois três ou quatro descobertas, cada uma "
     "aberta por uma pergunta nova que o espectador ainda não fez (\"mas por que…?\", \"e se…?\", "
@@ -19,7 +19,7 @@ WRITING = (
     "menos cenas e mais explicação da causa, nunca repetição. "
 )
 REVIEW = (
-    " FORMATO LONGO: confira se o vídeo tem de 380 a 440 palavras e de três a quatro descobertas "
+    " FORMATO LONGO: confira se o vídeo tem de 420 a 470 palavras e de três a quatro descobertas "
     "distintas, cada uma com pergunta própria e uma mudança visível que a responde. Corte frases "
     "que repetem uma descoberta anterior ou resumem o que acabou de ser mostrado e use o espaço "
     "para aprofundar a causa ou a consequência prática. Confira se há uma virada perto do fim."
