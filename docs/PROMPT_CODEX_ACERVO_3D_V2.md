@@ -150,6 +150,24 @@ um segundo.
 
   O título do vídeo fica por cima do terço de cima do quadro. Por isso, tudo no céu é claro, pequeno, lento e
   de baixo contraste: nada escuro e grande no alto, e nada que pisque.
+- **Identidade própria.** Cada fundo tem arquitetura e materiais próprios. A "casca" do galpão industrial
+  (parede creme com rodapé sálvia, faixa de janelas, telhado em shed verde, piso de ladrilho em grade) é só do
+  galpão de usinagem (F04); nenhum outro fundo a repete. Antes de escrever o código, defina no manual do fundo:
+  - piso (tábua, concreto manchado, epóxi, azulejo, mármore, borracha, terra);
+  - paredes (tijolo, madeira, azulejo, chapa ondulada, rocha, papel de parede);
+  - teto (forro, laje com dutos, vigas de madeira, rocha);
+  - temperatura da luz (quente, fria ou neutra);
+  - janela (qual e o que se vê por ela) ou nenhuma;
+  - o elemento-assinatura que aparece no plano, atrás do palco.
+
+  Postos lado a lado em miniatura, dois fundos nunca podem ser confundidos.
+- **O nome manda no clima.**
+  - "Noite": janelas com vidro azul-noite e pontinhos de luz da cidade ou estrelas, e luz interna quente.
+  - "Subterrâneo": nenhum céu em vista alguma; o teto é de rocha.
+  - "Laboratório de óptica": sala escura em que os feixes brilham.
+  - "Casa" e "ateliê": madeira e luz quente, nunca cara de fábrica.
+
+  Quando o fundo é escuro, ponha uma luz suave sobre o palco para a máquina continuar legível.
 - **Movimento.** Ponha pelo menos 5 movimentos pequenos e contínuos: hélice, água, nuvem, pássaro, fumaça,
   ponteiro, luz que pisca, esteira, biruta.
   - Eles devem ser lentos e nunca disputar atenção com a máquina.
@@ -604,6 +622,71 @@ cabeça. Inclua uma `nadar` extra, com só a cabeça e o lombo acima de um plano
 - impressora 3D imprimindo (a camada sobe);
 - osciloscópio com onda andando;
 - ferramentas e peças.
+
+### Retrabalho dos lotes 1 a 5 (faça antes do lote 6)
+
+Revisão humana das folhas dos lotes 1 a 5. Os fundos F01, F02, F03, F04, F08, F09, F12 e F15 estão aprovados.
+Os animais e as máquinas M001, M005, M009, M012 e M013 também estão aprovados. Refaça estes, seguindo as regras
+**Identidade própria** e **O nome manda no clima** do Tipo 1. Mantenha arquivo, namespace e âncoras; mude
+arquitetura, materiais e luz.
+
+- **F05 Oficina do inventor** é uma casa, não um galpão.
+  - Piso de tábua em dois tons de madeira; parede de tijolinho ou papel de parede claro com rodapé de madeira.
+  - Forro de madeira com vigas.
+  - Luz quente: lâmpada pendente e luminária articulada acesas.
+  - Janela de madeira com vista para um quintal com árvore.
+  - Prateleiras com potes, livros e objetos abertos.
+  - Atrás do palco: a bancada de madeira com o móbile de engrenagens.
+- **F06 Laboratório de óptica** é uma sala escura.
+  - Paredes petróleo e escuro de detalhe; piso de epóxi cinza-escuro; cortina grossa num lado.
+  - Mesa óptica com grade de furinhos.
+  - Dois ou três feixes finos e brilhantes passando por lentes e pelo prisma, com o arco-íris na parede atrás do
+    palco.
+  - Luz fraca e azulada, e uma luz suave sobre o palco.
+- **F07 Laticínio** é branco e inox.
+  - Parede de azulejo branco com rejunte, piso claro com ralo e teto de laje com luminárias tubulares.
+  - Tanques inox.
+  - Porta da câmara fria com cortina de tiras e névoa saindo.
+  - Luz fria.
+- **F10 Oficina mecânica.**
+  - Galpão de chapa ondulada (nervuras verticais) com a porta de enrolar grande aberta para a rua.
+  - Piso de concreto com manchas de óleo e parede de pneus. O carro no elevador fica.
+  - Luz neutra.
+- **F11 Tesouraria à noite** tem de ser noite de verdade.
+  - Janelas com vidro azul-noite e luzes da cidade.
+  - Lambris de madeira e piso de mármore em placas alternadas.
+  - Luz quente de luminárias e o brilho que sai do cofre aberto.
+- **F13 Mina subterrânea** não mostra céu nenhum.
+  - Galeria em arco de rocha (blocos irregulares em três tons de terra) e camadas de rocha em corte.
+  - Escoramento de madeira, trilho com vagonete e lanternas balançando.
+  - Veios de minério brilhando de leve.
+  - O teto de rocha usa a técnica de painel visível só por dentro, para a câmera alta.
+- **F14 Ateliê de relojoaria.**
+  - Piso de tábua, papel de parede listrado e luz quente.
+  - A parede de relógios, as engrenagens e a bancada com lupa ficam.
+- **F16 Linha de envase** é uma sala limpa.
+  - Paredes e piso claros azulados, teto baixo com dutos e luminárias quadradas.
+  - Sem faixa de janelas e sem shed. Esteiras e braços robóticos ficam.
+- **F17 Laboratório de movimento.**
+  - Piso emborrachado azul-esverdeado com faixas de pista e espelho na parede.
+  - Câmeras de captura em tripés com luz piscando e colchonetes coloridos da paleta.
+  - O esqueleto fica. Teto acústico. Hoje ele está vazio e genérico.
+- **F18 Bancada de protótipos** é um espaço de inventor.
+  - Pegboard com ferramentas e estantes com caixas organizadoras coloridas.
+  - Duas impressoras 3D (uma imprimindo) e quadro branco com rabiscos sem texto.
+  - Piso de vinil cinza e luz neutra.
+- **M002 Asa** precisa parecer asa de avião numa miniatura de 180 px.
+  - Monte o perfil de verdade com `THREE.Shape` + `ExtrudeGeometry`: bordo de ataque arredondado, extradorso
+    curvo, intradorso quase reto e bordo de fuga fino.
+  - O corte mostra nervuras com o mesmo perfil e duas longarinas.
+  - Aileron e flap articulam no bordo de fuga; o slat abre no bordo de ataque e aparece na vista `heroi`
+    (gire o modelo se precisar).
+  - Ar por cima mais rápido, com bolinhas mais espaçadas, e por baixo mais lento.
+  - Indicador: uma seta de sustentação que cresce com o ângulo.
+
+Depois do retrabalho, gere de novo as imagens e os vídeos desses itens (as imagens do relatório têm de sair do
+código atual), a folha `reports/acervo-3d/retrabalho-folha.jpg` e o relatório `reports/acervo-3d/retrabalho.md`.
+Pare e espere "segue".
 
 ### Lote 6 — Pessoas (6 itens)
 
