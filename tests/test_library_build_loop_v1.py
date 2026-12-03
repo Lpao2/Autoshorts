@@ -74,3 +74,27 @@ def test_switch_and_marker(tmp_path, monkeypatch):
     assert not bl.prepare(tmp_path) and not bl.enabled(tmp_path)
     monkeypatch.setenv("AUTOSHORTS_BUILD_LOOP", "1")
     assert bl.prepare(tmp_path) and bl.enabled(tmp_path)
+
+
+def test_sanitize_keeps_good_cycles_and_drops_the_rest():
+    p = plan(buildLoop=[
+        {"shot_id": "cena_02", "falha": {"tipo": "vazamento", "alvo": "copo", "origem": "pia", "nativa": "x"}},
+        {"shot_id": "cena_03", "entra": {"alvo": "vedacao", "tipo": "teleporta", "nome": "vedação"}},
+        {"shot_id": "cta", "falha": {"tipo": "treme", "alvo": "copo"}},
+        {"shot_id": "nada", "entra": {"alvo": "laminas"}},
+    ])
+    repairs = []
+    bl.sanitize(p, DESCRIPTOR, repairs)
+    bl.validate(p, DESCRIPTOR)
+    assert p["buildLoop"] == [
+        {"shot_id": "cena_02", "falha": {"tipo": "vaza", "alvo": "copo"}},
+        {"shot_id": "cena_03", "entra": {"alvo": "vedacao", "tipo": "encaixa", "nome": "vedação"}},
+    ]
+    assert any("unfixed:cta" in r for r in repairs) and any(r.startswith("drop_build_cycle:shot") for r in repairs)
+
+
+def test_sanitize_removes_the_field_when_nothing_is_usable():
+    p = plan(buildLoop=[{"shot_id": "cena_02", "falha": {"tipo": "explode", "alvo": "copo"}}])
+    repairs = []
+    bl.sanitize(p, DESCRIPTOR, repairs)
+    assert "buildLoop" not in p and "drop_build_loop" in repairs

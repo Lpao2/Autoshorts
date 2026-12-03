@@ -751,6 +751,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         _scene_comp.sanitize(plan, descriptor, scene_allowed, repairs)
         _cozy.sanitize(plan, descriptor, cozy_allowed, repairs)
         _mouth.sanitize(plan, descriptor, mouth_allowed, repairs)
+        _build_loop.sanitize(plan, descriptor, repairs)
         validate_native(plan, descriptor, demonstration=demonstration,
                         editorial_format=editorial_format, draft=presentation >= 2, opening_result=opening_result)
     except (ValueError, TypeError, KeyError) as error:
@@ -773,6 +774,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         _scene_comp.sanitize(plan, descriptor, scene_allowed, repairs)
         _cozy.sanitize(plan, descriptor, cozy_allowed, repairs)
         _mouth.sanitize(plan, descriptor, mouth_allowed, repairs)
+        _build_loop.sanitize(plan, descriptor, repairs)
         validate_native(plan, descriptor, demonstration=demonstration,
                         editorial_format=editorial_format, draft=presentation >= 2, opening_result=opening_result)
     write_json(out / "plan-written.json", plan)
@@ -822,6 +824,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
             _scene_comp.sanitize(candidate, descriptor, scene_allowed, repairs)
             _cozy.sanitize(candidate, descriptor, cozy_allowed, repairs)
             _mouth.sanitize(candidate, descriptor, mouth_allowed, repairs)
+            _build_loop.sanitize(candidate, descriptor, repairs)
         validate_native(
             candidate, descriptor, demonstration=demonstration, editorial_format=editorial_format,
             opening_result=opening_result, writing_version=writing_version,

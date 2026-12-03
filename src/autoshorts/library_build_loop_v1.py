@@ -109,6 +109,68 @@ def base_plan(plan):
     return {k: v for k, v in plan.items() if k != FIELD} if FIELD in plan else plan
 
 
+SYNONYMS = {"vazamento": "vaza", "vazar": "vaza", "escorre": "vaza", "espirrar": "espirra", "respingo": "espirra",
+            "tremer": "treme", "vibra": "treme", "tombar": "tomba", "cai": "tomba", "quebrar": "quebra",
+            "apagar": "apaga", "desliga": "apaga", "esquentar": "esquenta", "superaquece": "esquenta",
+            "congelar": "congela", "piscar": "pisca"}
+
+
+def sanitize(plan, descriptor, repairs):
+    """Keep only coherent cycles; a bad cycle never costs the whole episode."""
+    if FIELD not in plan:
+        return
+    cycles = plan[FIELD] if isinstance(plan[FIELD], list) else []
+    targets = {t["id"] for t in descriptor["targets"]}
+    native = set(native_failures(descriptor))
+    order = {s.get("id"): i for i, s in enumerate(plan.get("shots", []))}
+    kept = []
+    for item in cycles:
+        if not isinstance(item, dict) or item.get("shot_id") not in order or any(k.get("shot_id") == item["shot_id"] for k in kept):
+            repairs.append("drop_build_cycle:shot"); continue
+        if isinstance(item.get("falha"), dict) and "entra" not in item:
+            f = {k: v for k, v in item["falha"].items() if k in ("tipo", "alvo", "origem", "nativa", "forca")}
+            f["tipo"] = SYNONYMS.get(str(f.get("tipo", "")).lower(), str(f.get("tipo", "")).lower())
+            if f.get("nativa") not in native:
+                f.pop("nativa", None)
+            if f.get("origem") not in targets:
+                f.pop("origem", None)
+            if not (isinstance(f.get("forca"), (int, float)) and 0 < f["forca"] <= 1):
+                f.pop("forca", None)
+            if f["tipo"] not in FAILURES or f.get("alvo") not in targets:
+                repairs.append("drop_build_cycle:falha:" + item["shot_id"]); continue
+            kept.append({"shot_id": item["shot_id"], "falha": f})
+        elif isinstance(item.get("entra"), dict) and "falha" not in item:
+            e = {k: v for k, v in item["entra"].items() if k in ("alvo", "tipo", "nome")}
+            e["tipo"] = e.get("tipo") if e.get("tipo") in ENTRANCES else "encaixa"
+            if not (isinstance(e.get("nome"), str) and 1 <= len(e["nome"]) <= 24):
+                e.pop("nome", None)
+            if e.get("alvo") not in targets:
+                repairs.append("drop_build_cycle:entra:" + item["shot_id"]); continue
+            kept.append({"shot_id": item["shot_id"], "entra": e})
+        else:
+            repairs.append("drop_build_cycle:shape:" + str(item.get("shot_id")))
+    # A part framed by a regular shot before it enters would vanish on camera: drop its cycle.
+    failing = {k["shot_id"] for k in kept if "falha" in k}
+    shots = plan.get("shots", [])
+    for k in [k for k in kept if "entra" in k]:
+        index = order[k["shot_id"]]
+        if any(s.get("target") == k["entra"]["alvo"] and s.get("id") not in failing for s in shots[1:index]):
+            kept.remove(k); repairs.append("drop_build_cycle:early_part:" + k["shot_id"])
+    # A failure must be fixed in the very next shot, or the rewind has nothing to restore.
+    entering = {k["shot_id"] for k in kept if "entra" in k}
+    for k in [k for k in kept if "falha" in k]:
+        index = order[k["shot_id"]]
+        following = shots[index + 1]["id"] if index + 1 < len(shots) else None
+        if following not in entering:
+            kept.remove(k); repairs.append("drop_build_cycle:unfixed:" + k["shot_id"])
+    kept.sort(key=lambda k: order[k["shot_id"]])
+    if kept:
+        plan[FIELD] = kept
+    else:
+        plan.pop(FIELD, None)
+        repairs.append("drop_build_loop")
+
+
 def validate(plan, descriptor):
     if FIELD not in plan:
         return
