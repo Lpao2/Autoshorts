@@ -136,10 +136,22 @@ um segundo.
   - Meio, de z −8 a −15: a parede ou estrutura que dá o tema, com 5 a 10 de altura.
   - Longe, com z < −18: o exterior, como morros, pista e nuvens.
 - **Frente aberta.** Com z > 3 nada passa de 0.3 de altura.
-- **Interiores.** Não feche o teto (existe uma câmera alta). Use arcos, treliças e vigas. Paredes e teto não
+- **Interiores.** O topo do quadro `plano` nunca mostra céu vazio por cima das paredes. Feche o teto com
+  painéis visíveis só de dentro: um plano com a face virada para baixo e `side: THREE.FrontSide`, que some para
+  a câmera alta. Ponha por baixo treliças, vigas, luminárias, exaustores e claraboias (painel claro
+  `0xcfe8f2` com `emissive` fraco). O céu só aparece pelas janelas, portões e claraboias. Paredes e teto não
   fazem sombra.
-- **Movimento.** Ponha pelo menos 5 movimentos pequenos e contínuos: hélice, água, nuvem, ponteiro, luz que
-  pisca, esteira, biruta.
+- **Céu.** Onde o céu aparece (exteriores, portões, janelas), ele nunca fica vazio. Use de 2 a 4 destes:
+  - nuvens em blocos claros andando devagar, como na usina;
+  - de 2 a 5 pássaros pequenos em V cruzando devagar, com as asas batendo;
+  - um avião ou helicóptero pequeno ao longe, atravessando em 20 a 40 s;
+  - fumaça ou vapor de chaminé: blocos claros que sobem, crescem e somem em ciclo;
+  - balão, pipa ou biruta, quando combinar com o lugar.
+
+  O título do vídeo fica por cima do terço de cima do quadro. Por isso, tudo no céu é claro, pequeno, lento e
+  de baixo contraste: nada escuro e grande no alto, e nada que pisque.
+- **Movimento.** Ponha pelo menos 5 movimentos pequenos e contínuos: hélice, água, nuvem, pássaro, fumaça,
+  ponteiro, luz que pisca, esteira, biruta.
   - Eles devem ser lentos e nunca disputar atenção com a máquina.
   - Nada pisca mais rápido que 2 vezes por segundo, a não ser LEDs minúsculos.
 - **Contraste.** Atrás do palco use tons médios e claros. Não ponha massa escura logo atrás da máquina, porque a
