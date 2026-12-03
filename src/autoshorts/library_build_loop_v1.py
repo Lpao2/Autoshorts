@@ -325,11 +325,14 @@ def enabled(out):
 
 def prepare(out):
     """Opt in only before any writer checkpoint exists for this episode."""
+    written = any(Path(out).glob("writer-*.json")) or (Path(out) / "plan-written.json").exists()
     if enabled(out):
+        # The second rule set only touches the written script, so an episode that has not been
+        # written yet can still take it.
+        if not written and switched_on() and not (Path(out) / RULES_MARKER).exists():
+            write_json(Path(out) / RULES_MARKER, {"version": 1})
         return True
-    if not switched_on():
-        return False
-    if any(Path(out).glob("writer-*.json")) or (Path(out) / "plan-written.json").exists():
+    if not switched_on() or written:
         return False
     write_json(Path(out) / MARKER, {"version": VERSION})
     write_json(Path(out) / RULES_MARKER, {"version": 1})

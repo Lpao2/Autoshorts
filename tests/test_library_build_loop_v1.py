@@ -245,3 +245,14 @@ def test_model_ids_never_reach_the_narration(tmp_path):
     raw["ciclos"][0]["problema"] = "sem cavidade o motor_prato para"
     chain = bl.parse_chain(json.dumps(raw), {"targets": MICRO["targets"]}, CAPS)
     assert "motor_prato" not in json.dumps(chain, ensure_ascii=False).replace('"motor_prato"', "")
+
+
+def test_unwritten_episodes_take_the_second_rule_set_written_ones_do_not(tmp_path, monkeypatch):
+    monkeypatch.setenv("AUTOSHORTS_BUILD_LOOP", "1")
+    early = tmp_path / "early"; early.mkdir()
+    (early / bl.MARKER).write_text(json.dumps({"version": bl.VERSION}))
+    assert bl.prepare(early) and (early / bl.RULES_MARKER).exists()
+    written = tmp_path / "written"; written.mkdir()
+    (written / bl.MARKER).write_text(json.dumps({"version": bl.VERSION}))
+    (written / "writer-response.json").write_text("{}")
+    assert bl.prepare(written) and not (written / bl.RULES_MARKER).exists()
