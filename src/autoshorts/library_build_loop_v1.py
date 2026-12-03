@@ -53,13 +53,175 @@ WRITING = (
     "falhas_nativas do modelo quando ela descreve exatamente o problema. Na cena de conserto, "
     "{\"shot_id\", \"entra\": {\"alvo\", \"tipo\", \"nome\"}}; alvo é a peça que entra, tipo é um de "
     + ", ".join(ENTRANCES) + " e nome é como a fala chama a peça. A peça que entra não pode ser "
-    "alvo de câmera nem aparecer na fala como já presente antes do conserto. Feche com tudo "
+    "alvo de câmera nem aparecer na fala como já presente antes do conserto. Se roteiro_base existir, "
+    "use exatamente esses ids, câmeras e alvos, nessa ordem, escreva a fala de cada cena a partir do papel "
+    "dela e copie roteiro_base.buildLoop para buildLoop. A piada volta a cada falha, sempre concreta e "
+    "com outras palavras; nunca repita uma frase inteira. Sem metáforas abstratas como vazio, destino ou alma. Feche com tudo "
     "funcionando junto, um \"é por isso que…\" ligado ao dia a dia e uma pergunta para os comentários."
 )
 REVIEW = (
-    " VOCÊ MONTA: confira se cada falha acontece numa peça que a câmera da cena mostra, se o "
+    " VOCÊ MONTA: confira se cada conserto resolve exatamente a falha da cena anterior, se nenhuma frase "
+    "se repete igual, se a piada é concreta e varia, e se cada falha acontece numa peça que a câmera da cena mostra, se o "
     "conserto vem na cena seguinte e termina com o nome da peça, e se buildLoop aponta as cenas certas."
 )
+
+
+SHELL = re.compile(r"carcaca|carcaça|tampa|cobertura|gabinete|corpo|caixa|involucro|invólucro|capo|capô", re.I)
+SKELETON = "build-chain-skeleton.json"
+
+EXAMPLE = (
+    "EXEMPLO DE QUALIDADE (liquidificador; não copie peças, frases nem piada, só o nível): "
+    "gancho: \"Se você tentar fazer vitamina só chacoalhando a fruta dentro de um copo, você não faz vitamina. "
+    "Você faz um copo cheio de fruta inteira e um braço muito cansado.\" | falha: \"Então você coloca um motor "
+    "embaixo do copo e liga. O motor gira, gira, gira, mas a fruta continua lá no fundo, inteirinha, olhando pra "
+    "você.\" | conserto: \"Então você prende lâminas afiadas no fundo do copo, ligadas ao eixo do motor. Agora cada "
+    "volta do motor vira um corte. Essas são as lâminas.\" | falha: \"Mas o eixo precisa atravessar o fundo do copo "
+    "pra chegar nas lâminas. E por esse furo o suco escorre direto pra base, e a sua vitamina vai decorar a bancada "
+    "inteira.\" | conserto: \"Então você coloca um anel de borracha bem apertado em volta do eixo. O eixo continua "
+    "girando, mas o líquido não passa. Essa é a vedação.\" | falha: \"Mas agora tudo gira tão rápido que a vitamina "
+    "sobe pelas paredes e pula pra fora do copo. E lá vai a sua vitamina decorar a bancada de novo.\" | fecho: "
+    "\"É por isso que o liquidificador puxa tudo pra baixo.\" Note: cada conserto resolve exatamente a falha "
+    "anterior, a piada é concreta e muda de forma a cada volta, e a peça só aparece depois do problema que ela resolve."
+)
+
+CHAIN_SYSTEM = (
+    "Você planeja um vídeo no formato VOCÊ MONTA: o espectador constrói a máquina e erra. Responda só JSON: "
+    "{\"piada\": \"consequência concreta e engraçada do tema que volta a cada falha, com variações\", "
+    "\"ciclos\": [{\"problema\": \"o que dá errado sem a peça, numa frase concreta\", \"peca\": \"id da peça que "
+    "resolve\", \"nome\": \"como a fala chama a peça\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?}, "
+    "\"conserto\": \"como a peça resolve exatamente esse problema\"}], \"fecho\": \"frase é por isso que… que "
+    "responde à pergunta do tema\"}. De 4 a 6 ciclos, cada um resolvendo um problema físico real que o espectador "
+    "entende, todos ligados à pergunta do tema; o primeiro ciclo é o problema mais básico. Cada peca é um id de "
+    "targets, usado uma vez só. falha.tipo é um de tipos_de_falha; falha.alvo é uma peça que já está montada e "
+    "visível naquele momento (nunca a peça ausente nem uma que só entra depois); origem é a peça ausente de onde o "
+    "líquido ou a sujeira escapa; nativa é uma das falhas_nativas só quando descreve exatamente o problema. Se "
+    "existir uma carcaça, tampa ou gabinete externo entre os targets, o último ciclo é ele: a máquina funciona "
+    "exposta, algo perigoso ou feio acontece, e você fecha tudo. Não use metáforas abstratas (vazio, destino, "
+    "alma); fale de comida, choque, sujeira, barulho, calor, coisas que se veem. "
+)
+
+
+def chain_messages(context):
+    keep = ("editorial_asset_decision", "targets", "camera_target_capabilities", "construcao", "source_manual",
+            "supported_animation")
+    return [{"role": "system", "content": CHAIN_SYSTEM + EXAMPLE},
+            {"role": "user", "content": json.dumps({k: context[k] for k in keep if k in context}, ensure_ascii=False)}]
+
+
+def parse_chain(content, descriptor, capabilities):
+    """Return a coherent chain or None; the writer then works without it."""
+    from .library_operations import normalize
+    try:
+        chain, _ = normalize(content)
+    except Exception:
+        return None
+    if not isinstance(chain, dict) or not isinstance(chain.get("ciclos"), list):
+        return None
+    targets = {t["id"] for t in descriptor["targets"]}
+    native = set(native_failures(descriptor))
+    admitted = {k: set(v) for k, v in (capabilities or {}).items()}
+    cycles, used = [], set()
+    for c in chain["ciclos"]:
+        if not isinstance(c, dict) or not isinstance(c.get("falha"), dict):
+            continue
+        part, f = c.get("peca"), dict(c["falha"])
+        f["tipo"] = SYNONYMS.get(str(f.get("tipo", "")).lower(), str(f.get("tipo", "")).lower())
+        if part not in targets or part in used or f["tipo"] not in FAILURES or f.get("alvo") not in targets:
+            continue
+        if f.get("nativa") not in native:
+            f.pop("nativa", None)
+        if f.get("origem") not in targets:
+            f.pop("origem", None)
+        f = {k: f[k] for k in ("tipo", "alvo", "origem", "nativa") if k in f}
+        used.add(part)
+        cycles.append({"problema": str(c.get("problema", ""))[:300], "peca": part,
+                       "nome": str(c.get("nome") or part)[:24], "falha": f,
+                       "conserto": str(c.get("conserto", ""))[:300]})
+    # A failing part must already be installed: not this cycle's part nor a later one.
+    later = set()
+    for c in reversed(cycles):
+        later.add(c["peca"])
+        if c["falha"]["alvo"] in later:
+            c["falha"]["alvo"] = None
+    cycles = [c for c in cycles if c["falha"]["alvo"]]
+    if not 3 <= len(cycles) <= 6:
+        return None
+    return {"piada": str(chain.get("piada", ""))[:200], "ciclos": cycles[:6],
+            "fecho": str(chain.get("fecho", ""))[:300], "admitted": {k: sorted(v) for k, v in admitted.items()}}
+
+
+def _camera_for(part, admitted, sizes, largest, fallback):
+    """Frame a part directly when it is admitted and big enough, else a whole that contains it."""
+    small = sizes.get(part, 0) < 0.18 * largest
+    if part in admitted.get("detalhe", ()) and not small:
+        return {"camera": "detalhe", "target": part}
+    if part in admitted.get("conjunto", ()):
+        return {"camera": "conjunto", "target": part}
+    return fallback
+
+
+def skeleton(chain, context):
+    """Shot ids, cameras and buildLoop derived from the chain; the writer fills the speech."""
+    admitted = chain["admitted"]
+    sizes = {t["id"]: max(t.get("size") or [0]) for t in context.get("targets", [])}
+    largest = max(sizes.values() or [1])
+    whole_ids = list(admitted.get("conjunto", ()))
+    shells = [i for i in whole_ids if SHELL.search(i)]
+    entering = {c["peca"] for c in chain["ciclos"]}
+    main = next((i for i in whole_ids if i not in entering), whole_ids[0] if whole_ids else None)
+    closing = context.get("closing_view") or {}
+    close = ({"camera": closing["camera"], "target": closing["target"]}
+             if closing.get("target") in admitted.get(closing.get("camera"), ()) else
+             {"camera": "conjunto", "target": shells[0] if shells else main})
+    fallback = {"camera": "conjunto", "target": main}
+    host = shells[0] if shells else main
+    shots = [{"id": "gancho", "camera": "ator", "target": host, "papel": "gancho"}]
+    if len(chain["ciclos"]) == 3:
+        shots.append({"id": "cena_resposta", **fallback, "papel": "resposta curta à pergunta"})
+    loop = []
+    for n, c in enumerate(chain["ciclos"], 1):
+        fail = _camera_for(c["falha"]["alvo"], admitted, sizes, largest, fallback)
+        fix = _camera_for(c["peca"], admitted, sizes, largest, fallback)
+        a, b = f"falha_{n}", f"conserto_{n}"
+        shots.append({"id": a, **fail, "papel": "falha: " + c["problema"]})
+        shots.append({"id": b, **fix, "papel": f"conserto: {c['conserto']} Termine com 'Esse é o/Essa é a {c['nome']}'."})
+        loop.append({"shot_id": a, "falha": c["falha"]})
+        loop.append({"shot_id": b, "entra": {"alvo": c["peca"], "tipo": "encaixa", "nome": c["nome"]}})
+    shots.append({"id": "fecho", **close, "papel": "tudo funcionando junto; " + chain["fecho"]})
+    shots.append({"id": "cta", "camera": "cta", "target": host, "papel": "pergunta para os comentários e convite a seguir"})
+    return {"shots": shots, "buildLoop": loop, "piada": chain["piada"]}
+
+
+def save_skeleton(out, value):
+    write_json(Path(out) / SKELETON, value)
+
+
+def enforce_skeleton(plan, out, repairs):
+    """If the writer kept the skeleton's shot ids, its cycles are authoritative."""
+    path = Path(out) / SKELETON if out is not None else None
+    if path is None or not path.is_file():
+        return
+    sk = json.loads(path.read_text())
+    ids = [s.get("id") for s in plan.get("shots", [])]
+    if ids != [s["id"] for s in sk["shots"]]:
+        repairs.append("build_skeleton_ids_changed")
+        return
+    for shot, frame in zip(plan["shots"], sk["shots"]):
+        if (shot.get("camera"), shot.get("target")) != (frame["camera"], frame["target"]):
+            shot["camera"], shot["target"] = frame["camera"], frame["target"]
+            repairs.append("build_skeleton_camera:" + shot["id"])
+    plan[FIELD] = json.loads(json.dumps(sk["buildLoop"]))
+
+
+def xray_shots(plan):
+    """X-ray stops once the outer casing is in place, so the ending shows the whole product."""
+    cycles = plan.get(FIELD, [])
+    order = {s["id"]: i for i, s in enumerate(plan["shots"])}
+    shell = next((order[c["shot_id"]] for c in cycles if "entra" in c and SHELL.search(c["entra"]["alvo"])), None)
+    last_machine = max((i for i, s in enumerate(plan["shots"]) if s["camera"] in ("detalhe", "conjunto")), default=None)
+    start = shell if shell is not None else last_machine
+    return [{**s, "camera": "fechado"} if start is not None and i >= start and s["camera"] in ("detalhe", "conjunto") else s
+            for i, s in enumerate(plan["shots"])]
 
 
 def switched_on():
@@ -120,8 +282,9 @@ SYNONYMS = {"vazamento": "vaza", "vazar": "vaza", "escorre": "vaza", "espirrar":
             "congelar": "congela", "piscar": "pisca"}
 
 
-def sanitize(plan, descriptor, repairs):
+def sanitize(plan, descriptor, repairs, out=None):
     """Keep only coherent cycles; a bad cycle never costs the whole episode."""
+    enforce_skeleton(plan, out, repairs)
     if FIELD not in plan:
         return
     cycles = plan[FIELD] if isinstance(plan[FIELD], list) else []

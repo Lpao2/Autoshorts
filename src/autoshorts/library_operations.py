@@ -740,6 +740,17 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         system += _build_loop.WRITING
         creative_review += _build_loop.REVIEW
         context["construcao"] = _build_loop.context(descriptor)
+        # A small free model plans a causal chain far better than it improvises one while writing.
+        try:
+            chain_response = agent_checkpoint(out, "build-chain", _build_loop.chain_messages(context), FREE_MODEL)
+            chain = _build_loop.parse_chain(
+                chain_response["content"], descriptor, context.get("camera_target_capabilities"))
+        except Exception:
+            chain = None
+        if chain:
+            base = _build_loop.skeleton(chain, context)
+            _build_loop.save_skeleton(out, base)
+            context["roteiro_base"] = base
     messages = [
         {"role": "system", "content": system},
         {"role": "user", "content": json.dumps(context, ensure_ascii=False)},
@@ -751,7 +762,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         _scene_comp.sanitize(plan, descriptor, scene_allowed, repairs)
         _cozy.sanitize(plan, descriptor, cozy_allowed, repairs)
         _mouth.sanitize(plan, descriptor, mouth_allowed, repairs)
-        _build_loop.sanitize(plan, descriptor, repairs)
+        _build_loop.sanitize(plan, descriptor, repairs, out)
         validate_native(plan, descriptor, demonstration=demonstration,
                         editorial_format=editorial_format, draft=presentation >= 2, opening_result=opening_result)
     except (ValueError, TypeError, KeyError) as error:
@@ -774,7 +785,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         _scene_comp.sanitize(plan, descriptor, scene_allowed, repairs)
         _cozy.sanitize(plan, descriptor, cozy_allowed, repairs)
         _mouth.sanitize(plan, descriptor, mouth_allowed, repairs)
-        _build_loop.sanitize(plan, descriptor, repairs)
+        _build_loop.sanitize(plan, descriptor, repairs, out)
         validate_native(plan, descriptor, demonstration=demonstration,
                         editorial_format=editorial_format, draft=presentation >= 2, opening_result=opening_result)
     write_json(out / "plan-written.json", plan)
@@ -824,7 +835,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
             _scene_comp.sanitize(candidate, descriptor, scene_allowed, repairs)
             _cozy.sanitize(candidate, descriptor, cozy_allowed, repairs)
             _mouth.sanitize(candidate, descriptor, mouth_allowed, repairs)
-            _build_loop.sanitize(candidate, descriptor, repairs)
+            _build_loop.sanitize(candidate, descriptor, repairs, out)
         validate_native(
             candidate, descriptor, demonstration=demonstration, editorial_format=editorial_format,
             opening_result=opening_result, writing_version=writing_version,
@@ -989,11 +1000,11 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
     xray_version = previous.get("xray_version", 0) if previous is not None else (
         _xray.VERSION if _xray.enabled(ai) else 0
     )
-    if xray_version == _xray.VERSION:
-        scene = _xray.apply(scene, plan["shots"])
     build_loop_version = previous.get("build_loop_version", 0) if previous is not None else (
         _build_loop.VERSION if _build_loop.enabled(ai) and _build_loop.FIELD in plan else 0
     )
+    if xray_version == _xray.VERSION:
+        scene = _xray.apply(scene, _build_loop.xray_shots(plan) if build_loop_version else plan["shots"])
     if build_loop_version == _build_loop.VERSION:
         scene = _build_loop.apply(scene, plan, descriptor)
     effect_gain = {0: 0.12, 1: 0.40, 2: 0.45}[scene_effects]

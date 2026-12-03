@@ -98,3 +98,52 @@ def test_sanitize_removes_the_field_when_nothing_is_usable():
     repairs = []
     bl.sanitize(p, DESCRIPTOR, repairs)
     assert "buildLoop" not in p and "drop_build_loop" in repairs
+
+
+CAPS = {"detalhe": ["prato", "motor_prato", "cavidade"], "conjunto": ["carcaca", "porta", "alimento"]}
+CONTEXT = {"targets": [{"id": "carcaca", "size": [4, 2.6, 2.4]}, {"id": "prato", "size": [1.8, 0.2, 1.8]},
+                       {"id": "motor_prato", "size": [0.38, 0.31, 0.38]}, {"id": "cavidade", "size": [2.7, 2.1, 2.1]},
+                       {"id": "porta", "size": [2.7, 2.2, 0.3]}, {"id": "alimento", "size": [1.3, 0.4, 1.3]}],
+           "camera_target_capabilities": CAPS, "closing_view": {"camera": "conjunto", "target": "porta"}}
+MICRO = {"targets": [{"id": t["id"]} for t in CONTEXT["targets"]]}
+
+
+def chain_json():
+    return json.dumps({"piada": "comida fria", "fecho": "é por isso", "ciclos": [
+        {"peca": "cavidade", "nome": "cavidade", "problema": "x", "conserto": "y", "falha": {"tipo": "pisca", "alvo": "carcaca"}},
+        {"peca": "prato", "nome": "prato", "problema": "x", "conserto": "y", "falha": {"tipo": "congela", "alvo": "alimento"}},
+        {"peca": "motor_prato", "nome": "motor", "problema": "x", "conserto": "y", "falha": {"tipo": "tremer", "alvo": "prato"}},
+        {"peca": "porta", "nome": "porta", "problema": "x", "conserto": "y", "falha": {"tipo": "pisca", "alvo": "cavidade"}},
+        {"peca": "carcaca", "nome": "carcaça", "problema": "x", "conserto": "y", "falha": {"tipo": "esquenta", "alvo": "cavidade"}},
+    ]})
+
+
+def test_chain_drops_failures_on_parts_not_yet_installed():
+    chain = bl.parse_chain(chain_json(), MICRO, CAPS)
+    assert [c["peca"] for c in chain["ciclos"]] == ["prato", "motor_prato", "porta", "carcaca"]
+    assert chain["ciclos"][1]["falha"]["tipo"] == "treme"
+    assert bl.parse_chain("não é json", MICRO, CAPS) is None
+
+
+def test_skeleton_frames_small_parts_wide_and_ends_on_the_casing():
+    sk = bl.skeleton(bl.parse_chain(chain_json(), MICRO, CAPS), CONTEXT)
+    frames = {s["id"]: (s["camera"], s["target"]) for s in sk["shots"]}
+    assert [s["id"] for s in sk["shots"]][0] == "gancho" and sk["shots"][-1]["id"] == "cta"
+    assert frames["conserto_2"][0] == "conjunto"  # motor_prato is too small for a close-up
+    assert frames["conserto_4"] == ("conjunto", "carcaca") and frames["fecho"] == ("conjunto", "porta")
+    plan = {"shots": [{"id": s["id"], "camera": s["camera"], "target": s["target"]} for s in sk["shots"]],
+            "buildLoop": sk["buildLoop"]}
+    bl.validate(plan, MICRO)
+    closed = [s["id"] for s in bl.xray_shots(plan) if s["camera"] == "fechado"]
+    assert closed == ["conserto_4", "fecho"]
+
+
+def test_skeleton_is_enforced_when_the_writer_keeps_its_ids(tmp_path):
+    sk = bl.skeleton(bl.parse_chain(chain_json(), MICRO, CAPS), CONTEXT)
+    bl.save_skeleton(tmp_path, sk)
+    plan = {"shots": [{"id": s["id"], "camera": "conjunto", "target": "alimento"} for s in sk["shots"]],
+            "buildLoop": [{"shot_id": "falha_1", "falha": {"tipo": "vaza", "alvo": "alimento"}}]}
+    repairs = []
+    bl.sanitize(plan, MICRO, repairs, tmp_path)
+    assert plan["buildLoop"] == sk["buildLoop"]
+    assert plan["shots"][2]["camera"] == sk["shots"][2]["camera"]
