@@ -172,11 +172,15 @@
   K.scene.add(group);
   return {group, fill, edge};
  }
- function showGhost(e, amount, time) {
+ const GLOW = new T.Color(0xffd60a), BLUE = new T.Color();
+ function showGhost(e, amount, time, glow = 0) {
   if (!e.ghost) return;
   e.ghost.group.visible = amount > 0.01;
-  e.ghost.fill.opacity = CFG.ghost.fill * amount;
-  e.ghost.edge.opacity = CFG.ghost.edge * amount * (0.8 + 0.2 * Math.sin(time * 4.5));
+  BLUE.set(CFG.ghost.color);
+  e.ghost.fill.color.copy(BLUE).lerp(GLOW, glow);
+  e.ghost.edge.color.copy(BLUE).lerp(GLOW, glow);
+  e.ghost.fill.opacity = (CFG.ghost.fill + 0.4 * glow) * amount;
+  e.ghost.edge.opacity = CFG.ghost.edge * amount * (0.8 + 0.2 * Math.sin(time * (glow ? 14 : 4.5)));
  }
 
  function home(e) {
@@ -239,12 +243,19 @@
  const failStart = seg => (seg === burstSeg ? burstEnd : seg.start) + CFG.failDelay;
 
  // After the hook: a ghost stays until its part lands in its own shot, then fades out.
+ function landedAt(e, seg) {
+  const rewind = K.tl?.frases?.[seg.index]?.reb || 0;
+  return seg.start + rewind + (ENTRY[e.tipo] || 0.5);
+ }
  function ghostAmount(e, seg, tc) {
   if (seg.index < e.shot) return 1;
   if (seg.index > e.shot) return 0;
-  const rewind = K.tl?.frases?.[seg.index]?.reb || 0;
-  const landed = seg.start + rewind + (ENTRY[e.tipo] || 0.5);
-  return 1 - clamp((tc - landed) / CFG.ghost.fadeOut);
+  return 1 - clamp((tc - landedAt(e, seg) - (CFG.ghost.glow || 0)) / CFG.ghost.fadeOut);
+ }
+ function ghostGlow(e, seg, tc) {
+  if (seg.index !== e.shot || !CFG.ghost.glow) return 0;
+  const d = tc - landedAt(e, seg);
+  return d < -0.15 ? 0 : clamp(1 - Math.max(0, d) / (CFG.ghost.glow + CFG.ghost.fadeOut));
  }
 
  // ---- Framing: hero hook, and new angles at sentence breaks in long shots ----
@@ -291,13 +302,18 @@
   if (poses.has(key)) return poses.get(key);
   const spec = CFG.cuts?.views?.[view], V = K.direcaoVisualV1;
   const focus = s.falha?.alvo || s.entra?.alvo || s.target;
-  const box = view === 'close' ? (boxes.get(focus) || boxes.get(s.target)) : boxes.get('*');
+  const host = CENA.objetosNarrativos?.personagem;
+  let box = view === 'close' ? (boxes.get(focus) || boxes.get(s.target)) : boxes.get('*');
+  if (view === 'hero' && box && host?.isObject3D) box = box.clone().union(new T.Box3().setFromObject(host));
   let pose = null;
   if (spec && V && box) {
    const side = view === 'hero' ? 1 : (s.index % 2 ? -1 : 1);
+   const plan = turn => {
+    const d = new T.Vector3(spec.direction[0] * side, spec.direction[1], spec.direction[2]).applyAxisAngle(new T.Vector3(0, 1, 0), turn);
+    return V.planPose(K.camera, [box], {direction: d.toArray(), rect: spec.rect, fov: spec.fov, maxDistance: 250});
+   };
    try {
-    pose = V.planPose(K.camera, [box], {direction: [spec.direction[0] * side, spec.direction[1], spec.direction[2]],
-     rect: spec.rect, fov: spec.fov, maxDistance: 250});
+    pose = spec.orbit ? {from: plan(-spec.orbit / 2), to: plan(spec.orbit / 2)} : plan(0);
    } catch (e) { pose = null; }
   }
   poses.set(key, pose);
@@ -310,7 +326,9 @@
   for (const c of list) if (tc >= c.at) cut = c;
   if (cut.view === 'orig') return;
   const pose = viewPose(cut.view, seg);
-  if (pose) K.direcaoVisualV1.transition(K.camera, pose, pose, 1);
+  if (!pose) return;
+  if (pose.from) K.direcaoVisualV1.transition(K.camera, pose.from, pose.to, clamp((tc - seg.start) / Math.max(0.1, seg.end - seg.start)));
+  else K.direcaoVisualV1.transition(K.camera, pose, pose, 1);
  }
  // The hook's picture-in-picture repeats the machine the hero shot already fills the screen with.
  function insetHidden(hidden) {
@@ -320,11 +338,11 @@
  // ---- Assembly meter: how many parts are in, which one just failed, and the finish ----
  function makeMeter() {
   const css = document.createElement('style');
-  css.textContent = '.monta-medidor{position:absolute;right:34px;top:40px;z-index:12;display:none;padding:16px 24px 18px;'
+  css.textContent = '.monta-medidor{position:absolute;right:30px;top:22px;z-index:12;display:none;padding:11px 20px 13px;'
    + 'border-radius:24px;background:rgba(17,20,26,.84);transform-origin:100% 0;box-shadow:0 6px 18px rgba(0,0,0,.28)}'
-   + '.monta-medidor .monta-texto{display:block;white-space:nowrap;color:#fff;font:800 36px/1.1 Montserrat,"Arial Black",sans-serif;letter-spacing:.5px}'
-   + '.monta-medidor .monta-barra{display:flex;gap:8px;margin-top:12px}'
-   + '.monta-medidor .monta-seg{display:block;height:14px;flex:1;min-width:30px;border-radius:7px;background:rgba(255,255,255,.22)}'
+   + '.monta-medidor .monta-texto{display:block;white-space:nowrap;color:#fff;font:800 32px/1.1 Montserrat,"Arial Black",sans-serif;letter-spacing:.5px}'
+   + '.monta-medidor .monta-barra{display:flex;gap:8px;margin-top:9px}'
+   + '.monta-medidor .monta-seg{display:block;height:12px;flex:1;min-width:28px;border-radius:6px;background:rgba(255,255,255,.22)}'
    + '.monta-medidor .monta-seg.ok{background:#3ad46b}.monta-medidor .monta-seg.falha{background:#ff4b3a}';
   document.head.appendChild(css);
   const el = document.createElement('div'); el.className = 'monta-medidor';
@@ -389,7 +407,9 @@
    if (!s.entra) continue;
    const part = object(s.entra.alvo);
    if (!part) { console.warn('build loop: parte ausente ' + s.entra.alvo); continue; }
-   K.entraNo(s.id, part, s.entra.tipo || 'encaixa', CFG.sfx?.entra ? {noGancho: true, som: CFG.sfx.entra} : {noGancho: true});
+   const entry = {noGancho: true, destaque: false};
+   if (CFG.sfx?.entra) entry.som = CFG.sfx.entra;
+   K.entraNo(s.id, part, s.entra.tipo || 'encaixa', entry);
    let at = null;
    if (s.entra.nome) {
     const words = timeline.frases[s.index].palavras || [], key = norm(s.entra.nome.split(/\s+/).pop());
@@ -448,7 +468,7 @@
    for (const e of entrances) {
     // The native model may reset visibility inside its own update; parts stay out until their shot.
     if (seg.index < e.shot) e.part.visible = false;
-    showGhost(e, ghostAmount(e, seg, tc), time);
+    showGhost(e, ghostAmount(e, seg, tc), time, ghostGlow(e, seg, tc));
    }
    // A rewind passing back through the burst shot shows it taken apart, not rebuilt.
    if (seg === burstSeg && time < burstSeg.end) runBurst(tc, time);

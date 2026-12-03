@@ -37,7 +37,7 @@ TUNING = {
     # missing parts fly off and leave blue outlines ("ghosts") where they go, so nothing vanishes
     # unexplained and what stays never floats in the air.
     "burst": {"hold": 0.45, "flight": 0.55, "stagger": 0.08, "title": "DESMONTOU!"},
-    "ghost": {"color": 0x2aa8ff, "fill": 0.14, "edge": 1.0, "angle": 35, "fadeOut": 0.35},
+    "ghost": {"color": 0x2aa8ff, "fill": 0.14, "edge": 1.0, "angle": 35, "fadeOut": 0.35, "glow": 0.6},
     # The ⏸ after each rewind: one beat, or the viewer thinks the video froze.
     "pauseHold": 1.2, "rewind": 0.8,
     # Long shots cut to a new framing at sentence breaks (at least "min" seconds apart, never in
@@ -45,7 +45,7 @@ TUNING = {
     "cuts": {
         "min": 2.4, "tail": 1.4, "settle": 2.6, "order": ["wide", "close", "orig"],
         "views": {
-            "hero": {"direction": [0.42, 0.3, 1], "rect": [0.03, 0.2, 0.97, 0.67], "fov": 40},
+            "hero": {"direction": [0.42, 0.3, 1], "rect": [0.03, 0.2, 0.97, 0.67], "fov": 40, "orbit": 0.35},
             "wide": {"direction": [0.62, 0.45, 1], "rect": [0.03, 0.11, 0.97, 0.65], "fov": 42},
             "close": {"direction": [0.38, 0.18, 1], "rect": [0.12, 0.17, 0.88, 0.55], "fov": 34},
         },
