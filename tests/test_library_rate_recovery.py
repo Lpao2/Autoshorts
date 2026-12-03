@@ -5,7 +5,9 @@ from zoneinfo import ZoneInfo
 import pytest
 
 from autoshorts.ai_openrouter import RateLimited, UPSTREAM_LIMIT
-from autoshorts.library_rate_recovery import MAX_RECOVERIES_PER_JOB, recover
+from autoshorts.library_rate_recovery import (
+    MAX_RECOVERIES_PER_JOB, UPSTREAM_MAX_RECOVERIES, UPSTREAM_RETRY_DELAYS_SECONDS, recover,
+)
 
 
 def circuit(root, detail='OpenRouter HTTP 429', **fields):
@@ -117,7 +119,7 @@ def test_third_attempt_waits_for_upstream_to_recover_and_reuses_completed_work(t
     journal = ai.parent / "sample.json"
     journal.write_text(json.dumps({
         "slug": "sample", "state": "NEEDS_RECONCILIATION", "detail": detail,
-        "finished_at": now - 7199, "rate_limit_recoveries": 2,
+        "finished_at": now - (UPSTREAM_RETRY_DELAYS_SECONDS[2] - 1), "rate_limit_recoveries": 2,
     }))
 
     assert recover(tmp_path)
@@ -126,8 +128,33 @@ def test_third_attempt_waits_for_upstream_to_recover_and_reuses_completed_work(t
     assert recover(tmp_path)
     updated = json.loads(journal.read_text())
     assert updated["state"] == "BACKLOG"
-    assert updated["rate_limit_recoveries"] == MAX_RECOVERIES_PER_JOB
+    assert updated["rate_limit_recoveries"] == 3
     assert (ai / "writer-response.json").read_text() == '{"content":"approved draft"}'
     assert (ai / "writer-started.json").is_file()
     assert not (ai / "review-started.json").exists()
     assert list((tmp_path / "archives").glob("*/sample/review-started.json"))
+
+
+def test_busy_shared_pool_keeps_retrying_through_the_day_but_not_forever(tmp_path, monkeypatch):
+    now = time.time()
+    monkeypatch.setattr(time, "time", lambda: now)
+    monkeypatch.setattr("autoshorts.library_production.remote", lambda *a, **k: {"remaining": 100})
+    day = datetime.now(ZoneInfo("America/Sao_Paulo")).date().isoformat()
+    detail = f"Remote AI request failed:\nautoshorts.ai_openrouter.RateLimited: {RateLimited(UPSTREAM_LIMIT)}"
+
+    def job(name, attempts):
+        ai = tmp_path / day / (name + "-library-ai")
+        ai.mkdir(parents=True)
+        (ai / "build-chain-started.json").write_text("{}")
+        (ai / "build-chain-error.json").write_text(json.dumps({"error": detail}))
+        journal = ai.parent / (name + ".json")
+        journal.write_text(json.dumps({"slug": name, "state": "NEEDS_RECONCILIATION", "detail": detail,
+                                       "finished_at": now - 1801, "rate_limit_recoveries": attempts}))
+        return journal
+
+    persistent = job("persistent", 6)
+    spent = job("spent", UPSTREAM_MAX_RECOVERIES)
+    assert recover(tmp_path)
+    assert json.loads(persistent.read_text())["state"] == "BACKLOG"
+    assert json.loads(persistent.read_text())["rate_limit_recoveries"] == 7
+    assert json.loads(spent.read_text())["state"] == "NEEDS_RECONCILIATION"

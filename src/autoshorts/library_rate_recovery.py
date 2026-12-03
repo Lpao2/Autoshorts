@@ -13,6 +13,12 @@ COOLDOWN_SECONDS = 1800
 UPSTREAM_COOLDOWN_SECONDS = 300
 RETRY_DELAYS_SECONDS = (UPSTREAM_COOLDOWN_SECONDS, 1800, 7200)
 MAX_RECOVERIES_PER_JOB = len(RETRY_DELAYS_SECONDS)
+# The free shared pool (every free route busy at once) refuses often and frees up within
+# minutes. Such a refusal comes before any stream, so nothing is uncertain and no answer is
+# lost: those jobs keep trying through the day on a gentle schedule (then every 30 min).
+# Other refusals keep the three-step schedule, and the daily quota still pauses everything.
+UPSTREAM_RETRY_DELAYS_SECONDS = (300, 600, 900, 1200, 1800)
+UPSTREAM_MAX_RECOVERIES = 16
 
 
 def terminal_detail(detail):
@@ -24,11 +30,23 @@ def rejected_before_stream(detail):
     return last == "OpenRouter HTTP 429" or last.startswith(("OpenRouter HTTP 429 ", "OpenRouter HTTP 429;"))
 
 
-def recovery_delay(detail):
+def upstream_refusal(detail):
     last = terminal_detail(detail).removeprefix("autoshorts.ai_openrouter.RateLimited: ")
-    if last.partition(";")[0] == f"OpenRouter HTTP 429 {UPSTREAM_LIMIT}":
-        return UPSTREAM_COOLDOWN_SECONDS
-    return COOLDOWN_SECONDS
+    return last.partition(";")[0] == f"OpenRouter HTTP 429 {UPSTREAM_LIMIT}"
+
+
+def recovery_delay(detail):
+    return UPSTREAM_COOLDOWN_SECONDS if upstream_refusal(detail) else COOLDOWN_SECONDS
+
+
+def max_recoveries(detail):
+    return UPSTREAM_MAX_RECOVERIES if upstream_refusal(detail) else MAX_RECOVERIES_PER_JOB
+
+
+def retry_delay(detail, attempts):
+    if upstream_refusal(detail):
+        return UPSTREAM_RETRY_DELAYS_SECONDS[min(attempts, len(UPSTREAM_RETRY_DELAYS_SECONDS) - 1)]
+    return max(recovery_delay(detail), RETRY_DELAYS_SECONDS[attempts])
 
 
 def transient_openrouter_circuit(circuit):
@@ -78,14 +96,14 @@ def recover(root, *, manual=False):
         if prior.get('state') != 'NEEDS_RECONCILIATION' or not rejected_before_stream(prior.get('detail')):
             continue
         attempts = prior.get('rate_limit_recoveries', 0)
-        if not manual and attempts >= MAX_RECOVERIES_PER_JOB:
+        if not manual and attempts >= max_recoveries(prior.get('detail')):
             continue
         slug = prior.get('slug')
         if not slug or slug != journal.stem:
             continue
         failed_at = prior.get("finished_at", journal.stat().st_mtime)
         if not manual:
-            delay = max(recovery_delay(prior["detail"]), RETRY_DELAYS_SECONDS[attempts])
+            delay = retry_delay(prior["detail"], attempts)
             if now - failed_at < delay:
                 continue
         ai = day / (slug + '-library-ai')
