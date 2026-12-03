@@ -4,14 +4,20 @@
    generic visual: leak, splash, shake, overheat...), the Máquina freezes it in grayscale
    ("falha"), rewinds (⏪, "conserta") and the part enters while its name pops up in yellow.
    The native model also gets a looping clock, so it keeps running after its own demo
-   length instead of freezing at the end of long episodes. */
+   length instead of freezing at the end of long episodes.
+   The hook shows the finished machine; the first machine shot opens on it whole, then the
+   missing parts fly off ("DESMONTOU!") and each leaves a blue holographic outline (a
+   ghost) where it goes, until it lands there in its own shot. So nothing vanishes unexplained, and what is already in
+   place never floats in the air: it sits inside the outline of what is still to come. */
 ;(function () {
  'use strict';
  const T = window.THREE;
  const CFG = __LIBRARY_BUILD_LOOP__;
  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
  const clamp = x => Math.max(0, Math.min(1, x));
- let segments = [], api = null, leak = null, splash = null, title = null, entrances = [];
+ let segments = [], api = null, leak = null, splash = null, title = null, entrances = [], hook = null, burstSeg = null, burstAt = null, burstEnd = null, layout = null;
+ const ENTRY = {cai: 0.7, desliza: 0.55, encaixa: 0.4, cresce: 0.45, gira: 0.85, sobe: 0.6, surge: 0.3};
+ const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 
  function modelApi() {
   if (api !== null) return api;
@@ -109,9 +115,127 @@
   splash.forEach((h, i) => h.em(top, (tempo + i * 0.27) % 0.9, 2.1));
  }
 
+ // A ghost is a frozen copy of the part's meshes, in the scene root (outside the model, so
+ // the x-ray never fades it), drawn as a faint blue fill with bright edges.
+ const edgeCache = new Map();
+ function edgesOf(geometry) {
+  if (!edgeCache.has(geometry)) edgeCache.set(geometry, new T.EdgesGeometry(geometry, CFG.ghost.angle));
+  return edgeCache.get(geometry);
+ }
+ function ghostOf(part) {
+  const others = new Set(Object.values(CENA.objetosNarrativos || {}).filter(o => o?.isObject3D && o !== part));
+  const shown = n => {
+   for (let x = n; x && x !== part; x = x.parent) if (!x.visible || others.has(x)) return false;
+   return true;
+  };
+  K.scene.updateWorldMatrix(true, false);
+  part.updateWorldMatrix(true, true);
+  const inverse = K.scene.matrixWorld.clone().invert();
+  const look = {color: CFG.ghost.color, transparent: true, depthWrite: false, toneMapped: false};
+  const fill = new T.MeshBasicMaterial({...look, opacity: CFG.ghost.fill});
+  // Scanlines: reads as a projection of the part to come, not as a rendering glitch.
+  fill.onBeforeCompile = shader => {
+   shader.fragmentShader = shader.fragmentShader.replace('#include <dithering_fragment>',
+    '#include <dithering_fragment>\n gl_FragColor.a *= mod(gl_FragCoord.y, 7.0) < 2.5 ? 2.2 : 0.7;');
+  };
+  const edge = new T.LineBasicMaterial({...look, opacity: CFG.ghost.edge});
+  const group = new T.Group();
+  group.name = 'autoshorts-build-ghost';
+  part.traverse(n => {
+   if (!n.isMesh || n.isInstancedMesh || n.isSkinnedMesh || !n.geometry?.attributes?.position || !shown(n)) return;
+   const mats = Array.isArray(n.material) ? n.material : [n.material];
+   if (!mats.some(m => m && m.visible !== false && m.opacity > 0.05)) return;
+   const copy = new T.Mesh(n.geometry, fill);
+   copy.matrixAutoUpdate = false;
+   copy.matrix.multiplyMatrices(inverse, n.matrixWorld);
+   copy.renderOrder = 3;
+   const lines = new T.LineSegments(edgesOf(n.geometry), edge);
+   lines.renderOrder = 4;
+   copy.add(lines);
+   group.add(copy);
+  });
+  group.visible = false;
+  K.scene.add(group);
+  return {group, fill, edge};
+ }
+ function showGhost(e, amount, time) {
+  if (!e.ghost) return;
+  e.ghost.group.visible = amount > 0.01;
+  e.ghost.fill.opacity = CFG.ghost.fill * amount;
+  e.ghost.edge.opacity = CFG.ghost.edge * amount * (0.8 + 0.2 * Math.sin(time * 4.5));
+ }
+
+ function home(e) {
+  const c = e.part.userData.casa;
+  if (!c) return;
+  e.part.position.copy(c.pos); e.part.rotation.copy(c.rot); e.part.scale.copy(c.esc);
+  e.moved = false;
+ }
+
+ // Where each part flies in the burst: away from the machine's centre and up, never at the
+ // lens. Worked out once, with every part at home and the hook camera in place.
+ function burstLayout() {
+  if (layout) return layout;
+  entrances.forEach(home);
+  const all = new T.Box3();
+  const boxes = entrances.map(e => { e.part.updateWorldMatrix(true, true); const b = new T.Box3().setFromObject(e.part); all.union(b); return b; });
+  const base = bottomOf(object(CFG.base));
+  if (base) all.union(base);
+  const center = all.getCenter(new T.Vector3()), size = all.getSize(new T.Vector3());
+  const reach = Math.max(size.x, size.y, size.z) || 1;
+  const toCam = K.camera.position.clone().sub(center).setY(0);
+  if (toCam.lengthSq() > 1e-6) toCam.normalize();
+  layout = entrances.map((e, i) => {
+   const box = boxes[i];
+   if (box.isEmpty() || e.flyAt == null) return null;
+   const dir = box.getCenter(new T.Vector3()).sub(center).setY(0);
+   if (dir.length() < reach * 0.12) dir.set(0, 0, 0);
+   else dir.normalize();
+   const facing = dir.dot(toCam);
+   if (facing > 0) dir.addScaledVector(toCam, -facing);
+   dir.multiplyScalar(reach * 0.9).add(new T.Vector3(0, reach * (dir.lengthSq() ? 0.45 : 1.1), 0));
+   const parent = e.part.parent, from = e.part.getWorldPosition(new T.Vector3());
+   const local = parent.worldToLocal(from.clone().add(dir)).sub(parent.worldToLocal(from.clone()));
+   return {delta: local, spin: (i % 2 ? -1 : 1) * 0.7};
+  });
+  return layout;
+ }
+
+ // The first machine shot: the finished machine, then the parts still to come fly off one
+ // by one (the outermost, installed last, goes first) and their ghosts fade in where they were.
+ function runBurst(tc, time) {
+  const plan = burstLayout();
+  for (const e of entrances) {
+   const x = (tc - e.flyAt) / CFG.burst.flight, way = plan[entrances.indexOf(e)];
+   if (!way) continue;
+   if (x < 0) { e.part.visible = true; showGhost(e, 0, time); continue; }
+   if (x >= 1) { home(e); e.part.visible = false; showGhost(e, 1, time); continue; }
+   const c = e.part.userData.casa, k = x * x;
+   e.part.visible = true;
+   e.part.position.copy(c.pos).addScaledVector(way.delta, k);
+   e.part.rotation.copy(c.rot); e.part.rotation.y += way.spin * k;
+   e.part.scale.copy(c.esc).multiplyScalar(1 - 0.35 * k);
+   e.moved = true;
+   showGhost(e, smooth(x * 1.4), time);
+  }
+  K.som('estalo', burstAt, 0.55);
+  K.som('whoosh', burstAt + 0.05, 0.5);
+ }
+ // The failure waits for the burst in the shot that opens with it.
+ const failStart = seg => (seg === burstSeg ? burstEnd : seg.start) + CFG.failDelay;
+
+ // After the hook: a ghost stays until its part lands in its own shot, then fades out.
+ function ghostAmount(e, seg, tc) {
+  if (seg.index < e.shot) return 1;
+  if (seg.index > e.shot) return 0;
+  const rewind = K.tl?.frases?.[seg.index]?.reb || 0;
+  const landed = seg.start + rewind + (ENTRY[e.tipo] || 0.5);
+  return 1 - clamp((tc - landed) / CFG.ghost.fadeOut);
+ }
+
  function showTitle(time) {
   title.style.display = 'none';
-  for (const e of entrances) {
+  for (const e of titles()) {
    if (!e.at || time < e.at || time > e.at + CFG.titleHold) continue;
    const d = time - e.at, pop = d < 0.18 ? 0.6 + 0.4 * Math.sin((d / 0.18) * Math.PI / 2) * 1.08 : 1;
    title.textContent = e.nome;
@@ -119,6 +243,9 @@
    title.style.opacity = String(clamp((e.at + CFG.titleHold - time) / 0.25));
    title.style.transform = `translateX(-50%) scale(${pop.toFixed(3)})`;
   }
+ }
+ function titles() {
+  return burstAt == null ? entrances : [{nome: CFG.burst.title, at: burstAt}, ...entrances];
  }
 
  const mount = CENA.montar;
@@ -138,8 +265,18 @@
     const hit = [...words].reverse().find(w => norm(w.texto) === key);
     at = hit ? hit.inicio - 0.05 : null;
    }
-   entrances.push({part, shot: s.index, nome: s.entra.nome ? s.entra.nome.toUpperCase() : null, at});
+   entrances.push({part, shot: s.index, tipo: s.entra.tipo || 'encaixa', nome: s.entra.nome ? s.entra.nome.toUpperCase() : null, at,
+    ghost: ghostOf(part), moved: false});
   }
+  hook = segments[0]?.id === 'gancho' ? segments[0] : null;
+  burstSeg = hook && segments[1] ? segments[1] : null;
+  layout = null;
+  const flying = burstSeg ? entrances.filter(e => e.shot > burstSeg.index).sort((a, b) => b.shot - a.shot) : [];
+  if (!flying.length) burstSeg = null;
+  burstAt = burstSeg ? burstSeg.start + CFG.burst.hold : null;
+  burstEnd = burstSeg ? burstAt + (flying.length - 1) * CFG.burst.stagger + CFG.burst.flight : null;
+  entrances.forEach(e => { e.flyAt = null; });
+  flying.forEach((e, i) => { e.flyAt = burstAt + i * CFG.burst.stagger; });
   leak = makeLeak();
   splash = [23, 29, 31, 37].map(seed => K.respingo(seed, liquidColor(), 26));
   if (!title) {
@@ -157,21 +294,33 @@
  const frame = CENA.cena;
  CENA.cena = function (tc, t, cover) {
   const result = frame.apply(this, arguments);
-  if (cover) { if (title) title.style.display = 'none'; return result; }
+  const time = K.t ?? t;
+  if (cover) {
+   if (title) title.style.display = 'none';
+   for (const e of entrances) { if (e.moved) home(e); showGhost(e, 0, time); }
+   return result;
+  }
   const seg = segmentAt(tc);
-  // The native model may reset visibility inside its own update; parts stay out until their shot.
-  for (const e of entrances) {
-   if (seg && seg.id !== 'gancho' && seg.index < e.shot) e.part.visible = false;
+  for (const e of entrances) if (e.moved) home(e);
+  if (seg && seg === hook) entrances.forEach(e => showGhost(e, 0, time));
+  else if (seg) {
+   for (const e of entrances) {
+    // The native model may reset visibility inside its own update; parts stay out until their shot.
+    if (seg.index < e.shot) e.part.visible = false;
+    showGhost(e, ghostAmount(e, seg, tc), time);
+   }
+   // A rewind passing back through the burst shot shows it taken apart, not rebuilt.
+   if (seg === burstSeg && time < burstSeg.end) runBurst(tc, time);
   }
   if (seg?.falha) {
-   const tempo = tc - (seg.start + CFG.failDelay), target = object(seg.falha.alvo);
+   const start = failStart(seg), tempo = tc - start, target = object(seg.falha.alvo);
    if (seg.falha.tipo === 'vaza') runLeak(seg, tempo);
    else if (seg.falha.tipo === 'espirra') { runSplash(seg, tempo); if (target) K.falhar(target, 'treme', tempo, {forca: 0.35, som: false}); }
    else if (target && K.FALHAS.includes(seg.falha.tipo)) K.falhar(target, seg.falha.tipo, tempo, {forca: seg.falha.forca ?? 1, dur: 0.6});
-   if (seg.falha.tipo === 'vaza' && tempo >= 0) K.som('esguicho', seg.start + CFG.failDelay, 0.6);
-   if (seg.falha.tipo === 'espirra' && tempo >= 0) K.som('respingo', seg.start + CFG.failDelay, 0.7);
+   if (seg.falha.tipo === 'vaza' && tempo >= 0) K.som('esguicho', start, 0.6);
+   if (seg.falha.tipo === 'espirra' && tempo >= 0) K.som('respingo', start, 0.7);
   }
-  showTitle(K.t ?? t);
+  showTitle(time);
   return result;
  };
 })();

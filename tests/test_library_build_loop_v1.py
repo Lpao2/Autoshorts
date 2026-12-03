@@ -61,6 +61,8 @@ def test_apply_and_game_events():
     config = json.loads(scene.split("const CFG = ", 1)[1].split(";\n", 1)[0])
     assert config["base"] == "carcaca" and config["liquid"] == "liquido"
     assert config["shots"][1]["falha"]["tipo"] == "vaza" and config["shots"][2]["entra"]["alvo"] == "vedacao"
+    assert config["burst"]["title"] and 0 < config["ghost"]["fill"] < config["ghost"]["edge"] <= 1
+    assert "ghostOf(part)" in scene and "runBurst(tc, time)" in scene
     script = {"frases": [{} for _ in p["shots"]]}
     bl.game_events(script, p)
     assert [f.get("jogo") for f in script["frases"]] == [None, "falha", "conserta", None]

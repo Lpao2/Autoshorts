@@ -28,7 +28,14 @@ ASSETS = Path(__file__).with_name("assets")
 BUNDLES = ASSETS / "expanded-models-v1" / "bundles"
 FAILURES = ("vaza", "espirra", "treme", "tomba", "quebra", "apaga", "esquenta", "congela", "pisca")
 ENTRANCES = ("encaixa", "cai", "desliza", "sobe", "cresce", "surge", "gira")
-TUNING = {"tailMargin": 8, "loopStart": 20, "failDelay": 0.5, "titleHold": 1.7}
+TUNING = {
+    "tailMargin": 8, "loopStart": 20, "failDelay": 0.5, "titleHold": 1.7,
+    # The hook shows the finished machine; the first machine shot opens on it whole, then the
+    # missing parts fly off and leave blue outlines ("ghosts") where they go, so nothing vanishes
+    # unexplained and what stays never floats in the air.
+    "burst": {"hold": 0.45, "flight": 0.55, "stagger": 0.08, "title": "DESMONTOU!"},
+    "ghost": {"color": 0x2aa8ff, "fill": 0.14, "edge": 1.0, "angle": 35, "fadeOut": 0.35},
+}
 ADAPTER = "update(t){model.atualizar(t);}"
 CLOCK = ("update(t){const c=window.AutoShortsModelClockV1;"
          "model.atualizar(c?c.time(t):t,c?c.controls():undefined);}")
