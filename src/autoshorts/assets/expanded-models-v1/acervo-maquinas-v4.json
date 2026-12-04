@@ -1,0 +1,3971 @@
+{
+ "version": 1,
+ "models": {
+  "mpm03117-projetor-cinema-v1.js@606ce22b74112123594872ae4599a45a3ed899f4a2dd5fe4898ed9a5fe18893c": {
+   "bundle_sha256": "991ad811e3e4e3e5363d48a80573f98d1ffed70d87168d1e6434c02590a0621b",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03117-projetor-cinema-27ed220587ce.md": "27ed220587ced71fab69d1c5874d3e775654d6f4712298da847dc93e69575acb"
+   },
+   "topic_terms": [
+    "projetor de cinema",
+    "filme de película",
+    "grifa do projetor",
+    "obturador rotativo",
+    "projeção cinematográfica"
+   ],
+   "descriptor": {
+    "slug": "lente-aberta",
+    "status": "READY",
+    "namespace": "MPM03117ProjetorCinemaV1",
+    "actor_namespace": "K.MPCozyEspecialistaOpticaV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.375,
+     0,
+     1.09
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.575000047683716,
+        0,
+        -1.090000033378601
+       ],
+       "max": [
+        2.575000047683716,
+        0.25749999949336055,
+        1.090000033378601
+       ]
+      }
+     },
+     {
+      "id": "carcaca",
+      "keys": [
+       "partes",
+       "carcaca"
+      ],
+      "bounds": {
+       "min": [
+        -2.0799999986588955,
+        0.2171579916215373,
+        -0.7050000029802322
+       ],
+       "max": [
+        0.9299999986588955,
+        2.6650000032782555,
+        0.1835000007301569
+       ]
+      }
+     },
+     {
+      "id": "carreteis",
+      "keys": [
+       "partes",
+       "carreteis"
+      ],
+      "bounds": {
+       "min": [
+        -1.904909135551232,
+        0.14769488308187584,
+        -0.5999999999999999
+       ],
+       "max": [
+        -0.1463899571284487,
+        3.9625624665447288,
+        0.6915000007301568
+       ]
+      }
+     },
+     {
+      "id": "lampada",
+      "keys": [
+       "partes",
+       "lampada"
+      ],
+      "bounds": {
+       "min": [
+        -1.7949999976158142,
+        1.4351653650403022,
+        -0.12000000357627869
+       ],
+       "max": [
+        -1.2133422994613647,
+        2.1048346355557443,
+        0.5600000035762787
+       ]
+      }
+     },
+     {
+      "id": "condensador",
+      "keys": [
+       "partes",
+       "condensador"
+      ],
+      "bounds": {
+       "min": [
+        -1.1271470809936524,
+        1.381850828230381,
+        -0.17100000262260437
+       ],
+       "max": [
+        -0.6824999992698431,
+        2.1581491723656656,
+        0.6110000026226043
+       ]
+      }
+     },
+     {
+      "id": "filme",
+      "keys": [
+       "partes",
+       "filme"
+      ],
+      "bounds": {
+       "min": [
+        -0.6271857023239136,
+        0.906449616253376,
+        0.07937692850828171
+       ],
+       "max": [
+        -0.1874999976158142,
+        3.1402409079670908,
+        0.6368482112884521
+       ]
+      }
+     },
+     {
+      "id": "grifa",
+      "keys": [
+       "partes",
+       "grifa"
+      ],
+      "bounds": {
+       "min": [
+        -0.4150000020861626,
+        1.0988166028261184,
+        0.3279999965429306
+       ],
+       "max": [
+        0.2026396930629069,
+        2.551183397769928,
+        0.5690000008046627
+       ]
+      }
+     },
+     {
+      "id": "obturador",
+      "keys": [
+       "partes",
+       "obturador"
+      ],
+      "bounds": {
+       "min": [
+        -0.30960368934216176,
+        1.489971986082125,
+        0.17708141480386258
+       ],
+       "max": [
+        0.6496036893421618,
+        2.4500280145139213,
+        0.33500000298023225
+       ]
+      }
+     },
+     {
+      "id": "lente",
+      "keys": [
+       "partes",
+       "lente"
+      ],
+      "bounds": {
+       "min": [
+        0.49954961156845085,
+        1.361996640264988,
+        -0.16100001335144043
+       ],
+       "max": [
+        1.0438437735557557,
+        2.1780033603310587,
+        0.6610000133514404
+       ]
+      }
+     },
+     {
+      "id": "tela",
+      "keys": [
+       "partes",
+       "tela"
+      ],
+      "bounds": {
+       "min": [
+        1.9382609543204308,
+        0.24000000029802326,
+        -0.434000001847744
+       ],
+       "max": [
+        2.1017390456795693,
+        2.4505000004172324,
+        0.694000001847744
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.1609999978542327,
+        0.2314999991357326,
+        0.490000002682209
+       ],
+       "max": [
+        1.6190000021457671,
+        0.9410000064969062,
+        0.8625000001862645
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "carcaca",
+     "carreteis",
+     "lampada",
+     "condensador",
+     "filme",
+     "grifa",
+     "obturador",
+     "lente",
+     "tela",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "carcaca",
+     "carreteis",
+     "lampada",
+     "condensador",
+     "filme",
+     "grifa",
+     "obturador",
+     "lente",
+     "tela",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03117-projetor-cinema-v1.js@606ce22b74112123594872ae4599a45a3ed899f4a2dd5fe4898ed9a5fe18893c",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03117-projetor-cinema-27ed220587ce.md"
+    ]
+   }
+  },
+  "mpm03118-laser-corte-v1.js@aa84728d214854dc2ef0b2d33be897a60a8abbdff2eab4d04e8521e310c75778": {
+   "bundle_sha256": "6e5f9fff5c9de3ba61793616c48f062985a0430f3fe884d365a289b99dbe63e7",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03118-laser-corte-20a0077c4550.md": "20a0077c4550811d2c852fae975dcce39a9bb3962454b79650245540e182d8cc"
+   },
+   "topic_terms": [
+    "laser em corte",
+    "laser a gás",
+    "cavidade óptica",
+    "emissão estimulada",
+    "espelho de saída",
+    "bombeamento do laser"
+   ],
+   "descriptor": {
+    "slug": "lente-aberta",
+    "status": "READY",
+    "namespace": "MPM03118LaserCorteV1",
+    "actor_namespace": "K.MPCozyEspecialistaOpticaV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.425,
+     0,
+     1.12
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.625,
+        0,
+        -1.1200000047683716
+       ],
+       "max": [
+        2.625,
+        0.25749999949336055,
+        1.1200000047683716
+       ]
+      }
+     },
+     {
+      "id": "bercos",
+      "keys": [
+       "partes",
+       "bercos"
+      ],
+      "bounds": {
+       "min": [
+        -1.739999993443489,
+        0.19630376510654501,
+        -0.7817615246243577
+       ],
+       "max": [
+        1.029999993443489,
+        2.402019069492817,
+        0.6460000038146972
+       ]
+      }
+     },
+     {
+      "id": "tubo",
+      "keys": [
+       "partes",
+       "tubo"
+      ],
+      "bounds": {
+       "min": [
+        -1.9068467869609593,
+        1.3490000227093697,
+        -0.40980871915817274
+       ],
+       "max": [
+        1.1468467869609598,
+        2.370999977886677,
+        0.12850000001490117
+       ]
+      }
+     },
+     {
+      "id": "eletrodos",
+      "keys": [
+       "partes",
+       "eletrodos"
+      ],
+      "bounds": {
+       "min": [
+        -1.2100000017881394,
+        0.6864159110188484,
+        -0.6801036596298218
+       ],
+       "max": [
+        0.7116479277610779,
+        2.846880436241627,
+        0.33300000011920927
+       ]
+      }
+     },
+     {
+      "id": "meio_ativo",
+      "keys": [
+       "partes",
+       "meio_ativo"
+      ],
+      "bounds": {
+       "min": [
+        -1.7490346670150756,
+        1.6159999975562096,
+        -0.14400000274181365
+       ],
+       "max": [
+        0.9690346670150755,
+        2.104000003039837,
+        0.35007802724838255
+       ]
+      }
+     },
+     {
+      "id": "espelho_refletor",
+      "keys": [
+       "partes",
+       "espelho_refletor"
+      ],
+      "bounds": {
+       "min": [
+        -2.135222506225109,
+        1.4348230849057435,
+        -0.2899999856948853
+       ],
+       "max": [
+        -1.8449570607841015,
+        2.4550000000000005,
+        0.48999998569488523
+       ]
+      }
+     },
+     {
+      "id": "espelho_saida",
+      "keys": [
+       "partes",
+       "espelho_saida"
+      ],
+      "bounds": {
+       "min": [
+        1.124777493774891,
+        1.4348230849057435,
+        -0.2919999897480011
+       ],
+       "max": [
+        1.447331540107727,
+        2.4550000000000005,
+        0.4919999897480011
+       ]
+      }
+     },
+     {
+      "id": "fonte",
+      "keys": [
+       "partes",
+       "fonte"
+      ],
+      "bounds": {
+       "min": [
+        -1.5800000190734864,
+        0.24500001460313792,
+        -0.8699999856948852
+       ],
+       "max": [
+        -0.11999998092651365,
+        0.7810000014305114,
+        0.0015000007301569085
+       ]
+      }
+     },
+     {
+      "id": "anteparo",
+      "keys": [
+       "partes",
+       "anteparo"
+      ],
+      "bounds": {
+       "min": [
+        2.1465455175489185,
+        0.24000000029802326,
+        -0.2549999916553497
+       ],
+       "max": [
+        2.366815001666546,
+        2.345000014603138,
+        0.5749999916553498
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.3010940527915955,
+        0.2314999991357326,
+        0.530000002682209
+       ],
+       "max": [
+        1.8189059472084046,
+        0.9928999951481818,
+        0.9025000001862645
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "bercos",
+     "eletrodos",
+     "meio_ativo",
+     "espelho_refletor",
+     "espelho_saida",
+     "fonte",
+     "anteparo",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "bercos",
+     "tubo",
+     "eletrodos",
+     "meio_ativo",
+     "espelho_refletor",
+     "espelho_saida",
+     "fonte",
+     "anteparo",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03118-laser-corte-v1.js@aa84728d214854dc2ef0b2d33be897a60a8abbdff2eab4d04e8521e310c75778",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03118-laser-corte-20a0077c4550.md"
+    ]
+   }
+  },
+  "mpm03119-binoculo-prismas-v1.js@fded25df2dfaaa11dc53e7209e748d0456b9bf475e970853e5a3b1dc74747567": {
+   "bundle_sha256": "63597eecfa6bc91367433e96aa048d605149d23ddb371778c07bb13a7d9ae03a",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03119-binoculo-prismas-0cf95579f4d0.md": "0cf95579f4d021679cf5227d0bc668b37a14b0fbb689549adae0649b575830bb"
+   },
+   "topic_terms": [
+    "binóculo",
+    "prismas Porro",
+    "óptica do binóculo",
+    "foco binocular",
+    "inversão da imagem"
+   ],
+   "descriptor": {
+    "slug": "lente-aberta",
+    "status": "READY",
+    "namespace": "MPM03119BinoculoPrismasV1",
+    "actor_namespace": "K.MPCozyEspecialistaOpticaV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.34,
+     0,
+     1.289
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.5399999618530273,
+        0,
+        -1.2709999513626098
+       ],
+       "max": [
+        2.5399999618530273,
+        0.25450000102818016,
+        1.2889999914169312
+       ]
+      }
+     },
+     {
+      "id": "tubos",
+      "keys": [
+       "partes",
+       "tubos"
+      ],
+      "bounds": {
+       "min": [
+        -1.8868467869609595,
+        0.24000000029802315,
+        -1.2889999914169312
+       ],
+       "max": [
+        0.7868467869609596,
+        2.543348286449909,
+        1.2470000314712526
+       ]
+      }
+     },
+     {
+      "id": "objetivas",
+      "keys": [
+       "partes",
+       "objetivas"
+      ],
+      "bounds": {
+       "min": [
+        -2.11406896777153,
+        1.0530903199315071,
+        -1.211999969482422
+       ],
+       "max": [
+        -1.6160211099147797,
+        2.466909680664539,
+        1.1700000095367433
+       ]
+      }
+     },
+     {
+      "id": "prisma_entrada",
+      "keys": [
+       "partes",
+       "prisma_entrada"
+      ],
+      "bounds": {
+       "min": [
+        -1.3056050024181605,
+        1.2500000016391277,
+        0.3590000200271607
+       ],
+       "max": [
+        -0.28439499758183956,
+        2.334432007521391,
+        0.9350000205636025
+       ]
+      }
+     },
+     {
+      "id": "prisma_saida",
+      "keys": [
+       "partes",
+       "prisma_saida"
+      ],
+      "bounds": {
+       "min": [
+        -0.09022203365775389,
+        1.3700000169873237,
+        -0.08099997282028187
+       ],
+       "max": [
+        0.9603162781824804,
+        2.2755288556838886,
+        1.053000020235777
+       ]
+      }
+     },
+     {
+      "id": "oculares",
+      "keys": [
+       "partes",
+       "oculares"
+      ],
+      "bounds": {
+       "min": [
+        0.9882948809802529,
+        1.5485810580849646,
+        -1.0049999821186066
+       ],
+       "max": [
+        1.7639000007301568,
+        2.471418942511082,
+        0.8330000221729279
+       ]
+      }
+     },
+     {
+      "id": "foco",
+      "keys": [
+       "partes",
+       "foco"
+      ],
+      "bounds": {
+       "min": [
+        -0.20999999999999988,
+        2.1189999967813495,
+        -0.6809999799728391
+       ],
+       "max": [
+        0.86946558624506,
+        2.9736309510230754,
+        0.5190000200271606
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.6219999945163728,
+        0.2314999991357326,
+        0.6590000227093697
+       ],
+       "max": [
+        2.0980000054836276,
+        0.9808999952673911,
+        1.0315000202134252
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "tubos",
+     "prisma_entrada",
+     "prisma_saida",
+     "oculares",
+     "foco",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "tubos",
+     "objetivas",
+     "prisma_entrada",
+     "prisma_saida",
+     "oculares",
+     "foco",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03119-binoculo-prismas-v1.js@fded25df2dfaaa11dc53e7209e748d0456b9bf475e970853e5a3b1dc74747567",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03119-binoculo-prismas-0cf95579f4d0.md"
+    ]
+   }
+  },
+  "mpm03120-espectroscopio-v1.js@28cb213a9eb5d247803b7f6526bfad1d2ded88067acc1dba21597f4434fa1472": {
+   "bundle_sha256": "11c8d99351e30e2b6aea9b6cfe1c77ac5c7198b0c1b7493f9d41c40b7efa54dc",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03120-espectroscopio-9381484308e7.md": "9381484308e7de901c670932a3dbe4083157a828a8f65614df4f485ed9747744"
+   },
+   "topic_terms": [
+    "espectroscópio",
+    "dispersão da luz",
+    "espectro visível",
+    "fenda óptica",
+    "decomposição da luz"
+   ],
+   "descriptor": {
+    "slug": "lente-aberta",
+    "status": "READY",
+    "namespace": "MPM03120EspectroscopioV1",
+    "actor_namespace": "K.MPCozyEspecialistaOpticaV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.35,
+     0,
+     1.23
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.549999952316284,
+        0,
+        -1.2300000190734863
+       ],
+       "max": [
+        2.549999952316284,
+        0.4515000010281801,
+        1.2300000190734863
+       ]
+      }
+     },
+     {
+      "id": "entrada",
+      "keys": [
+       "partes",
+       "entrada"
+      ],
+      "bounds": {
+       "min": [
+        -2.3435000020265577,
+        0.2700000002980232,
+        -0.06999523878097547
+       ],
+       "max": [
+        -1.5281532130390405,
+        2.0509999945759776,
+        0.6549999868869781
+       ]
+      }
+     },
+     {
+      "id": "fenda",
+      "keys": [
+       "partes",
+       "fenda"
+      ],
+      "bounds": {
+       "min": [
+        -1.4650000035762787,
+        0.39250000089406967,
+        -0.355
+       ],
+       "max": [
+        -1.0349999964237213,
+        2.376419763490177,
+        0.7825000004470348
+       ]
+      }
+     },
+     {
+      "id": "colimador",
+      "keys": [
+       "partes",
+       "colimador"
+      ],
+      "bounds": {
+       "min": [
+        -0.9011650965309144,
+        0.39250000089406967,
+        -0.355
+       ],
+       "max": [
+        -0.3584550299978255,
+        2.0508356645703314,
+        0.7939999854564667
+       ]
+      }
+     },
+     {
+      "id": "prisma",
+      "keys": [
+       "partes",
+       "prisma"
+      ],
+      "bounds": {
+       "min": [
+        -0.13583157403339136,
+        1.2115075932296053,
+        -0.1872510852664709
+       ],
+       "max": [
+        0.9367029907772565,
+        2.4944320075213913,
+        0.8589999991655349
+       ]
+      }
+     },
+     {
+      "id": "mesa",
+      "keys": [
+       "partes",
+       "mesa"
+      ],
+      "bounds": {
+       "min": [
+        -0.1439999878406525,
+        0.39250000089406967,
+        -0.355
+       ],
+       "max": [
+        0.8439999878406524,
+        1.2525000010281802,
+        0.7703981983661652
+       ]
+      }
+     },
+     {
+      "id": "escala",
+      "keys": [
+       "partes",
+       "escala"
+      ],
+      "bounds": {
+       "min": [
+        1.640835061994781,
+        0.2347211987997998,
+        0.05500000238418579
+       ],
+       "max": [
+        2.2791649380052195,
+        2.8479326824012925,
+        1.031500000730157
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.0760000026226044,
+        0.2314999991357326,
+        0.6800000026822091
+       ],
+       "max": [
+        1.5439999973773957,
+        0.926499995291233,
+        1.0525000001862646
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "entrada",
+     "fenda",
+     "colimador",
+     "prisma",
+     "escala",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "entrada",
+     "fenda",
+     "colimador",
+     "prisma",
+     "mesa",
+     "escala",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03120-espectroscopio-v1.js@28cb213a9eb5d247803b7f6526bfad1d2ded88067acc1dba21597f4434fa1472",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03120-espectroscopio-9381484308e7.md"
+    ]
+   }
+  },
+  "mpm03121-ombro-corte-v1.js@b4fcbea1be7da68cc6f4701cabc9be8c2fec33763047f5e9d0ff8bb3dcd5d712": {
+   "bundle_sha256": "d8f053ae00220ad2df50048f7d38e54aa2fc428e15c77e533898489f94b1289a",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03121-ombro-corte-8175251c3e74.md": "8175251c3e74b28cf565bdeb4b3a8ccfcbd2811e53c5858286720a732351bf6d"
+   },
+   "topic_terms": [
+    "ombro",
+    "manguito rotador",
+    "escápula",
+    "elevação lateral",
+    "articulação glenoumeral"
+   ],
+   "descriptor": {
+    "slug": "biomecanica-em-foco",
+    "status": "READY",
+    "namespace": "MPM03121OmbroCorteV1",
+    "actor_namespace": "K.MPCozyPesquisadoraBiomecanicaV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     2.84,
+     0,
+     1.115
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.0399999618530273,
+        0,
+        -1.1150000095367432
+       ],
+       "max": [
+        2.0399999618530273,
+        1.5049999979138373,
+        1.1150000095367432
+       ]
+      }
+     },
+     {
+      "id": "escapula",
+      "keys": [
+       "partes",
+       "escapula"
+      ],
+      "bounds": {
+       "min": [
+        -1.8775776433944702,
+        1.3425735762715343,
+        -0.443709466457367
+       ],
+       "max": [
+        0.19145738005638122,
+        3.1482914021611217,
+        0.6161307954788208
+       ]
+      }
+     },
+     {
+      "id": "clavicula",
+      "keys": [
+       "partes",
+       "clavicula"
+      ],
+      "bounds": {
+       "min": [
+        -1.9484048116207122,
+        2.9017743119597434,
+        -0.2193177157640457
+       ],
+       "max": [
+        -0.3681292676925658,
+        3.328633169233799,
+        0.32409248113632205
+       ]
+      }
+     },
+     {
+      "id": "glenoide",
+      "keys": [
+       "partes",
+       "glenoide"
+      ],
+      "bounds": {
+       "min": [
+        -0.6327971208095551,
+        2.0799311378598215,
+        -0.09699999022483824
+       ],
+       "max": [
+        -0.34720287919044496,
+        2.7800688627362256,
+        0.5234353506565094
+       ]
+      }
+     },
+     {
+      "id": "umero",
+      "keys": [
+       "partes",
+       "umero"
+      ],
+      "bounds": {
+       "min": [
+        -0.5276366579532623,
+        0.5860000002980235,
+        -0.19700000047683716
+       ],
+       "max": [
+        0.1958730821609497,
+        2.7640000002980236,
+        0.3963342866897583
+       ]
+      }
+     },
+     {
+      "id": "manguito",
+      "keys": [
+       "partes",
+       "manguito"
+      ],
+      "bounds": {
+       "min": [
+        -1.6915258993525608,
+        1.767186676905907,
+        -0.13725633561554945
+       ],
+       "max": [
+        0.10564637329977095,
+        2.767707440077467,
+        0.5709095949196965
+       ]
+      }
+     },
+     {
+      "id": "deltoide",
+      "keys": [
+       "partes",
+       "deltoide"
+      ],
+      "bounds": {
+       "min": [
+        -0.18006725834296752,
+        1.2820825271496323,
+        -0.313485259979282
+       ],
+       "max": [
+        0.6402488079076312,
+        3.0093305504499606,
+        0.41159493899490757
+       ]
+      }
+     },
+     {
+      "id": "bursa",
+      "keys": [
+       "partes",
+       "bursa"
+      ],
+      "bounds": {
+       "min": [
+        -0.3946827054023742,
+        2.7170000002980235,
+        -0.03112597107887269
+       ],
+       "max": [
+        0.29468270540237423,
+        2.8630000002980234,
+        0.47112597107887266
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.3567608845233918,
+        0.23149999913573271,
+        0.490000002682209
+       ],
+       "max": [
+        1.8832391154766084,
+        1.0973000100255013,
+        0.8625000001862645
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "clavicula",
+     "umero",
+     "manguito",
+     "deltoide",
+     "bursa",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "escapula",
+     "clavicula",
+     "umero",
+     "manguito",
+     "deltoide",
+     "bursa",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03121-ombro-corte-v1.js@b4fcbea1be7da68cc6f4701cabc9be8c2fec33763047f5e9d0ff8bb3dcd5d712",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03121-ombro-corte-8175251c3e74.md"
+    ]
+   }
+  },
+  "mpm03122-mao-tendoes-flexores-v1.js@c0b675df9e0240b25a6a61debb9e0929ba2a268da36dd201d30fcf2f38493273": {
+   "bundle_sha256": "4c6a6d8c4ab4b190523381565d29f5301764156e6c8d8bcab702849230358abc",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03122-mao-tendoes-flexores-35c49f04d60d.md": "35c49f04d60ddc6db43b2d90ea35ea3f4a6c87cfb4f765ee92d1acf3a09d64af"
+   },
+   "topic_terms": [
+    "tendões flexores",
+    "mão",
+    "polias digitais",
+    "flexão dos dedos",
+    "túnel do carpo"
+   ],
+   "descriptor": {
+    "slug": "biomecanica-em-foco",
+    "status": "READY",
+    "namespace": "MPM03122MaoTendoesFlexoresV1",
+    "actor_namespace": "K.MPCozyPesquisadoraBiomecanicaV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     2.55,
+     0,
+     1.036
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -1.75,
+        0,
+        -1.0362261832619017
+       ],
+       "max": [
+        1.75,
+        1.0951107541991016,
+        1.0137737690543824
+       ]
+      }
+     },
+     {
+      "id": "punho",
+      "keys": [
+       "partes",
+       "punho"
+      ],
+      "bounds": {
+       "min": [
+        -0.6874673366546631,
+        0.43673917680978774,
+        -0.2626013458633728
+       ],
+       "max": [
+        0.44802500486373903,
+        1.3430000002980231,
+        0.31311091772076416
+       ]
+      }
+     },
+     {
+      "id": "palma",
+      "keys": [
+       "partes",
+       "palma"
+      ],
+      "bounds": {
+       "min": [
+        -1.004376865582651,
+        0.9604446978793159,
+        -0.20689056923630905
+       ],
+       "max": [
+        0.8514154553413391,
+        2.2208843234181406,
+        0.23480002007242967
+       ]
+      }
+     },
+     {
+      "id": "falanges",
+      "keys": [
+       "partes",
+       "falanges"
+      ],
+      "bounds": {
+       "min": [
+        -0.7177862602439905,
+        1.9095565297600068,
+        -0.0934600654316502
+       ],
+       "max": [
+        0.9139848336665558,
+        3.022997428387816,
+        0.9345703357815376
+       ]
+      }
+     },
+     {
+      "id": "articulacoes",
+      "keys": [
+       "partes",
+       "articulacoes"
+      ],
+      "bounds": {
+       "min": [
+        -1.4576690455009373,
+        1.4600000002980231,
+        -0.09738199024203492
+       ],
+       "max": [
+        0.9102009478750585,
+        2.948814882432082,
+        0.7768473476656508
+       ]
+      }
+     },
+     {
+      "id": "tendoes",
+      "keys": [
+       "partes",
+       "tendoes"
+      ],
+      "bounds": {
+       "min": [
+        -1.5347749247357403,
+        0.747890889942646,
+        0.0703043648382381
+       ],
+       "max": [
+        0.8855172620444188,
+        2.835984663117514,
+        1.0362261832619017
+       ]
+      }
+     },
+     {
+      "id": "polias",
+      "keys": [
+       "partes",
+       "polias"
+      ],
+      "bounds": {
+       "min": [
+        -1.6027446577439792,
+        1.517337968981062,
+        -0.1345287305250578
+       ],
+       "max": [
+        0.9865924148857481,
+        3.0781807036698767,
+        0.8193315075482711
+       ]
+      }
+     },
+     {
+      "id": "polegar",
+      "keys": [
+       "partes",
+       "polegar"
+      ],
+      "bounds": {
+       "min": [
+        -1.5707798167095948,
+        0.9465806487202644,
+        -0.09820529827120972
+       ],
+       "max": [
+        -0.45299097895622253,
+        2.1221366063789633,
+        0.6104517947745269
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.028999999165535,
+        0.2314999991357326,
+        0.35877379557844924
+       ],
+       "max": [
+        1.471000000834465,
+        1.01220000654459,
+        0.7312737930825047
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "punho",
+     "falanges",
+     "tendoes",
+     "polias",
+     "polegar",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "punho",
+     "palma",
+     "falanges",
+     "tendoes",
+     "polias",
+     "polegar",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03122-mao-tendoes-flexores-v1.js@c0b675df9e0240b25a6a61debb9e0929ba2a268da36dd201d30fcf2f38493273",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03122-mao-tendoes-flexores-35c49f04d60d.md"
+    ]
+   }
+  },
+  "mpm03123-pe-tornozelo-v1.js@60a13f284431c986a0d29578d6394c7668f77b6b993cea33c4274026a08c86f3": {
+   "bundle_sha256": "a4a1e805873d0c785608d03a1b83f37a69744de91146afd953f70d21b9d05cf9",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03123-pe-tornozelo-ca6dac38fcfe.md": "ca6dac38fcfe911ea6d050752ea44e57e1518b3eb8d9f666cf9c4a33ff8c0e03"
+   },
+   "topic_terms": [
+    "pé humano",
+    "arco plantar",
+    "fáscia plantar",
+    "tendão de Aquiles",
+    "amortecimento da passada"
+   ],
+   "descriptor": {
+    "slug": "biomecanica-em-foco",
+    "status": "READY",
+    "namespace": "MPM03123PeTornozeloV1",
+    "actor_namespace": "K.MPCozyPesquisadoraBiomecanicaV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.035,
+     0,
+     1.11
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.234999895095825,
+        0,
+        -1.1100000143051147
+       ],
+       "max": [
+        2.234999895095825,
+        0.3279999999627471,
+        1.1100000143051147
+       ]
+      }
+     },
+     {
+      "id": "tornozelo",
+      "keys": [
+       "partes",
+       "tornozelo"
+      ],
+      "bounds": {
+       "min": [
+        -0.9606497993466643,
+        1.4444465834526643,
+        -0.44899999260902407
+       ],
+       "max": [
+        -0.09194783384672311,
+        3.448048871383098,
+        0.3508122393488884
+       ]
+      }
+     },
+     {
+      "id": "calcaneo",
+      "keys": [
+       "partes",
+       "calcaneo"
+      ],
+      "bounds": {
+       "min": [
+        -1.4474645280838012,
+        0.42981636436093895,
+        -0.3297584867477417
+       ],
+       "max": [
+        -0.44895065069198603,
+        1.1312925210725173,
+        0.3337585115432739
+       ]
+      }
+     },
+     {
+      "id": "arco",
+      "keys": [
+       "partes",
+       "arco"
+      ],
+      "bounds": {
+       "min": [
+        -0.7661629863881865,
+        0.428702698333587,
+        -0.4083906626701355
+       ],
+       "max": [
+        1.4529133499652722,
+        1.4914930475877624,
+        0.49239242911338804
+       ]
+      }
+     },
+     {
+      "id": "dedos",
+      "keys": [
+       "partes",
+       "dedos"
+      ],
+      "bounds": {
+       "min": [
+        0.8868387277179394,
+        0.38668407159256163,
+        -0.46056800669431686
+       ],
+       "max": [
+        1.951219563474875,
+        0.7171820043072041,
+        0.46456800669431686
+       ]
+      }
+     },
+     {
+      "id": "fascia",
+      "keys": [
+       "partes",
+       "fascia"
+      ],
+      "bounds": {
+       "min": [
+        -1.1565197732793249,
+        0.37335176049438945,
+        -0.40867308304795436
+       ],
+       "max": [
+        1.5083954282442993,
+        0.5570069032012142,
+        0.4025720224083032
+       ]
+      }
+     },
+     {
+      "id": "aquiles",
+      "keys": [
+       "partes",
+       "aquiles"
+      ],
+      "bounds": {
+       "min": [
+        -1.4373783126729849,
+        0.8823296298992875,
+        0.04368776698107868
+       ],
+       "max": [
+        -0.9735000346661403,
+        2.4010308079328855,
+        0.3284506353073058
+       ]
+      }
+     },
+     {
+      "id": "panturrilha",
+      "keys": [
+       "partes",
+       "panturrilha"
+      ],
+      "bounds": {
+       "min": [
+        -1.3481281515853856,
+        1.9622039822308635,
+        -0.3040000116825104
+       ],
+       "max": [
+        -0.7796067834277292,
+        3.335234821429275,
+        0.34399999022483824
+       ]
+      }
+     },
+     {
+      "id": "coxim",
+      "keys": [
+       "partes",
+       "coxim"
+      ],
+      "bounds": {
+       "min": [
+        -1.4714977083206178,
+        0.298979192510067,
+        -0.3343287242650986
+       ],
+       "max": [
+        1.5218802049160003,
+        0.505159197269455,
+        0.4683287242650986
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.418000001311302,
+        0.2314999991357326,
+        0.5600000026822091
+       ],
+       "max": [
+        1.9019999986886977,
+        1.4352999952435492,
+        0.9325000001862646
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "tornozelo",
+     "calcaneo",
+     "arco",
+     "fascia",
+     "aquiles",
+     "panturrilha",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "tornozelo",
+     "calcaneo",
+     "arco",
+     "fascia",
+     "aquiles",
+     "panturrilha",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03123-pe-tornozelo-v1.js@60a13f284431c986a0d29578d6394c7668f77b6b993cea33c4274026a08c86f3",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03123-pe-tornozelo-ca6dac38fcfe.md"
+    ]
+   }
+  },
+  "mpm03124-cotovelo-biceps-v1.js@d3ee75de431ae426f62a09130f4414850130c821056bfe0c8037ad3da57b332a": {
+   "bundle_sha256": "1a39aa866def27b456ebfadbada17de782ee60ce796e7d2d047ec215c210fb34",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03124-cotovelo-biceps-23d5e13b1cf2.md": "23d5e13b1cf2382282c158fc96306b93e37cb61f47de46d1df01049aa83a8d92"
+   },
+   "topic_terms": [
+    "cotovelo",
+    "bíceps braquial",
+    "alavanca do antebraço",
+    "flexão do cotovelo",
+    "tendão distal",
+    "força muscular"
+   ],
+   "descriptor": {
+    "slug": "biomecanica-em-foco",
+    "status": "READY",
+    "namespace": "MPM03124CotoveloBicepsV1",
+    "actor_namespace": "K.MPCozyPesquisadoraBiomecanicaV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.13,
+     0,
+     1.085
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.3299999237060547,
+        0,
+        -1.0850000381469727
+       ],
+       "max": [
+        2.3299999237060547,
+        2.746454837655099,
+        1.0850000381469727
+       ]
+      }
+     },
+     {
+      "id": "umero",
+      "keys": [
+       "partes",
+       "umero"
+      ],
+      "bounds": {
+       "min": [
+        -1.4972739219665527,
+        1.007186293900013,
+        -0.3052891492843628
+       ],
+       "max": [
+        -0.6514483094215393,
+        3.3840000002980233,
+        0.2591637372970581
+       ]
+      }
+     },
+     {
+      "id": "articulacao",
+      "keys": [
+       "partes",
+       "articulacao"
+      ],
+      "bounds": {
+       "min": [
+        -1.4069839715957642,
+        0.806367338001728,
+        -0.2067723559141159
+       ],
+       "max": [
+        -0.622509414434433,
+        3.2906517985463144,
+        0.40665270560979844
+       ]
+      }
+     },
+     {
+      "id": "ulna",
+      "keys": [
+       "partes",
+       "ulna"
+      ],
+      "bounds": {
+       "min": [
+        -1.227653919049573,
+        0.6159519386527559,
+        -0.2599830937385559
+       ],
+       "max": [
+        1.039074481091863,
+        1.1438407092222813,
+        0.12873463958501816
+       ]
+      }
+     },
+     {
+      "id": "radio",
+      "keys": [
+       "partes",
+       "radio"
+      ],
+      "bounds": {
+       "min": [
+        -0.8073676638690331,
+        0.8829673723582502,
+        -0.014317424297332765
+       ],
+       "max": [
+        1.1421148555866814,
+        1.3181536102756253,
+        0.4261342209577561
+       ]
+      }
+     },
+     {
+      "id": "biceps",
+      "keys": [
+       "partes",
+       "biceps"
+      ],
+      "bounds": {
+       "min": [
+        -1.2198385270595318,
+        1.6395484312960242,
+        0.10788751165350086
+       ],
+       "max": [
+        -0.17504631854911235,
+        3.3641222544290423,
+        0.6704470786623855
+       ]
+      }
+     },
+     {
+      "id": "tendao",
+      "keys": [
+       "partes",
+       "tendao"
+      ],
+      "bounds": {
+       "min": [
+        -0.6031440525684378,
+        1.1493824791487046,
+        0.24703396707380237
+       ],
+       "max": [
+        -0.2518518385836314,
+        1.8148379445686247,
+        0.5814941705056383
+       ]
+      }
+     },
+     {
+      "id": "mao",
+      "keys": [
+       "partes",
+       "mao"
+      ],
+      "bounds": {
+       "min": [
+        0.9563894738514471,
+        0.822834367594091,
+        0.0400000035762787
+       ],
+       "max": [
+        1.5704130971482733,
+        1.2934076874971465,
+        0.41636769330501555
+       ]
+      }
+     },
+     {
+      "id": "peso",
+      "keys": [
+       "partes",
+       "peso"
+      ],
+      "bounds": {
+       "min": [
+        1.0759343200856217,
+        0.766800351138215,
+        -0.4949999993294477
+       ],
+       "max": [
+        1.6999967774433684,
+        1.3908628084959616,
+        0.6949999993294477
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.9913229250907898,
+        0.2314999991357326,
+        0.530000002682209
+       ],
+       "max": [
+        -1.4886770749092102,
+        0.9751999989151954,
+        0.9025000001862645
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "umero",
+     "articulacao",
+     "ulna",
+     "biceps",
+     "peso",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "umero",
+     "articulacao",
+     "ulna",
+     "radio",
+     "biceps",
+     "tendao",
+     "mao",
+     "peso",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03124-cotovelo-biceps-v1.js@d3ee75de431ae426f62a09130f4414850130c821056bfe0c8037ad3da57b332a",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03124-cotovelo-biceps-23d5e13b1cf2.md"
+    ]
+   }
+  },
+  "mpm03125-impressora-3d-v1.js@cbed0d23c04ba1ecaa76790316c5ed5c104677bbfe5cd1477e2af6293041eda9": {
+   "bundle_sha256": "a8c2c9d6c54586d86afb088d12dad7e173f637e3825d8786578a044750041bb7",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03125-impressora-3d-c209b85872cd.md": "c209b85872cd2cb1520b52dcaa6e49781d99ce7f5aea29bba4413f00069bc9fd"
+   },
+   "topic_terms": [
+    "impressora 3d",
+    "impressão FDM",
+    "extrusão de filamento",
+    "camadas de impressão",
+    "eixos cartesianos"
+   ],
+   "descriptor": {
+    "slug": "fabrica-aberta",
+    "status": "READY",
+    "namespace": "MPM03125Impressora3DV1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.06,
+     0,
+     1.29
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.259999990463257,
+        0,
+        -1.2899999618530273
+       ],
+       "max": [
+        2.259999990463257,
+        0.25749999949336055,
+        1.2899999618530273
+       ]
+      }
+     },
+     {
+      "id": "estrutura",
+      "keys": [
+       "partes",
+       "estrutura"
+      ],
+      "bounds": {
+       "min": [
+        -1.9049999713897705,
+        0.2699999988079071,
+        -1.0250000023841859
+       ],
+       "max": [
+        1.9049999713897705,
+        3.1249999991059303,
+        0.8450000023841858
+       ]
+      }
+     },
+     {
+      "id": "bobina",
+      "keys": [
+       "partes",
+       "bobina"
+      ],
+      "bounds": {
+       "min": [
+        -1.4756000125408173,
+        1.649206656885117,
+        -0.55
+       ],
+       "max": [
+        0.2207954547067778,
+        2.992423979341984,
+        0.45684183838543235
+       ]
+      }
+     },
+     {
+      "id": "eixo_vertical",
+      "keys": [
+       "partes",
+       "eixo_vertical"
+      ],
+      "bounds": {
+       "min": [
+        -1.539973759616557,
+        0.44499999821186065,
+        -0.49499999582767484
+       ],
+       "max": [
+        1.5394617726918545,
+        2.9110000026226044,
+        -0.2050000041723251
+       ]
+      }
+     },
+     {
+      "id": "carro",
+      "keys": [
+       "partes",
+       "carro"
+      ],
+      "bounds": {
+       "min": [
+        -1.589999997317791,
+        1.2589999931454656,
+        -0.45000000596046447
+       ],
+       "max": [
+        1.589999997317791,
+        1.6190000074505804,
+        0.011500000730156928
+       ]
+      }
+     },
+     {
+      "id": "extrusora",
+      "keys": [
+       "partes",
+       "extrusora"
+      ],
+      "bounds": {
+       "min": [
+        -0.5796041843193587,
+        1.0660000014901159,
+        -0.026000001788139354
+       ],
+       "max": [
+        -0.1501041906970556,
+        1.7670000005066393,
+        0.4090000035762787
+       ]
+      }
+     },
+     {
+      "id": "mesa",
+      "keys": [
+       "partes",
+       "mesa"
+      ],
+      "bounds": {
+       "min": [
+        -1.284999966621399,
+        0.4150000005960462,
+        -1.0551573966122523
+       ],
+       "max": [
+        1.284999966621399,
+        0.7325000010281801,
+        1.08
+       ]
+      }
+     },
+     {
+      "id": "camadas",
+      "keys": [
+       "partes",
+       "camadas"
+      ],
+      "bounds": {
+       "min": [
+        -0.575765451231014,
+        0.6721230271130763,
+        -0.7591897893757591
+       ],
+       "max": [
+        0.5898250178232759,
+        1.073426078924323,
+        0.4051063964822008
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.3219999945163727,
+        0.2314999991357326,
+        0.670000002682209
+       ],
+       "max": [
+        1.7980000054836274,
+        1.0108999952673912,
+        1.0425000001862645
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "estrutura",
+     "bobina",
+     "eixo_vertical",
+     "extrusora",
+     "mesa",
+     "camadas",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "estrutura",
+     "bobina",
+     "eixo_vertical",
+     "carro",
+     "extrusora",
+     "mesa",
+     "camadas",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03125-impressora-3d-v1.js@cbed0d23c04ba1ecaa76790316c5ed5c104677bbfe5cd1477e2af6293041eda9",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03125-impressora-3d-c209b85872cd.md"
+    ]
+   }
+  },
+  "mpm03126-corte-laser-cnc-v1.js@3e5a3bf146e1f4f88a16bd08c6629f7d295235a75596c6194fcd26ddef811ae7": {
+   "bundle_sha256": "ff25d53bb77069aa77b9b43cd8c361fb5e1da993c0efbe56e8536118df3fda36",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03126-corte-laser-cnc-102636b84779.md": "102636b84779f53d4ba937fff5dd31e350846f2e026c3d6f3e279977daf0f8d4"
+   },
+   "topic_terms": [
+    "corte a laser CNC",
+    "corte de chapa",
+    "foco do laser",
+    "cabeçote de corte",
+    "mesa de aletas",
+    "kerf"
+   ],
+   "descriptor": {
+    "slug": "fabrica-aberta",
+    "status": "READY",
+    "namespace": "MPM03126CorteLaserCncV1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.405,
+     0,
+     1.37
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.6050000190734863,
+        0,
+        -1.3700000047683716
+       ],
+       "max": [
+        2.6050000190734863,
+        0.25749999949336055,
+        1.3700000047683716
+       ]
+      }
+     },
+     {
+      "id": "grelha",
+      "keys": [
+       "partes",
+       "grelha"
+      ],
+      "bounds": {
+       "min": [
+        -2.4250000020861626,
+        0.24500001221895218,
+        -1.1450000029802323
+       ],
+       "max": [
+        2.4250000020861626,
+        0.9115000010281802,
+        1.1450000029802323
+       ]
+      }
+     },
+     {
+      "id": "chapa",
+      "keys": [
+       "partes",
+       "chapa"
+      ],
+      "bounds": {
+       "min": [
+        -1.809999942779541,
+        0.8870000002980232,
+        -0.8799999952316284
+       ],
+       "max": [
+        1.940000057220459,
+        0.9609788291291397,
+        0.8700000047683716
+       ]
+      }
+     },
+     {
+      "id": "portal",
+      "keys": [
+       "partes",
+       "portal"
+      ],
+      "bounds": {
+       "min": [
+        -2.395000006556511,
+        0.8500000038743019,
+        -1.1299999952316284
+       ],
+       "max": [
+        2.395000006556511,
+        2.3749999979138376,
+        1.1299999952316284
+       ]
+      }
+     },
+     {
+      "id": "carro",
+      "keys": [
+       "partes",
+       "carro"
+      ],
+      "bounds": {
+       "min": [
+        -2.135625123977661,
+        1.8250000008940699,
+        0.060259126501162164
+       ],
+       "max": [
+        0.04741364451423974,
+        2.711720466911793,
+        0.771545029016216
+       ]
+      }
+     },
+     {
+      "id": "cabecote",
+      "keys": [
+       "partes",
+       "cabecote"
+      ],
+      "bounds": {
+       "min": [
+        -0.5979077387138491,
+        1.1235548369072015,
+        0.1280450247097803
+       ],
+       "max": [
+        -0.1460156128765978,
+        1.9825548315427834,
+        0.5598638733197046
+       ]
+      }
+     },
+     {
+      "id": "gaveta",
+      "keys": [
+       "partes",
+       "gaveta"
+      ],
+      "bounds": {
+       "min": [
+        -1.8799999570846557,
+        0.37499999940395357,
+        -0.8849999737739563
+       ],
+       "max": [
+        1.4599999570846558,
+        0.581000003874302,
+        1.260000000745058
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.3800000053644181,
+        0.2314999991357325,
+        0.9200000026822088
+       ],
+       "max": [
+        1.859999994635582,
+        1.5131000027060508,
+        1.2925000001862643
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "chapa",
+     "portal",
+     "carro",
+     "cabecote",
+     "gaveta",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "chapa",
+     "portal",
+     "carro",
+     "cabecote",
+     "gaveta",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03126-corte-laser-cnc-v1.js@3e5a3bf146e1f4f88a16bd08c6629f7d295235a75596c6194fcd26ddef811ae7",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03126-corte-laser-cnc-102636b84779.md"
+    ]
+   }
+  },
+  "mpm03127-solda-mig-v1.js@20e21d3bb034f690cbf37db1231adc7b664b6d67abb97638d99b7c80ca091916": {
+   "bundle_sha256": "769896d80e146ebf3492233d531561766a1e54b7f882cfb559adbbe5d0896ba7",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03127-solda-mig-33409ec937f4.md": "33409ec937f479a8fc14a691589c8cf600feba5a548c2f56b6f288eea9acda83"
+   },
+   "topic_terms": [
+    "solda MIG",
+    "soldagem a arco",
+    "arame contínuo",
+    "gás de proteção",
+    "cordão de solda"
+   ],
+   "descriptor": {
+    "slug": "fabrica-aberta",
+    "status": "READY",
+    "namespace": "MPM03127SoldaMigV1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.27,
+     0,
+     1.29
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.4700000286102295,
+        0,
+        -1.2899999618530273
+       ],
+       "max": [
+        2.4700000286102295,
+        0.25749999949336055,
+        1.2899999618530273
+       ]
+      }
+     },
+     {
+      "id": "bobina",
+      "keys": [
+       "partes",
+       "bobina"
+      ],
+      "bounds": {
+       "min": [
+        -2.147170014381409,
+        0.23090738693088753,
+        -0.6099999994039536
+       ],
+       "max": [
+        -0.9928299856185914,
+        3.092961807549,
+        -0.028499999269843104
+       ]
+      }
+     },
+     {
+      "id": "alimentador",
+      "keys": [
+       "partes",
+       "alimentador"
+      ],
+      "bounds": {
+       "min": [
+        -1.9899999999999998,
+        1.2129758456349373,
+        -0.08500000357627868
+       ],
+       "max": [
+        -0.98,
+        1.827024154961109,
+        0.5135000007301569
+       ]
+      }
+     },
+     {
+      "id": "mangueira",
+      "keys": [
+       "partes",
+       "mangueira"
+      ],
+      "bounds": {
+       "min": [
+        -2.156625270843506,
+        1.4224454167485236,
+        -0.269731315361938
+       ],
+       "max": [
+        -0.5746303157071655,
+        2.4008932116627695,
+        0.5737103223800659
+       ]
+      }
+     },
+     {
+      "id": "tocha",
+      "keys": [
+       "partes",
+       "tocha"
+      ],
+      "bounds": {
+       "min": [
+        -0.7410765781443298,
+        1.106880222846267,
+        -0.282875075340271
+       ],
+       "max": [
+        0.2167644828349531,
+        2.3737884494258346,
+        0.13390633523464202
+       ]
+      }
+     },
+     {
+      "id": "arame",
+      "keys": [
+       "partes",
+       "arame"
+      ],
+      "bounds": {
+       "min": [
+        -0.01820270929824765,
+        0.9686478294089259,
+        -0.0480928068583686
+       ],
+       "max": [
+        0.07620270929824757,
+        1.2663521711871202,
+        0.07109280685836859
+       ]
+      }
+     },
+     {
+      "id": "chapas",
+      "keys": [
+       "partes",
+       "chapas"
+      ],
+      "bounds": {
+       "min": [
+        -0.9150000286102294,
+        0.25000000566244124,
+        -0.8600000190734863
+       ],
+       "max": [
+        2.2750000286102297,
+        1.3270000006705522,
+        0.6350000035762787
+       ]
+      }
+     },
+     {
+      "id": "cordao",
+      "keys": [
+       "partes",
+       "cordao"
+      ],
+      "bounds": {
+       "min": [
+        -0.7126449348686466,
+        0.8180000002980232,
+        -0.18317502580967476
+       ],
+       "max": [
+        0.001552138792629526,
+        0.9140000002980233,
+        -0.016824974190325234
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.878999992609024,
+        0.2314999991357326,
+        0.6900000026822091
+       ],
+       "max": [
+        -1.4010000073909759,
+        0.961999998986721,
+        1.0625000001862646
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "bobina",
+     "alimentador",
+     "mangueira",
+     "tocha",
+     "chapas",
+     "cordao",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "bobina",
+     "alimentador",
+     "mangueira",
+     "tocha",
+     "arame",
+     "chapas",
+     "cordao",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03127-solda-mig-v1.js@20e21d3bb034f690cbf37db1231adc7b664b6d67abb97638d99b7c80ca091916",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03127-solda-mig-33409ec937f4.md"
+    ]
+   }
+  },
+  "mpm03128-dobradeira-chapa-v1.js@262f3d934d099d9d6e742e342dad5d45b7b38de3662bd0df47d3bab65046eb9d": {
+   "bundle_sha256": "47b99f4a733cb49557fe5d8b74ede6847f731860c1e88a2137e41e98e5a03344",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03128-dobradeira-chapa-313b0d5ca9aa.md": "313b0d5ca9aa0614917490e54530d04891dbfa9edf1a033ff4e0c22172331a7f"
+   },
+   "topic_terms": [
+    "dobradeira de chapa",
+    "prensa dobradeira",
+    "punção",
+    "matriz em V",
+    "batente traseiro",
+    "dobra de metal"
+   ],
+   "descriptor": {
+    "slug": "fabrica-aberta",
+    "status": "READY",
+    "namespace": "MPM03128DobradeiraChapaV1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.09,
+     0,
+     1.37
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.2899999618530273,
+        0,
+        -1.3700000047683716
+       ],
+       "max": [
+        2.2899999618530273,
+        0.25749999949336055,
+        1.3700000047683716
+       ]
+      }
+     },
+     {
+      "id": "estrutura",
+      "keys": [
+       "partes",
+       "estrutura"
+      ],
+      "bounds": {
+       "min": [
+        -1.8749999958276748,
+        0.23823095640215636,
+        -1.175456748009053
+       ],
+       "max": [
+        1.8749999958276748,
+        3.129999997615814,
+        0.8149999833106994
+       ]
+      }
+     },
+     {
+      "id": "cilindros",
+      "keys": [
+       "partes",
+       "cilindros"
+      ],
+      "bounds": {
+       "min": [
+        -0.210999995470047,
+        2.3100000002980234,
+        -0.9794615697860718
+       ],
+       "max": [
+        1.7374619245529175,
+        3.226291418373585,
+        0.9594615697860718
+       ]
+      }
+     },
+     {
+      "id": "puncao",
+      "keys": [
+       "partes",
+       "puncao"
+      ],
+      "bounds": {
+       "min": [
+        -0.20000000298023224,
+        1.7100000384449958,
+        -1.1100000143051147
+       ],
+       "max": [
+        0.2175000007301569,
+        2.420000006258488,
+        1.1100000143051147
+       ]
+      }
+     },
+     {
+      "id": "matriz",
+      "keys": [
+       "partes",
+       "matriz"
+      ],
+      "bounds": {
+       "min": [
+        -0.824999988079071,
+        0.4649999991059304,
+        -1.2050000429153442
+       ],
+       "max": [
+        0.824999988079071,
+        1.4624999994933605,
+        1.2050000429153442
+       ]
+      }
+     },
+     {
+      "id": "chapa",
+      "keys": [
+       "partes",
+       "chapa"
+      ],
+      "bounds": {
+       "min": [
+        -1.2576200286102295,
+        1.4525000004470348,
+        -0.6949999976158142
+       ],
+       "max": [
+        1.1223800286102295,
+        1.5075000001490115,
+        0.9709999995529651
+       ]
+      }
+     },
+     {
+      "id": "batente",
+      "keys": [
+       "partes",
+       "batente"
+      ],
+      "bounds": {
+       "min": [
+        0.8200000000000002,
+        0.8069954128570567,
+        -0.7164999985694885
+       ],
+       "max": [
+        2.0231576859401526,
+        1.5790000020265578,
+        1.041500000730157
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.8899892616271972,
+        0.23149999913573271,
+        0.7000000026822091
+       ],
+       "max": [
+        -1.3700107383728026,
+        1.1539999988675118,
+        1.0725000001862646
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "estrutura",
+     "puncao",
+     "matriz",
+     "chapa",
+     "batente",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "estrutura",
+     "cilindros",
+     "puncao",
+     "matriz",
+     "chapa",
+     "batente",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03128-dobradeira-chapa-v1.js@262f3d934d099d9d6e742e342dad5d45b7b38de3662bd0df47d3bab65046eb9d",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03128-dobradeira-chapa-313b0d5ca9aa.md"
+    ]
+   }
+  },
+  "mpm03129-escavadeira-roda-cacambas-v1.js@e4e53129eb5d49758c7792f4372b9c8ba2334105f97fa7ee6427d124e8cca940": {
+   "bundle_sha256": "5238aa02188bb2ad57a2b33e6e284974098c68e263421fd4039134b1eb81dd37",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03129-escavadeira-roda-cacambas-0dcbf44d5538.md": "0dcbf44d5538f21b6692707bebffd4bb3a1fff235f9011da56aac20415e73f04"
+   },
+   "topic_terms": [
+    "escavadeira de roda de caçambas",
+    "roda escavadora",
+    "mineração a céu aberto",
+    "talude de mina",
+    "escavação contínua"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03129EscavadeiraRodaCacambasV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.615,
+     0,
+     1.32
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.815000057220459,
+        0,
+        -1.3200000524520874
+       ],
+       "max": [
+        2.815000057220459,
+        0.25749999949336055,
+        1.3200000524520874
+       ]
+      }
+     },
+     {
+      "id": "lagartas",
+      "keys": [
+       "partes",
+       "lagartas"
+      ],
+      "bounds": {
+       "min": [
+        -2.194999990463257,
+        0.23400000096857548,
+        -0.8950000047683716
+       ],
+       "max": [
+        -0.4250000095367432,
+        0.7359999996274709,
+        0.950500000730157
+       ]
+      }
+     },
+     {
+      "id": "torre",
+      "keys": [
+       "partes",
+       "torre"
+      ],
+      "bounds": {
+       "min": [
+        -2.164999990463257,
+        0.6800000008940696,
+        -0.7799999982118606
+       ],
+       "max": [
+        -0.747537886620272,
+        3.3006155286429557,
+        0.3499999904632568
+       ]
+      }
+     },
+     {
+      "id": "lanca",
+      "keys": [
+       "partes",
+       "lanca"
+      ],
+      "bounds": {
+       "min": [
+        -2.3977040514375183,
+        1.1254742883672788,
+        -0.8049999976158142
+       ],
+       "max": [
+        1.1778378689633389,
+        3.2492747047625015,
+        0.1749999976158142
+       ]
+      }
+     },
+     {
+      "id": "roda",
+      "keys": [
+       "partes",
+       "roda"
+      ],
+      "bounds": {
+       "min": [
+        0.05065557946255028,
+        0.6654099795902171,
+        0.028038477450609167
+       ],
+       "max": [
+        2.14934442053745,
+        2.7545900210058294,
+        0.5970429392158985
+       ]
+      }
+     },
+     {
+      "id": "cacambas",
+      "keys": [
+       "partes",
+       "cacambas"
+      ],
+      "bounds": {
+       "min": [
+        0.019093895712064622,
+        0.6268715503523008,
+        0.07600000953674313
+       ],
+       "max": [
+        2.159491008756821,
+        2.764370311843888,
+        0.5959999904632568
+       ]
+      }
+     },
+     {
+      "id": "talude",
+      "keys": [
+       "partes",
+       "talude"
+      ],
+      "bounds": {
+       "min": [
+        1.7799999713897705,
+        0.2800000014901161,
+        -1.1
+       ],
+       "max": [
+        2.7100000381469727,
+        2.5599999430775644,
+        0.1324320080280304
+       ]
+      }
+     },
+     {
+      "id": "calha",
+      "keys": [
+       "partes",
+       "calha"
+      ],
+      "bounds": {
+       "min": [
+        0.3700000047683716,
+        1.4700000289082527,
+        -0.05
+       ],
+       "max": [
+        1.1699999570846558,
+        2.2706022127355614,
+        0.31550000089406965
+       ]
+      }
+     },
+     {
+      "id": "esteira",
+      "keys": [
+       "partes",
+       "esteira"
+      ],
+      "bounds": {
+       "min": [
+        -2.5794945126973583,
+        1.2602779524308978,
+        -0.6249999952316284
+       ],
+       "max": [
+        0.9794945126973582,
+        2.1597220481651487,
+        0.0515000007301569
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -2.468999992609024,
+        0.2314999991357326,
+        0.730000002682209
+       ],
+       "max": [
+        -1.991000007390976,
+        1.261999998986721,
+        1.1025000001862644
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "lagartas",
+     "torre",
+     "roda",
+     "cacambas",
+     "talude",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "lagartas",
+     "torre",
+     "lanca",
+     "roda",
+     "cacambas",
+     "talude",
+     "calha",
+     "esteira",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03129-escavadeira-roda-cacambas-v1.js@e4e53129eb5d49758c7792f4372b9c8ba2334105f97fa7ee6427d124e8cca940",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03129-escavadeira-roda-cacambas-0dcbf44d5538.md"
+    ]
+   }
+  },
+  "mpm03130-forno-rotativo-cimento-v1.js@3cc08935b7a6fd5eb93db91dc4758d4855c8213a89de8e209b2451ead21260a4": {
+   "bundle_sha256": "65b9e96f25ab0420b08ea898a9c2446606815306f98515d70435455aaf3d606f",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03130-forno-rotativo-cimento-bded352c0c92.md": "bded352c0c920d6a0fe548bef10a98a8244756ac8325e4f7f8c4c97435e7dd6e"
+   },
+   "topic_terms": [
+    "forno rotativo de cimento",
+    "clínquer",
+    "calcinação",
+    "forno inclinado",
+    "queimador de cimento",
+    "refratário"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03130FornoRotativoCimentoV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.59,
+     0,
+     1.29
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.7899999618530273,
+        0,
+        -1.2899999618530273
+       ],
+       "max": [
+        2.7899999618530273,
+        1.404999978840351,
+        1.2899999618530273
+       ]
+      }
+     },
+     {
+      "id": "entrada",
+      "keys": [
+       "partes",
+       "entrada"
+      ],
+      "bounds": {
+       "min": [
+        -2.6032665350430233,
+        1.7856228583172165,
+        -0.5900000000000001
+       ],
+       "max": [
+        -1.5634813222306025,
+        3.1637952980559425,
+        0.43700001430511476
+       ]
+      }
+     },
+     {
+      "id": "tambor",
+      "keys": [
+       "partes",
+       "tambor"
+      ],
+      "bounds": {
+       "min": [
+        -2.0135878795697226,
+        0.91589785679334,
+        -0.6994590544700624
+       ],
+       "max": [
+        1.7335878795697224,
+        2.7041021438027064,
+        0.022500000000000034
+       ]
+      }
+     },
+     {
+      "id": "roletes",
+      "keys": [
+       "partes",
+       "roletes"
+      ],
+      "bounds": {
+       "min": [
+        -1.480572506898624,
+        0.8119930555064827,
+        -0.765000023841858
+       ],
+       "max": [
+        1.1558765476128101,
+        2.677380648732593,
+        0.6850000238418579
+       ]
+      }
+     },
+     {
+      "id": "acionamento",
+      "keys": [
+       "partes",
+       "acionamento"
+      ],
+      "bounds": {
+       "min": [
+        -1.1788643919636863,
+        0.8668849865002519,
+        -0.7797055194453932
+       ],
+       "max": [
+        -0.30783458849868606,
+        2.6009257155161447,
+        0.6997055194453932
+       ]
+      }
+     },
+     {
+      "id": "queimador",
+      "keys": [
+       "partes",
+       "queimador"
+      ],
+      "bounds": {
+       "min": [
+        1.530066235505113,
+        1.3442030340897553,
+        -0.599978187084198
+       ],
+       "max": [
+        2.4610610219821867,
+        2.1401564858493023,
+        0.15099999964237212
+       ]
+      }
+     },
+     {
+      "id": "descarga",
+      "keys": [
+       "partes",
+       "descarga"
+      ],
+      "bounds": {
+       "min": [
+        1.358909447926255,
+        0.6035989352661568,
+        -0.52
+       ],
+       "max": [
+        2.321940449950784,
+        1.3262330552465431,
+        0.44249999880790714
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -2.189156355857849,
+        0.23149999913573271,
+        0.780000002682209
+       ],
+       "max": [
+        -1.6908436441421508,
+        1.1629999914765359,
+        1.1525000001862646
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "entrada",
+     "tambor",
+     "acionamento",
+     "queimador",
+     "descarga",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "entrada",
+     "tambor",
+     "acionamento",
+     "queimador",
+     "descarga",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03130-forno-rotativo-cimento-v1.js@3cc08935b7a6fd5eb93db91dc4758d4855c8213a89de8e209b2451ead21260a4",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03130-forno-rotativo-cimento-bded352c0c92.md"
+    ]
+   }
+  },
+  "mpm03131-mesa-concentradora-v1.js@3e59cb95d74e3f70ad4b3e725f580a947fbb789bb7c0d485f47bea6a0fd451ab": {
+   "bundle_sha256": "e7ed4aeb628e63b5337fb54b9bdc5a7c74866de6512c6ce7f38a95f32fbef8ca",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03131-mesa-concentradora-74b1d552b078.md": "74b1d552b078c3716e03747baf01c21d1fd9c42c31c823e22aae45b9020795a7"
+   },
+   "topic_terms": [
+    "mesa concentradora",
+    "mesa vibratória mineral",
+    "separação gravimétrica",
+    "concentração de minério",
+    "rifes da mesa"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03131MesaConcentradoraV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.59,
+     0,
+     1.305
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.7899999618530273,
+        0,
+        -1.3049999475479126
+       ],
+       "max": [
+        2.7899999618530273,
+        0.25749999949336055,
+        1.3049999475479126
+       ]
+      }
+     },
+     {
+      "id": "estrutura",
+      "keys": [
+       "partes",
+       "estrutura"
+      ],
+      "bounds": {
+       "min": [
+        -1.5100000005960466,
+        0.2054486437308337,
+        -0.8622014133811075
+       ],
+       "max": [
+        1.5100000005960466,
+        1.6445000014603137,
+        0.9735868462450458
+       ]
+      }
+     },
+     {
+      "id": "mesa",
+      "keys": [
+       "partes",
+       "mesa"
+      ],
+      "bounds": {
+       "min": [
+        -1.9354194230019035,
+        1.2331663737521312,
+        -0.7987056420075407
+       ],
+       "max": [
+        1.9417191204849842,
+        2.0409809763969893,
+        0.7833256800299856
+       ]
+      }
+     },
+     {
+      "id": "alimentacao",
+      "keys": [
+       "partes",
+       "alimentacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.066940314063401,
+        1.8585855963826179,
+        -0.64
+       ],
+       "max": [
+        -1.2130596859365987,
+        2.96550000064075,
+        0.028999999165534973
+       ]
+      }
+     },
+     {
+      "id": "distribuidor",
+      "keys": [
+       "partes",
+       "distribuidor"
+      ],
+      "bounds": {
+       "min": [
+        -0.9843236804008484,
+        1.6987506586222845,
+        -0.7484912883986279
+       ],
+       "max": [
+        1.825111985206604,
+        2.25494480162859,
+        -0.40342911073565485
+       ]
+      }
+     },
+     {
+      "id": "acionamento",
+      "keys": [
+       "partes",
+       "acionamento"
+      ],
+      "bounds": {
+       "min": [
+        -2.484999990463257,
+        0.4649999991059304,
+        0.09499999284744265
+       ],
+       "max": [
+        -1.7150000095367433,
+        1.5421888794613003,
+        0.7675000003427267
+       ]
+      }
+     },
+     {
+      "id": "coletores",
+      "keys": [
+       "partes",
+       "coletores"
+      ],
+      "bounds": {
+       "min": [
+        -0.8750000190734863,
+        0.2500000002980233,
+        -0.8349999737739563
+       ],
+       "max": [
+        2.349000001519918,
+        1.2145000020563603,
+        1.0923000003427268
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.7180730712413788,
+        0.23149999913573271,
+        0.790000002682209
+       ],
+       "max": [
+        -1.2219269287586212,
+        1.091899987757206,
+        1.1625000001862644
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "mesa",
+     "alimentacao",
+     "distribuidor",
+     "acionamento",
+     "coletores",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "mesa",
+     "alimentacao",
+     "distribuidor",
+     "acionamento",
+     "coletores",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03131-mesa-concentradora-v1.js@3e59cb95d74e3f70ad4b3e725f580a947fbb789bb7c0d485f47bea6a0fd451ab",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03131-mesa-concentradora-74b1d552b078.md"
+    ]
+   }
+  },
+  "mpm03132-sonda-rotativa-petroleo-v1.js@6b88861692dd53b2c643730c6a4c204571e4aab95e49775d301ef2cfa7d2cb18": {
+   "bundle_sha256": "4bc42037e99a7ceac528b8045734932e53a75580ca8366a7c8a0ce4ddbfd55e2",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03132-sonda-rotativa-petroleo-02eb474378db.md": "02eb474378db75629687fa6e0657c0cfad7df6b016b678118fa4aa6accae3f79"
+   },
+   "topic_terms": [
+    "sonda rotativa de petróleo",
+    "perfuração de petróleo",
+    "lama de perfuração",
+    "mesa rotativa",
+    "broca de poço",
+    "retorno de cascalho"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03132SondaRotativaPetroleoV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.58,
+     0,
+     1.32
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.7799999713897705,
+        0,
+        -1.3200000524520874
+       ],
+       "max": [
+        2.7799999713897705,
+        1.4685000010281801,
+        1.3200000524520874
+       ]
+      }
+     },
+     {
+      "id": "subsolo",
+      "keys": [
+       "partes",
+       "subsolo"
+      ],
+      "bounds": {
+       "min": [
+        -1.7749999952316284,
+        0.22599999636411666,
+        -1.2299999713897705
+       ],
+       "max": [
+        1.2349999952316284,
+        1.2644998287581033,
+        0.5853113932609558
+       ]
+      }
+     },
+     {
+      "id": "torre",
+      "keys": [
+       "partes",
+       "torre"
+      ],
+      "bounds": {
+       "min": [
+        -1.1730697819335354,
+        1.3951206824935125,
+        -0.7153338321390346
+       ],
+       "max": [
+        0.6330697819335354,
+        3.8245196469435574,
+        0.34499999672174453
+       ]
+      }
+     },
+     {
+      "id": "mesa_rotativa",
+      "keys": [
+       "partes",
+       "mesa_rotativa"
+      ],
+      "bounds": {
+       "min": [
+        -0.6229999852180481,
+        1.45,
+        -0.11042622685432435
+       ],
+       "max": [
+        0.08299998521804808,
+        1.6175000010281801,
+        0.5904262268543243
+       ]
+      }
+     },
+     {
+      "id": "coluna",
+      "keys": [
+       "partes",
+       "coluna"
+      ],
+      "bounds": {
+       "min": [
+        -0.3708119881153107,
+        0.4850000575184823,
+        0.13400000125169753
+       ],
+       "max": [
+        -0.16918801188468935,
+        2.8549999430775643,
+        0.34599999874830245
+       ]
+      }
+     },
+     {
+      "id": "revestimento",
+      "keys": [
+       "partes",
+       "revestimento"
+      ],
+      "bounds": {
+       "min": [
+        -0.5229999911785126,
+        0.3059999967217446,
+        -0.011155346632003793
+       ],
+       "max": [
+        -0.017000008821487445,
+        1.2542487120628356,
+        0.4911553466320038
+       ]
+      }
+     },
+     {
+      "id": "broca",
+      "keys": [
+       "partes",
+       "broca"
+      ],
+      "bounds": {
+       "min": [
+        -0.41633316094367345,
+        0.39899999877810477,
+        0.05574588120727045
+       ],
+       "max": [
+        -0.06850000031292441,
+        0.6799999979138374,
+        0.4242541187927297
+       ]
+      }
+     },
+     {
+      "id": "bomba",
+      "keys": [
+       "partes",
+       "bomba"
+      ],
+      "bounds": {
+       "min": [
+        -2.419999988079071,
+        0.33500000208616254,
+        0.03999999642372132
+       ],
+       "max": [
+        -0.18812930583953857,
+        3.375658512413502,
+        0.9415000007301568
+       ]
+      }
+     },
+     {
+      "id": "reservatorio",
+      "keys": [
+       "partes",
+       "reservatorio"
+      ],
+      "bounds": {
+       "min": [
+        1.4949999833106995,
+        0.27250000089406967,
+        -0.18750000149011609
+       ],
+       "max": [
+        2.5850000166893006,
+        0.7194999994337559,
+        0.7495000018179416
+       ]
+      }
+     },
+     {
+      "id": "retorno",
+      "keys": [
+       "partes",
+       "retorno"
+      ],
+      "bounds": {
+       "min": [
+        -0.05624076724052429,
+        0.541700840294361,
+        0.2100000071525574
+       ],
+       "max": [
+        2.1397435665130615,
+        1.196985960304737,
+        0.8499999928474427
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -2.451999998688698,
+        0.2314999991357326,
+        0.770000002682209
+       ],
+       "max": [
+        -1.9680000013113021,
+        1.4152999952435492,
+        1.1425000001862644
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "subsolo",
+     "torre",
+     "mesa_rotativa",
+     "coluna",
+     "bomba",
+     "reservatorio",
+     "retorno",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "subsolo",
+     "torre",
+     "mesa_rotativa",
+     "coluna",
+     "revestimento",
+     "broca",
+     "bomba",
+     "reservatorio",
+     "retorno",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03132-sonda-rotativa-petroleo-v1.js@6b88861692dd53b2c643730c6a4c204571e4aab95e49775d301ef2cfa7d2cb18",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03132-sonda-rotativa-petroleo-02eb474378db.md"
+    ]
+   }
+  }
+ }
+}
