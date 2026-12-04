@@ -1,0 +1,3581 @@
+{
+ "version": 1,
+ "models": {
+  "mpm03102-motor-radial-pistao-v1.js@af3626b94b8b044bc6c85378b8a360bdc3b528fd2b62413e3f2cbe8f2a419c03": {
+   "bundle_sha256": "52acf78fb26ae678b09b5441ccf6c5edb59b1ac5d7cf8daf5dd229e2efb605a8",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03102-motor-radial-pistao-aaad9ee743b3.md": "aaad9ee743b3b6f505fea37e0fea41b6af47498ff80db683a1611dbbb970ebdb"
+   },
+   "topic_terms": [
+    "motor radial",
+    "motor de avião",
+    "cilindros em estrela",
+    "biela mestra",
+    "manivela",
+    "hélice"
+   ],
+   "descriptor": {
+    "slug": "voo-por-dentro",
+    "status": "READY",
+    "namespace": "MPM03102MotorRadialPistaoV1",
+    "actor_namespace": "K.MPCozyPilotoAeronauticoV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.025,
+     0,
+     1.106
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.2249999046325684,
+        0,
+        -1.1055000141635536
+       ],
+       "max": [
+        2.2249999046325684,
+        1.372219144034101,
+        1.1055000141635536
+       ]
+      }
+     },
+     {
+      "id": "carter",
+      "keys": [
+       "partes",
+       "carter"
+      ],
+      "bounds": {
+       "min": [
+        -0.774269339537795,
+        1.0465000001192095,
+        -0.6204999915137889
+       ],
+       "max": [
+        0.7742693395377949,
+        2.579999990463257,
+        0.39750001416355374
+       ]
+      }
+     },
+     {
+      "id": "cilindros",
+      "keys": [
+       "partes",
+       "cilindros"
+      ],
+      "bounds": {
+       "min": [
+        -1.6982069988659,
+        0.2763183339905869,
+        -0.35849999032169577
+       ],
+       "max": [
+        1.6982069988659,
+        3.5064999985694887,
+        0.3870000148937106
+       ]
+      }
+     },
+     {
+      "id": "pistoes",
+      "keys": [
+       "partes",
+       "pistoes"
+      ],
+      "bounds": {
+       "min": [
+        -1.145944402409948,
+        0.9677912947875653,
+        0.0384339342340827
+       ],
+       "max": [
+        1.145944402409948,
+        3.135999997317791,
+        0.4315000141635537
+       ]
+      }
+     },
+     {
+      "id": "bielas",
+      "keys": [
+       "partes",
+       "bielas"
+      ],
+      "bounds": {
+       "min": [
+        -0.9830966939506826,
+        1.1490454643917187,
+        0.38900001608580353
+       ],
+       "max": [
+        0.9830966939506827,
+        3.0190000036358837,
+        0.5225000141635537
+       ]
+      }
+     },
+     {
+      "id": "virabrequim",
+      "keys": [
+       "partes",
+       "virabrequim"
+      ],
+      "bounds": {
+       "min": [
+        -0.41999998688697815,
+        1.400000013113022,
+        -0.15549998853355657
+       ],
+       "max": [
+        0.41999998688697815,
+        2.2399999868869784,
+        0.3465000215992332
+       ]
+      }
+     },
+     {
+      "id": "valvulas",
+      "keys": [
+       "partes",
+       "valvulas"
+      ],
+      "bounds": {
+       "min": [
+        -1.6584802018657647,
+        0.2930550048620393,
+        0.15102394845336678
+       ],
+       "max": [
+        1.6584802018657645,
+        3.4799999999999995,
+        0.2879760804399848
+       ]
+      }
+     },
+     {
+      "id": "helice",
+      "keys": [
+       "partes",
+       "helice"
+      ],
+      "bounds": {
+       "min": [
+        -0.9242755884370651,
+        0.6449181830115274,
+        0.44950001265853645
+       ],
+       "max": [
+        0.924275588437065,
+        2.9950818169884728,
+        0.8895000131055713
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.4574999916553497,
+        0.39749999165534977,
+        0.843500012718141
+       ],
+       "max": [
+        2.0025000083446503,
+        0.9425000083446503,
+        1.0375000147148967
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "carter",
+     "cilindros",
+     "bielas",
+     "helice",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "carter",
+     "cilindros",
+     "pistoes",
+     "bielas",
+     "valvulas",
+     "helice",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03102-motor-radial-pistao-v1.js@af3626b94b8b044bc6c85378b8a360bdc3b528fd2b62413e3f2cbe8f2a419c03",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03102-motor-radial-pistao-aaad9ee743b3.md"
+    ]
+   }
+  },
+  "mpm03103-horizonte-artificial-v1.js@d9c6c62901169fab73417cd34fc17c44ec31c6891f2d68dcceacc4d41a0d7368": {
+   "bundle_sha256": "3f1e817b10289ae3857f85c063ae8f3f301005fb9ad8012ff74314dcaf60844c",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03103-horizonte-artificial-9f9d8872f84a.md": "9f9d8872f84aa018a6db139f493ad8e07ea43fbf45facd0ab0c20f278b87740c"
+   },
+   "topic_terms": [
+    "horizonte artificial",
+    "instrumento de voo",
+    "giroscópio",
+    "horizonte do avião",
+    "cardã",
+    "inclinação lateral"
+   ],
+   "descriptor": {
+    "slug": "voo-por-dentro",
+    "status": "READY",
+    "namespace": "MPM03103HorizonteArtificialV1",
+    "actor_namespace": "K.MPCozyPilotoAeronauticoV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.17,
+     0,
+     1.121
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.369999885559082,
+        0,
+        -1.1205000070109965
+       ],
+       "max": [
+        2.369999885559082,
+        1.1433162745420682,
+        1.1205000070109965
+       ]
+      }
+     },
+     {
+      "id": "carcaca",
+      "keys": [
+       "partes",
+       "carcaca"
+      ],
+      "bounds": {
+       "min": [
+        -1.8349999988079073,
+        0.7600000524520873,
+        -0.6904999944940212
+       ],
+       "max": [
+        0.5749999988079072,
+        3.1199999475479125,
+        -0.012499992989003658
+       ]
+      }
+     },
+     {
+      "id": "carda",
+      "keys": [
+       "partes",
+       "carda"
+      ],
+      "bounds": {
+       "min": [
+        -1.7450000020861625,
+        0.9530000114440917,
+        -0.2761012570696617
+       ],
+       "max": [
+        0.48500000208616256,
+        2.926999988555908,
+        0.3913242357048855
+       ]
+      }
+     },
+     {
+      "id": "esfera",
+      "keys": [
+       "partes",
+       "esfera"
+      ],
+      "bounds": {
+       "min": [
+        -1.3959999728202819,
+        1.1949999952316284,
+        -0.6564999655261636
+       ],
+       "max": [
+        0.13599997282028198,
+        2.6850000047683715,
+        0.8754999801144003
+       ]
+      }
+     },
+     {
+      "id": "giroscopio",
+      "keys": [
+       "partes",
+       "giroscopio"
+      ],
+      "bounds": {
+       "min": [
+        0.8659999918937684,
+        0.25,
+        -0.5554999897256494
+       ],
+       "max": [
+        1.8740000081062318,
+        3.008870015144348,
+        0.36450000938028093
+       ]
+      }
+     },
+     {
+      "id": "aeronave",
+      "keys": [
+       "partes",
+       "aeronave"
+      ],
+      "bounds": {
+       "min": [
+        0.2300000286102295,
+        1.3,
+        0.2780245205387472
+       ],
+       "max": [
+        2.2899999713897703,
+        1.9600000095367431,
+        0.9409754940494894
+       ]
+      }
+     },
+     {
+      "id": "referencia",
+      "keys": [
+       "partes",
+       "referencia"
+      ],
+      "bounds": {
+       "min": [
+        -1.4127159605579365,
+        1.7449999999999999,
+        0.40750000741332765
+       ],
+       "max": [
+        0.1527159605579363,
+        3.053,
+        0.9715000088140368
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.3774999916553496,
+        0.3374999916553497,
+        0.7335000055655836
+       ],
+       "max": [
+        1.9225000083446502,
+        0.8825000083446503,
+        0.9275000075623393
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "carda",
+     "esfera",
+     "giroscopio",
+     "aeronave",
+     "referencia",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "carcaca",
+     "carda",
+     "esfera",
+     "giroscopio",
+     "aeronave",
+     "referencia",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03103-horizonte-artificial-v1.js@d9c6c62901169fab73417cd34fc17c44ec31c6891f2d68dcceacc4d41a0d7368",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03103-horizonte-artificial-9f9d8872f84a.md"
+    ]
+   }
+  },
+  "mpm03104-combustivel-nas-asas-v1.js@06e6408f5556559390c222ebafde54857f261558673e08735b28be1635f0d02d": {
+   "bundle_sha256": "b281d3a4a090722d73d17b250af87365c7f00877ce1da4ab99311fa2c265a1c8",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03104-combustivel-nas-asas-5fcdc3731f4e.md": "5fcdc3731f4e65354453d057638bcbe7dbcaf188a041d01fcd89883dbc3291b6"
+   },
+   "topic_terms": [
+    "combustível de avião",
+    "tanque de asa",
+    "alimentação cruzada",
+    "bomba de combustível",
+    "corte da asa",
+    "querosene de aviação"
+   ],
+   "descriptor": {
+    "slug": "voo-por-dentro",
+    "status": "READY",
+    "namespace": "MPM03104CombustivelNasAsasV1",
+    "actor_namespace": "K.MPCozyPilotoAeronauticoV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.575,
+     0,
+     1.29
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.7750000953674316,
+        0,
+        -1.2904999855533243
+       ],
+       "max": [
+        2.7750000953674316,
+        1.5447705414921051,
+        1.2904999855533243
+       ]
+      }
+     },
+     {
+      "id": "asa",
+      "keys": [
+       "partes",
+       "asa"
+      ],
+      "bounds": {
+       "min": [
+        -2.7300000190734863,
+        1.4360094504217749,
+        -1.19549998793751
+       ],
+       "max": [
+        2.7300000190734863,
+        2.3499999964237213,
+        0.6504999855533242
+       ]
+      }
+     },
+     {
+      "id": "tanque_esquerdo",
+      "keys": [
+       "partes",
+       "tanque_esquerdo"
+      ],
+      "bounds": {
+       "min": [
+        -2.4419999998807906,
+        1.5600000008940698,
+        -0.4805000177398324
+       ],
+       "max": [
+        -0.5980000001192093,
+        2.0749999940395356,
+        0.4904999855533242
+       ]
+      }
+     },
+     {
+      "id": "tanque_direito",
+      "keys": [
+       "partes",
+       "tanque_direito"
+      ],
+      "bounds": {
+       "min": [
+        0.5980000001192093,
+        1.5600000008940698,
+        -0.4805000177398324
+       ],
+       "max": [
+        2.4419999998807906,
+        2.0749999940395356,
+        0.4904999855533242
+       ]
+      }
+     },
+     {
+      "id": "bombas",
+      "keys": [
+       "partes",
+       "bombas"
+      ],
+      "bounds": {
+       "min": [
+        -1.329999994635582,
+        0.970000005364418,
+        0.3194999843463301
+       ],
+       "max": [
+        1.329999994635582,
+        1.449999994635582,
+        0.6039999858513474
+       ]
+      }
+     },
+     {
+      "id": "valvula_cruzada",
+      "keys": [
+       "partes",
+       "valvula_cruzada"
+      ],
+      "bounds": {
+       "min": [
+        -0.21299999952316284,
+        0.7270000004768371,
+        0.8494999876245856
+       ],
+       "max": [
+        0.21299999952316284,
+        1.1529999995231628,
+        1.122499985553324
+       ]
+      }
+     },
+     {
+      "id": "tubulacao",
+      "keys": [
+       "partes",
+       "tubulacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.0643258094787598,
+        0.7346822619438171,
+        0.519536792896688
+       ],
+       "max": [
+        2.0643258094787598,
+        1.6952954530715942,
+        0.9979431029781699
+       ]
+      }
+     },
+     {
+      "id": "motores",
+      "keys": [
+       "partes",
+       "motores"
+      ],
+      "bounds": {
+       "min": [
+        -2.386000006198883,
+        0.39762356877326965,
+        -0.19550002250820406
+       ],
+       "max": [
+        2.386000006198883,
+        1.1023764312267303,
+        0.5894999859854579
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -0.22345000505447388,
+        0.2765499949455261,
+        1.0634999841079114
+       ],
+       "max": [
+        0.22345000505447388,
+        0.7234500050544739,
+        1.257499986104667
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "asa",
+     "tanque_esquerdo",
+     "tanque_direito",
+     "bombas",
+     "valvula_cruzada",
+     "tubulacao",
+     "motores",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "asa",
+     "tanque_esquerdo",
+     "tanque_direito",
+     "bombas",
+     "valvula_cruzada",
+     "tubulacao",
+     "motores",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03104-combustivel-nas-asas-v1.js@06e6408f5556559390c222ebafde54857f261558673e08735b28be1635f0d02d",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03104-combustivel-nas-asas-5fcdc3731f4e.md"
+    ]
+   }
+  },
+  "mpm03105-degelo-pneumatico-asa-v1.js@4fbcef2f1fb428f655c0f8adbace4456d14754588691f9e61be10bb84aa6584f": {
+   "bundle_sha256": "36034e5bbc9091b2f13a7b2631b014b12cbb39b77205780bed27f41f9ed1257a",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03105-degelo-pneumatico-asa-f16596985641.md": "f16596985641fed12ff7d8fdf5c1e4a6a1a9bd183405dcf52621a4ac1c2c899a"
+   },
+   "topic_terms": [
+    "degelo de asa",
+    "bota pneumática",
+    "gelo no avião",
+    "bordo de ataque",
+    "inflação",
+    "sistema antigelo"
+   ],
+   "descriptor": {
+    "slug": "voo-por-dentro",
+    "status": "READY",
+    "namespace": "MPM03105DegeloPneumaticoAsaV1",
+    "actor_namespace": "K.MPCozyPilotoAeronauticoV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.54,
+     0,
+     1.201
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.740000009536743,
+        0,
+        -1.2005000284686684
+       ],
+       "max": [
+        2.740000009536743,
+        1.822,
+        1.2005000284686684
+       ]
+      }
+     },
+     {
+      "id": "asa",
+      "keys": [
+       "partes",
+       "asa"
+      ],
+      "bounds": {
+       "min": [
+        -2.680000066757202,
+        1.6265236844439093,
+        -0.9104999712482095
+       ],
+       "max": [
+        2.5999999046325684,
+        2.4492000071525575,
+        0.6395000049099326
+       ]
+      }
+     },
+     {
+      "id": "bota",
+      "keys": [
+       "partes",
+       "bota"
+      ],
+      "bounds": {
+       "min": [
+        -2.505,
+        1.7958,
+        0.18677093710750342
+       ],
+       "max": [
+        2.482,
+        2.54328,
+        0.7522291203960776
+       ]
+      }
+     },
+     {
+      "id": "gelo",
+      "keys": [
+       "partes",
+       "gelo"
+      ],
+      "bounds": {
+       "min": [
+        -2.4649999994039535,
+        2.1927999939203264,
+        0.5915000287517906
+       ],
+       "max": [
+        2.4370000041723254,
+        2.668559997615814,
+        0.7545571763550443
+       ]
+      }
+     },
+     {
+      "id": "bomba",
+      "keys": [
+       "partes",
+       "bomba"
+      ],
+      "bounds": {
+       "min": [
+        -2.032999993562698,
+        0.42018587470054625,
+        -0.04049997542053463
+       ],
+       "max": [
+        -1.4070000064373016,
+        1.0398141252994537,
+        0.5650000307187438
+       ]
+      }
+     },
+     {
+      "id": "distribuidor",
+      "keys": [
+       "partes",
+       "distribuidor"
+      ],
+      "bounds": {
+       "min": [
+        -1.1599999964237213,
+        0.6849999964237213,
+        0.20450002755969765
+       ],
+       "max": [
+        -0.3400000035762787,
+        1.1150000035762786,
+        0.6575000282749534
+       ]
+      }
+     },
+     {
+      "id": "mangueiras",
+      "keys": [
+       "partes",
+       "mangueiras"
+      ],
+      "bounds": {
+       "min": [
+        -1.8384926319122314,
+        0.8154948353767395,
+        0.45713542189449075
+       ],
+       "max": [
+        2.2269983291625977,
+        2.0227012634277344,
+        0.6753108927235008
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.8020500111579896,
+        0.42205001115798946,
+        0.8235000270232558
+       ],
+       "max": [
+        2.3579499888420106,
+        0.9779499888420105,
+        1.0175000290200114
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "asa",
+     "bota",
+     "gelo",
+     "bomba",
+     "distribuidor",
+     "mangueiras",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "asa",
+     "bota",
+     "bomba",
+     "distribuidor",
+     "mangueiras",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03105-degelo-pneumatico-asa-v1.js@4fbcef2f1fb428f655c0f8adbace4456d14754588691f9e61be10bb84aa6584f",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03105-degelo-pneumatico-asa-f16596985641.md"
+    ]
+   }
+  },
+  "mpm03106-empilhadeira-corte-v1.js@d83b3bacc6770bafbfb44dc0ca5fa065f4bfced43c7b67951f795e3cd174b400": {
+   "bundle_sha256": "0c66f0987eb1d3c8c5ba4ede88bac49a51bfc40c609f82783a41493acd3dd966",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03106-empilhadeira-corte-28680480f9c4.md": "28680480f9c45f34ef344c55d8c5a7d10e5c6faecb2ad44e970d157f6d3ee67c"
+   },
+   "topic_terms": [
+    "empilhadeira",
+    "elevação de palete",
+    "cilindro hidráulico",
+    "corrente de carga"
+   ],
+   "descriptor": {
+    "slug": "fabrica-em-movimento",
+    "status": "READY",
+    "namespace": "MPM03106EmpilhadeiraCorteV1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.62,
+     0,
+     1.351
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.819999933242798,
+        0,
+        -1.3505000165477394
+       ],
+       "max": [
+        2.819999933242798,
+        0.2464999991953373,
+        1.3505000165477394
+       ]
+      }
+     },
+     {
+      "id": "chassi",
+      "keys": [
+       "partes",
+       "chassi"
+      ],
+      "bounds": {
+       "min": [
+        -2.3300000381469728,
+        0.2399172088230849,
+        -0.8819999793544413
+       ],
+       "max": [
+        0.2646025786614753,
+        1.1050000011920929,
+        0.9325000165477394
+       ]
+      }
+     },
+     {
+      "id": "contrapeso",
+      "keys": [
+       "partes",
+       "contrapeso"
+      ],
+      "bounds": {
+       "min": [
+        -2.4100000858306885,
+        0.7400000095367432,
+        -0.7004999831691384
+       ],
+       "max": [
+        -1.649999976158142,
+        1.540999999716878,
+        0.7130000169053673
+       ]
+      }
+     },
+     {
+      "id": "cabine",
+      "keys": [
+       "partes",
+       "cabine"
+      ],
+      "bounds": {
+       "min": [
+        -1.8899999999999997,
+        1.015031410904986,
+        -0.6654999807849526
+       ],
+       "max": [
+        -0.2499999999999999,
+        2.8399999986588953,
+        0.6445000144466757
+       ]
+      }
+     },
+     {
+      "id": "mastro",
+      "keys": [
+       "partes",
+       "mastro"
+      ],
+      "bounds": {
+       "min": [
+        0.21500000000000002,
+        0.3049999856948853,
+        -0.5779999849572779
+       ],
+       "max": [
+        0.5344999990165233,
+        3.275000014305115,
+        0.7055000165477395
+       ]
+      }
+     },
+     {
+      "id": "cilindro",
+      "keys": [
+       "partes",
+       "cilindro"
+      ],
+      "bounds": {
+       "min": [
+        -1.0108792781829834,
+        0.40999999925494196,
+        0.6418223687633872
+       ],
+       "max": [
+        0.3623826860785484,
+        1.6800000047683716,
+        1.221809835098684
+       ]
+      }
+     },
+     {
+      "id": "correntes",
+      "keys": [
+       "partes",
+       "correntes"
+      ],
+      "bounds": {
+       "min": [
+        0.1661037552866083,
+        0.6189999993145466,
+        -0.5194999868050219
+       ],
+       "max": [
+        0.57237941243284,
+        3.0731169724464418,
+        0.9285000204667448
+       ]
+      }
+     },
+     {
+      "id": "garfos",
+      "keys": [
+       "partes",
+       "garfos"
+      ],
+      "bounds": {
+       "min": [
+        0.536000002026558,
+        0.37899999886751173,
+        -0.605499954558909
+       ],
+       "max": [
+        2.610000047683716,
+        0.894,
+        0.704499988220632
+       ]
+      }
+     },
+     {
+      "id": "palete",
+      "keys": [
+       "partes",
+       "palete"
+      ],
+      "bounds": {
+       "min": [
+        0.8350000119209289,
+        0.49500000029802327,
+        -0.5579999816790224
+       ],
+       "max": [
+        2.484999988079071,
+        1.1109999999403954,
+        0.6570000153407454
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.7276199960708618,
+        0.37238000392913817,
+        1.0435000151023268
+       ],
+       "max": [
+        -1.2523800039291382,
+        0.8476199960708618,
+        1.2375000170990824
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "contrapeso",
+     "cabine",
+     "mastro",
+     "cilindro",
+     "palete",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "chassi",
+     "contrapeso",
+     "cabine",
+     "mastro",
+     "cilindro",
+     "correntes",
+     "garfos",
+     "palete",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03106-empilhadeira-corte-v1.js@d83b3bacc6770bafbfb44dc0ca5fa065f4bfced43c7b67951f795e3cd174b400",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03106-empilhadeira-corte-28680480f9c4.md"
+    ]
+   }
+  },
+  "mpm03107-ponte-rolante-v1.js@52b60340f9e8a45db14673baba67d6da7223bff33f35802a38bf368423f68195": {
+   "bundle_sha256": "f80195406df610ce1641d2af76b869ff6be22a5285aea59e400f9f21e116e790",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03107-ponte-rolante-a349b7de3be8.md": "a349b7de3be893582ccdff3c6942ddb55a0829a6761458029bad49ce05e501c0"
+   },
+   "topic_terms": [
+    "ponte rolante",
+    "talha elétrica",
+    "içamento",
+    "carro transversal",
+    "trilhos industriais",
+    "movimentação de carga"
+   ],
+   "descriptor": {
+    "slug": "fabrica-em-movimento",
+    "status": "READY",
+    "namespace": "MPM03107PonteRolanteV1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.625,
+     0,
+     1.474
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.825000047683716,
+        0,
+        -1.4739999834448099
+       ],
+       "max": [
+        2.825000047683716,
+        0.2464999991953373,
+        1.366999982893467
+       ]
+      }
+     },
+     {
+      "id": "colunas",
+      "keys": [
+       "partes",
+       "colunas"
+      ],
+      "bounds": {
+       "min": [
+        -2.669999997615814,
+        0.2370000002980232,
+        -1.2440000186115503
+       ],
+       "max": [
+        2.669999997615814,
+        3.094999980926514,
+        1.0859999849647284
+       ]
+      }
+     },
+     {
+      "id": "trilhos",
+      "keys": [
+       "partes",
+       "trilhos"
+      ],
+      "bounds": {
+       "min": [
+        -2.5950000020861625,
+        3.005000001192093,
+        -1.338999992981553
+       ],
+       "max": [
+        2.5950000020861625,
+        3.3600000035762787,
+        1.2109999593347311
+       ]
+      }
+     },
+     {
+      "id": "ponte",
+      "keys": [
+       "partes",
+       "ponte"
+      ],
+      "bounds": {
+       "min": [
+        -2.6399999964237213,
+        3.2039999986290932,
+        -0.5060000181943178
+       ],
+       "max": [
+        2.6399999964237213,
+        3.5430000008642675,
+        0.3779999845474959
+       ]
+      }
+     },
+     {
+      "id": "carro",
+      "keys": [
+       "partes",
+       "carro"
+      ],
+      "bounds": {
+       "min": [
+        -1.1589086797123327,
+        3.4859999977946283,
+        -0.4710000220686197
+       ],
+       "max": [
+        -0.46890867896727456,
+        3.7294999994635583,
+        0.3429999884217978
+       ]
+      }
+     },
+     {
+      "id": "talha",
+      "keys": [
+       "partes",
+       "talha"
+      ],
+      "bounds": {
+       "min": [
+        -1.1239086817239894,
+        2.824650607779552,
+        0.013503089303854104
+       ],
+       "max": [
+        -0.5039086769556178,
+        3.3666906347581422,
+        0.5054999851435423
+       ]
+      }
+     },
+     {
+      "id": "gancho",
+      "keys": [
+       "partes",
+       "gancho"
+      ],
+      "bounds": {
+       "min": [
+        -0.9989086817239894,
+        0.780110391929106,
+        0.06099998436868195
+       ],
+       "max": [
+        -0.6289086769556178,
+        2.938,
+        0.277999982893467
+       ]
+      }
+     },
+     {
+      "id": "carga",
+      "keys": [
+       "partes",
+       "carga"
+      ],
+      "bounds": {
+       "min": [
+        -1.2789086829160823,
+        0.27699999929964547,
+        -0.1780000082403421
+       ],
+       "max": [
+        -0.3489086757635249,
+        0.975396245130627,
+        0.5004999835267664
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.7936599934101105,
+        0.37365999341011047,
+        1.2799999814480543
+       ],
+       "max": [
+        2.2863400065898896,
+        0.8663400065898895,
+        1.4739999834448099
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "colunas",
+     "trilhos",
+     "ponte",
+     "gancho",
+     "carga",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "colunas",
+     "trilhos",
+     "ponte",
+     "carro",
+     "talha",
+     "gancho",
+     "carga",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03107-ponte-rolante-v1.js@52b60340f9e8a45db14673baba67d6da7223bff33f35802a38bf368423f68195",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03107-ponte-rolante-a349b7de3be8.md"
+    ]
+   }
+  },
+  "mpm03108-paletizadora-robotica-v1.js@87d5953bbf55603b695b941c5bd5ebaebb0958f69fac43c3d2ff03c8b388d95f": {
+   "bundle_sha256": "2c8c1ff28937741e435eb3e449c9b05647c899dadeb43b4cd0d9a112ec444d6d",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03108-paletizadora-robotica-b572c0344a7c.md": "b572c0344a7c14f4edad8c923322005eef8d2abeddab9a401aa4e4c2ebb242fe"
+   },
+   "topic_terms": [
+    "paletizadora",
+    "braço robótico",
+    "caixas na esteira",
+    "paletização",
+    "garra industrial",
+    "camadas no palete"
+   ],
+   "descriptor": {
+    "slug": "fabrica-em-movimento",
+    "status": "READY",
+    "namespace": "MPM03108PaletizadoraRoboticaV1",
+    "actor_namespace": "K.MPCozyOperadoraIndustrialV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.625,
+     0,
+     1.28
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.825000047683716,
+        0,
+        -1.2804999903216958
+       ],
+       "max": [
+        2.825000047683716,
+        0.2464999991953373,
+        1.2804999903216958
+       ]
+      }
+     },
+     {
+      "id": "esteira",
+      "keys": [
+       "partes",
+       "esteira"
+      ],
+      "bounds": {
+       "min": [
+        -2.594999973773956,
+        0.24500001311302189,
+        -0.4615000117197633
+       ],
+       "max": [
+        -0.6650000262260436,
+        0.9549999999403954,
+        0.4944999903216958
+       ]
+      }
+     },
+     {
+      "id": "caixas_entrada",
+      "keys": [
+       "partes",
+       "caixas_entrada"
+      ],
+      "bounds": {
+       "min": [
+        -2.469999990463257,
+        0.9529999928474426,
+        -0.0955000087991357
+       ],
+       "max": [
+        -1.2950000095367433,
+        1.3319999997764826,
+        0.3974999902173877
+       ]
+      }
+     },
+     {
+      "id": "coluna",
+      "keys": [
+       "partes",
+       "coluna"
+      ],
+      "bounds": {
+       "min": [
+        -0.2499999952316284,
+        0.24049999862909316,
+        -0.7255000010505319
+       ],
+       "max": [
+        0.5099999952316284,
+        2.0049999928474427,
+        0.1044999822601676
+       ]
+      }
+     },
+     {
+      "id": "braco",
+      "keys": [
+       "partes",
+       "braco"
+      ],
+      "bounds": {
+       "min": [
+        -0.986645276160302,
+        1.5534525277021665,
+        0.009499990008771414
+       ],
+       "max": [
+        0.38622331015321865,
+        2.7520369082171463,
+        0.3814999903216958
+       ]
+      }
+     },
+     {
+      "id": "garra",
+      "keys": [
+       "partes",
+       "garra"
+      ],
+      "bounds": {
+       "min": [
+        -1.1650709386622906,
+        1.1566093149389778,
+        -0.05050001237541438
+       ],
+       "max": [
+        -0.5640709363377093,
+        1.7161093170251405,
+        0.3814999909773469
+       ]
+      }
+     },
+     {
+      "id": "caixa_transportada",
+      "keys": [
+       "partes",
+       "caixa_transportada"
+      ],
+      "bounds": {
+       "min": [
+        -1.1245709279632568,
+        0.9881093085612809,
+        -0.08550000879913569
+       ],
+       "max": [
+        -0.6045709470367431,
+        1.3671093154903209,
+        0.4074999902173877
+       ]
+      }
+     },
+     {
+      "id": "palete",
+      "keys": [
+       "partes",
+       "palete"
+      ],
+      "bounds": {
+       "min": [
+        0.9250000143051147,
+        0.25799999767541887,
+        -0.4954999807849526
+       ],
+       "max": [
+        2.454999985694885,
+        0.439000001847744,
+        0.8144999619945884
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -0.8649999967217445,
+        0.7999999964237212,
+        0.4444999917969108
+       ],
+       "max": [
+        -0.6550000032782555,
+        1.5900000035762787,
+        0.7003466741070151
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "esteira",
+     "caixas_entrada",
+     "coluna",
+     "braco",
+     "palete",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "esteira",
+     "caixas_entrada",
+     "coluna",
+     "braco",
+     "garra",
+     "caixa_transportada",
+     "palete",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03108-paletizadora-robotica-v1.js@87d5953bbf55603b695b941c5bd5ebaebb0958f69fac43c3d2ff03c8b388d95f",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03108-paletizadora-robotica-b572c0344a7c.md"
+    ]
+   }
+  },
+  "mpm03109-ar-condicionado-split-v1.js@41bff18467be23cdcac2690a8f8d787e95e0e44634bf6eb0950b5ed9a31fe12d": {
+   "bundle_sha256": "130878030feecfacb187b3327d8c8253e10653a5f8463eb65e128f1dd4710705",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03109-ar-condicionado-split-d7aeb13da0ae.md": "d7aeb13da0ae0b6e576918a9f863c19341c89ba879f5aa071b7e24d64e582c22"
+   },
+   "topic_terms": [
+    "ar-condicionado split",
+    "compressor de refrigeração",
+    "válvula de expansão",
+    "ciclo refrigerante"
+   ],
+   "descriptor": {
+    "slug": "casa-em-corte",
+    "status": "READY",
+    "namespace": "MPM03109ArCondicionadoSplitV1",
+    "actor_namespace": "K.MPCozyEngenheiraCivilV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.6,
+     0,
+     1.26
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.799999952316284,
+        0,
+        -1.260499999858439
+       ],
+       "max": [
+        2.799999952316284,
+        1.9350000190734864,
+        1.260499999858439
+       ]
+      }
+     },
+     {
+      "id": "carcacas",
+      "keys": [
+       "partes",
+       "carcacas"
+      ],
+      "bounds": {
+       "min": [
+        -2.6460000017285346,
+        0.24499995231628424,
+        -0.8504999980702996
+       ],
+       "max": [
+        2.646500001102686,
+        2.9749999976158144,
+        0.36949999298900366
+       ]
+      }
+     },
+     {
+      "id": "compressor",
+      "keys": [
+       "partes",
+       "compressor"
+      ],
+      "bounds": {
+       "min": [
+        -2.2883826860785486,
+        0.33799999809265135,
+        0.27450000371783967
+       ],
+       "max": [
+        -1.6916173139214514,
+        1.1845000007748603,
+        0.8444999965652823
+       ]
+      }
+     },
+     {
+      "id": "condensador",
+      "keys": [
+       "partes",
+       "condensador"
+      ],
+      "bounds": {
+       "min": [
+        -2.4632558822631836,
+        1.0400382280349731,
+        -0.31800000024586916
+       ],
+       "max": [
+        -1.4367440938949585,
+        2.8199617862701416,
+        -0.15150000248104334
+       ]
+      }
+     },
+     {
+      "id": "ventilador",
+      "keys": [
+       "partes",
+       "ventilador"
+      ],
+      "bounds": {
+       "min": [
+        -1.8879999899864197,
+        1.1952758812904358,
+        0.3067302667722106
+       ],
+       "max": [
+        -0.6920000100135804,
+        2.3847241187095642,
+        0.5095000037178398
+       ]
+      }
+     },
+     {
+      "id": "expansao",
+      "keys": [
+       "partes",
+       "expansao"
+      ],
+      "bounds": {
+       "min": [
+        -0.12099999949336054,
+        1.2049499714374543,
+        0.46749999549239873
+       ],
+       "max": [
+        0.2809999994933605,
+        1.4750500285625459,
+        0.794499999858439
+       ]
+      }
+     },
+     {
+      "id": "evaporador",
+      "keys": [
+       "partes",
+       "evaporador"
+      ],
+      "bounds": {
+       "min": [
+        0.31215399503707886,
+        2.187100887298584,
+        -0.07800000024586916
+       ],
+       "max": [
+        2.4060000007599593,
+        2.752898931503296,
+        0.08849999960511923
+       ]
+      }
+     },
+     {
+      "id": "turbina",
+      "keys": [
+       "partes",
+       "turbina"
+      ],
+      "bounds": {
+       "min": [
+        0.2900000572204591,
+        1.7559893399477005,
+        0.10049999918788671
+       ],
+       "max": [
+        2.409999942779541,
+        2.1440106600522997,
+        0.6214539192323805
+       ]
+      }
+     },
+     {
+      "id": "linhas",
+      "keys": [
+       "partes",
+       "linhas"
+      ],
+      "bounds": {
+       "min": [
+        -2.3758704662323,
+        0.5713354349136353,
+        -0.21372427139431238
+       ],
+       "max": [
+        2.5807087421417236,
+        2.78249192237854,
+        0.7203685184940696
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.3349400126934052,
+        0.3049400126934052,
+        1.0334999984130264
+       ],
+       "max": [
+        1.845059987306595,
+        0.8150599873065949,
+        1.227500000409782
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "carcacas",
+     "compressor",
+     "condensador",
+     "ventilador",
+     "expansao",
+     "evaporador",
+     "turbina",
+     "linhas",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "carcacas",
+     "compressor",
+     "condensador",
+     "ventilador",
+     "expansao",
+     "evaporador",
+     "turbina",
+     "linhas",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03109-ar-condicionado-split-v1.js@41bff18467be23cdcac2690a8f8d787e95e0e44634bf6eb0950b5ed9a31fe12d",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03109-ar-condicionado-split-d7aeb13da0ae.md"
+    ]
+   }
+  },
+  "mpm03110-portao-eletronico-deslizante-v1.js@e16f7c89fb573fde00dfae4dd74384e4b47168a23aa41912bed960bf54123112": {
+   "bundle_sha256": "160136b0b53e10b3d0693929e8ff207b360463aafeefa3f81c9cb294bd7c80d8",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03110-portao-eletronico-deslizante-52c06ff6cd7d.md": "52c06ff6cd7d8ff164eb747f55c08a3a82185d19b330545ebf71d63b4e63d44e"
+   },
+   "topic_terms": [
+    "portão eletrônico",
+    "portão deslizante",
+    "motor de portão",
+    "fotocélula",
+    "fim de curso"
+   ],
+   "descriptor": {
+    "slug": "casa-em-corte",
+    "status": "READY",
+    "namespace": "MPM03110PortaoEletronicoDeslizanteV1",
+    "actor_namespace": "K.MPCozyEngenheiraCivilV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.675,
+     0,
+     1.221
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.875,
+        0,
+        -1.2205000189319253
+       ],
+       "max": [
+        2.875,
+        0.32599999971687793,
+        1.2205000189319253
+       ]
+      }
+     },
+     {
+      "id": "postes",
+      "keys": [
+       "partes",
+       "postes"
+      ],
+      "bounds": {
+       "min": [
+        -2.656499999165535,
+        0.23500001430511475,
+        -0.5954999676719308
+       ],
+       "max": [
+        1.296499999165535,
+        2.869000000357628,
+        0.19450002219527962
+       ]
+      }
+     },
+     {
+      "id": "portao",
+      "keys": [
+       "partes",
+       "portao"
+      ],
+      "bounds": {
+       "min": [
+        -2.4150000286102298,
+        0.29800000321865083,
+        -0.06549998167902231
+       ],
+       "max": [
+        0.27500002861022943,
+        2.3140000000298024,
+        0.1565000183209777
+       ]
+      }
+     },
+     {
+      "id": "motor",
+      "keys": [
+       "partes",
+       "motor"
+      ],
+      "bounds": {
+       "min": [
+        -0.595000001192093,
+        0.2550000047683716,
+        0.02850001540035013
+       ],
+       "max": [
+        0.21500000119209284,
+        0.7735000000149012,
+        0.8400000212416052
+       ]
+      }
+     },
+     {
+      "id": "pinhao",
+      "keys": [
+       "partes",
+       "pinhao"
+      ],
+      "bounds": {
+       "min": [
+        -0.2379999998807907,
+        0.24899999892711638,
+        0.12150001760572196
+       ],
+       "max": [
+        0.6309999930858612,
+        0.6939999930858612,
+        0.6495000192150474
+       ]
+      }
+     },
+     {
+      "id": "cremalheira",
+      "keys": [
+       "partes",
+       "cremalheira"
+      ],
+      "bounds": {
+       "min": [
+        -2.5149999856948853,
+        0.6430000001192092,
+        0.11650001820176842
+       ],
+       "max": [
+        0.5149999856948853,
+        0.7605000001192093,
+        0.27550001893192533
+       ]
+      }
+     },
+     {
+      "id": "sensores",
+      "keys": [
+       "partes",
+       "sensores"
+      ],
+      "bounds": {
+       "min": [
+        -2.2580000016093256,
+        0.2489999880790711,
+        0.5555000182613731
+       ],
+       "max": [
+        1.2280000016093253,
+        1.1710000014305115,
+        0.739848144672811
+       ]
+      }
+     },
+     {
+      "id": "fins_curso",
+      "keys": [
+       "partes",
+       "fins_curso"
+      ],
+      "bounds": {
+       "min": [
+        -1.9054999965429307,
+        0.8329999999701977,
+        0.0740000205859542
+       ],
+       "max": [
+        0.5619999980926513,
+        0.9549999986588955,
+        0.28100001778453587
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.9984000122547148,
+        0.378400012254715,
+        1.0135000174865127
+       ],
+       "max": [
+        2.521599987745285,
+        0.901599987745285,
+        1.2075000194832683
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "postes",
+     "portao",
+     "motor",
+     "sensores",
+     "fins_curso",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "postes",
+     "portao",
+     "motor",
+     "cremalheira",
+     "sensores",
+     "fins_curso",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03110-portao-eletronico-deslizante-v1.js@e16f7c89fb573fde00dfae4dd74384e4b47168a23aa41912bed960bf54123112",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03110-portao-eletronico-deslizante-52c06ff6cd7d.md"
+    ]
+   }
+  },
+  "mpm03111-para-raios-aterramento-v1.js@a625fc8cb9088cb75f571a46fd0e55e0e2e798ba396ea4432f419d795c00ca43": {
+   "bundle_sha256": "205aa94420587edac87a809c69b84c7e40761f02de4bb45128af12f04b55c4c0",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03111-para-raios-aterramento-d781a5f5f2c3.md": "d781a5f5f2c398e62db90281ff43776722e70fee4309e6e88b0cd8c5f9cc3d77"
+   },
+   "topic_terms": [
+    "para-raios",
+    "aterramento",
+    "descarga atmosférica",
+    "cabo de descida",
+    "haste de terra"
+   ],
+   "descriptor": {
+    "slug": "casa-em-corte",
+    "status": "READY",
+    "namespace": "MPM03111ParaRaiosAterramentoV1",
+    "actor_namespace": "K.MPCozyEngenheiraCivilV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.36,
+     0,
+     1.31
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.559999942779541,
+        0,
+        -1.310499976016581
+       ],
+       "max": [
+        2.559999942779541,
+        0.2464999991953373,
+        1.310499976016581
+       ]
+      }
+     },
+     {
+      "id": "edificacao",
+      "keys": [
+       "partes",
+       "edificacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.2799999713897705,
+        0.9150000286102296,
+        -0.9205000237002969
+       ],
+       "max": [
+        0.18000000715255737,
+        2.8499999046325684,
+        0.33149997562915084
+       ]
+      }
+     },
+     {
+      "id": "captor",
+      "keys": [
+       "partes",
+       "captor"
+      ],
+      "bounds": {
+       "min": [
+        -0.5439999949932098,
+        2.631499999284744,
+        -0.014500018693506728
+       ],
+       "max": [
+        -0.19600000500679016,
+        3.623499997019768,
+        0.333499971292913
+       ]
+      }
+     },
+     {
+      "id": "descida",
+      "keys": [
+       "partes",
+       "descida"
+      ],
+      "bounds": {
+       "min": [
+        -0.4252384901046753,
+        1.2950966358184814,
+        0.09810636695474384
+       ],
+       "max": [
+        0.33343634009361267,
+        3.513007640838623,
+        0.7125385900959372
+       ]
+      }
+     },
+     {
+      "id": "conexao",
+      "keys": [
+       "partes",
+       "conexao"
+      ],
+      "bounds": {
+       "min": [
+        0.05000000536441801,
+        1.0999999982118607,
+        0.5194999780878424
+       ],
+       "max": [
+        0.529999994635582,
+        1.4400000017881394,
+        0.7534999765083193
+       ]
+      }
+     },
+     {
+      "id": "haste",
+      "keys": [
+       "partes",
+       "haste"
+      ],
+      "bounds": {
+       "min": [
+        0.2710936367511749,
+        0.1900000023841858,
+        0.6174974774941802
+       ],
+       "max": [
+        1.5679999974370002,
+        1.276404857635498,
+        0.811502475105226
+       ]
+      }
+     },
+     {
+      "id": "solo",
+      "keys": [
+       "partes",
+       "solo"
+      ],
+      "bounds": {
+       "min": [
+        -2.359999895095825,
+        0.25999999046325684,
+        -0.9505000237002968
+       ],
+       "max": [
+        2.390000104904175,
+        0.9599999785423279,
+        0.6404999781474471
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.598400012254715,
+        1.098400012254715,
+        0.8734999745711682
+       ],
+       "max": [
+        2.1215999877452854,
+        1.6215999877452851,
+        1.067499976567924
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "edificacao",
+     "captor",
+     "descida",
+     "conexao",
+     "haste",
+     "solo",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "edificacao",
+     "captor",
+     "descida",
+     "conexao",
+     "haste",
+     "solo",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03111-para-raios-aterramento-v1.js@a625fc8cb9088cb75f571a46fd0e55e0e2e798ba396ea4432f419d795c00ca43",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03111-para-raios-aterramento-d781a5f5f2c3.md"
+    ]
+   }
+  },
+  "mpm03112-telhado-calha-v1.js@ad8f33c59e664b68d7282b3e6a7aa03d4d87b0b36d56b0c621942385b9987167": {
+   "bundle_sha256": "32656be5d7370d167339c2f28042a45dba7cd8c367b5d0c7f67ff679454ac4e9",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03112-telhado-calha-43f22c908f11.md": "43f22c908f11e911fcb9de67c48c519becf0b833ed09b43b0bc6a35adcaf66a2"
+   },
+   "topic_terms": [
+    "telhado em corte",
+    "calha pluvial",
+    "condutor de chuva",
+    "infiltração"
+   ],
+   "descriptor": {
+    "slug": "casa-em-corte",
+    "status": "READY",
+    "namespace": "MPM03112TelhadoCalhaV1",
+    "actor_namespace": "K.MPCozyEngenheiraCivilV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.48,
+     0,
+     1.369
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.680000066757202,
+        0,
+        -1.3690000168234109
+       ],
+       "max": [
+        2.680000066757202,
+        0.2464999991953373,
+        1.332000016272068
+       ]
+      }
+     },
+     {
+      "id": "paredes",
+      "keys": [
+       "partes",
+       "paredes"
+      ],
+      "bounds": {
+       "min": [
+        -2.4244999939203264,
+        0.24999998092651365,
+        -1.1139999619871377
+       ],
+       "max": [
+        1.115000023841858,
+        3.298000003695488,
+        0.555999995097518
+       ]
+      }
+     },
+     {
+      "id": "madeiramento",
+      "keys": [
+       "partes",
+       "madeiramento"
+      ],
+      "bounds": {
+       "min": [
+        -2.076572280188815,
+        0.247,
+        -0.9799999810606241
+       ],
+       "max": [
+        1.8465722801888147,
+        2.660262837050236,
+        0.9030000155419111
+       ]
+      }
+     },
+     {
+      "id": "telhas",
+      "keys": [
+       "partes",
+       "telhas"
+      ],
+      "bounds": {
+       "min": [
+        -2.0706930289402554,
+        1.5931806592698612,
+        -0.9609999797493219
+       ],
+       "max": [
+        1.836894068700788,
+        2.7932602220065803,
+        1.030500016570091
+       ]
+      }
+     },
+     {
+      "id": "rufo",
+      "keys": [
+       "partes",
+       "rufo"
+      ],
+      "bounds": {
+       "min": [
+        -2.141499999791384,
+        2.674999998807907,
+        -0.978999971523881
+       ],
+       "max": [
+        -1.7456789403501476,
+        2.985000001192093,
+        0.9210000046342611
+       ]
+      }
+     },
+     {
+      "id": "calha",
+      "keys": [
+       "partes",
+       "calha"
+      ],
+      "bounds": {
+       "min": [
+        1.747999997138977,
+        1.319999997138977,
+        -0.9919999834448099
+       ],
+       "max": [
+        2.1920000028610227,
+        1.5690000007003548,
+        1.00100001655519
+       ]
+      }
+     },
+     {
+      "id": "condutor",
+      "keys": [
+       "partes",
+       "condutor"
+      ],
+      "bounds": {
+       "min": [
+        1.8230000001192093,
+        0.24299999925494192,
+        0.526000011190772
+       ],
+       "max": [
+        2.4980533123016357,
+        1.474060297012329,
+        1.0611109145730735
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        0.378400012254715,
+        0.288400012254715,
+        1.1750000148266553
+       ],
+       "max": [
+        0.901599987745285,
+        0.8115999877452851,
+        1.3690000168234109
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "paredes",
+     "telhas",
+     "rufo",
+     "calha",
+     "condutor",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "paredes",
+     "telhas",
+     "rufo",
+     "calha",
+     "condutor",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03112-telhado-calha-v1.js@ad8f33c59e664b68d7282b3e6a7aa03d4d87b0b36d56b0c621942385b9987167",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03112-telhado-calha-43f22c908f11.md"
+    ]
+   }
+  },
+  "mpm03113-barragem-gravidade-v1.js@1c31422735c84383b3ed436e149fefcc4bb8fcfdec523554edd9074f67b9e970": {
+   "bundle_sha256": "df3b96193094f6011ad2876369d7d7c3f962a209b4dc6e523a4ebaa4652281d1",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03113-barragem-gravidade-742ae0d7b5e4.md": "742ae0d7b5e4d7f6878f7ad856546bf13df944e67ec31e554b2e814406b37add"
+   },
+   "topic_terms": [
+    "barragem de gravidade",
+    "pressão hidrostática",
+    "peso da barragem",
+    "reservatório",
+    "dissipação de energia"
+   ],
+   "descriptor": {
+    "slug": "estrutura-viva",
+    "status": "READY",
+    "namespace": "MPM03113BarragemGravidadeV1",
+    "actor_namespace": "K.MPCozyProfissionalConstrucaoV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.63,
+     0,
+     1.376
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.8299999237060547,
+        0,
+        -1.3755000046268107
+       ],
+       "max": [
+        2.8299999237060547,
+        0.2464999991953373,
+        1.3755000046268107
+       ]
+      }
+     },
+     {
+      "id": "fundacao",
+      "keys": [
+       "partes",
+       "fundacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.609999895095825,
+        0.25,
+        -1.1304999950900676
+       ],
+       "max": [
+        2.630000114440918,
+        0.7099999785423279,
+        0.9191517349705101
+       ]
+      }
+     },
+     {
+      "id": "barragem",
+      "keys": [
+       "partes",
+       "barragem"
+      ],
+      "bounds": {
+       "min": [
+        -0.5774212753815288,
+        0.6873784719353819,
+        -0.9204999950900674
+       ],
+       "max": [
+        1.5444324992810492,
+        2.8374999998509884,
+        0.9775000014528632
+       ]
+      }
+     },
+     {
+      "id": "reservatorio",
+      "keys": [
+       "partes",
+       "reservatorio"
+      ],
+      "bounds": {
+       "min": [
+        -2.6250000008940697,
+        0.6685000005364418,
+        -0.9704999760165811
+       ],
+       "max": [
+        -0.5450000143051148,
+        2.69,
+        0.8015000069960951
+       ]
+      }
+     },
+     {
+      "id": "comporta",
+      "keys": [
+       "partes",
+       "comporta"
+      ],
+      "bounds": {
+       "min": [
+        -0.2449999988079071,
+        2.6300000143051148,
+        0.16300000425428152
+       ],
+       "max": [
+        -0.05500000119209289,
+        3.63729344,
+        0.6660000055655837
+       ]
+      }
+     },
+     {
+      "id": "vertedouro",
+      "keys": [
+       "partes",
+       "vertedouro"
+      ],
+      "bounds": {
+       "min": [
+        -0.4200061857700348,
+        0.699999988079071,
+        0.5335000344738364
+       ],
+       "max": [
+        1.6610652208328247,
+        2.8989808559417725,
+        1.0654999801144003
+       ]
+      }
+     },
+     {
+      "id": "jusante",
+      "keys": [
+       "partes",
+       "jusante"
+      ],
+      "bounds": {
+       "min": [
+        1.2899999833106994,
+        0.7034999998807907,
+        0.34800000440329315
+       ],
+       "max": [
+        2.6300000166893005,
+        0.9074999979138374,
+        1.0710000054165723
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.9029500019550323,
+        1.1929500019550323,
+        0.9435000031813978
+       ],
+       "max": [
+        2.4370499980449676,
+        1.7270499980449676,
+        1.1375000051781536
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "fundacao",
+     "reservatorio",
+     "comporta",
+     "vertedouro",
+     "jusante",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "fundacao",
+     "barragem",
+     "reservatorio",
+     "comporta",
+     "vertedouro",
+     "jusante",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03113-barragem-gravidade-v1.js@1c31422735c84383b3ed436e149fefcc4bb8fcfdec523554edd9074f67b9e970",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03113-barragem-gravidade-742ae0d7b5e4.md"
+    ]
+   }
+  },
+  "mpm03114-muro-arrimo-v1.js@7c654248e9491b11d52fcee48aee58e7263fc26c0be48cd6d62c38522a184157": {
+   "bundle_sha256": "01226ff36523e9f7f4f791a84dcc29ecd466505e4736ca7eaf4da09dbbb9f6b4",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03114-muro-arrimo-7ff4cd1d1299.md": "7ff4cd1d129977977eff71b844a3dcaa233731ae935a4533751417a1415b9947"
+   },
+   "topic_terms": [
+    "muro de arrimo",
+    "empuxo de terra",
+    "drenagem do muro",
+    "barbacã",
+    "pressão da água"
+   ],
+   "descriptor": {
+    "slug": "estrutura-viva",
+    "status": "READY",
+    "namespace": "MPM03114MuroArrimoV1",
+    "actor_namespace": "K.MPCozyProfissionalConstrucaoV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.56,
+     0,
+     1.351
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.759999990463257,
+        0,
+        -1.3505000165477394
+       ],
+       "max": [
+        2.759999990463257,
+        0.2464999991953373,
+        1.3505000165477394
+       ]
+      }
+     },
+     {
+      "id": "sapata",
+      "keys": [
+       "partes",
+       "sapata"
+      ],
+      "bounds": {
+       "min": [
+        -1.659999966621399,
+        0.3199999928474426,
+        -0.8804999831691385
+       ],
+       "max": [
+        1.690000057220459,
+        0.75,
+        0.9195000165477395
+       ]
+      }
+     },
+     {
+      "id": "muro",
+      "keys": [
+       "partes",
+       "muro"
+      ],
+      "bounds": {
+       "min": [
+        -0.5884804727772439,
+        0.5665940302985302,
+        -0.9904999831691385
+       ],
+       "max": [
+        0.15829574828913412,
+        2.758500000014901,
+        0.9310000176653266
+       ]
+      }
+     },
+     {
+      "id": "solo",
+      "keys": [
+       "partes",
+       "solo"
+      ],
+      "bounds": {
+       "min": [
+        0.18000000715255737,
+        0.6399999856948853,
+        -1.0454999927058817
+       ],
+       "max": [
+        2.559999942779541,
+        2.962378868655413,
+        0.7247530933842062
+       ]
+      }
+     },
+     {
+      "id": "filtro",
+      "keys": [
+       "partes",
+       "filtro"
+      ],
+      "bounds": {
+       "min": [
+        -0.09799999743700027,
+        0.6000000238418579,
+        -0.5904999831691384
+       ],
+       "max": [
+        0.6100000143051147,
+        2.5899999141693115,
+        0.8210599197372794
+       ]
+      }
+     },
+     {
+      "id": "drenos",
+      "keys": [
+       "partes",
+       "drenos"
+      ],
+      "bounds": {
+       "min": [
+        -0.8409232438355684,
+        0.8620891027450562,
+        0.4599874624237418
+       ],
+       "max": [
+        0.8568138480186462,
+        1.9395450353622437,
+        0.9965000176057219
+       ]
+      }
+     },
+     {
+      "id": "valeta",
+      "keys": [
+       "partes",
+       "valeta"
+      ],
+      "bounds": {
+       "min": [
+        -2.650000026226044,
+        0.4994999995529652,
+        0.09950000252574676
+       ],
+       "max": [
+        -0.8299999737739563,
+        0.6274999998509884,
+        0.8195000311359762
+       ]
+      }
+     },
+     {
+      "id": "piezometro",
+      "keys": [
+       "partes",
+       "piezometro"
+      ],
+      "bounds": {
+       "min": [
+        1.6900000035762788,
+        0.6800000008940696,
+        0.7125000204071402
+       ],
+       "max": [
+        2.1109999990463257,
+        2.37999999910593,
+        1.032500013254583
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -2.100319998264313,
+        0.7996800017356873,
+        0.9935000151023269
+       ],
+       "max": [
+        -1.5596800017356873,
+        1.3403199982643128,
+        1.1875000170990826
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "sapata",
+     "muro",
+     "solo",
+     "filtro",
+     "drenos",
+     "valeta",
+     "piezometro",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "sapata",
+     "muro",
+     "solo",
+     "filtro",
+     "drenos",
+     "valeta",
+     "piezometro",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03114-muro-arrimo-v1.js@7c654248e9491b11d52fcee48aee58e7263fc26c0be48cd6d62c38522a184157",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03114-muro-arrimo-7ff4cd1d1299.md"
+    ]
+   }
+  },
+  "mpm03115-ponte-pensil-v1.js@bc51a88806ad15418b60c4c9252a6e109d2149a10f5e9857b07a4fad20132278": {
+   "bundle_sha256": "e46f7f9762f9e6149ce1e5546b6afba0d2aab0cd00629b75a79c42783f96bf32",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03115-ponte-pensil-7433e7aa4188.md": "7433e7aa4188d7a2339f37d840ee043856dea50d33c971acfbb4dae8ac9ac9d4"
+   },
+   "topic_terms": [
+    "ponte pênsil",
+    "cabo principal",
+    "torre",
+    "ancoragem",
+    "carga móvel"
+   ],
+   "descriptor": {
+    "slug": "estrutura-viva",
+    "status": "READY",
+    "namespace": "MPM03115PontePensilV1",
+    "actor_namespace": "K.MPCozyProfissionalConstrucaoV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.65,
+     0,
+     1.371
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.8499999046325684,
+        0,
+        -1.3705000070109965
+       ],
+       "max": [
+        2.8499999046325684,
+        0.2464999991953373,
+        1.3705000070109965
+       ]
+      }
+     },
+     {
+      "id": "ancoragens",
+      "keys": [
+       "partes",
+       "ancoragens"
+      ],
+      "bounds": {
+       "min": [
+        -2.7449999856948852,
+        0.2700000011920929,
+        -0.8804999974742532
+       ],
+       "max": [
+        2.7449999856948852,
+        1.2021654571213276,
+        0.8595000120624899
+       ]
+      }
+     },
+     {
+      "id": "torres",
+      "keys": [
+       "partes",
+       "torres"
+      ],
+      "bounds": {
+       "min": [
+        -1.8090000021457673,
+        0.25500000178813936,
+        -0.8569999960437418
+       ],
+       "max": [
+        1.8090000021457673,
+        3.4163359221220015,
+        0.8360000106319785
+       ]
+      }
+     },
+     {
+      "id": "cabos_principais",
+      "keys": [
+       "partes",
+       "cabos_principais"
+      ],
+      "bounds": {
+       "min": [
+        -2.6082401575544103,
+        0.8052118140707556,
+        -0.7014999938383699
+       ],
+       "max": [
+        2.6082401575544103,
+        3.4013403616001785,
+        0.6805000084266066
+       ]
+      }
+     },
+     {
+      "id": "pendurais",
+      "keys": [
+       "partes",
+       "pendurais"
+      ],
+      "bounds": {
+       "min": [
+        -1.4866679995529652,
+        1.3699999999999999,
+        -0.6804999922588468
+       ],
+       "max": [
+        1.486661999552965,
+        3.196043494455183,
+        0.6595000068470835
+       ]
+      }
+     },
+     {
+      "id": "tabuleiro",
+      "keys": [
+       "partes",
+       "tabuleiro"
+      ],
+      "bounds": {
+       "min": [
+        -2.783999993801117,
+        1.233999999910593,
+        -0.6864999927952886
+       ],
+       "max": [
+        2.783993993801117,
+        1.5594999983608724,
+        0.6655000073835253
+       ]
+      }
+     },
+     {
+      "id": "veiculo",
+      "keys": [
+       "partes",
+       "veiculo"
+      ],
+      "bounds": {
+       "min": [
+        -2.600313889488477,
+        1.3913616302585685,
+        -0.02649999416619543
+       ],
+       "max": [
+        -1.999686110511523,
+        1.7975000004768371,
+        0.42050000767409795
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -0.202690007686615,
+        0.327309992313385,
+        1.1535000055655837
+       ],
+       "max": [
+        0.322690007686615,
+        0.852690007686615,
+        1.3475000075623393
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "ancoragens",
+     "torres",
+     "cabos_principais",
+     "tabuleiro",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "ancoragens",
+     "torres",
+     "cabos_principais",
+     "pendurais",
+     "tabuleiro",
+     "veiculo",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03115-ponte-pensil-v1.js@bc51a88806ad15418b60c4c9252a6e109d2149a10f5e9857b07a4fad20132278",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03115-ponte-pensil-7433e7aa4188.md"
+    ]
+   }
+  },
+  "mpm03116-isolador-sismico-base-v1.js@6adebfea83c39ec1327b81e86a930a55581cb906deb7a4ffaeebb67aee6e8aaa": {
+   "bundle_sha256": "ae6dacc4ef7b136aceec4534080ec2ac35a1837dbd2d8ca05a50f85879a17450",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03116-isolador-sismico-base-9917d05faf67.md": "9917d05faf67be03f63c34cb82a05c1265761d349b7304ed21bc3007300439ae"
+   },
+   "topic_terms": [
+    "isolamento sísmico",
+    "isolador de base",
+    "apoio de borracha",
+    "tremor de terra",
+    "cisalhamento",
+    "prédio isolado"
+   ],
+   "descriptor": {
+    "slug": "estrutura-viva",
+    "status": "READY",
+    "namespace": "MPM03116IsoladorSismicoBaseV1",
+    "actor_namespace": "K.MPCozyProfissionalConstrucaoV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.47,
+     0,
+     1.336
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.6700000762939453,
+        0,
+        -1.335500023700297
+       ],
+       "max": [
+        2.6700000762939453,
+        0.2464999991953373,
+        1.335500023700297
+       ]
+      }
+     },
+     {
+      "id": "terreno",
+      "keys": [
+       "partes",
+       "terreno"
+      ],
+      "bounds": {
+       "min": [
+        -2.2300000190734863,
+        0.25200000405311584,
+        -1.000499976016581
+       ],
+       "max": [
+        2.200000047683716,
+        0.7450000047683716,
+        1.0274619466289878
+       ]
+      }
+     },
+     {
+      "id": "fundacao",
+      "keys": [
+       "partes",
+       "fundacao"
+      ],
+      "bounds": {
+       "min": [
+        -1.7899999618530273,
+        0.6925000014901161,
+        -0.9854999617114663
+       ],
+       "max": [
+        1.7899999618530273,
+        0.878000001847744,
+        0.8655000237002969
+       ]
+      }
+     },
+     {
+      "id": "isoladores",
+      "keys": [
+       "partes",
+       "isoladores"
+      ],
+      "bounds": {
+       "min": [
+        -1.4791881364493573,
+        0.8729999994635582,
+        -0.842499990798533
+       ],
+       "max": [
+        1.4378677141666412,
+        1.3420000005364419,
+        0.8015000387653709
+       ]
+      }
+     },
+     {
+      "id": "laje_transferencia",
+      "keys": [
+       "partes",
+       "laje_transferencia"
+      ],
+      "bounds": {
+       "min": [
+        -1.8463203698306287,
+        1.3399999984502793,
+        -0.970499976016581
+       ],
+       "max": [
+        1.7636795252651964,
+        1.5444999998509883,
+        0.835000022791326
+       ]
+      }
+     },
+     {
+      "id": "predio",
+      "keys": [
+       "partes",
+       "predio"
+      ],
+      "bounds": {
+       "min": [
+        -1.7308204241006577,
+        1.5120000002831222,
+        -0.8734999688640237
+       ],
+       "max": [
+        1.6481795795352254,
+        3.6599999982118607,
+        0.8080000237300993
+       ]
+      }
+     },
+     {
+      "id": "junta",
+      "keys": [
+       "partes",
+       "junta"
+      ],
+      "bounds": {
+       "min": [
+        -2.0699999994039535,
+        0.7030000095367431,
+        -0.5704999748244881
+       ],
+       "max": [
+        2.0699999994039535,
+        1.479999999716878,
+        -0.13049997720867396
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -2.397619996070862,
+        0.20999997138977056,
+        0.7545000272616744
+       ],
+       "max": [
+        2.397619996070862,
+        1.9876199960708618,
+        1.0080000231191515
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "terreno",
+     "fundacao",
+     "isoladores",
+     "predio",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "terreno",
+     "fundacao",
+     "isoladores",
+     "laje_transferencia",
+     "predio",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03116-isolador-sismico-base-v1.js@6adebfea83c39ec1327b81e86a930a55581cb906deb7a4ffaeebb67aee6e8aaa",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03116-isolador-sismico-base-9917d05faf67.md"
+    ]
+   }
+  }
+ }
+}
