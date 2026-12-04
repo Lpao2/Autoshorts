@@ -736,7 +736,9 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
         system += _xray.WRITING
     if editorial_format == "long":
         creative_review += _long_form.REVIEW
-    if _build_loop.enabled(out):
+    # A verified demonstration with a cold open sets the first shot itself, while the build loop opens with
+    # the presenter: both cannot hold (the plan failed the opening contract), so it keeps the demonstration.
+    if _build_loop.enabled(out) and not (demonstration or {}).get("cold_open"):
         system += _build_loop.WRITING
         creative_review += _build_loop.REVIEW
         context["construcao"] = _build_loop.context(descriptor)

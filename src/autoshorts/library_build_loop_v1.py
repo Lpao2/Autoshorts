@@ -570,6 +570,22 @@ def _role(descriptor, pattern):
     return next((i for i in ids if pattern.search(i)), None)
 
 
+def _base(descriptor):
+    """The part the machine stands on. Without one named like a base, the largest target: the burst and the
+    leak measure it, and a null base broke the scene (and the review) of every such episode."""
+    named = _role(descriptor, BASE)
+    if named:
+        return named
+
+    def extent(target):
+        box = target.get("bounds") or {}
+        lo, hi = box.get("min"), box.get("max")
+        return max((b - a for a, b in zip(lo, hi)), default=0) if lo and hi else 0
+
+    targets = [t for t in descriptor["targets"] if t.get("id")]
+    return max(targets, key=extent)["id"] if targets else None
+
+
 def apply(scene, plan, descriptor):
     """Attach the runtime and the looping model clock; returns the scene."""
     by_shot = {item["shot_id"]: item for item in plan.get(FIELD, [])}
@@ -577,7 +593,7 @@ def apply(scene, plan, descriptor):
         "shots": [{"id": s["id"], "camera": s.get("camera"), "target": s.get("target"),
                    "entra": by_shot.get(s["id"], {}).get("entra"),
                    "falha": by_shot.get(s["id"], {}).get("falha")} for s in plan["shots"]],
-        "base": _role(descriptor, BASE),
+        "base": _base(descriptor),
         "liquid": _role(descriptor, LIQUID),
         **TUNING,
     }

@@ -342,7 +342,11 @@ def policy(slug,out,descriptor,*,demonstration=None):
 
     if settings().get("long_form_v1") is True:
         form = 'long'
-    result_first = slug in settings().get("result_first_channels", ())
+    from .library_build_loop_v1 import switched_on as build_loop_on
+
+    # The build loop opens on its first failure, framed by the chain skeleton; a result-first opening would ask the
+    # same second scene for the director's proof target, and no script satisfies both. The build loop wins.
+    result_first = slug in settings().get("result_first_channels", ()) and not build_loop_on()
     row={'version':1,'hook_version':7 if result_first else 6,'writing_version':5 if result_first else 4,'channel':slug,
          'descriptor_sha256':digest(descriptor),'openings':list(opening_choices(descriptor)),
          'episode_format':form}

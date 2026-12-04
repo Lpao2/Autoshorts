@@ -40,13 +40,55 @@ function preparePage(page, episode, coverContract, reviewScene) {
  };
 }
 
+// Every detail/whole shot: how much of its target the camera really sees, at two moments of the shot. Objects in
+// front count, covers faded by the x-ray do not. A target hidden at both moments becomes a preview warning in
+// Python (library_target_visibility), so the episode waits for a person. Never blocks the rest of the review.
+async function measureTargets(page, config, episode) {
+ const filename = path.join(episode, 'testes', 'library-target-visibility.json');
+ let report;
+ try {
+  if (!await page.evaluate(() => Boolean(window.AutoShortsSubjectVisibilityV1))) {
+   await page.addScriptTag({path: path.join(__dirname, 'subject-visibility.js')});
+  }
+  const targets = await page.evaluate(({shots}) => {
+   const out = [];
+   for (const [i, shot] of shots.entries()) {
+    if (!['detalhe', 'conjunto'].includes(shot.camera)) continue;
+    const target = CENA.objetosNarrativos?.[shot.target], phrase = K.tl.frases[i];
+    if (!target?.isObject3D || !phrase) continue;
+    const end = K.tl.frases[i + 1]?.inicio ?? K.tl.total;
+    let best = null;
+    for (const f of [.45, .8]) {
+     K.quadro(phrase.inicio + (end - phrase.inicio) * f);
+     const m = window.AutoShortsSubjectVisibilityV1.measure(THREE, K.renderer, K.scene, K.camera, target);
+     if (!best || m.visible_fraction > best.visible_fraction) best = m;
+    }
+    out.push({shot: shot.id, target: shot.target, camera: shot.camera,
+     visible_fraction: +best.visible_fraction.toFixed(3), reason: best.reason});
+   }
+   return out;
+  }, config);
+  const hidden = targets.filter(item => item.reason === 'occluded');
+  report = {version: 1, targets};
+  console.log(`Alvos visíveis: ${targets.length - hidden.length}/${targets.length}` +
+   (hidden.length ? ` (escondidos: ${hidden.map(item => item.shot + '/' + item.target).join(', ')})` : ''));
+ } catch (error) {
+  report = {version: 1, targets: [], error: String(error.message).slice(0, 300)};
+  console.warn('Visibilidade dos alvos indisponível:', error.message);
+ }
+ const temporary = filename + '.' + process.pid + '.tmp';
+ fs.writeFileSync(temporary, JSON.stringify(report, null, 2) + '\n');
+ fs.renameSync(temporary, filename);
+}
+
 function reviewSpokenCues(browser, config, episode) {
  const close = browser.close.bind(browser);
  browser.close = async function(...args) {
   try {
    const page = browser.contexts().flatMap(context => context.pages())[0];
    if (page && !page.isClosed()) {
-    if (config.assembly && !config.proof_camera) {
+    await measureTargets(page, config, episode);
+    if (config.assembly && !config.proof_camera && !await page.evaluate(() => Boolean(window.AutoShortsSubjectVisibilityV1))) {
      await page.addScriptTag({path: path.join(__dirname, 'subject-visibility.js')});
     }
     const report = await page.evaluate(

@@ -211,7 +211,8 @@ def test_director_suggests_a_compatible_reusable_kit(tmp_path, monkeypatch):
     chosen = models.descriptor_for_plan("eureca-rapida", out, [], native)
     request = json.loads(complete.call_args.args[0][1]["content"])
     candidate = next(model for model in request["candidates"] if model["model_id"] == reply["model_id"])
-    assert candidate["compatible_kits"][0] == reply["kit_id"]
+    # The channel's acervo background comes first; the older kits stay as alternatives.
+    assert candidate["compatible_kits"][:2] == ["acervo-oficina-inventor", reply["kit_id"]]
     cast = selected(out, chosen)
     receipt = kits.prepare(out, chosen, cast)
     assert receipt["source"] == "director"
@@ -219,7 +220,7 @@ def test_director_suggests_a_compatible_reusable_kit(tmp_path, monkeypatch):
     assert kits.freeze(out, chosen, cast, "esquina-comercial-noite") == receipt
     fallback = kits.freeze(tmp_path / "fallback", chosen, cast, "esquina-comercial-noite")
     assert fallback["source"] == "compatibility"
-    assert fallback["assembly"] == receipt["assembly"]
+    assert fallback["assembly"] == "kit-acervo-oficina-inventor"
     assert complete.call_count == 1
 
 

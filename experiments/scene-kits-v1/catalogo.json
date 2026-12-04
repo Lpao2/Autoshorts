@@ -1,6 +1,168 @@
 {
   "version": 1,
   "kits": {
+    "acervo-hangar": {
+      "titulo": "Hangar com o portão aberto para a pista",
+      "tags": ["interior", "aviacao", "dia"],
+      "seed": 101,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf01-hangar-v1.js", "sha256": "0e211d0f1743a0767e8850f25fa9e232b8c5e123763584fd5bd89b7c77baaff3", "namespace": "MPF01HangarV1"}
+    },
+    "acervo-casa-bombas": {
+      "titulo": "Casa de bombas com tubulação e tanques",
+      "tags": ["interior", "hidraulica", "dia"],
+      "seed": 102,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf02-casa-bombas-v1.js", "sha256": "059978423234ee6facc7746a65cd360b8d0978af73fbe23fab492b11e2b785c7", "namespace": "MPF02CasaBombasV1"}
+    },
+    "acervo-usina": {
+      "titulo": "Usina hidrelétrica com represa e eólicas",
+      "tags": ["exterior", "energia", "dia"],
+      "seed": 103,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf03-usina-hidreletrica-v1.js", "sha256": "3e344d1faaeb5b0f40d65db664532719dadb78ffee79d961e26f423d26e94853", "namespace": "MPF03UsinaHidreletricaV1"}
+    },
+    "acervo-galpao-usinagem": {
+      "titulo": "Galpão de usinagem com ponte rolante",
+      "tags": ["interior", "industrial", "dia"],
+      "seed": 104,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf04-galpao-usinagem-v1.js", "sha256": "4e8a96e00ea37faffa98017d92a088b880a296ef5bafb2f5d2c3bee795adea36", "namespace": "MPF04GalpaoUsinagemV1"}
+    },
+    "acervo-oficina-inventor": {
+      "titulo": "Oficina do inventor em casa",
+      "tags": ["interior", "residencial", "dia"],
+      "seed": 105,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf05-oficina-inventor-v1.js", "sha256": "7f0a3181f396f8ca4572186798bb011a09e0563413a3e21e447cb6c8b877dd73", "namespace": "MPF05OficinaInventorV1"}
+    },
+    "acervo-laboratorio-optica": {
+      "titulo": "Laboratório de óptica escuro",
+      "tags": ["interior", "laboratorio", "escuro"],
+      "seed": 106,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf06-laboratorio-optica-v1.js", "sha256": "531ac4baccdb6aeac37766c24bc0ccf432fddf8c53dc1ea854e5e1ff3e5355b7", "namespace": "MPF06LaboratorioOpticaV1"}
+    },
+    "acervo-laticinio": {
+      "titulo": "Laticínio de azulejo e inox",
+      "tags": ["interior", "alimentos", "dia"],
+      "seed": 107,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf07-laticinio-v1.js", "sha256": "786eedf4ade1a4605b2f1c8322d604eb9b69824c05c4c16acd65a52b83b5bfa6", "namespace": "MPF07LaticinioV1"}
+    },
+    "acervo-rua-subsolo": {
+      "titulo": "Rua com o subsolo em corte",
+      "tags": ["exterior", "urbano", "dia"],
+      "seed": 108,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf08-rua-subsolo-v1.js", "sha256": "5c202bf28441e3f8fda15264d6c4f40215c6d255ae20c6c86dce783b0a43df0f", "namespace": "MPF08RuaSubsoloV1"}
+    },
+    "acervo-casa-corte": {
+      "titulo": "Casa em corte com quintal",
+      "tags": ["exterior", "residencial", "dia"],
+      "seed": 109,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf09-casa-corte-quintal-v1.js", "sha256": "71b6d296292f8aa2535a281eab4792304e69039af33c989f77d89e8e454d3edb", "namespace": "MPF09CasaCorteQuintalV1"}
+    },
+    "acervo-oficina-mecanica": {
+      "titulo": "Oficina mecânica aberta para a rua",
+      "tags": ["interior", "automotivo", "dia"],
+      "seed": 110,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf10-oficina-mecanica-v1.js", "sha256": "e9e6744e681cd6a0719cb48be67f6f03df171f67556b916a74c0e7fc7578ac83", "namespace": "MPF10OficinaMecanicaV1"}
+    },
+    "acervo-tesouraria": {
+      "titulo": "Tesouraria à noite com o cofre aberto",
+      "tags": ["interior", "financeiro", "noite"],
+      "seed": 111,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf11-tesouraria-noite-v1.js", "sha256": "bab0f926c9e26088a46742a9686e4e47cf6bdaa8a6fbfe3a4eb81c545dd452ab", "namespace": "MPF11TesourariaNoiteV1"}
+    },
+    "acervo-fazenda": {
+      "titulo": "Fazenda com celeiro e lavoura",
+      "tags": ["exterior", "rural", "dia"],
+      "seed": 112,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf12-fazenda-v1.js", "sha256": "2fb37979b649b5a352d1cf792261cf271a528a7dd25af20e6894c0147a7292d2", "namespace": "MPF12FazendaV1"}
+    },
+    "acervo-mina": {
+      "titulo": "Mina subterrânea em corte",
+      "tags": ["interior", "geologia", "subterraneo"],
+      "seed": 113,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf13-mina-subterranea-v1.js", "sha256": "8ce8a35e5491675a5fcf44903943c1a143d02abc3d6fac2f5bd74f4795db0280", "namespace": "MPF13MinaSubterraneaV1"}
+    },
+    "acervo-relojoaria": {
+      "titulo": "Ateliê de relojoaria",
+      "tags": ["interior", "precisao", "dia"],
+      "seed": 114,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf14-atelie-relojoaria-v1.js", "sha256": "dbee64ca02c721f2e00bb56328dd1cf50984f972bb50723bb158a0ba6ba8d3a9", "namespace": "MPF14AtelieRelojoariaV1"}
+    },
+    "acervo-canteiro": {
+      "titulo": "Canteiro de obras com guindaste",
+      "tags": ["exterior", "construcao", "dia"],
+      "seed": 115,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf15-canteiro-obras-v1.js", "sha256": "d95da5f8efecbc1ca78598a09d5d14219d413d3e2f185fdc2e1a171eac316fc0", "namespace": "MPF15CanteiroObrasV1"}
+    },
+    "acervo-envase": {
+      "titulo": "Sala limpa da linha de envase",
+      "tags": ["interior", "industrial", "dia"],
+      "seed": 116,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf16-linha-envase-v1.js", "sha256": "6641248648c759f901e1b2f52d2c591bca2a2ef94ae24c0f3223a49082063698", "namespace": "MPF16LinhaEnvaseV1"}
+    },
+    "acervo-laboratorio-movimento": {
+      "titulo": "Laboratório de movimento",
+      "tags": ["interior", "esporte", "dia"],
+      "seed": 117,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf17-laboratorio-movimento-v1.js", "sha256": "a55e13905999444b874e76fbcf72f545f45fc16ce3c29335c0ea05ad14c0adcc", "namespace": "MPF17LaboratorioMovimentoV1"}
+    },
+    "acervo-bancada-prototipos": {
+      "titulo": "Bancada de protótipos",
+      "tags": ["interior", "engenharia", "dia"],
+      "seed": 118,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf18-bancada-prototipos-v1.js", "sha256": "345499477e4455c30b9d5edb7ff24311f10491d93e90d55dceb44a57a3a9e314", "namespace": "MPF18BancadaPrototiposV1"}
+    },
     "campo-verde-dia": {
       "titulo": "Campo verde de dia",
       "tags": ["exterior", "rural", "dia"],
@@ -284,6 +446,24 @@
   ],
   "reutilizacao": {
     "kits": {
+      "acervo-hangar": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-casa-bombas": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-usina": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-galpao-usinagem": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-oficina-inventor": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-laboratorio-optica": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-laticinio": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-rua-subsolo": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-casa-corte": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-oficina-mecanica": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-tesouraria": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-fazenda": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-mina": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-relojoaria": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-canteiro": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-envase": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-laboratorio-movimento": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-bancada-prototipos": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "cozinha-quintal-servico": {"camadas": ["equipamentos", "lavanderia", "nuvens"], "limites": [8, 5.8, 5]},
       "sala-aula-patio": {"camadas": ["carteiras", "patio", "trafego", "pedestres", "nuvens"], "limites": [8, 6, 5]},
       "oficina-precisao-anoitecer": {"camadas": ["ferramentas", "armazenamento", "trafego", "pedestres"], "limites": [9, 6, 5.5]},
@@ -300,29 +480,34 @@
       "academia-parque": {"camadas": ["equipamentos", "pedestres", "nuvens"], "limites": [6, 5, 5]}
     },
     "regras": [
-      {"canais": ["grana-clara"], "kits": ["oficina-precisao-anoitecer", "bairro-residencial-manha"]},
-      {"canais": ["prato-limpo"], "kits": ["linha-montagem-doca"]},
-      {"canais": ["eureca-rapida"], "modelos": ["aspiradores", "lavadoras", "geladeiras", "chuveiros", "liquidificadores", "cafeteiras", "microondas", "ventiladores"], "kits": ["cozinha-quintal-servico", "sala-aula-patio"]},
-      {"canais": ["eureca-rapida"], "modelos": ["bicicletas"], "kits": ["bairro-residencial-manha", "sala-aula-patio"]},
-      {"canais": ["eureca-rapida"], "kits": ["sala-aula-patio", "oficina-precisao-anoitecer"]},
-      {"canais": ["motor-aberto"], "kits": ["oficina-automotiva-dia", "oficina-precisao-anoitecer"]},
-      {"canais": ["lente-aberta"], "kits": ["laboratorio-materiais-dia", "sala-aula-patio"]},
-      {"canais": ["campo-em-camadas"], "modelos": ["gotejamento", "aspersao"], "kits": ["estufa-agricola-manha", "campo-verde-dia"]},
-      {"canais": ["campo-em-camadas"], "kits": ["campo-verde-dia"]},
-      {"canais": ["casa-em-corte"], "kits": ["cozinha-quintal-servico"]},
-      {"canais": ["energia-em-giro"], "modelos": ["solar"], "kits": ["parque-energia-fim-de-tarde"]},
-      {"canais": ["energia-em-giro"], "kits": ["linha-montagem-doca", "laboratorio-materiais-dia"]},
-      {"canais": ["voo-por-dentro"], "kits": ["base-aerea-manha"]},
-      {"canais": ["fabrica-em-movimento"], "modelos": ["guindastes", "elevadores"], "kits": ["canteiro-obras-dia", "linha-montagem-doca"]},
-      {"canais": ["fabrica-aberta", "fabrica-em-movimento"], "kits": ["linha-montagem-doca", "oficina-automotiva-dia"]},
-      {"canais": ["estrutura-viva"], "modelos": ["vigas"], "kits": ["laboratorio-materiais-dia", "canteiro-obras-dia"]},
-      {"canais": ["estrutura-viva"], "kits": ["canteiro-obras-dia"]},
-      {"canais": ["canos-e-fluxos"], "kits": ["estacao-agua-exterior", "laboratorio-materiais-dia"]},
-      {"canais": ["biomecanica-em-foco"], "modelos": ["esqueleto", "articulacoes", "musculos"], "kits": ["academia-parque", "laboratorio-materiais-dia"]},
-      {"canais": ["biomecanica-em-foco"], "kits": ["laboratorio-materiais-dia", "sala-aula-patio"]},
-      {"canais": ["engenharia-em-3d"], "modelos": ["ferros", "fogoes", "residencial", "ar-condicionado", "refrigeracao"], "kits": ["cozinha-quintal-servico", "oficina-precisao-anoitecer"]},
-      {"canais": ["engenharia-em-3d"], "modelos": ["fechaduras", "cofres", "relogios"], "kits": ["oficina-precisao-anoitecer", "sala-aula-patio"]},
-      {"canais": ["engenharia-em-3d"], "kits": ["oficina-precisao-anoitecer", "laboratorio-materiais-dia", "linha-montagem-doca"]}
+      {"canais": ["grana-clara"], "kits": ["acervo-tesouraria", "oficina-precisao-anoitecer", "bairro-residencial-manha"]},
+      {"canais": ["prato-limpo"], "kits": ["acervo-laticinio", "linha-montagem-doca"]},
+      {"canais": ["eureca-rapida"], "modelos": ["aspiradores", "lavadoras", "geladeiras", "chuveiros", "liquidificadores", "cafeteiras", "microondas", "ventiladores"], "kits": ["acervo-oficina-inventor", "cozinha-quintal-servico", "sala-aula-patio"]},
+      {"canais": ["eureca-rapida"], "modelos": ["bicicletas"], "kits": ["acervo-oficina-inventor", "bairro-residencial-manha", "sala-aula-patio"]},
+      {"canais": ["eureca-rapida"], "kits": ["acervo-oficina-inventor", "sala-aula-patio", "oficina-precisao-anoitecer"]},
+      {"canais": ["motor-aberto"], "kits": ["acervo-oficina-mecanica", "oficina-automotiva-dia", "oficina-precisao-anoitecer"]},
+      {"canais": ["lente-aberta"], "kits": ["acervo-laboratorio-optica", "laboratorio-materiais-dia", "sala-aula-patio"]},
+      {"canais": ["campo-em-camadas"], "modelos": ["gotejamento", "aspersao"], "kits": ["acervo-fazenda", "estufa-agricola-manha", "campo-verde-dia"]},
+      {"canais": ["campo-em-camadas"], "kits": ["acervo-fazenda", "campo-verde-dia"]},
+      {"canais": ["casa-em-corte"], "kits": ["acervo-casa-corte", "cozinha-quintal-servico"]},
+      {"canais": ["energia-em-giro"], "modelos": ["solar"], "kits": ["acervo-usina", "parque-energia-fim-de-tarde"]},
+      {"canais": ["energia-em-giro"], "kits": ["acervo-usina", "linha-montagem-doca", "laboratorio-materiais-dia"]},
+      {"canais": ["voo-por-dentro"], "kits": ["acervo-hangar", "base-aerea-manha"]},
+      {"canais": ["fabrica-em-movimento"], "modelos": ["guindastes", "elevadores"], "kits": ["acervo-canteiro", "canteiro-obras-dia", "linha-montagem-doca"]},
+      {"canais": ["fabrica-aberta"], "kits": ["acervo-galpao-usinagem", "linha-montagem-doca", "oficina-automotiva-dia"]},
+      {"canais": ["fabrica-em-movimento"], "kits": ["acervo-envase", "linha-montagem-doca", "oficina-automotiva-dia"]},
+      {"canais": ["estrutura-viva"], "modelos": ["vigas"], "kits": ["acervo-canteiro", "laboratorio-materiais-dia", "canteiro-obras-dia"]},
+      {"canais": ["estrutura-viva"], "kits": ["acervo-canteiro", "canteiro-obras-dia"]},
+      {"canais": ["canos-e-fluxos"], "kits": ["acervo-casa-bombas", "estacao-agua-exterior", "laboratorio-materiais-dia"]},
+      {"canais": ["biomecanica-em-foco"], "modelos": ["esqueleto", "articulacoes", "musculos"], "kits": ["acervo-laboratorio-movimento", "academia-parque", "laboratorio-materiais-dia"]},
+      {"canais": ["biomecanica-em-foco"], "kits": ["acervo-laboratorio-movimento", "laboratorio-materiais-dia", "sala-aula-patio"]},
+      {"canais": ["engenharia-em-3d"], "modelos": ["ferros", "fogoes", "residencial", "ar-condicionado", "refrigeracao"], "kits": ["acervo-bancada-prototipos", "cozinha-quintal-servico", "oficina-precisao-anoitecer"]},
+      {"canais": ["engenharia-em-3d"], "modelos": ["fechaduras", "cofres", "relogios"], "kits": ["acervo-bancada-prototipos", "oficina-precisao-anoitecer", "sala-aula-patio"]},
+      {"canais": ["engenharia-em-3d"], "kits": ["acervo-bancada-prototipos", "oficina-precisao-anoitecer", "laboratorio-materiais-dia", "linha-montagem-doca"]},
+      {"canais": ["cidade-por-dentro"], "kits": ["acervo-rua-subsolo"]},
+      {"canais": ["colheita-3d"], "kits": ["acervo-fazenda"]},
+      {"canais": ["do-fundo-da-terra"], "kits": ["acervo-mina"]},
+      {"canais": ["cronosfera"], "kits": ["acervo-relojoaria"]}
     ]
   },
   "production": {

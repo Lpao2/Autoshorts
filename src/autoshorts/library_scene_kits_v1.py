@@ -9,6 +9,8 @@ from autoshorts.library_models_v1 import digest, load_checked, sha
 
 ROOT = Path(__file__).resolve().parents[2] / "experiments/scene-kits-v1"
 WORLD = Path(__file__).with_name("assets") / "world-context-v1"
+# Backgrounds from the 3D collection, copied here and pinned by the catalog (the Codex folder may change).
+ACERVO = Path(__file__).with_name("assets") / "acervo-fundos-v1"
 SELECTION = "scene-kit-v2.json"
 REUSABLE = "kit-"
 SOURCES = {
@@ -132,8 +134,12 @@ def options(descriptor, data):
             "modelos" not in rule or any(name in model.split("@")[0] for name in rule["modelos"])
         )
     ), ())
+    # An acervo background keeps its stage at the origin: the machine must also reach no farther than "alcance".
+    reach = max(abs(box[k][i]) for box in target_boxes for k in ("min", "max") for i in (0, 2))
     for kit_id in names:
         limits = reusable["kits"][kit_id]["limites"]
+        if reach > reusable["kits"][kit_id].get("alcance", float("inf")):
+            continue
         if all(extent <= limit for extent, limit in zip(dimensions, limits, strict=True)):
             result.setdefault(kit_id, REUSABLE + kit_id)
     return result
@@ -235,6 +241,10 @@ def mount(scene, assembly_id, namespace):
         config["pedestre"] = example["pedestre"]
     sources = list(library_sources(kit["fontes"]))
     names = ["runtime.js", "vida-fundo.js", "arquitetura.js"]
+    acervo = kit.get("acervo")
+    if acervo:
+        sources.append((acervo["arquivo"], load_checked(ACERVO / acervo["arquivo"], acervo["sha256"])))
+        names.append("acervo-fundo.js")
     scripts = [
         (name, (ROOT / name).read_bytes())
         for name in names

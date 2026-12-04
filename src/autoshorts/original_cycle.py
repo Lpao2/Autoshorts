@@ -550,7 +550,9 @@ def run_once(
             print("Another AutoShorts production cycle is already running.", flush=True)
             return
         from autoshorts.ai_openrouter import DAILY_LIMIT, RateLimited
-        from autoshorts.library_rate_recovery import recover as recover_rate_limit, terminal_detail
+        from autoshorts.library_rate_recovery import (
+            recover as recover_rate_limit, release_interrupted_free_calls, terminal_detail,
+        )
         if not recover_rate_limit(root):
             print(
                 "Production paused: inspect circuit-open.json",
@@ -583,7 +585,10 @@ def run_once(
         day = production_day(advance_to)
         folder = root / day
         folder.mkdir(exist_ok=True, mode=0o700)
-        failures = 0
+        # A half-open trial: the first failure that counts reopens the circuit (see library_rate_recovery).
+        trial_path = root / "circuit-trial.json"
+        trial = json.loads(trial_path.read_text()) if trial_path.exists() else None
+        failures = 2 if trial else 0
         for profile in ordered_profiles(profiles or ChannelLibrary().list(), folder):
             if profile.channel_id not in enabled:
                 continue
@@ -592,7 +597,7 @@ def run_once(
             plan_recovered = False
             if path.exists():
                 prior = json.loads(path.read_text())
-                if recover_local_blocker(prior, profile):
+                if recover_local_blocker(prior, profile) or release_interrupted_free_calls(folder, prior, profile.slug):
                     atomic(path, prior)
                 if prior.get("state") == "NEEDS_RECONCILIATION" and str(
                     prior.get("detail", "")
@@ -764,13 +769,18 @@ def run_once(
                 failures += 1
             elif state["state"] in {"READY_FOR_REVIEW", "SCHEDULED"}:
                 failures = 0
+                if trial:
+                    trial_path.unlink(missing_ok=True)
+                    trial = None
             if failures >= 3:
                 atomic(
                     root / "circuit-open.json",
                     dict(
-                        at=time.time(), reason="Three consecutive failures", last=state
+                        at=time.time(), reason="Three consecutive failures", last=state,
+                        **({"half_open_trials": trial["trials"]} if trial else {}),
                     ),
                 )
+                trial_path.unlink(missing_ok=True)
                 return
 
 

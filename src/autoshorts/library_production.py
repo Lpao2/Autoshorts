@@ -945,6 +945,11 @@ def run_native(episode, machine):
     fixed_assembly_camera = fixed_assembly_camera_passed(episode, build)
     warnings.extend(preview_warnings(review, total, allow_review, duration_range=duration_range,
                                      fixed_assembly_camera=fixed_assembly_camera))
+    from autoshorts.library_target_visibility import hidden_targets
+    hidden = hidden_targets(episode)
+    if hidden and allow_review:
+        # A part the camera never shows: the episode waits for a person instead of going out alone.
+        warnings.append("alvo_escondido:" + ",".join(hidden))
     preview = preview or bool(warnings)
     # Produce the separate cover before the video becomes available to the desktop.
     execute("cover", base + ["--capa", "--sem-painel", "--guardar-audio"], timeout=180)

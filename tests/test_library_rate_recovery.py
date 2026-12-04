@@ -158,3 +158,56 @@ def test_busy_shared_pool_keeps_retrying_through_the_day_but_not_forever(tmp_pat
     assert json.loads(persistent.read_text())["state"] == "BACKLOG"
     assert json.loads(persistent.read_text())["rate_limit_recoveries"] == 7
     assert json.loads(spent.read_text())["state"] == "NEEDS_RECONCILIATION"
+
+
+def test_interrupted_free_call_goes_back_to_the_queue_keeping_its_checkpoint(tmp_path):
+    import json as _json
+    from autoshorts.library_rate_recovery import release_interrupted_free_calls
+    ai = tmp_path / "canal-library-ai"
+    ai.mkdir()
+    (ai / "writer-started.json").write_text(_json.dumps({"model": "baidu/ernie-5.5-flash-preview:free"}))
+    (ai / "asset-director-started.json").write_text(_json.dumps({"model": "x:free"}))
+    (ai / "asset-director-response.json").write_text("{}")
+    prior = {"state": "NEEDS_RECONCILIATION", "finished_at": 1}
+    assert release_interrupted_free_calls(tmp_path, prior, "canal", now=7)
+    assert prior["state"] == "BACKLOG" and prior["interrupted_calls"] == ["writer"]
+    assert not (ai / "writer-started.json").exists() and (ai / "writer-started.interrompida-7.json").exists()
+    assert (ai / "asset-director-started.json").exists()
+
+
+def test_interrupted_paid_call_or_a_known_failure_stays_for_inspection(tmp_path):
+    import json as _json
+    from autoshorts.library_rate_recovery import release_interrupted_free_calls
+    ai = tmp_path / "canal-library-ai"
+    ai.mkdir()
+    (ai / "writer-started.json").write_text(_json.dumps({"model": "gpt-6.1-sol"}))
+    prior = {"state": "NEEDS_RECONCILIATION"}
+    assert not release_interrupted_free_calls(tmp_path, prior, "canal")
+    assert prior["state"] == "NEEDS_RECONCILIATION" and (ai / "writer-started.json").exists()
+    (ai / "writer-started.json").write_text(_json.dumps({"model": "x:free"}))
+    failed = {"state": "NEEDS_RECONCILIATION", "error": "ValueError", "detail": "Opening/closing contract invalid"}
+    assert not release_interrupted_free_calls(tmp_path, failed, "canal")
+    assert not release_interrupted_free_calls(tmp_path, {"state": "FAILED"}, "canal")
+
+
+def test_paused_circuit_tries_one_channel_after_waiting(tmp_path):
+    """A non-transient pause used to last until a person archived it; now it tries one channel after 2h,
+    then 4h and 8h, and stays paused after that. Quota pauses are left alone."""
+    import json as _json
+    from autoshorts.library_rate_recovery import recover, HALF_OPEN_SECONDS
+    falha = {"reason": "Three consecutive failures", "last": {"detail": "Remote AI request failed: SyntaxError"}}
+    (tmp_path / "circuit-open.json").write_text(_json.dumps({**falha, "at": time.time() - 600}))
+    assert not recover(tmp_path) and (tmp_path / "circuit-open.json").exists()
+    (tmp_path / "circuit-open.json").write_text(_json.dumps({**falha, "at": time.time() - HALF_OPEN_SECONDS[0] - 5}))
+    assert not recover(tmp_path, manual=True)
+    assert recover(tmp_path)
+    assert not (tmp_path / "circuit-open.json").exists()
+    assert _json.loads((tmp_path / "circuit-trial.json").read_text())["trials"] == 1
+    (tmp_path / "circuit-open.json").write_text(_json.dumps({**falha, "half_open_trials": 1,
+                                                             "at": time.time() - HALF_OPEN_SECONDS[0] - 5}))
+    assert not recover(tmp_path)
+    (tmp_path / "circuit-open.json").write_text(_json.dumps({**falha, "half_open_trials": 3, "at": 0}))
+    assert not recover(tmp_path)
+    (tmp_path / "circuit-open.json").write_text(_json.dumps({"reason": "OpenRouter free daily quota", "at": 0,
+                                                             "last": {"detail": "x"}}))
+    assert not recover(tmp_path)

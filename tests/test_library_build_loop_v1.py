@@ -261,3 +261,14 @@ def test_unwritten_episodes_take_the_second_rule_set_written_ones_do_not(tmp_pat
     (written / bl.MARKER).write_text(json.dumps({"version": bl.VERSION}))
     (written / "writer-response.json").write_text("{}")
     assert bl.prepare(written) and not (written / bl.RULES_MARKER).exists()
+
+
+def test_base_falls_back_to_the_largest_target_when_none_is_named_base():
+    """A null base broke the burst (and the review) of the episode."""
+    box = lambda lo, hi: {"min": lo, "max": hi}
+    alvos = [{"id": "dosadora", "bounds": box([0, 0, 0], [1, 2, 1])},
+             {"id": "esteira", "bounds": box([-6, 0, -1], [6, 1, 1])},
+             {"id": "rotuladora", "bounds": box([0, 0, 0], [1, 1, 1])}]
+    assert bl._base({"targets": alvos}) == "esteira"
+    assert bl._base({"targets": alvos + [{"id": "base", "bounds": box([0, 0, 0], [1, .2, 1])}]}) == "base"
+    assert bl._base({"targets": []}) is None

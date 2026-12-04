@@ -4,6 +4,7 @@ import shutil
 import subprocess
 import time
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 from autoshorts.ai_openrouter import UPSTREAM_LIMIT
 from autoshorts.library_archive import write_json
@@ -19,6 +20,38 @@ MAX_RECOVERIES_PER_JOB = len(RETRY_DELAYS_SECONDS)
 # Other refusals keep the three-step schedule, and the daily quota still pauses everything.
 UPSTREAM_RETRY_DELAYS_SECONDS = (300, 600, 900, 1200, 1800)
 UPSTREAM_MAX_RECOVERIES = 16
+# A circuit that is not a transient OpenRouter refusal used to pause production until someone archived it,
+# and whole nights were lost. After these waits one channel is tried (half-open): a success resumes
+# production, a failure reopens the circuit at once and the next wait is longer. After the last, it stays.
+HALF_OPEN_SECONDS = (7200, 14400, 28800)
+
+
+def release_interrupted_free_calls(folder, prior, slug, now=None):
+    """A run cut off mid-call (the machine restarted) leaves a started checkpoint without an answer and the
+    journal in NEEDS_RECONCILIATION with no detail, and nothing ever retried it. For a free model nothing was
+    charged, so the call may be made again: each uncertain checkpoint is kept under a new name (never deleted)
+    and the job goes back to the queue. Any call to a paid model keeps the job as it is, for inspection."""
+    if prior.get("state") != "NEEDS_RECONCILIATION" or any(prior.get(k) for k in ("detail", "error", "plan")):
+        return False
+    ai = Path(folder) / (slug + ("-18h" if prior.get("evening_retry") else "") + "-library-ai")
+    if not ai.is_dir():
+        return False
+    uncertain = []
+    for started in sorted(ai.glob("*-started.json")):
+        role = started.name[:-len("-started.json")]
+        if (ai / (role + "-response.json")).exists() or (ai / (role + "-error.json")).exists():
+            continue
+        if not str(json.loads(started.read_text()).get("model", "")).endswith(":free"):
+            return False
+        uncertain.append(started)
+    if not uncertain:
+        return False
+    stamp = int(time.time() if now is None else now)
+    for started in uncertain:
+        started.rename(started.with_name(started.name[:-len(".json")] + f".interrompida-{stamp}.json"))
+    prior.update(state="BACKLOG", local_blocker_resolved="free_call_interrupted",
+                 interrupted_calls=[s.name[:-len("-started.json")] for s in uncertain])
+    return True
 
 
 def terminal_detail(detail):
@@ -76,13 +109,28 @@ def rejected_roles(ai):
     return roles
 
 
+def half_open(root, state, now):
+    """Resume for one trial channel once the circuit has waited long enough; quota and Codex limits wait."""
+    if state.get("reason") != "Three consecutive failures":
+        return False
+    trials = int(state.get("half_open_trials", 0))
+    if trials >= len(HALF_OPEN_SECONDS) or now - float(state.get("at", now)) < HALF_OPEN_SECONDS[trials]:
+        return False
+    archive = root / 'archives' / ('half-open-' + str(time.time_ns()))
+    archive.mkdir(parents=True)
+    shutil.move(str(root / 'circuit-open.json'), archive / 'circuit-open.json')
+    write_json(root / 'circuit-trial.json', {"at": now, "trials": trials + 1, "reason": state.get("reason")})
+    print(f"Production paused for {int(now - float(state.get('at', now))) // 60} min; trying one channel.", flush=True)
+    return True
+
+
 def recover(root, *, manual=False):
     circuit = root / 'circuit-open.json'
     state = json.loads(circuit.read_text()) if circuit.is_file() else None
     now = time.time()
     if state is not None:
         if not transient_openrouter_circuit(state):
-            return False
+            return False if manual else half_open(root, state, now)
         if not manual and now - state.get('at', now) < recovery_delay(state['last']['detail']):
             return False
     today = datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat()
