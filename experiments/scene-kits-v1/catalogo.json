@@ -118,6 +118,15 @@
       "fontes": ["ceu"],
       "acervo": {"arquivo": "mpf01-hangar-v1.js", "sha256": "0e211d0f1743a0767e8850f25fa9e232b8c5e123763584fd5bd89b7c77baaff3", "namespace": "MPF01HangarV1"}
     },
+    "acervo-hangar-fim-de-tarde": {
+      "titulo": "Hangar com o portão aberto para a pista, no fim da tarde",
+      "tags": ["interior", "aviacao", "fim-de-tarde"],
+      "seed": 101,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf01-hangar-v1.js", "sha256": "0e211d0f1743a0767e8850f25fa9e232b8c5e123763584fd5bd89b7c77baaff3", "namespace": "MPF01HangarV1", "ajudante": "acervo-fundo-v3.js"}
+    },
     "acervo-casa-bombas": {
       "titulo": "Casa de bombas com tubulação e tanques",
       "tags": ["interior", "hidraulica", "dia"],
@@ -135,6 +144,15 @@
       "opcionais": [],
       "fontes": ["ceu"],
       "acervo": {"arquivo": "mpf03-usina-hidreletrica-v1.js", "sha256": "3e344d1faaeb5b0f40d65db664532719dadb78ffee79d961e26f423d26e94853", "namespace": "MPF03UsinaHidreletricaV1"}
+    },
+    "acervo-usina-fim-de-tarde": {
+      "titulo": "Usina hidrelétrica com represa e eólicas no fim da tarde",
+      "tags": ["exterior", "energia", "fim-de-tarde"],
+      "seed": 103,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf03-usina-hidreletrica-v1.js", "sha256": "3e344d1faaeb5b0f40d65db664532719dadb78ffee79d961e26f423d26e94853", "namespace": "MPF03UsinaHidreletricaV1", "ajudante": "acervo-fundo-v3.js"}
     },
     "acervo-galpao-usinagem": {
       "titulo": "Galpão de usinagem com ponte rolante",
@@ -217,6 +235,15 @@
       "fontes": ["ceu"],
       "acervo": {"arquivo": "mpf12-fazenda-v1.js", "sha256": "2fb37979b649b5a352d1cf792261cf271a528a7dd25af20e6894c0147a7292d2", "namespace": "MPF12FazendaV1"}
     },
+    "acervo-fazenda-fim-de-tarde": {
+      "titulo": "Fazenda com celeiro e lavoura no fim da tarde",
+      "tags": ["exterior", "rural", "fim-de-tarde"],
+      "seed": 112,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf12-fazenda-v1.js", "sha256": "2fb37979b649b5a352d1cf792261cf271a528a7dd25af20e6894c0147a7292d2", "namespace": "MPF12FazendaV1", "ajudante": "acervo-fundo-v3.js"}
+    },
     "acervo-mina": {
       "titulo": "Mina subterrânea em corte",
       "tags": ["interior", "geologia", "subterraneo"],
@@ -243,6 +270,15 @@
       "opcionais": [],
       "fontes": ["ceu"],
       "acervo": {"arquivo": "mpf15-canteiro-obras-v1.js", "sha256": "d95da5f8efecbc1ca78598a09d5d14219d413d3e2f185fdc2e1a171eac316fc0", "namespace": "MPF15CanteiroObrasV1"}
+    },
+    "acervo-canteiro-fim-de-tarde": {
+      "titulo": "Canteiro de obras com guindaste no fim da tarde",
+      "tags": ["exterior", "construcao", "fim-de-tarde"],
+      "seed": 115,
+      "ancoras": ["assunto", "figurante_1", "figurante_2"],
+      "opcionais": [],
+      "fontes": ["ceu"],
+      "acervo": {"arquivo": "mpf15-canteiro-obras-v1.js", "sha256": "d95da5f8efecbc1ca78598a09d5d14219d413d3e2f185fdc2e1a171eac316fc0", "namespace": "MPF15CanteiroObrasV1", "ajudante": "acervo-fundo-v3.js"}
     },
     "acervo-envase": {
       "titulo": "Sala limpa da linha de envase",
@@ -567,8 +603,10 @@
       "acervo-porto": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-sala-anatomia": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-hangar": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-hangar-fim-de-tarde": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-casa-bombas": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-usina": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-usina-fim-de-tarde": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-galpao-usinagem": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-oficina-inventor": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-laboratorio-optica": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
@@ -578,9 +616,11 @@
       "acervo-oficina-mecanica": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-tesouraria": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-fazenda": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-fazenda-fim-de-tarde": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-mina": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-relojoaria": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-canteiro": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
+      "acervo-canteiro-fim-de-tarde": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-envase": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-laboratorio-movimento": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
       "acervo-bancada-prototipos": {"camadas": [], "limites": [7.8, 6.5, 7.8], "alcance": 3.9},
@@ -607,17 +647,17 @@
       {"canais": ["eureca-rapida"], "kits": ["acervo-oficina-inventor", "acervo-laboratorio-maker", "acervo-garagem", "sala-aula-patio", "oficina-precisao-anoitecer"]},
       {"canais": ["motor-aberto"], "kits": ["acervo-oficina-mecanica", "acervo-garagem", "oficina-automotiva-dia", "oficina-precisao-anoitecer"]},
       {"canais": ["lente-aberta"], "kits": ["acervo-laboratorio-optica", "acervo-laboratorio-maker", "acervo-museu-ciencia", "acervo-sala-anatomia", "laboratorio-materiais-dia", "sala-aula-patio"]},
-      {"canais": ["campo-em-camadas"], "modelos": ["gotejamento", "aspersao"], "kits": ["acervo-fazenda", "acervo-celeiro", "estufa-agricola-manha", "campo-verde-dia"]},
-      {"canais": ["campo-em-camadas"], "kits": ["acervo-fazenda", "acervo-celeiro", "campo-verde-dia"]},
+      {"canais": ["campo-em-camadas"], "modelos": ["gotejamento", "aspersao"], "kits": ["acervo-fazenda", "acervo-fazenda-fim-de-tarde", "acervo-celeiro", "estufa-agricola-manha", "campo-verde-dia"]},
+      {"canais": ["campo-em-camadas"], "kits": ["acervo-fazenda", "acervo-fazenda-fim-de-tarde", "acervo-celeiro", "campo-verde-dia"]},
       {"canais": ["casa-em-corte"], "kits": ["acervo-casa-corte", "acervo-garagem", "cozinha-quintal-servico"]},
-      {"canais": ["energia-em-giro"], "modelos": ["solar"], "kits": ["acervo-usina", "acervo-patio-industrial", "acervo-casa-maquinas", "parque-energia-fim-de-tarde"]},
-      {"canais": ["energia-em-giro"], "kits": ["acervo-usina", "acervo-patio-industrial", "acervo-casa-maquinas", "linha-montagem-doca", "laboratorio-materiais-dia"]},
-      {"canais": ["voo-por-dentro"], "kits": ["acervo-hangar", "acervo-museu-ciencia", "base-aerea-manha"]},
-      {"canais": ["fabrica-em-movimento"], "modelos": ["guindastes", "elevadores"], "kits": ["acervo-canteiro", "acervo-patio-industrial", "acervo-porto", "canteiro-obras-dia", "linha-montagem-doca"]},
+      {"canais": ["energia-em-giro"], "modelos": ["solar"], "kits": ["acervo-usina", "acervo-usina-fim-de-tarde", "acervo-patio-industrial", "acervo-casa-maquinas", "parque-energia-fim-de-tarde"]},
+      {"canais": ["energia-em-giro"], "kits": ["acervo-usina", "acervo-usina-fim-de-tarde", "acervo-patio-industrial", "acervo-casa-maquinas", "linha-montagem-doca", "laboratorio-materiais-dia"]},
+      {"canais": ["voo-por-dentro"], "kits": ["acervo-hangar", "acervo-hangar-fim-de-tarde", "acervo-museu-ciencia", "base-aerea-manha"]},
+      {"canais": ["fabrica-em-movimento"], "modelos": ["guindastes", "elevadores"], "kits": ["acervo-canteiro", "acervo-canteiro-fim-de-tarde", "acervo-patio-industrial", "acervo-porto", "canteiro-obras-dia", "linha-montagem-doca"]},
       {"canais": ["fabrica-aberta"], "kits": ["acervo-galpao-usinagem", "acervo-patio-industrial", "acervo-porto", "linha-montagem-doca", "oficina-automotiva-dia"]},
       {"canais": ["fabrica-em-movimento"], "kits": ["acervo-envase", "acervo-patio-industrial", "acervo-porto", "linha-montagem-doca", "oficina-automotiva-dia"]},
-      {"canais": ["estrutura-viva"], "modelos": ["vigas"], "kits": ["acervo-canteiro", "laboratorio-materiais-dia", "canteiro-obras-dia"]},
-      {"canais": ["estrutura-viva"], "kits": ["acervo-canteiro", "canteiro-obras-dia"]},
+      {"canais": ["estrutura-viva"], "modelos": ["vigas"], "kits": ["acervo-canteiro", "acervo-canteiro-fim-de-tarde", "laboratorio-materiais-dia", "canteiro-obras-dia"]},
+      {"canais": ["estrutura-viva"], "kits": ["acervo-canteiro", "acervo-canteiro-fim-de-tarde", "canteiro-obras-dia"]},
       {"canais": ["canos-e-fluxos"], "kits": ["acervo-casa-bombas", "acervo-patio-industrial", "acervo-casa-maquinas", "estacao-agua-exterior", "laboratorio-materiais-dia"]},
       {"canais": ["biomecanica-em-foco"], "modelos": ["esqueleto", "articulacoes", "musculos"], "kits": ["acervo-laboratorio-movimento", "acervo-laboratorio-maker", "acervo-sala-anatomia", "academia-parque", "laboratorio-materiais-dia"]},
       {"canais": ["biomecanica-em-foco"], "kits": ["acervo-laboratorio-movimento", "acervo-laboratorio-maker", "acervo-sala-anatomia", "laboratorio-materiais-dia", "sala-aula-patio"]},
@@ -625,7 +665,7 @@
       {"canais": ["engenharia-em-3d"], "modelos": ["fechaduras", "cofres", "relogios"], "kits": ["acervo-bancada-prototipos", "acervo-laboratorio-maker", "acervo-museu-ciencia", "oficina-precisao-anoitecer", "sala-aula-patio"]},
       {"canais": ["engenharia-em-3d"], "kits": ["acervo-bancada-prototipos", "acervo-laboratorio-maker", "acervo-museu-ciencia", "oficina-precisao-anoitecer", "laboratorio-materiais-dia", "linha-montagem-doca"]},
       {"canais": ["cidade-por-dentro"], "kits": ["acervo-avenida-subsolo", "acervo-rua-subsolo", "acervo-casa-maquinas"]},
-      {"canais": ["colheita-3d"], "kits": ["acervo-fazenda", "acervo-celeiro"]},
+      {"canais": ["colheita-3d"], "kits": ["acervo-fazenda", "acervo-fazenda-fim-de-tarde", "acervo-celeiro"]},
       {"canais": ["do-fundo-da-terra"], "kits": ["acervo-mina"]},
       {"canais": ["cronosfera"], "kits": ["acervo-museu-oficina", "acervo-relojoaria", "acervo-museu-ciencia"]},
       {"canais": ["tropa-pixel"], "kits": ["acervo-vila-voxel"]}
