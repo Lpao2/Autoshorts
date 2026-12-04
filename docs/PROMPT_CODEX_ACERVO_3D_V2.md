@@ -1016,3 +1016,39 @@ suaves, como a coluna lombar M087. Nada de marcas, logotipos ou cédulas reais.
 - **M155 Roda-gigante voxel** (`mpm03155-roda-gigante-voxel-v1.js`, tropa-pixel): Raios, cabines sempre na horizontal, motor no eixo.
 - **M156 Relógio de engrenagens voxel** (`mpm03156-relogio-engrenagens-voxel-v1.js`, tropa-pixel): Peso descendo, engrenagens, pêndulo e ponteiros.
 
+## Lotes 30 a 32 — cenários novos (depois das máquinas)
+
+Doze fundos do Tipo 1, com as regras dele (palco livre, faixa vertical, camadas de profundidade, céu, âncoras de
+figurante fora do quadro `plano` e inteiras no `aberto`, identidade própria). A fila está em
+`docs/acervo-3d/FILA_CENARIOS.md`.
+- **Palco grande (F19 a F22):** o círculo livre tem raio 5 na origem, não 3, e até 5 de altura. As máquinas
+  desses canais são maiores. O resto da composição recua na mesma medida.
+- **Compartilhados (F23 a F30):** servem a vários canais, então nada de objeto que amarre o lugar a um assunto só
+  (por exemplo, nenhuma máquina específica no fundo). O lugar tem de ser reconhecível pela arquitetura e pelos
+  objetos comuns.
+- **F22 Vila voxel:** tudo de cubos numa grade de 0.1, na paleta dos modelos voxel do canal, sem copiar nenhum
+  jogo.
+- Verificação: `node tools/prototype_check.cjs <arquivo>.js <NS> --tipo fundo` (inclui o palco livre) e a prévia
+  com `--tipo fundo --video` pelo renderizador por software. O ensaio de visibilidade não se aplica a fundos.
+
+### Lote 30 (4 itens)
+
+- **F19 Avenida com subsolo aberto** (`mpf19-avenida-subsolo-v1.js`; cidade-por-dentro; palco raio 5): Rua de cidade com a calçada e o asfalto cortados mostrando galerias, tubulações e um túnel de metrô; prédios e poste ao fundo.
+- **F20 Galpão de fábrica de alimentos** (`mpf20-fabrica-alimentos-v1.js`; prato-limpo; palco raio 5): Galpão alto e claro, piso epóxi, tubulações inox no teto, tanques e esteiras ao fundo, cortina de tiras.
+- **F21 Museu com oficina histórica** (`mpf21-museu-oficina-historica-v1.js`; cronosfera; palco raio 5): Salão de pé-direito alto com vigas de madeira, vitrines, ferramentas antigas na parede e luz quente de janelas altas.
+- **F22 Vila voxel** (`mpf22-vila-voxel-v1.js`; tropa-pixel; palco raio 5): Vila de blocos com casas, árvores e caminhos em blocos, rio e morros, tudo em cubos na grade de 0.1, sem copiar nenhum jogo.
+
+### Lote 31 (4 itens)
+
+- **F23 Pátio industrial ao ar livre** (`mpf23-patio-industrial-v1.js`; fabrica-em-movimento, fabrica-aberta, energia-em-giro, canos-e-fluxos; palco raio 3): Pátio de concreto com contêineres, tubulações elevadas, tanques, ponte rolante ao fundo e céu aberto.
+- **F24 Laboratório de ciências e oficina maker** (`mpf24-laboratorio-maker-v1.js`; engenharia-em-3d, eureca-rapida, lente-aberta, biomecanica-em-foco; palco raio 3): Bancadas com ferramentas, osciloscópio, estantes de peças, lousa sem texto, janelas.
+- **F25 Garagem de casa** (`mpf25-garagem-casa-v1.js`; motor-aberto, casa-em-corte, eureca-rapida; palco raio 3): Garagem com portão basculante aberto para a rua, prateleiras, bicicleta pendurada, quadro de ferramentas.
+- **F26 Casa de máquinas urbana** (`mpf26-casa-maquinas-urbana-v1.js`; canos-e-fluxos, cidade-por-dentro, energia-em-giro; palco raio 3): Sala técnica com bombas, quadros elétricos, tubulações coloridas e válvulas, grade de ventilação.
+
+### Lote 32 (4 itens)
+
+- **F27 Celeiro e terreiro** (`mpf27-celeiro-terreiro-v1.js`; colheita-3d, campo-em-camadas, prato-limpo; palco raio 3): Celeiro de madeira aberto, terreiro de terra batida, sacos de grão, trator ao fundo, galinhas.
+- **F28 Museu de ciência e técnica** (`mpf28-museu-ciencia-v1.js`; cronosfera, engenharia-em-3d, lente-aberta, voo-por-dentro; palco raio 3): Salão de museu moderno, avião pendurado no teto, painéis sem texto, peças em pedestais.
+- **F29 Porto e doca de cargas** (`mpf29-porto-cargas-v1.js`; fabrica-em-movimento, fabrica-aberta; palco raio 3): Cais com contêineres empilhados, guindaste de pórtico ao fundo, navio e água.
+- **F30 Sala de anatomia** (`mpf30-sala-anatomia-v1.js`; biomecanica-em-foco, lente-aberta; palco raio 3): Sala clara de aula de anatomia, esqueleto de exposição, quadros de músculos sem texto, maca.
+
