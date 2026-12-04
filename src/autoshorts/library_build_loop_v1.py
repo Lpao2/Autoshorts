@@ -172,8 +172,12 @@ def speak_ids(text, ids, names=None):
 
 
 def chain_messages(context):
+    from .library_didactic_clarity import for_model
+
     keep = ("editorial_asset_decision", "targets", "camera_target_capabilities", "construcao", "source_manual",
             "supported_animation")
+    # Scene sizes go as size words: the model quoted a box height as "1,469 m de curso".
+    context = for_model(context)
     return [{"role": "system", "content": CHAIN_SYSTEM + EXAMPLE},
             {"role": "user", "content": json.dumps({k: context[k] for k in keep if k in context}, ensure_ascii=False)}]
 

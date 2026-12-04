@@ -27,6 +27,7 @@ from autoshorts import library_vfx_v1 as _vfx
 from autoshorts import library_xray_v1 as _xray
 from autoshorts import library_long_form_v1 as _long_form
 from autoshorts import library_build_loop_v1 as _build_loop
+from autoshorts import library_didactic_clarity as _clarity
 from autoshorts import library_part_motion as _motion
 from autoshorts import library_presentation as _presentation
 from autoshorts import library_cover as _cover
@@ -759,9 +760,16 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
             base = _build_loop.skeleton(chain, context)
             _build_loop.save_skeleton(out, base)
             context["roteiro_base"] = base
+    system += _clarity.WRITING
+    creative_review += _clarity.REVIEW
+    # The presenter and camera variety rules only where the writer chooses the cameras.
+    if not context.get("roteiro_base") and not (demonstration and any(
+            demonstration.get(key) for key in ("steps", "beats", "cold_open", "scene_actions"))):
+        system += _clarity.FREE_CAMERAS
+        creative_review += _clarity.REVIEW_FREE_CAMERAS
     messages = [
         {"role": "system", "content": system},
-        {"role": "user", "content": json.dumps(context, ensure_ascii=False)},
+        {"role": "user", "content": json.dumps(_clarity.for_model(context), ensure_ascii=False)},
     ]
     response = agent_checkpoint(out, "writer", messages, FREE_MODEL)
     try:
@@ -830,7 +838,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
             {
                 "role": "user",
                 "content": json.dumps(
-                    {"context": context, "plan": plan}, ensure_ascii=False
+                    {"context": _clarity.for_model(context), "plan": plan}, ensure_ascii=False
                 ),
             },
         ],
