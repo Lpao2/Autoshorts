@@ -1,0 +1,1234 @@
+{
+ "version": 1,
+ "models": {
+  "mpm03149-parafuso-arquimedes-v1.js@a7fbd975aa132012077a752e25cc634ee767b722b6bff55eba1a435582743e35": {
+   "bundle_sha256": "e31ab5e964ac22ed63c18435321552a4f7f42fc5c063633f7dcdf9e323fde4cb",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03149-parafuso-arquimedes-baef48dd07bf.md": "baef48dd07bf917f110bab10060adb07453e29673da6c51985a0cc2b61177788"
+   },
+   "topic_terms": [
+    "parafuso de Arquimedes",
+    "elevação de água",
+    "irrigação antiga",
+    "rosca helicoidal",
+    "bomba histórica"
+   ],
+   "descriptor": {
+    "slug": "cronosfera",
+    "status": "READY",
+    "namespace": "MPM03149ParafusoArquimedesV1",
+    "actor_namespace": "K.MPCozyRelojoeiraInventoraV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.53,
+     0,
+     1.127
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.719999856054783,
+        0,
+        -1.1270000026002527
+       ],
+       "max": [
+        2.7299999532103536,
+        0.33849999701976774,
+        1.1270000026002527
+       ]
+      }
+     },
+     {
+      "id": "captacao",
+      "keys": [
+       "partes",
+       "captacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.7299999532103536,
+        0.36999999746680257,
+        -0.28699999962002043
+       ],
+       "max": [
+        -1.4199999496340754,
+        0.6539999976009131,
+        0.9930000039562582
+       ]
+      }
+     },
+     {
+      "id": "tubo",
+      "keys": [
+       "partes",
+       "tubo"
+      ],
+      "bounds": {
+       "min": [
+        -2.2118772800926316,
+        0.15257650830415226,
+        -0.6069999811425807
+       ],
+       "max": [
+        1.8618773772482027,
+        2.7112253722708006,
+        0.04050000224262472
+       ]
+      }
+     },
+     {
+      "id": "helice",
+      "keys": [
+       "partes",
+       "helice"
+      ],
+      "bounds": {
+       "min": [
+        -2.217450186873902,
+        0.36971464705609236,
+        -0.541330027319491
+       ],
+       "max": [
+        1.8293164730892415,
+        2.58311638893459,
+        0.49216587569564574
+       ]
+      }
+     },
+     {
+      "id": "eixo",
+      "keys": [
+       "partes",
+       "eixo"
+      ],
+      "bounds": {
+       "min": [
+        -2.212343160805716,
+        0.48524577360799204,
+        -0.2369999960437418
+       ],
+       "max": [
+        1.936335982749872,
+        2.3778126104263393,
+        0.07700000431388611
+       ]
+      }
+     },
+     {
+      "id": "manivela",
+      "keys": [
+       "partes",
+       "manivela"
+      ],
+      "bounds": {
+       "min": [
+        1.4169452989411893,
+        1.8048381019715187,
+        -0.5329999801889063
+       ],
+       "max": [
+        2.172105799333192,
+        2.766009762506429,
+        0.47899998452514403
+       ]
+      }
+     },
+     {
+      "id": "descarga",
+      "keys": [
+       "partes",
+       "descarga"
+      ],
+      "bounds": {
+       "min": [
+        0.9250000467896462,
+        0.33500000774860383,
+        -0.025541554775596553
+       ],
+       "max": [
+        2.665000050365925,
+        2.140277821141204,
+        1.0730000039562584
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -0.997199949324131,
+        0.31999998629093174,
+        0.7180000012740493
+       ],
+       "max": [
+        -0.472799953520298,
+        1.222199996113777,
+        1.0055000022426248
+       ]
+      }
+     },
+     {
+      "id": "cavaletes",
+      "keys": [
+       "partes",
+       "cavaletes"
+      ],
+      "bounds": {
+       "min": [
+        -2.1104058365149014,
+        0.2330577535625466,
+        -0.8350605562000679
+       ],
+       "max": [
+        1.7343819223770733,
+        1.8696200803521048,
+        0.2810605605363057
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "captacao",
+     "helice",
+     "eixo",
+     "manivela",
+     "descarga",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "captacao",
+     "tubo",
+     "helice",
+     "eixo",
+     "manivela",
+     "descarga",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03149-parafuso-arquimedes-v1.js@a7fbd975aa132012077a752e25cc634ee767b722b6bff55eba1a435582743e35",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03149-parafuso-arquimedes-baef48dd07bf.md"
+    ]
+   }
+  },
+  "mpm03150-locomotiva-vapor-v1.js@6504caa8d150ddb1cc7399b5fc40b7d47be3a06dccf0ce89af604ca199d43288": {
+   "bundle_sha256": "76b56a8b954173f0c7a2bba0e887ae7ffd4ba2eed1284e2833daa7ab17f22898",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03150-locomotiva-vapor-4f7337aca380.md": "4f7337aca3806d8effb1cab0d035d6f7524ad6d5262da10db74d1b2c5691b4fd"
+   },
+   "topic_terms": [
+    "locomotiva a vapor",
+    "máquina a vapor",
+    "caldeira ferroviária",
+    "biela motriz",
+    "trem histórico"
+   ],
+   "descriptor": {
+    "slug": "cronosfera",
+    "status": "READY",
+    "namespace": "MPM03150LocomotivaVaporV1",
+    "actor_namespace": "K.MPCozyRelojoeiraInventoraV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.56,
+     0,
+     1.062
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.759999990463257,
+        0,
+        -1.061999973990023
+       ],
+       "max": [
+        2.759999990463257,
+        0.47049999728798864,
+        1.061999973990023
+       ]
+      }
+     },
+     {
+      "id": "fornalha",
+      "keys": [
+       "partes",
+       "fornalha"
+      ],
+      "bounds": {
+       "min": [
+        0.5250000023841858,
+        1.2474999998509884,
+        -0.6570000279322267
+       ],
+       "max": [
+        1.4949999976158141,
+        2.492499996572733,
+        0.3364999736323953
+       ]
+      }
+     },
+     {
+      "id": "caldeira",
+      "keys": [
+       "partes",
+       "caldeira"
+      ],
+      "bounds": {
+       "min": [
+        -1.977239093333483,
+        1.386999970078468,
+        -0.690000054575503
+       ],
+       "max": [
+        0.46723909333348274,
+        2.997499999254942,
+        0.13799997176975015
+       ]
+      }
+     },
+     {
+      "id": "chamine",
+      "keys": [
+       "partes",
+       "chamine"
+      ],
+      "bounds": {
+       "min": [
+        -2.6945000003501773,
+        1.4200000220537183,
+        -0.6570000026002526
+       ],
+       "max": [
+        -1.888000001311302,
+        3.3449999978765845,
+        0.6429999497160316
+       ]
+      }
+     },
+     {
+      "id": "cilindro",
+      "keys": [
+       "partes",
+       "cilindro"
+      ],
+      "bounds": {
+       "min": [
+        -2.4795000018179416,
+        0.9619999986588955,
+        0.4349999692663551
+       ],
+       "max": [
+        -1.1587323233908533,
+        1.4179999977648257,
+        0.8599999717697502
+       ]
+      }
+     },
+     {
+      "id": "bielas",
+      "keys": [
+       "partes",
+       "bielas"
+      ],
+      "bounds": {
+       "min": [
+        -1.2428539482293137,
+        0.8589999979734421,
+        0.7754999725148082
+       ],
+       "max": [
+        1.5860000002384185,
+        1.2432240169059807,
+        0.9224999753758312
+       ]
+      }
+     },
+     {
+      "id": "rodas",
+      "keys": [
+       "partes",
+       "rodas"
+      ],
+      "bounds": {
+       "min": [
+        -2.2150000953674316,
+        0.4258321529626846,
+        -0.7670000279322267
+       ],
+       "max": [
+        2.3350000953674317,
+        1.4541678434610366,
+        0.7964999736323953
+       ]
+      }
+     },
+     {
+      "id": "cabine",
+      "keys": [
+       "partes",
+       "cabine"
+      ],
+      "bounds": {
+       "min": [
+        1.0949999737739562,
+        1.199999994635582,
+        -0.8785000254288315
+       ],
+       "max": [
+        2.6650000262260436,
+        3.4419999992847443,
+        0.8644999725446105
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.57639998793602,
+        2.3663999861478806,
+        -0.39350002545863394
+       ],
+       "max": [
+        2.12360001206398,
+        2.913600010275841,
+        -0.18450002636760474
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "fornalha",
+     "caldeira",
+     "chamine",
+     "cilindro",
+     "bielas",
+     "rodas",
+     "cabine",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "fornalha",
+     "caldeira",
+     "chamine",
+     "cilindro",
+     "bielas",
+     "rodas",
+     "cabine",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03150-locomotiva-vapor-v1.js@6504caa8d150ddb1cc7399b5fc40b7d47be3a06dccf0ce89af604ca199d43288",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03150-locomotiva-vapor-4f7337aca380.md"
+    ]
+   }
+  },
+  "mpm03151-maquina-costura-antiga-v1.js@1fcbe55efa27d0fd0f3955538f949544f4c78d01142e7683a010c8c7305b5dc0": {
+   "bundle_sha256": "af64ca1a92f65dbf3cf6c11e96481b2a3fead77643cf2742d708a32e7fa017e7",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03151-maquina-costura-antiga-faca39badd4f.md": "faca39badd4fdaa2873aec02f850be87e1291cf9edff2d82c1189b949204dcf4"
+   },
+   "topic_terms": [
+    "máquina de costura antiga",
+    "máquina a pedal",
+    "lançadeira",
+    "ponto preso",
+    "mecanismo de costura"
+   ],
+   "descriptor": {
+    "slug": "cronosfera",
+    "status": "READY",
+    "namespace": "MPM03151MaquinaCosturaAntigaV1",
+    "actor_namespace": "K.MPCozyRelojoeiraInventoraV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.125,
+     0,
+     1.122
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.325000047683716,
+        0,
+        -1.1220000049844385
+       ],
+       "max": [
+        2.325000047683716,
+        1.672499996125698,
+        1.1220000049844385
+       ]
+      }
+     },
+     {
+      "id": "carcaca",
+      "keys": [
+       "partes",
+       "carcaca"
+      ],
+      "bounds": {
+       "min": [
+        -1.4563205242156982,
+        1.6221399289369582,
+        -0.4419999955967069
+       ],
+       "max": [
+        1.4008103609085083,
+        3.143285987973213,
+        0.2329999962076545
+       ]
+      }
+     },
+     {
+      "id": "pedal",
+      "keys": [
+       "partes",
+       "pedal"
+      ],
+      "bounds": {
+       "min": [
+        -0.8950000143051148,
+        0.23024844313052983,
+        -0.0870419903689727
+       ],
+       "max": [
+        1.7193986831124415,
+        1.5897515532931916,
+        0.6330419994735823
+       ]
+      }
+     },
+     {
+      "id": "volante",
+      "keys": [
+       "partes",
+       "volante"
+      ],
+      "bounds": {
+       "min": [
+        0.5930896401405334,
+        0.4490368944406509,
+        0.043000003062188596
+       ],
+       "max": [
+        2.271162195583921,
+        3.3915471457557276,
+        0.27050000462681056
+       ]
+      }
+     },
+     {
+      "id": "agulha",
+      "keys": [
+       "partes",
+       "agulha"
+      ],
+      "bounds": {
+       "min": [
+        -1.3877895403940705,
+        1.7374999994039535,
+        -0.021999997533857812
+       ],
+       "max": [
+        -0.9122104596059292,
+        3.01791304538159,
+        0.2538877335801502
+       ]
+      }
+     },
+     {
+      "id": "lancadeira",
+      "keys": [
+       "partes",
+       "lancadeira"
+      ],
+      "bounds": {
+       "min": [
+        -1.4750000107288361,
+        1.0156091678359398,
+        0.6930000042542815
+       ],
+       "max": [
+        -0.684999989271164,
+        1.76443318013761,
+        1.0011865383759142
+       ]
+      }
+     },
+     {
+      "id": "transporte",
+      "keys": [
+       "partes",
+       "transporte"
+      ],
+      "bounds": {
+       "min": [
+        -1.9400000023841857,
+        1.6664999967217444,
+        -0.18700000021606683
+       ],
+       "max": [
+        -0.3199999976158141,
+        1.792499998345971,
+        0.620500002913177
+       ]
+      }
+     },
+     {
+      "id": "carretel",
+      "keys": [
+       "partes",
+       "carretel"
+      ],
+      "bounds": {
+       "min": [
+        -1.2412818670272827,
+        2.1278610211610793,
+        -0.35099999044090513
+       ],
+       "max": [
+        -0.13600000500679016,
+        3.4194999982863665,
+        0.2306462862715125
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        0.43629999279975895,
+        2.0362999910116195,
+        0.23650000553578132
+       ],
+       "max": [
+        0.9037000072002411,
+        2.5037000054121017,
+        0.44550000462681055
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "carcaca",
+     "pedal",
+     "volante",
+     "agulha",
+     "lancadeira",
+     "transporte",
+     "carretel",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "carcaca",
+     "pedal",
+     "volante",
+     "agulha",
+     "lancadeira",
+     "transporte",
+     "carretel",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03151-maquina-costura-antiga-v1.js@1fcbe55efa27d0fd0f3955538f949544f4c78d01142e7683a010c8c7305b5dc0",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03151-maquina-costura-antiga-faca39badd4f.md"
+    ]
+   }
+  },
+  "mpm03152-calculadora-mecanica-engrenagens-v1.js@e7b43b43010ddddbb67367e3fe6fef124d5a891f55e601d2d6cba11337538bea": {
+   "bundle_sha256": "fc81512e602b190b9df3956e89ae45c7b643a3d012f0c4f0feab4d1bc906023d",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03152-calculadora-mecanica-engrenagens-b889eba95a2a.md": "b889eba95a2a0889943af101a5d728763fd6ae90560d95623632eb50769ce029"
+   },
+   "topic_terms": [
+    "calculadora mecânica",
+    "aritmética decimal",
+    "vai-um",
+    "roda numerada",
+    "máquina de somar",
+    "contador mecânico"
+   ],
+   "descriptor": {
+    "slug": "cronosfera",
+    "status": "READY",
+    "namespace": "MPM03152CalculadoraMecanicaEngrenagensV1",
+    "actor_namespace": "K.MPCozyRelojoeiraInventoraV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.375,
+     0,
+     1.152
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.575000047683716,
+        0,
+        -1.1519999906793237
+       ],
+       "max": [
+        2.575000047683716,
+        0.33849999701976774,
+        1.1519999906793237
+       ]
+      }
+     },
+     {
+      "id": "carcaca",
+      "keys": [
+       "partes",
+       "carcaca"
+      ],
+      "bounds": {
+       "min": [
+        -2.344999998807907,
+        0.3699999979138374,
+        -0.8170000091567635
+       ],
+       "max": [
+        2.454999998807907,
+        2.3729999980330465,
+        0.6844999903216958
+       ]
+      }
+     },
+     {
+      "id": "manivela",
+      "keys": [
+       "partes",
+       "manivela"
+      ],
+      "bounds": {
+       "min": [
+        -2.145999982357025,
+        0.796771929860115,
+        -0.17699999544769526
+       ],
+       "max": [
+        -1.1340000176429748,
+        1.8032280665636062,
+        0.9679999956116081
+       ]
+      }
+     },
+     {
+      "id": "transmissao",
+      "keys": [
+       "partes",
+       "transmissao"
+      ],
+      "bounds": {
+       "min": [
+        -1.2550000007450581,
+        0.517208711437191,
+        -0.23699999544769526
+       ],
+       "max": [
+        2.203766758728997,
+        1.6427912849865303,
+        0.4604999903216958
+       ]
+      }
+     },
+     {
+      "id": "tambores",
+      "keys": [
+       "partes",
+       "tambores"
+      ],
+      "bounds": {
+       "min": [
+        -0.8921147374510766,
+        1.3406458599251059,
+        -0.48680619896185146
+       ],
+       "max": [
+        2.032114737451076,
+        2.3793541364986153,
+        0.5528061794562315
+       ]
+      }
+     },
+     {
+      "id": "mostradores",
+      "keys": [
+       "partes",
+       "mostradores"
+      ],
+      "bounds": {
+       "min": [
+        -0.9175000008940697,
+        1.6384999974817036,
+        0.4069999911412597
+       ],
+       "max": [
+        2.05750000089407,
+        2.0999999989569185,
+        0.5234999909773469
+       ]
+      }
+     },
+     {
+      "id": "transporte",
+      "keys": [
+       "partes",
+       "transporte"
+      ],
+      "bounds": {
+       "min": [
+        -0.5669999983906746,
+        1.379118211320475,
+        0.5129999920353293
+       ],
+       "max": [
+        1.7834624449234324,
+        1.7567078829248806,
+        0.7354999919459223
+       ]
+      }
+     },
+     {
+      "id": "travas",
+      "keys": [
+       "partes",
+       "travas"
+      ],
+      "bounds": {
+       "min": [
+        -0.745000005364418,
+        0.5049999964237214,
+        0.36399999441951514
+       ],
+       "max": [
+        1.7599999973177909,
+        0.7594999983906746,
+        0.6539999860748649
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.9049999994039535,
+        1.9134740574436404,
+        -0.19200000677257778
+       ],
+       "max": [
+        -1.1558901068087684,
+        2.4550000035762785,
+        0.3329999893531203
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "carcaca",
+     "manivela",
+     "transmissao",
+     "mostradores",
+     "transporte",
+     "travas",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "carcaca",
+     "manivela",
+     "transmissao",
+     "tambores",
+     "mostradores",
+     "transporte",
+     "travas",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03152-calculadora-mecanica-engrenagens-v1.js@e7b43b43010ddddbb67367e3fe6fef124d5a891f55e601d2d6cba11337538bea",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03152-calculadora-mecanica-engrenagens-b889eba95a2a.md"
+    ]
+   }
+  },
+  "mpm03153-roda-d-agua-v1.js@36e704dd61c4fbb8f07287912b565c261cec9827101b183c8d8d816fd481e269": {
+   "bundle_sha256": "3f480b04ece0cdb58082367e55ffa5afc49f2163cd182f5516d3ed4a336b91a6",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03153-roda-d-agua-d5082699b1fc.md": "d5082699b1fc8d5535e3375e46a4e5740eae6ba1f83da2fb6b233f6c620acac5"
+   },
+   "topic_terms": [
+    "roda d’água",
+    "noria",
+    "roda de baldes",
+    "irrigação",
+    "máquina voxel"
+   ],
+   "descriptor": {
+    "slug": "tropa-pixel",
+    "status": "READY",
+    "namespace": "MPM03153RodaDAguaV1",
+    "actor_namespace": "K.MPCozyMecanicaManutencaoV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.35,
+     0,
+     1.25
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.550000037997961,
+        0,
+        -1.2500000186264515
+       ],
+       "max": [
+        2.550000037997961,
+        0.3000000022351742,
+        1.2500000186264515
+       ]
+      }
+     },
+     {
+      "id": "canal",
+      "keys": [
+       "partes",
+       "canal"
+      ],
+      "bounds": {
+       "min": [
+        -2.5500000365078446,
+        0.2999999992549419,
+        -0.9500000014901162
+       ],
+       "max": [
+        2.4500000007450584,
+        0.7000000022351742,
+        1.050000001490116
+       ]
+      }
+     },
+     {
+      "id": "suportes",
+      "keys": [
+       "partes",
+       "suportes"
+      ],
+      "bounds": {
+       "min": [
+        -2.550000001490116,
+        0.29999998956918716,
+        -1.2500000037252903
+       ],
+       "max": [
+        0.9500000014901163,
+        2.0000000052154063,
+        0.35000000149011606
+       ]
+      }
+     },
+     {
+      "id": "roda",
+      "keys": [
+       "partes",
+       "roda"
+      ],
+      "bounds": {
+       "min": [
+        -1.950000002235174,
+        0.5000000007450581,
+        -0.15000000372529035
+       ],
+       "max": [
+        0.5500000022351743,
+        3.0000000022351743,
+        0.450000000745058
+       ]
+      }
+     },
+     {
+      "id": "eixo",
+      "keys": [
+       "partes",
+       "eixo"
+      ],
+      "bounds": {
+       "min": [
+        -1.0500000052154062,
+        1.3999999962747096,
+        -0.7500000104308129
+       ],
+       "max": [
+        -0.3499999947845934,
+        2.1000000067055224,
+        1.050000000745058
+       ]
+      }
+     },
+     {
+      "id": "baldes",
+      "keys": [
+       "partes",
+       "baldes"
+      ],
+      "bounds": {
+       "min": [
+        -2.1500000037252898,
+        0.2999999977648258,
+        0.14999999701976774
+       ],
+       "max": [
+        0.7500000037252904,
+        3.2000000052154065,
+        1.050000000745058
+       ]
+      }
+     },
+     {
+      "id": "calha",
+      "keys": [
+       "partes",
+       "calha"
+      ],
+      "bounds": {
+       "min": [
+        -0.25000001788139325,
+        0.5999999865889549,
+        0.04999999701976765
+       ],
+       "max": [
+        2.2500000014901165,
+        2.900000002980232,
+        0.8500000044703483
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -2.5500000074505804,
+        0.29999999627470975,
+        0.9499999985098839
+       ],
+       "max": [
+        -1.5499999925494192,
+        1.4000000022351742,
+        1.250000000745058
+       ]
+      }
+     },
+     {
+      "id": "comporta",
+      "keys": [
+       "partes",
+       "comporta"
+      ],
+      "bounds": {
+       "min": [
+        1.849999999254942,
+        0.49999999403953543,
+        -0.7500000014901161
+       ],
+       "max": [
+        2.3500000029802326,
+        1.8000000059604644,
+        0.8500000111758709
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "eixo",
+     "baldes",
+     "calha",
+     "indicador",
+     "comporta"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "canal",
+     "suportes",
+     "roda",
+     "eixo",
+     "baldes",
+     "calha",
+     "indicador",
+     "comporta"
+    ],
+    "expanded_model_id": "mpm03153-roda-d-agua-v1.js@36e704dd61c4fbb8f07287912b565c261cec9827101b183c8d8d816fd481e269",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03153-roda-d-agua-d5082699b1fc.md"
+    ]
+   }
+  }
+ }
+}
