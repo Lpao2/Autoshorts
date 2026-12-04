@@ -12,6 +12,12 @@ inert.
       measures and samples into <out-dir> (scratch), writes <out-dir>/acervo-maquinas-v1.json and the bundles.
   python tools/acervo_admissao.py <out-dir> --aplicar
       copies the supplement into src/autoshorts/assets/expanded-models-v1 after checking its bundles and manuals.
+  python tools/acervo_admissao.py <out-dir> --ensaio --so mpm03032
+      dry run for whoever models (the Codex included): same measuring and sampling, but the catalog copy, the
+      bundle and the manual stay inside <out-dir>; nothing in src/ is written and --aplicar refuses the result.
+      Prints the parts each camera sees; the rule is at least 6 parts in detail.
+A machine that is not in SPECS takes its channel and topic words from docs/acervo-3d/maquinas/<stem>.json
+("channel_suggestion" and "tags").
 Never writes to the Máquina folder, to episodes or to the production state.
 """
 import hashlib
@@ -76,6 +82,35 @@ WIDE = {"visivel": .4, "no_quadro": .8}
 
 def sha(data):
     return hashlib.sha256(data).hexdigest()
+
+
+ENSAIO = "--ensaio" in sys.argv
+
+
+def spec(stem):
+    """Channel and topic words: from SPECS, or from the machine's manual JSON."""
+    if stem in SPECS:
+        return SPECS[stem]
+    manual = json.loads((DOCS / f"{stem}.json").read_text())
+    parts = {c for t in manual.get("types", {}).values() for c in t.get("components", ())}
+    terms = [t for t in manual.get("tags", ()) if t not in parts][:8]
+    return manual["channel_suggestion"][0], terms or [manual["title"].lower()]
+
+
+def stems():
+    extra = sorted(p.stem for p in DOCS.glob("mpm03*.json") if p.stem not in SPECS and (ACERVO / f"{p.stem}-v1.js").exists())
+    return [*SPECS, *extra]
+
+
+def ensaio_root(out):
+    """A private copy of the catalog for dry runs: the sampling never touches src/."""
+    from autoshorts import library_models_v1 as models
+    root = out / "_catalogo"
+    (root / "bundles").mkdir(parents=True, exist_ok=True)
+    for name in ["catalog.json", *(n for n, _ in getattr(models, "CATALOG_SUPPLEMENTS", ()))]:
+        if (models.ROOT / name).is_file() and not (root / name).exists():
+            shutil.copy(models.ROOT / name, root / name)
+    return root
 
 
 def stage_adapter():
@@ -143,7 +178,9 @@ def sampling_episode(descriptor, folder):
 
 def admit(stem, out, rows):
     from autoshorts import library_models_v1 as models
-    slug, terms = SPECS[stem]
+    slug, terms = spec(stem)
+    if ENSAIO:
+        models.ROOT = ensaio_root(out)
     file = ACERVO / f"{stem}-v1.js"
     source = file.read_bytes()
     ns = re.search(rb"root\.(MPM03\w+V1)\s*=", source).group(1).decode()
@@ -158,7 +195,7 @@ def admit(stem, out, rows):
     targets = [{"id": pid, "keys": ["partes", pid], "bounds": {"min": b["min"], "max": b["max"]}}
                for pid, b in measured["partes"].items() if b and b["meshes"] and pid not in EFFECTS]
     manual = DOCS / f"{stem}.md"
-    pinned = MANUALS / "manuais" / f"{stem}-{sha(manual.read_bytes())[:12]}.md"
+    pinned = (out / "manuais" if ENSAIO else MANUALS / "manuais") / f"{stem}-{sha(manual.read_bytes())[:12]}.md"
     if not pinned.exists():
         pinned.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy(manual, pinned)
@@ -192,10 +229,20 @@ def admit(stem, out, rows):
     print(stem, ns, "alvos", len(targets), "detalhe", len(descriptor["detail_targets_sampled"]),
           "conjunto", len(descriptor["wide_targets_sampled"]), "tamanho",
           [round(whole["max"][i] - whole["min"][i], 2) for i in range(3)], flush=True)
+    if ENSAIO:
+        print("  detalhe:", ", ".join(descriptor["detail_targets_sampled"]) or "nenhuma")
+        print("  conjunto:", ", ".join(descriptor["wide_targets_sampled"]) or "nenhuma")
+        hidden = [r["alvo"] + f" ({r['camera']}, visível {r['visivel']})" for r in sample
+                  if not ok(r, DETAIL if r["camera"] == "detalhe" else WIDE)]
+        print("  escondidas:", "; ".join(hidden) or "nenhuma")
+        print("  regra (6 ou mais em detalhe):", "ok" if len(descriptor["detail_targets_sampled"]) >= 6 else "FALHA",
+              f"— fotos em {work / 'amostra'}", flush=True)
 
 
 def apply(out):
     supplement = json.loads((out / SUPPLEMENT).read_text())
+    if supplement.get("ensaio"):
+        sys.exit("Ensaio não vai para a produção: rode de novo sem --ensaio.")
     for row in supplement["models"].values():
         bundle_file = MODELS / "bundles" / (row["bundle_sha256"] + ".js")
         assert sha(bundle_file.read_bytes()) == row["bundle_sha256"], bundle_file
@@ -213,12 +260,15 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     path = out / SUPPLEMENT
     rows = json.loads(path.read_text())["models"] if path.exists() else {}
-    for stem in SPECS:
+    for stem in stems():
         if only and not any(stem.startswith(o) for o in only):
             continue
         rows = {k: v for k, v in rows.items() if not k.startswith(stem + "-v1.js@")}
         admit(stem, out, rows)
-        path.write_text(json.dumps({"version": 1, "models": dict(sorted(rows.items()))}, ensure_ascii=False, indent=1))
+        value = {"version": 1, "models": dict(sorted(rows.items()))}
+        if ENSAIO:
+            value["ensaio"] = True
+        path.write_text(json.dumps(value, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

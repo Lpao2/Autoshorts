@@ -776,3 +776,141 @@ documento, não o do antigo.
   puxando pelo tendão. Use cores de anatomia suaves (osso creme, músculo coral fosco, ligamento branco suave).
 - **M027 Parede e janela em corte** (Casa em Corte): parede com isolamento contra parede sem, vidro duplo contra
   simples, setas de calor entrando e dois termômetros.
+
+
+## Lotes 10 a 20 — oito modelos por canal (a partir de 04/12/2026)
+
+Hoje sete canais têm quatro opções ou menos e a mesma máquina volta a cada dois a quatro dias. Estes lotes levam
+todos os canais a oito. A fila completa, com o código e o arquivo de cada item, está em
+`docs/acervo-3d/FILA_8_POR_CANAL.md`. Todas são do Tipo 4 (Máquinas); o Lote 20 é voxel (regras abaixo).
+
+### Regras novas (valem para estes lotes, além das do Tipo 4)
+
+1. **Corte virado para a câmera de frente (+z).** A câmera de produção olha de frente ou de três-quartos. No
+   lote 2, o turbofan e a asa mostravam só duas peças em detalhe porque o corte ficava de lado.
+2. **Ensaio de visibilidade, obrigatório para cada máquina**, depois da conferência e da prévia:
+
+   ```
+   .venv/bin/python tools/acervo_admissao.py reports/acervo-3d/amostragem --ensaio --so <arquivo sem -v1.js>
+   ```
+
+   Ele monta a máquina como a produção e grava um episódio de teste com um plano de detalhe e um de conjunto
+   por peça. Diz quais peças cada câmera vê e se passou na regra: **6 ou mais peças em detalhe**. Se der
+   `FALHA`, abra as fotos em `reports/acervo-3d/amostragem/<id>/amostra/` e corrija. Tire da frente o que
+   tampa, ponha de vidro (opacidade até 0.45) a peça da frente que esconde o assunto principal, ou vire o
+   mecanismo. Rode de novo até `ok`. Cole as linhas do ensaio no relatório do lote.
+3. **Proporção:** o mecanismo principal ocupa a altura (2 a 4) e a maior parte da base. Uma peça pequena perdida
+   numa base grande não serve (o aspersor do lote 9 teve de ser aumentado 1,6 vez).
+4. **Efeitos à parte:** água, ar, óleo, vapor, calor, faíscas, jato, cavacos e bolhas ficam em grupos próprios
+   com esses ids (`agua`, `ar`, `oleo`, `vapor`, `calor`, `faiscas`, `jato`, `cavacos`, `bolhas`, `fluxo`). Eles
+   não viram alvo de câmera.
+5. **Determinismo:** toda malha recebe posição, rotação, escala e visibilidade em todo quadro, inclusive as que
+   estão escondidas. Uma malha escondida que guarda a pose do quadro anterior reprova a conferência.
+6. **Manual JSON:** `"channel_suggestion": ["<slug do canal>"]`. Em `"tags"`, primeiro 4 a 8 palavras de pauta
+   (o que alguém pesquisaria, por exemplo "britador", "brita", "mineração"), e depois os ids das peças. O ensaio e
+   a admissão leem o canal e as palavras daí.
+7. **Formas orgânicas** (olho, coluna): volumes, não perfis extrudados planos. Um perfil plano visto de
+   três-quartos vira papelão; foi o que aconteceu com o joelho do lote 9.
+
+O ensaio é a única ferramenta de `tools/` que você pode rodar além da conferência e da prévia, e sempre com
+`--ensaio` e a pasta `reports/acervo-3d/amostragem`. Ele não escreve em `src/`.
+
+### Lote 20 — voxel (Tropa Pixel)
+
+O canal tem identidade voxel. Nos seis itens do Lote 20:
+- tudo é feito de cubos alinhados numa grade de 0.1, sem cilindros nem esferas;
+- as cores seguem as dos modelos voxel do canal, que você pode ler (só ler) em
+  `src/autoshorts/assets/expanded-models-v1/bundles/31c174eb3735621861f6bd349011d49fb96201ce25a69707d07f741d739e51e3.js`
+  e `05ee62c239ddd9de14972cbbc0e06aa829b143fc89074efc5e2d19243623ddda.js`;
+- o contrato, a base, o corte virado para a frente e o ensaio são os mesmos;
+- o mecanismo é genérico: não copie nomes, itens, blocos ou mecânicas de nenhum jogo existente.
+
+### Lote 10 — do-fundo-da-terra (6 itens)
+
+- **M032 Perfuratriz de sondagem** (`mpm03032-perfuratriz-sondagem-v1.js`, do-fundo-da-terra): Broca diamantada girando, camadas de rocha, testemunho subindo no barrilete; indicador de profundidade.
+- **M033 Britador de mandíbula** (`mpm03033-britador-mandibula-v1.js`, do-fundo-da-terra): Mandíbula móvel esmagando pedras, excêntrico e volante, regulagem da abertura; britas saindo.
+- **M034 Bomba de petróleo (cavalo de pau)** (`mpm03034-bomba-petroleo-v1.js`, do-fundo-da-terra): Balancim, contrapeso, haste até a bomba no fundo do poço em corte, óleo subindo.
+- **M035 Célula de flotação** (`mpm03035-celula-flotacao-v1.js`, do-fundo-da-terra): Rotor agitando a polpa, bolhas carregando o minério para a espuma, raspador.
+- **M036 Peneira vibratória** (`mpm03036-peneira-vibratoria-v1.js`, do-fundo-da-terra): Telas em andares separando britas por tamanho, motor vibrador.
+- **M037 Prospecção sísmica** (`mpm03037-prospeccao-sismica-v1.js`, do-fundo-da-terra): Caminhão vibrador, ondas descendo e refletindo nas camadas, geofones, sismograma.
+
+### Lote 11 — prato-limpo (6 itens)
+
+- **M038 Pasteurizador de placas** (`mpm03038-pasteurizador-placas-v1.js`, prato-limpo): Leite frio e quente trocando calor nas placas, tubo de retenção, válvula de desvio; termômetro.
+- **M039 Autoclave de enlatados** (`mpm03039-autoclave-enlatados-v1.js`, prato-limpo): Cesto de latas, vapor entrando, pressão e temperatura subindo; manômetro.
+- **M040 Extrusora de alimentos** (`mpm03040-extrusora-alimentos-v1.js`, prato-limpo): Rosca empurrando a massa, matriz, faca cortando, produto expandindo.
+- **M041 Forno túnel de pães** (`mpm03041-forno-tunel-paes-v1.js`, prato-limpo): Esteira atravessando zonas de calor, massa crescendo e dourando; termômetros por zona.
+- **M042 Desnatadeira centrífuga** (`mpm03042-desnatadeira-centrifuga-v1.js`, prato-limpo): Pilha de discos girando, creme saindo por um lado e leite magro pelo outro.
+- **M043 Moinho de trigo de rolos** (`mpm03043-moinho-trigo-rolos-v1.js`, prato-limpo): Pares de rolos, peneira plana separando farinha e farelo.
+
+### Lote 12 — casa-em-corte, campo-em-camadas (6 itens)
+
+- **M050 Quadro de luz** (`mpm03050-quadro-luz-v1.js`, casa-em-corte): Disjuntores, DR, barramento; curto acende e o disjuntor desarma.
+- **M051 Aquecedor solar de água** (`mpm03051-aquecedor-solar-agua-v1.js`, casa-em-corte): Placa no telhado, água subindo por termossifão, reservatório térmico.
+- **M052 Caixa de descarga acoplada** (`mpm03052-caixa-descarga-acoplada-v1.js`, casa-em-corte): Boia, válvula de saída, sifão do vaso esvaziando.
+- **M053 Aquecedor a gás de passagem** (`mpm03053-aquecedor-gas-passagem-v1.js`, casa-em-corte): Água fria entra, chama acende com o fluxo, serpentina quente.
+- **M054 Fossa séptica com filtro** (`mpm03054-fossa-septica-filtro-v1.js`, casa-em-corte): Câmaras, lodo assentando, filtro e sumidouro.
+- **M086 Biodigestor** (`mpm03086-biodigestor-v1.js`, campo-em-camadas): Esterco entrando, bactérias, gás subindo para o gasômetro.
+
+### Lote 13 — cronosfera (5 itens)
+
+- **M055 Prensa de tipos móveis** (`mpm03055-prensa-tipos-moveis-v1.js`, cronosfera): Tipos na rama, tinta, fuso descendo, folha impressa.
+- **M056 Tear de cartões perfurados** (`mpm03056-tear-cartoes-perfurados-v1.js`, cronosfera): Cartões, agulhas escolhendo os fios, lançadeira.
+- **M057 Trabuco de contrapeso** (`mpm03057-trabuco-contrapeso-v1.js`, cronosfera): Contrapeso caindo, braço girando, funda soltando a pedra.
+- **M058 Telégrafo** (`mpm03058-telegrafo-v1.js`, cronosfera): Chave, eletroímã, fita marcando pontos e traços.
+- **M059 Fonógrafo** (`mpm03059-fonografo-v1.js`, cronosfera): Cilindro, agulha nos sulcos, diafragma, corneta.
+
+### Lote 14 — voo-por-dentro, colheita-3d (6 itens)
+
+- **M060 Prato oscilante do helicóptero** (`mpm03060-prato-oscilante-helicoptero-v1.js`, voo-por-dentro): Rotor, prato inclinando, pás mudando o passo.
+- **M061 Comandos de voo** (`mpm03061-comandos-voo-v1.js`, voo-por-dentro): Manche, cabos e polias, profundor e leme mexendo.
+- **M062 Tubo de pitot e velocímetro** (`mpm03062-tubo-pitot-velocimetro-v1.js`, voo-por-dentro): Ar entrando, pressão dinâmica, ponteiro da velocidade.
+- **M063 Pressurização da cabine** (`mpm03063-pressurizacao-cabine-v1.js`, voo-por-dentro): Ar do motor, válvula de saída, altímetro de cabine.
+- **M084 Ensiladeira** (`mpm03084-ensiladeira-v1.js`, colheita-3d): Rotor de facas picando o milho, bica jogando no reboque.
+- **M085 Debulhadora de milho** (`mpm03085-debulhadora-milho-v1.js`, colheita-3d): Espigas entrando, cilindro debulhando, grão e sabugo separados.
+
+### Lote 15 — estrutura-viva, biomecanica-em-foco (5 itens)
+
+- **M064 Ponte estaiada** (`mpm03064-ponte-estaiada-v1.js`, estrutura-viva): Torre, estais tensionados, carga passando; tração em cor.
+- **M065 Arco com pedra-chave** (`mpm03065-arco-pedra-chave-v1.js`, estrutura-viva): Aduelas, compressão passando pelo arco, cimbre saindo.
+- **M066 Amortecedor de massa no prédio** (`mpm03066-amortecedor-massa-predio-v1.js`, estrutura-viva): Prédio balançando, pêndulo no topo freando o movimento.
+- **M067 Treliça sob carga** (`mpm03067-trelica-sob-carga-v1.js`, estrutura-viva): Barras em tração e compressão mudando de cor com a carga.
+- **M087 Coluna lombar** (`mpm03087-coluna-lombar-v1.js`, biomecanica-em-foco): Vértebras, disco com núcleo, carga comprimindo, nervo.
+
+### Lote 16 — lente-aberta (4 itens)
+
+- **M068 Farol com lente de Fresnel** (`mpm03068-farol-lente-fresnel-v1.js`, lente-aberta): Lâmpada, anéis de Fresnel, feixe girando.
+- **M069 Periscópio** (`mpm03069-periscopio-v1.js`, lente-aberta): Dois espelhos ou prismas, caminho da luz.
+- **M070 Olho em corte** (`mpm03070-olho-corte-v1.js`, lente-aberta): Córnea, cristalino mudando de forma, retina; foco perto e longe.
+- **M071 Fibra óptica** (`mpm03071-fibra-optica-v1.js`, lente-aberta): Luz refletindo dentro do núcleo, casca, curva.
+
+### Lote 17 — fabrica-aberta (4 itens)
+
+- **M072 Injetora de plástico** (`mpm03072-injetora-plastico-v1.js`, fabrica-aberta): Funil, rosca, aquecimento, molde fechando, peça saindo.
+- **M073 Braço robótico** (`mpm03073-braco-robotico-v1.js`, fabrica-aberta): Seis juntas girando, garra pegando peça.
+- **M074 Estampagem progressiva** (`mpm03074-estampagem-progressiva-v1.js`, fabrica-aberta): Tira de chapa avançando, estações cortando e dobrando.
+- **M075 Serra de fita** (`mpm03075-serra-fita-v1.js`, fabrica-aberta): Fita girando nos volantes, peça avançando, cavaco.
+
+### Lote 18 — grana-clara (4 itens)
+
+- **M076 Caixa eletrônico em corte** (`mpm03076-caixa-eletronico-corte-v1.js`, grana-clara): Cassetes, separador, correias levando a nota até a boca.
+- **M077 Leitor de cartão** (`mpm03077-leitor-cartao-v1.js`, grana-clara): Chip com contatos, tarja na cabeça magnética.
+- **M078 Detector de cédulas** (`mpm03078-detector-cedulas-v1.js`, grana-clara): Luz UV, sensor magnético, nota boa e falsa.
+- **M079 Tubo pneumático de banco** (`mpm03079-tubo-pneumatico-banco-v1.js`, grana-clara): Cápsula, soprador, desvios, chegada no caixa.
+
+### Lote 19 — cidade-por-dentro (4 itens)
+
+- **M080 Semáforo com sensor** (`mpm03080-semaforo-sensor-v1.js`, cidade-por-dentro): Laço no asfalto, controlador, ciclos das luzes.
+- **M081 Elevador de prédio** (`mpm03081-elevador-predio-v1.js`, cidade-por-dentro): Cabos, contrapeso, motor, freio de segurança.
+- **M082 Escada rolante** (`mpm03082-escada-rolante-v1.js`, cidade-por-dentro): Degraus em corrente, corrimão, motor, degrau virando.
+- **M083 Transformador de poste** (`mpm03083-transformador-poste-v1.js`, cidade-por-dentro): Rede de média tensão, transformador, ramais das casas.
+
+### Lote 20 — tropa-pixel (6 itens)
+
+- **M044 Elevador voxel** (`mpm03044-elevador-voxel-v1.js`, tropa-pixel): Cabine, contrapeso, polia e motor em blocos; andares.
+- **M045 Guindaste de torre voxel** (`mpm03045-guindaste-torre-voxel-v1.js`, tropa-pixel): Lança, carrinho, gancho levantando blocos, contrapeso.
+- **M046 Esteira com separador voxel** (`mpm03046-esteira-separador-voxel-v1.js`, tropa-pixel): Itens em blocos andando e desviando por tipo.
+- **M047 Vagonete com desvio voxel** (`mpm03047-vagonete-desvio-voxel-v1.js`, tropa-pixel): Trilhos, desvio mudando, vagonete levando minério.
+- **M048 Ponte levadiça voxel** (`mpm03048-ponte-levadica-voxel-v1.js`, tropa-pixel): Contrapeso, correntes, tabuleiro subindo.
+- **M049 Moinho de vento voxel** (`mpm03049-moinho-vento-voxel-v1.js`, tropa-pixel): Pás, eixo, engrenagens e mó moendo.
+
