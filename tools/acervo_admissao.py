@@ -62,6 +62,10 @@ SPECS = {
     "mpm03025-eixo-cardan": ("motor-aberto", ["cardan", "eixo cardan", "cruzeta", "junta universal", "transmissão"]),
     "mpm03026-joelho": ("biomecanica-em-foco", ["joelho", "articulação", "ligamento", "cartilagem", "patela", "tendão"]),
     "mpm03027-parede-janela": ("casa-em-corte", ["isolamento térmico", "vidro duplo", "parede", "janela", "calor", "conforto térmico"]),
+    "mpm03028-enfardadeira": ("colheita-3d", ["enfardadeira", "fardo", "feno", "palha", "prensa", "barbante", "recolhedor"]),
+    "mpm03029-colhedora-cana": ("colheita-3d", ["colhedora de cana", "cana-de-açúcar", "picador", "toletes", "corte de base", "extrator", "despontador"]),
+    "mpm03030-secador-graos": ("colheita-3d", ["secador de grãos", "secagem", "umidade do grão", "elevador de canecas", "silo", "armazenagem", "fornalha"]),
+    "mpm03031-pulverizador": ("colheita-3d", ["pulverizador", "pulverização", "barra de bicos", "bico", "calda", "aplicação", "lavoura"]),
 }
 # Flow and effect groups: particles and arrows, never a camera target.
 EFFECTS = {"ar_frio", "ar_quente", "ar_superior", "ar_inferior", "fragmentos", "agua", "bolhas", "oleo", "corrente",

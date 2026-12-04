@@ -5868,6 +5868,1195 @@
      "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03027-parede-janela-07fbba4cae1c.md"
     ]
    }
+  },
+  "mpm03028-enfardadeira-v1.js@cb1165ca29b750e56aa679375c589e3aad850422201adb8398f546161eeed62a": {
+   "bundle_sha256": "bb833c81d4d891895ef2a2e4fe424fa897807808ce140b76e273431f523a4975",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03028-enfardadeira-e1a9e323b0d6.md": "e1a9e323b0d6b0c62a8a91b71c209edf4af4462e673b2f46748624be55de6427"
+   },
+   "topic_terms": [
+    "enfardadeira",
+    "fardo",
+    "feno",
+    "palha",
+    "prensa",
+    "barbante",
+    "recolhedor"
+   ],
+   "descriptor": {
+    "slug": "colheita-3d",
+    "status": "READY",
+    "namespace": "MPM03028EnfardadeiraV1",
+    "actor_namespace": "K.MPCozyAgricultorV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.933,
+     0,
+     1.31
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.826573739260355,
+        0,
+        -1.309999942779541
+       ],
+       "max": [
+        2.793426146298727,
+        1.3550000119209291,
+        1.309999942779541
+       ]
+      }
+     },
+     {
+      "id": "cardan",
+      "keys": [
+       "partes",
+       "cardan"
+      ],
+      "bounds": {
+       "min": [
+        2.183426200538954,
+        0.8544476846340021,
+        -0.5000000029802323
+       ],
+       "max": [
+        3.133426215440115,
+        1.3700000029802322,
+        0.19555231536599793
+       ]
+      }
+     },
+     {
+      "id": "recolhedor",
+      "keys": [
+       "partes",
+       "recolhedor"
+      ],
+      "bounds": {
+       "min": [
+        0.6121405248243791,
+        0.21779920234246863,
+        -0.885000000372529
+       ],
+       "max": [
+        2.8134262017310467,
+        1.1380603864267949,
+        0.850000023841858
+       ]
+      }
+     },
+     {
+      "id": "alimentador",
+      "keys": [
+       "partes",
+       "alimentador"
+      ],
+      "bounds": {
+       "min": [
+        0.5592738207739134,
+        0.6275148099771845,
+        -0.43999999955296515
+       ],
+       "max": [
+        1.5075785862644593,
+        1.459231327645438,
+        0.43999999955296515
+       ]
+      }
+     },
+     {
+      "id": "camara",
+      "keys": [
+       "partes",
+       "camara"
+      ],
+      "bounds": {
+       "min": [
+        -2.9144270321858468,
+        0.25569478085452174,
+        -0.5499999993294478
+       ],
+       "max": [
+        1.3619578983039469,
+        2.05,
+        0.4699999988079071
+       ]
+      }
+     },
+     {
+      "id": "pistao",
+      "keys": [
+       "partes",
+       "pistao"
+      ],
+      "bounds": {
+       "min": [
+        1.0935872028280824,
+        1.1600000143051148,
+        -0.4049999997019768
+       ],
+       "max": [
+        2.4690028547804257,
+        1.9399999856948853,
+        0.38999998569488525
+       ]
+      }
+     },
+     {
+      "id": "volante",
+      "keys": [
+       "partes",
+       "volante"
+      ],
+      "bounds": {
+       "min": [
+        1.4651849512009245,
+        0.30000002384185787,
+        -1.17
+       ],
+       "max": [
+        3.0016674558374477,
+        2.318241252318262,
+        -0.2999999940395356
+       ]
+      }
+     },
+     {
+      "id": "agulhas",
+      "keys": [
+       "partes",
+       "agulhas"
+      ],
+      "bounds": {
+       "min": [
+        -1.2107068732626491,
+        0.1733833711643577,
+        -0.3499999940395355
+       ],
+       "max": [
+        -0.2065737978219182,
+        1.1494887425063518,
+        0.3499999940395355
+       ]
+      }
+     },
+     {
+      "id": "atador",
+      "keys": [
+       "partes",
+       "atador"
+      ],
+      "bounds": {
+       "min": [
+        -1.0165737964808137,
+        1.9627339981625838,
+        -0.4000000059604645
+       ],
+       "max": [
+        0.43091899523147037,
+        2.377266001837416,
+        0.4000000059604645
+       ]
+      }
+     },
+     {
+      "id": "fardo",
+      "keys": [
+       "partes",
+       "fardo"
+      ],
+      "bounds": {
+       "min": [
+        -2.621911502204412,
+        1.1205841701675907,
+        -0.36000001430511475
+       ],
+       "max": [
+        1.0278862045706123,
+        1.9325000008940698,
+        0.36000001430511475
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.9915737968533427,
+        1.9999999982118606,
+        0.04999999970197677
+       ],
+       "max": [
+        1.1434261939824433,
+        2.759999990463257,
+        0.445000000372529
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "cardan",
+     "recolhedor",
+     "pistao",
+     "volante",
+     "agulhas",
+     "atador",
+     "fardo",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "cardan",
+     "recolhedor",
+     "camara",
+     "pistao",
+     "volante",
+     "agulhas",
+     "atador",
+     "fardo",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03028-enfardadeira-v1.js@cb1165ca29b750e56aa679375c589e3aad850422201adb8398f546161eeed62a",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03028-enfardadeira-e1a9e323b0d6.md"
+    ]
+   }
+  },
+  "mpm03029-colhedora-cana-v1.js@d6683cc410f28188dad7142c9f830de78701cc49a105fa4ef7cc14f839689e99": {
+   "bundle_sha256": "665ac0e07ea18389c8a3fc9870acbfddabc05cf711434239ee60a0be3403de87",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03029-colhedora-cana-f56870eb08ca.md": "f56870eb08cae4993a2743ef0b29c94a9ac6650ebad8eb570334bca91debdb64"
+   },
+   "topic_terms": [
+    "colhedora de cana",
+    "cana-de-açúcar",
+    "picador",
+    "toletes",
+    "corte de base",
+    "extrator",
+    "despontador"
+   ],
+   "descriptor": {
+    "slug": "colheita-3d",
+    "status": "READY",
+    "namespace": "MPM03029ColhedoraCanaV1",
+    "actor_namespace": "K.MPCozyAgricultorV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.484,
+     0,
+     1.3
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -3.0961684342555373,
+        1.9407433019990012,
+        -1.2999999523162842
+       ],
+       "max": [
+        2.628831458456102,
+        4.15074330095592,
+        1.2999999523162842
+       ]
+      }
+     },
+     {
+      "id": "esteira",
+      "keys": [
+       "partes",
+       "esteira"
+      ],
+      "bounds": {
+       "min": [
+        -1.8284532473436108,
+        2.082440430414886,
+        -1.1200000017881393
+       ],
+       "max": [
+        1.245158242112784,
+        2.9614807703401773,
+        -0.7600000004470348
+       ]
+      }
+     },
+     {
+      "id": "despontador",
+      "keys": [
+       "partes",
+       "despontador"
+      ],
+      "bounds": {
+       "min": [
+        1.3663767393826922,
+        3.779092667177817,
+        -0.550000011920929
+       ],
+       "max": [
+        2.3288185794934075,
+        4.220743295442491,
+        0.550000011920929
+       ]
+      }
+     },
+     {
+      "id": "divisores",
+      "keys": [
+       "partes",
+       "divisores"
+      ],
+      "bounds": {
+       "min": [
+        1.4520572544509374,
+        2.2055907131294017,
+        -0.7503084272146225
+       ],
+       "max": [
+        2.373445832937951,
+        3.323911447770799,
+        0.7702723473310471
+       ]
+      }
+     },
+     {
+      "id": "corte_base",
+      "keys": [
+       "partes",
+       "corte_base"
+      ],
+      "bounds": {
+       "min": [
+        1.168320604415641,
+        2.300743300657897,
+        -0.6582248130481371
+       ],
+       "max": [
+        1.9638314718671472,
+        2.820743300210862,
+        0.6582248130481371
+       ]
+      }
+     },
+     {
+      "id": "rolos",
+      "keys": [
+       "partes",
+       "rolos"
+      ],
+      "bounds": {
+       "min": [
+        0.1888314682908685,
+        2.2357432981246994,
+        -0.4749999940395355
+       ],
+       "max": [
+        1.3188314724631935,
+        3.075743302297025,
+        0.4749999940395355
+       ]
+      }
+     },
+     {
+      "id": "picador",
+      "keys": [
+       "partes",
+       "picador"
+      ],
+      "bounds": {
+       "min": [
+        -0.3361685320071548,
+        2.389743298720746,
+        -0.55
+       ],
+       "max": [
+        0.2838314727612168,
+        3.41974330095592,
+        0.4749999940395356
+       ]
+      }
+     },
+     {
+      "id": "extrator",
+      "keys": [
+       "partes",
+       "extrator"
+      ],
+      "bounds": {
+       "min": [
+        -1.1061685272387831,
+        3.403422792073517,
+        -0.43999999761581426
+       ],
+       "max": [
+        -0.2001407016150325,
+        4.80321035076323,
+        0.36000000178813935
+       ]
+      }
+     },
+     {
+      "id": "elevador",
+      "keys": [
+       "partes",
+       "elevador"
+      ],
+      "bounds": {
+       "min": [
+        -3.046168541543898,
+        2.140743312131791,
+        -0.47500000037252904
+       ],
+       "max": [
+        -0.2896242281744432,
+        5.190743303191095,
+        0.48500000037252905
+       ]
+      }
+     },
+     {
+      "id": "cabine",
+      "keys": [
+       "partes",
+       "cabine"
+      ],
+      "bounds": {
+       "min": [
+        0.5838314834900529,
+        4.140743301104932,
+        -0.5199999988079071
+       ],
+       "max": [
+        1.4238314572640092,
+        4.895743300359873,
+        0.4199999988079071
+       ]
+      }
+     },
+     {
+      "id": "cana",
+      "keys": [
+       "partes",
+       "cana"
+      ],
+      "bounds": {
+       "min": [
+        -2.820362088919365,
+        2.2407432882899334,
+        -0.9399999991059304
+       ],
+       "max": [
+        2.6838314685888918,
+        5.1464816358776915,
+        0.9379594431512254
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -0.4461685311130851,
+        4.110743294250398,
+        0.1299999997019768
+       ],
+       "max": [
+        0.353831470377031,
+        4.790743300210862,
+        0.39149999974668026
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "despontador",
+     "divisores",
+     "corte_base",
+     "rolos",
+     "picador",
+     "extrator",
+     "elevador",
+     "cabine",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "despontador",
+     "divisores",
+     "corte_base",
+     "rolos",
+     "picador",
+     "extrator",
+     "elevador",
+     "cabine",
+     "cana",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03029-colhedora-cana-v1.js@d6683cc410f28188dad7142c9f830de78701cc49a105fa4ef7cc14f839689e99",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03029-colhedora-cana-f56870eb08ca.md"
+    ]
+   }
+  },
+  "mpm03030-secador-graos-v1.js@21d9458c5acbc1d40294bb6d90d60aa89884c4aecaeb2ebd29e4cd016021be1b": {
+   "bundle_sha256": "27ad7735ea6bab4546fa38ea30ba5347bdcd64d62b52e7a873f59b99b6228622",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03030-secador-graos-ebf6dcbfb12f.md": "ebf6dcbfb12fefdec1c2df19a063b0d5528bea3914674d7b01ff41a17d67a40b"
+   },
+   "topic_terms": [
+    "secador de grãos",
+    "secagem",
+    "umidade do grão",
+    "elevador de canecas",
+    "silo",
+    "armazenagem",
+    "fornalha"
+   ],
+   "descriptor": {
+    "slug": "colheita-3d",
+    "status": "READY",
+    "namespace": "MPM03030SecadorGraosV1",
+    "actor_namespace": "K.MPCozyAgricultorV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.763,
+     0,
+     1.3
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.636593720767019,
+        0,
+        -1.2999999523162842
+       ],
+       "max": [
+        2.9634061838655494,
+        0.25099999760091307,
+        1.2999999523162842
+       ]
+      }
+     },
+     {
+      "id": "moega",
+      "keys": [
+       "partes",
+       "moega"
+      ],
+      "bounds": {
+       "min": [
+        -2.9634061838655494,
+        0.2609374505281448,
+        -0.7768124154148147
+       ],
+       "max": [
+        -1.20978135303592,
+        0.8849999985843898,
+        0.9768124154148147
+       ]
+      }
+     },
+     {
+      "id": "elevador",
+      "keys": [
+       "partes",
+       "elevador"
+      ],
+      "bounds": {
+       "min": [
+        -2.0032233504981973,
+        0.27337041616439817,
+        -0.32999999932944774
+       ],
+       "max": [
+        -0.17779641494464649,
+        3.899999999701977,
+        0.33800000086426735
+       ]
+      }
+     },
+     {
+      "id": "torre",
+      "keys": [
+       "partes",
+       "torre"
+      ],
+      "bounds": {
+       "min": [
+        -0.9785712057370803,
+        0.5933704161643981,
+        -1.1419774372863458
+       ],
+       "max": [
+        1.3053836688356109,
+        3.8700000011920928,
+        1.1419774372863458
+       ]
+      }
+     },
+     {
+      "id": "calhas",
+      "keys": [
+       "partes",
+       "calhas"
+      ],
+      "bounds": {
+       "min": [
+        -0.5426597898434017,
+        0.8939339768191937,
+        -0.49000000953674316
+       ],
+       "max": [
+        0.8694722529419322,
+        3.0260660196045275,
+        0.49000000953674316
+       ]
+      }
+     },
+     {
+      "id": "fornalha",
+      "keys": [
+       "partes",
+       "fornalha"
+      ],
+      "bounds": {
+       "min": [
+        0.9634062434701942,
+        0.22499998629093176,
+        -0.5249999940395356
+       ],
+       "max": [
+        2.813406231549265,
+        2.7749999982118605,
+        0.47800000086426736
+       ]
+      }
+     },
+     {
+      "id": "ventilador",
+      "keys": [
+       "partes",
+       "ventilador"
+      ],
+      "bounds": {
+       "min": [
+        1.1862585058885047,
+        1.309999998807907,
+        -0.575
+       ],
+       "max": [
+        1.6405539572100258,
+        1.7899999976158143,
+        0.1500000007450581
+       ]
+      }
+     },
+     {
+      "id": "descarga",
+      "keys": [
+       "partes",
+       "descarga"
+      ],
+      "bounds": {
+       "min": [
+        -0.1665937666625954,
+        0.2399999976158142,
+        -0.44999998807907104
+       ],
+       "max": [
+        1.9634062267808936,
+        0.7999999964237214,
+        0.5299999952316284
+       ]
+      }
+     },
+     {
+      "id": "graos",
+      "keys": [
+       "partes",
+       "graos"
+      ],
+      "bounds": {
+       "min": [
+        -1.5545937667818048,
+        0.3599938397278247,
+        -0.35799999833106994
+       ],
+       "max": [
+        1.5284706417655205,
+        3.8079999965429305,
+        0.35799999833107005
+       ]
+      }
+     },
+     {
+      "id": "ar",
+      "keys": [
+       "partes",
+       "ar"
+      ],
+      "bounds": {
+       "min": [
+        -1.1538794800031504,
+        0.8499999974668027,
+        -0.31085714037929263
+       ],
+       "max": [
+        2.1634062322943235,
+        3.505142853132316,
+        0.31657142596585414
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.1534062410860084,
+        1.4599999952316283,
+        0.02999999970197678
+       ],
+       "max": [
+        1.9334062318472884,
+        2.8099999886751172,
+        0.35000000074505805
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "elevador",
+     "torre",
+     "calhas",
+     "fornalha",
+     "descarga",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "moega",
+     "elevador",
+     "torre",
+     "calhas",
+     "fornalha",
+     "descarga",
+     "graos",
+     "ar",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03030-secador-graos-v1.js@21d9458c5acbc1d40294bb6d90d60aa89884c4aecaeb2ebd29e4cd016021be1b",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03030-secador-graos-ebf6dcbfb12f.md"
+    ]
+   }
+  },
+  "mpm03031-pulverizador-v1.js@3d710e5f824e6933937c919f943aa85e5cf1e3aad55a2da307728e122ab6ae8e": {
+   "bundle_sha256": "78c683f2a20b857ebb69460ad4327553cfafd7b7db70344555f650a0d72c0974",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03031-pulverizador-fd0653d375f0.md": "fd0653d375f0d5f81f327dbab79f49abec830c5884deb790d8a59f6bf94a7875"
+   },
+   "topic_terms": [
+    "pulverizador",
+    "pulverização",
+    "barra de bicos",
+    "bico",
+    "calda",
+    "aplicação",
+    "lavoura"
+   ],
+   "descriptor": {
+    "slug": "colheita-3d",
+    "status": "READY",
+    "namespace": "MPM03031PulverizadorV1",
+    "actor_namespace": "K.MPCozyAgricultorV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.6,
+     0,
+     1.3
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.799999952316284,
+        0,
+        -1.2999999523162842
+       ],
+       "max": [
+        2.799999952316284,
+        1.0099999968707563,
+        1.2999999523162842
+       ]
+      }
+     },
+     {
+      "id": "lavoura",
+      "keys": [
+       "partes",
+       "lavoura"
+      ],
+      "bounds": {
+       "min": [
+        -2.6500000953674316,
+        0.2149999988824129,
+        0.21999999403953552
+       ],
+       "max": [
+        2.6500000953674316,
+        0.6141811275434488,
+        1.0200000059604646
+       ]
+      }
+     },
+     {
+      "id": "tanque",
+      "keys": [
+       "partes",
+       "tanque"
+      ],
+      "bounds": {
+       "min": [
+        -1.4425000041723253,
+        0.9699999982118606,
+        -0.7349999785423279
+       ],
+       "max": [
+        0.8425000041723252,
+        2.359999996870756,
+        0.43499997854232786
+       ]
+      }
+     },
+     {
+      "id": "agitador",
+      "keys": [
+       "partes",
+       "agitador"
+      ],
+      "bounds": {
+       "min": [
+        -1.150000023841858,
+        1.3426794897782572,
+        -0.3505255898995374
+       ],
+       "max": [
+        0.5500000238418579,
+        1.6899999997019766,
+        0.05052558989953754
+       ]
+      }
+     },
+     {
+      "id": "filtro",
+      "keys": [
+       "partes",
+       "filtro"
+      ],
+      "bounds": {
+       "min": [
+        0.7700000047683716,
+        0.7549999978393316,
+        -0.029999995231628412
+       ],
+       "max": [
+        1.0299999952316283,
+        1.2049999985843898,
+        0.22999999523162842
+       ]
+      }
+     },
+     {
+      "id": "bomba",
+      "keys": [
+       "partes",
+       "bomba"
+      ],
+      "bounds": {
+       "min": [
+        1.2899999976158143,
+        0.4999999952316284,
+        -0.35
+       ],
+       "max": [
+        2.030000000745058,
+        1.2537764102220534,
+        0.325000000372529
+       ]
+      }
+     },
+     {
+      "id": "cardan",
+      "keys": [
+       "partes",
+       "cardan"
+      ],
+      "bounds": {
+       "min": [
+        1.9500000008940699,
+        0.5999999967217444,
+        -0.20000000149011612
+       ],
+       "max": [
+        2.7499999991059303,
+        0.7999999997019769,
+        1.4901161138336505e-09
+       ]
+      }
+     },
+     {
+      "id": "regulador",
+      "keys": [
+       "partes",
+       "regulador"
+      ],
+      "bounds": {
+       "min": [
+        -0.11671406775712967,
+        0.6504607182741166,
+        -0.14178085327148438
+       ],
+       "max": [
+        2.226301431655884,
+        2.209673164486885,
+        0.42030757665634155
+       ]
+      }
+     },
+     {
+      "id": "barra",
+      "keys": [
+       "partes",
+       "barra"
+      ],
+      "bounds": {
+       "min": [
+        -2.5690211310982702,
+        0.9292466192627875,
+        0.10089168330214998
+       ],
+       "max": [
+        2.369021131098271,
+        1.6285316929966214,
+        0.42500000178813935
+       ]
+      }
+     },
+     {
+      "id": "bicos",
+      "keys": [
+       "partes",
+       "bicos"
+      ],
+      "bounds": {
+       "min": [
+        -2.3880422621965405,
+        1.0249999985471367,
+        0.3400000008940697
+       ],
+       "max": [
+        2.188042262196541,
+        1.1499999989569185,
+        0.41999999910593033
+       ]
+      }
+     },
+     {
+      "id": "calda",
+      "keys": [
+       "partes",
+       "calda"
+      ],
+      "bounds": {
+       "min": [
+        -2.421629582047462,
+        0.3700999973475934,
+        -0.13999999910593033
+       ],
+       "max": [
+        2.455179582047463,
+        1.4749610685560606,
+        0.4330301359982056
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.4599999991059305,
+        1.2700000101327895,
+        0.17000000067055226
+       ],
+       "max": [
+        1.859999994635582,
+        2.1899999928474427,
+        0.4214999997466803
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "lavoura",
+     "tanque",
+     "bomba",
+     "barra",
+     "bicos",
+     "calda",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "lavoura",
+     "tanque",
+     "filtro",
+     "bomba",
+     "cardan",
+     "regulador",
+     "barra",
+     "bicos",
+     "calda",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03031-pulverizador-v1.js@3d710e5f824e6933937c919f943aa85e5cf1e3aad55a2da307728e122ab6ae8e",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03031-pulverizador-fd0653d375f0.md"
+    ]
+   }
   }
  }
 }
