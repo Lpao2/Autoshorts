@@ -212,7 +212,9 @@ def test_director_suggests_a_compatible_reusable_kit(tmp_path, monkeypatch):
     request = json.loads(complete.call_args.args[0][1]["content"])
     candidate = next(model for model in request["candidates"] if model["model_id"] == reply["model_id"])
     # The channel's acervo background comes first; the older kits stay as alternatives.
-    assert candidate["compatible_kits"][:2] == ["acervo-oficina-inventor", reply["kit_id"]]
+    # The channel's acervo background comes first; shared backgrounds and the older kits stay as alternatives.
+    assert candidate["compatible_kits"][0] == "acervo-oficina-inventor"
+    assert reply["kit_id"] in candidate["compatible_kits"]
     cast = selected(out, chosen)
     receipt = kits.prepare(out, chosen, cast)
     assert receipt["source"] == "director"

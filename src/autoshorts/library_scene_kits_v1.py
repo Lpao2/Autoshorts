@@ -244,7 +244,8 @@ def mount(scene, assembly_id, namespace):
     acervo = kit.get("acervo")
     if acervo:
         sources.append((acervo["arquivo"], load_checked(ACERVO / acervo["arquivo"], acervo["sha256"])))
-        names.append("acervo-fundo.js")
+        # Kits novos podem usar outro ajudante (palco de raio 5); os já publicados continuam com o mesmo script.
+        names.append(acervo.get("ajudante", "acervo-fundo.js"))
     scripts = [
         (name, (ROOT / name).read_bytes())
         for name in names
