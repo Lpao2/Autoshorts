@@ -1,0 +1,780 @@
+{
+ "version": 1,
+ "models": {
+  "mpm03154-teleferico-voxel-v1.js@20b7de0cf24c276a10ba82a9e627d6e95b9ff2a768230d05abe17257eeb1ecba": {
+   "bundle_sha256": "b1c70d234e7140cb8580c7007b7a8ddcbd8a457c85a257825f423220a5c59939",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03154-teleferico-voxel-e96371e695ee.md": "e96371e695ee7d86eb949954aa167289ce69992662a1a97d6a6a14ab06be49d0"
+   },
+   "topic_terms": [
+    "teleférico",
+    "gôndola",
+    "cabo de aço",
+    "transporte aéreo",
+    "polia motriz"
+   ],
+   "descriptor": {
+    "slug": "tropa-pixel",
+    "status": "READY",
+    "namespace": "MPM03154TelefericoVoxelV1",
+    "actor_namespace": "K.MPCozyMecanicaManutencaoV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.7,
+     0,
+     1.4
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.9000000432133675,
+        0,
+        -1.4000000104308128
+       ],
+       "max": [
+        2.9000000432133675,
+        0.3000000022351742,
+        1.4000000104308128
+       ]
+      }
+     },
+     {
+      "id": "estacao",
+      "keys": [
+       "partes",
+       "estacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.700000011920929,
+        0.2999999910593032,
+        -1.2000000067055225
+       ],
+       "max": [
+        2.700000011920929,
+        3.300000002235174,
+        1.2000000119209289
+       ]
+      }
+     },
+     {
+      "id": "motor",
+      "keys": [
+       "partes",
+       "motor"
+      ],
+      "bounds": {
+       "min": [
+        -2.4000000074505805,
+        0.8,
+        -0.4999999970197678
+       ],
+       "max": [
+        -1.3999999925494193,
+        1.9000000081956385,
+        0.5000000104308129
+       ]
+      }
+     },
+     {
+      "id": "polia",
+      "keys": [
+       "partes",
+       "polia"
+      ],
+      "bounds": {
+       "min": [
+        -2.4000000081956387,
+        1.700000000745058,
+        -0.5999999910593032
+       ],
+       "max": [
+        -1.2999999918043614,
+        2.200000002235174,
+        0.5000000104308129
+       ]
+      }
+     },
+     {
+      "id": "retorno",
+      "keys": [
+       "partes",
+       "retorno"
+      ],
+      "bounds": {
+       "min": [
+        1.3999999918043613,
+        1.8999999955296514,
+        -0.5999999910593032
+       ],
+       "max": [
+        2.500000008195639,
+        3.200000002235174,
+        0.5000000104308129
+       ]
+      }
+     },
+     {
+      "id": "torre",
+      "keys": [
+       "partes",
+       "torre"
+      ],
+      "bounds": {
+       "min": [
+        -0.4000000059604645,
+        0.30000000000000004,
+        -0.9000000022351742
+       ],
+       "max": [
+        0.4000000059604645,
+        2.700000002235174,
+        0.7000000216066837
+       ]
+      }
+     },
+     {
+      "id": "cabo",
+      "keys": [
+       "partes",
+       "cabo"
+      ],
+      "bounds": {
+       "min": [
+        -2.500000001490116,
+        1.900000000745058,
+        -0.6999999910593033
+       ],
+       "max": [
+        2.600000001490116,
+        3.100000002235174,
+        0.6000000104308129
+       ]
+      }
+     },
+     {
+      "id": "cabines",
+      "keys": [
+       "partes",
+       "cabines"
+      ],
+      "bounds": {
+       "min": [
+        -2.200000005215406,
+        0.9000000007450579,
+        -0.9999999910593033
+       ],
+       "max": [
+        2.3000000052154066,
+        2.900000004470348,
+        0.9000000104308128
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.2000000059604645,
+        0.2999999955296516,
+        1.0000000081956386
+       ],
+       "max": [
+        -0.39999999403953557,
+        1.500000002235174,
+        1.300000010430813
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "estacao",
+     "polia",
+     "retorno",
+     "cabo",
+     "cabines",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "estacao",
+     "motor",
+     "polia",
+     "retorno",
+     "torre",
+     "cabo",
+     "cabines",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03154-teleferico-voxel-v1.js@20b7de0cf24c276a10ba82a9e627d6e95b9ff2a768230d05abe17257eeb1ecba",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03154-teleferico-voxel-e96371e695ee.md"
+    ]
+   }
+  },
+  "mpm03155-roda-gigante-voxel-v1.js@ea26ba31f42a55464bdf7453401da61c70a9d47d719702ba9460f73ab54d5b13": {
+   "bundle_sha256": "2818394efc41c43fdd00d0149f1a0f85eea00a7f0cf03954ac5b160619148b59",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03155-roda-gigante-voxel-889a0023b29e.md": "889a0023b29e06383fc0d339fc7bffec55682458936b308cf4f9c2022701b6ce"
+   },
+   "topic_terms": [
+    "roda-gigante",
+    "parque de diversões",
+    "cabine suspensa",
+    "centro de gravidade",
+    "motor elétrico"
+   ],
+   "descriptor": {
+    "slug": "tropa-pixel",
+    "status": "READY",
+    "namespace": "MPM03155RodaGiganteVoxelV1",
+    "actor_namespace": "K.MPCozyMecanicaManutencaoV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     2.7,
+     0,
+     1.3
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -1.9000000283122063,
+        0,
+        -1.3000000096857547
+       ],
+       "max": [
+        1.9000000283122063,
+        0.3000000022351742,
+        1.3000000096857547
+       ]
+      }
+     },
+     {
+      "id": "cavaletes",
+      "keys": [
+       "partes",
+       "cavaletes"
+      ],
+      "bounds": {
+       "min": [
+        -1.5000000044703483,
+        0.30000000000000004,
+        -1.2999999925494194
+       ],
+       "max": [
+        1.5000000044703483,
+        2.300000005215406,
+        -0.29999999031424524
+       ]
+      }
+     },
+     {
+      "id": "aro",
+      "keys": [
+       "partes",
+       "aro"
+      ],
+      "bounds": {
+       "min": [
+        -1.2000000014901162,
+        0.7000000007450581,
+        -0.6999999925494194
+       ],
+       "max": [
+        1.300000001490116,
+        3.200000002235174,
+        1.0430812824591129e-08
+       ]
+      }
+     },
+     {
+      "id": "raios",
+      "keys": [
+       "partes",
+       "raios"
+      ],
+      "bounds": {
+       "min": [
+        -1.1000000022351741,
+        0.8000000007450581,
+        8.19563861220729e-09
+       ],
+       "max": [
+        1.2000000022351742,
+        3.100000002235174,
+        0.10000000968575473
+       ]
+      }
+     },
+     {
+      "id": "pivos",
+      "keys": [
+       "partes",
+       "pivos"
+      ],
+      "bounds": {
+       "min": [
+        -1.2000000022351742,
+        0.699999999254942,
+        -0.8
+       ],
+       "max": [
+        1.3000000022351743,
+        3.20000000372529,
+        0.5000000096857548
+       ]
+      }
+     },
+     {
+      "id": "cabines",
+      "keys": [
+       "partes",
+       "cabines"
+      ],
+      "bounds": {
+       "min": [
+        -1.3000000037252903,
+        0.40000000074505815,
+        0.40000000819563863
+       ],
+       "max": [
+        1.4000000037252904,
+        3.000000002980232,
+        1.0000000096857549
+       ]
+      }
+     },
+     {
+      "id": "motor",
+      "keys": [
+       "partes",
+       "motor"
+      ],
+      "bounds": {
+       "min": [
+        -0.30000000521540643,
+        1.6000000007450579,
+        0.2000000052154064
+       ],
+       "max": [
+        0.4000000052154064,
+        2.300000002235174,
+        0.8000000096857548
+       ]
+      }
+     },
+     {
+      "id": "eixo",
+      "keys": [
+       "partes",
+       "eixo"
+      ],
+      "bounds": {
+       "min": [
+        -0.2000000037252903,
+        1.6999999977648257,
+        -1.0000000059604646
+       ],
+       "max": [
+        0.3000000037252903,
+        2.200000005215406,
+        1.2000000096857546
+       ]
+      }
+     },
+     {
+      "id": "embarque",
+      "keys": [
+       "partes",
+       "embarque"
+      ],
+      "bounds": {
+       "min": [
+        -0.9000000119209289,
+        0.30000000074505806,
+        0.7000000059604644
+       ],
+       "max": [
+        0.700000011920929,
+        0.8000000022351742,
+        1.1000000119209288
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.0999999940395355,
+        0.2999999985098839,
+        0.6000000074505806
+       ],
+       "max": [
+        1.9000000059604645,
+        1.1000000022351741,
+        0.9000000096857547
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "pivos",
+     "cabines",
+     "motor",
+     "embarque",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "aro",
+     "raios",
+     "pivos",
+     "cabines",
+     "motor",
+     "eixo",
+     "embarque",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03155-roda-gigante-voxel-v1.js@ea26ba31f42a55464bdf7453401da61c70a9d47d719702ba9460f73ab54d5b13",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03155-roda-gigante-voxel-889a0023b29e.md"
+    ]
+   }
+  },
+  "mpm03156-relogio-engrenagens-voxel-v1.js@919b31e3ea0c12e1f8223155c39cc67c21f688b0575e12d43b7048e5bf0d01b8": {
+   "bundle_sha256": "ea9b0a9fc7a0ba289da33b0f993459f6f4528345ff02bafb27c3da1a33f5efd0",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03156-relogio-engrenagens-voxel-d6bdb784284d.md": "d6bdb784284d2704b8c0fb09a7ebee9062fd47fa5b7af0ded7406c8339512203"
+   },
+   "topic_terms": [
+    "relógio mecânico",
+    "relógio de pêndulo",
+    "engrenagens",
+    "escapamento",
+    "peso suspenso"
+   ],
+   "descriptor": {
+    "slug": "tropa-pixel",
+    "status": "READY",
+    "namespace": "MPM03156RelogioEngrenagensVoxelV1",
+    "actor_namespace": "K.MPCozyMecanicaManutencaoV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.0,
+     0,
+     1.25
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.2000000327825546,
+        0,
+        -1.2500000093132257
+       ],
+       "max": [
+        2.2000000327825546,
+        0.3000000022351742,
+        1.2500000093132257
+       ]
+      }
+     },
+     {
+      "id": "caixa",
+      "keys": [
+       "partes",
+       "caixa"
+      ],
+      "bounds": {
+       "min": [
+        -2.0000000298023224,
+        0.30000000000000004,
+        -1.0500000026077032
+       ],
+       "max": [
+        2.0000000298023224,
+        3.900000002235174,
+        0.5500000197440387
+       ]
+      }
+     },
+     {
+      "id": "mostrador",
+      "keys": [
+       "partes",
+       "mostrador"
+      ],
+      "bounds": {
+       "min": [
+        -1.600000014156103,
+        1.800000000745058,
+        -0.049999994412064486
+       ],
+       "max": [
+        0.3000000141561031,
+        3.700000002235174,
+        0.5500000093132258
+       ]
+      }
+     },
+     {
+      "id": "ponteiros",
+      "keys": [
+       "partes",
+       "ponteiros"
+      ],
+      "bounds": {
+       "min": [
+        -1.000000001490116,
+        2.599999999254942,
+        0.45000000707805166
+       ],
+       "max": [
+        -0.09999999850988389,
+        3.300000002235174,
+        0.8500000093132258
+       ]
+      }
+     },
+     {
+      "id": "tambor",
+      "keys": [
+       "partes",
+       "tambor"
+      ],
+      "bounds": {
+       "min": [
+        0.5999999925494195,
+        1.000000000745058,
+        -0.7499999973922967
+       ],
+       "max": [
+        1.7000000074505806,
+        2.100000002235174,
+        0.7500000093132257
+       ]
+      }
+     },
+     {
+      "id": "trem",
+      "keys": [
+       "partes",
+       "trem"
+      ],
+      "bounds": {
+       "min": [
+        0.9999999947845937,
+        2.000000000745058,
+        -0.7499999973922967
+       ],
+       "max": [
+        1.7000000052154065,
+        2.700000002235174,
+        0.4500000093132258
+       ]
+      }
+     },
+     {
+      "id": "escape",
+      "keys": [
+       "partes",
+       "escape"
+      ],
+      "bounds": {
+       "min": [
+        0.19999999329447748,
+        2.200000000745058,
+        -0.7499999973922967
+       ],
+       "max": [
+        1.1000000067055224,
+        3.30000000372529,
+        0.5500000093132258
+       ]
+      }
+     },
+     {
+      "id": "pendulo",
+      "keys": [
+       "partes",
+       "pendulo"
+      ],
+      "bounds": {
+       "min": [
+        -0.8000000037252902,
+        0.5000000007450581,
+        -0.24999999590218064
+       ],
+       "max": [
+        -0.29999999627470963,
+        2.0000000037252903,
+        0.6500000093132258
+       ]
+      }
+     },
+     {
+      "id": "peso",
+      "keys": [
+       "partes",
+       "peso"
+      ],
+      "bounds": {
+       "min": [
+        1.2999999970197678,
+        0.8999999977648259,
+        0.4500000055879355
+       ],
+       "max": [
+        1.9000000037252902,
+        1.800000002235174,
+        0.9500000093132257
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.4000000029802322,
+        0.4999999955296517,
+        0.5500000070780516
+       ],
+       "max": [
+        -0.9999999970197677,
+        1.3000000074505806,
+        0.8500000093132258
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "caixa",
+     "mostrador",
+     "ponteiros",
+     "trem",
+     "escape",
+     "pendulo",
+     "peso",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "caixa",
+     "mostrador",
+     "ponteiros",
+     "tambor",
+     "trem",
+     "escape",
+     "pendulo",
+     "peso",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03156-relogio-engrenagens-voxel-v1.js@919b31e3ea0c12e1f8223155c39cc67c21f688b0575e12d43b7048e5bf0d01b8",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03156-relogio-engrenagens-voxel-d6bdb784284d.md"
+    ]
+   }
+  }
+ }
+}
