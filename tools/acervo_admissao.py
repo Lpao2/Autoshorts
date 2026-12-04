@@ -10,8 +10,12 @@ inert.
 
   python tools/acervo_admissao.py <out-dir> [--so mpm03005,...]
       measures and samples into <out-dir> (scratch), writes <out-dir>/acervo-maquinas-v1.json and the bundles.
-  python tools/acervo_admissao.py <out-dir> --aplicar
+  python tools/acervo_admissao.py <out-dir> --aplicar [--arquivo acervo-maquinas-v2.json]
       copies the supplement into src/autoshorts/assets/expanded-models-v1 after checking its bundles and manuals.
+      A published supplement never changes: its checksum is part of every episode marker that chose a model from
+      it, so rewriting it breaks the episodes already in progress (04/12, "checkpoint identity changed"). Each new
+      batch goes to a new --arquivo, in its own <out-dir>, and gets its own CATALOG_SUPPLEMENTS entry; --aplicar
+      refuses to overwrite an existing file.
   python tools/acervo_admissao.py <out-dir> --ensaio --so mpm03032
       dry run for whoever models (the Codex included): same measuring and sampling, but the catalog copy, the
       bundle and the manual stay inside <out-dir>; nothing in src/ is written and --aplicar refuses the result.
@@ -239,7 +243,9 @@ def admit(stem, out, rows):
               f"— fotos em {work / 'amostra'}", flush=True)
 
 
-def apply(out):
+def apply(out, name):
+    if (MODELS / name).exists():
+        sys.exit(f"{name} já foi publicado e não pode mudar: use um --arquivo novo.")
     supplement = json.loads((out / SUPPLEMENT).read_text())
     if supplement.get("ensaio"):
         sys.exit("Ensaio não vai para a produção: rode de novo sem --ensaio.")
@@ -248,14 +254,17 @@ def apply(out):
         assert sha(bundle_file.read_bytes()) == row["bundle_sha256"], bundle_file
         for path, digest in row["manual_hashes"].items():
             assert sha(Path(path).read_bytes()) == digest, path
-    shutil.copy(out / SUPPLEMENT, MODELS / SUPPLEMENT)
-    print("aplicado", SUPPLEMENT, sha((MODELS / SUPPLEMENT).read_bytes()))
+    shutil.copy(out / SUPPLEMENT, MODELS / name)
+    print("aplicado", name, sha((MODELS / name).read_bytes()))
 
 
 def main():
     out = Path(sys.argv[1]).resolve()
     if "--aplicar" in sys.argv:
-        return apply(out)
+        name = next((sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == "--arquivo"), None)
+        if not name:
+            sys.exit("Diga o arquivo novo: --arquivo acervo-maquinas-vN.json")
+        return apply(out, name)
     only = next((a.split(",") for i, a in enumerate(sys.argv) if i and sys.argv[i - 1] == "--so"), None)
     out.mkdir(parents=True, exist_ok=True)
     path = out / SUPPLEMENT

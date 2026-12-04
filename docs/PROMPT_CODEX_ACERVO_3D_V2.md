@@ -914,3 +914,105 @@ O canal tem identidade voxel. Nos seis itens do Lote 20:
 - **M048 Ponte levadiça voxel** (`mpm03048-ponte-levadica-voxel-v1.js`, tropa-pixel): Contrapeso, correntes, tabuleiro subindo.
 - **M049 Moinho de vento voxel** (`mpm03049-moinho-vento-voxel-v1.js`, tropa-pixel): Pás, eixo, engrenagens e mó moendo.
 
+## Lotes 21 a 29 — doze modelos por canal (a partir de 04/12/2026)
+
+Mesmas regras dos Lotes 10 a 20 (incluindo o ensaio e o voxel no Tropa Pixel). A fila com código e arquivo de
+cada item está em `docs/acervo-3d/FILA_12_POR_CANAL.md`. Anatomia (ombro, mão, pé, cotovelo): volumes e cores
+suaves, como a coluna lombar M087. Nada de marcas, logotipos ou cédulas reais.
+
+### Lote 21 — energia-em-giro, motor-aberto, eureca-rapida (7 itens)
+
+- **M088 Reator nuclear em corte** (`mpm03088-reator-nuclear-corte-v1.js`, energia-em-giro): Barras de controle descendo, núcleo esquentando, água do primário e vapor no gerador de vapor; indicador de potência.
+- **M089 Bateria de íon-lítio em corte** (`mpm03089-bateria-ion-litio-v1.js`, energia-em-giro): Íons indo do cátodo ao ânodo na carga e voltando na descarga, separador, elétrons no fio; indicador de carga.
+- **M090 Célula a combustível de hidrogênio** (`mpm03090-celula-combustivel-hidrogenio-v1.js`, energia-em-giro): Hidrogênio e oxigênio entrando, membrana, elétrons acendendo uma lâmpada, água saindo.
+- **M091 Turbina Pelton** (`mpm03091-turbina-pelton-v1.js`, energia-em-giro): Jato d'água batendo nas conchas, roda girando, bico com agulha regulando a vazão; rotação no indicador.
+- **M092 Turbocompressor em corte** (`mpm03092-turbocompressor-corte-v1.js`, motor-aberto): Gases quentes girando a turbina, eixo comum, compressor empurrando ar frio, válvula de alívio.
+- **M093 Torradeira** (`mpm03093-torradeira-v1.js`, eureca-rapida): Resistências avermelhando, termostato bimetálico curvando e soltando a trava, pão subindo.
+- **M094 Máquina de café espresso** (`mpm03094-maquina-cafe-espresso-v1.js`, eureca-rapida): Bomba, caldeira, água sob pressão atravessando o pó, café saindo; manômetro.
+
+### Lote 22 — campo-em-camadas, canos-e-fluxos (7 itens)
+
+- **M095 Ordenhadeira mecânica** (`mpm03095-ordenhadeira-mecanica-v1.js`, campo-em-camadas): Teteiras, pulsador alternando vácuo, leite subindo pela mangueira até o tarro.
+- **M096 Hidroponia NFT** (`mpm03096-hidroponia-nft-v1.js`, campo-em-camadas): Canaletas inclinadas, filme de solução nutritiva, bomba e reservatório, raízes.
+- **M097 Estação meteorológica com sensores de solo** (`mpm03097-estacao-meteorologica-sensores-v1.js`, campo-em-camadas): Anemômetro, pluviômetro de báscula, sensores de umidade em camadas do solo, painel.
+- **M098 Dreno subterrâneo** (`mpm03098-dreno-subterraneo-v1.js`, campo-em-camadas): Camadas de solo, tubo perfurado, água descendo e saindo no valo; nível do lençol.
+- **M099 Aríete hidráulico** (`mpm03099-ariete-hidraulico-v1.js`, canos-e-fluxos): Água descendo, válvula de impulso batendo, câmara de ar, água subindo sem motor.
+- **M100 Hidrômetro** (`mpm03100-hidrometro-v1.js`, canos-e-fluxos): Turbina girando com a água, engrenagens, ponteiros e contador.
+- **M101 Sprinkler de incêndio** (`mpm03101-sprinkler-incendio-v1.js`, canos-e-fluxos): Ampola de vidro rompendo com o calor, água sob pressão, defletor espalhando.
+
+### Lote 23 — voo-por-dentro, fabrica-em-movimento (7 itens)
+
+- **M102 Motor radial de pistão** (`mpm03102-motor-radial-pistao-v1.js`, voo-por-dentro): Cilindros em estrela, bielas na manivela central, válvulas e hélice.
+- **M103 Horizonte artificial** (`mpm03103-horizonte-artificial-v1.js`, voo-por-dentro): Giroscópio girando no cardã, avião inclinando e a bola do horizonte ficando nivelada.
+- **M104 Combustível nas asas** (`mpm03104-combustivel-nas-asas-v1.js`, voo-por-dentro): Tanques na asa em corte, bombas, válvula de alimentação cruzada, combustível indo ao motor.
+- **M105 Degelo pneumático da asa** (`mpm03105-degelo-pneumatico-asa-v1.js`, voo-por-dentro): Bota de borracha no bordo de ataque inflando e quebrando o gelo.
+- **M106 Empilhadeira em corte** (`mpm03106-empilhadeira-corte-v1.js`, fabrica-em-movimento): Mastro com correntes, cilindro hidráulico, garfos subindo o palete, contrapeso.
+- **M107 Ponte rolante** (`mpm03107-ponte-rolante-v1.js`, fabrica-em-movimento): Viga correndo nos trilhos, carro e talha levantando a carga.
+- **M108 Paletizadora robótica** (`mpm03108-paletizadora-robotica-v1.js`, fabrica-em-movimento): Caixas chegando na esteira, braço montando camadas no palete.
+
+### Lote 24 — casa-em-corte, estrutura-viva (8 itens)
+
+- **M109 Ar-condicionado split** (`mpm03109-ar-condicionado-split-v1.js`, casa-em-corte): Compressor, condensador lá fora, válvula de expansão, evaporador gelado dentro; ciclo do gás.
+- **M110 Portão eletrônico deslizante** (`mpm03110-portao-eletronico-deslizante-v1.js`, casa-em-corte): Motor, cremalheira, fins de curso, sensor de barreira parando o portão.
+- **M111 Para-raios e aterramento** (`mpm03111-para-raios-aterramento-v1.js`, casa-em-corte): Captor, cabo de descida, haste no solo, raio indo para a terra.
+- **M112 Telhado com calha** (`mpm03112-telhado-calha-v1.js`, casa-em-corte): Telhas, chuva escorrendo, calha, condutor e rufo; vazamento sem rufo.
+- **M113 Barragem de gravidade** (`mpm03113-barragem-gravidade-v1.js`, estrutura-viva): Pressão da água crescendo com a profundidade, peso da barragem, vertedouro.
+- **M114 Muro de arrimo** (`mpm03114-muro-arrimo-v1.js`, estrutura-viva): Empuxo da terra, drenos aliviando a água, muro com sapata.
+- **M115 Ponte pênsil** (`mpm03115-ponte-pensil-v1.js`, estrutura-viva): Cabos principais, pendurais, torres e ancoragens; carga passando.
+- **M116 Isolador sísmico de base** (`mpm03116-isolador-sismico-base-v1.js`, estrutura-viva): Prédio sobre apoios de borracha, solo tremendo e o prédio quase parado.
+
+### Lote 25 — lente-aberta, biomecanica-em-foco (8 itens)
+
+- **M117 Projetor de cinema** (`mpm03117-projetor-cinema-v1.js`, lente-aberta): Lâmpada, condensador, filme avançando com a grifa, obturador e lente projetando.
+- **M118 Laser em corte** (`mpm03118-laser-corte-v1.js`, lente-aberta): Tubo com espelhos, bombeamento, luz indo e voltando até sair o feixe.
+- **M119 Binóculo com prismas** (`mpm03119-binoculo-prismas-v1.js`, lente-aberta): Objetiva, dois prismas dobrando o caminho da luz, ocular.
+- **M120 Espectroscópio** (`mpm03120-espectroscopio-v1.js`, lente-aberta): Fenda, prisma separando a luz nas cores, escala.
+- **M121 Ombro em corte** (`mpm03121-ombro-corte-v1.js`, biomecanica-em-foco): Úmero na cavidade, manguito rotador, deltoide levantando o braço.
+- **M122 Mão e tendões flexores** (`mpm03122-mao-tendoes-flexores-v1.js`, biomecanica-em-foco): Ossos dos dedos, tendões passando nas polias, dedos fechando.
+- **M123 Pé e tornozelo** (`mpm03123-pe-tornozelo-v1.js`, biomecanica-em-foco): Arco plantar, fáscia, tendão de Aquiles, passo amortecido.
+- **M124 Cotovelo e bíceps** (`mpm03124-cotovelo-biceps-v1.js`, biomecanica-em-foco): Alavanca do antebraço, bíceps puxando, peso na mão; força no indicador.
+
+### Lote 26 — fabrica-aberta, do-fundo-da-terra (8 itens)
+
+- **M125 Impressora 3D** (`mpm03125-impressora-3d-v1.js`, fabrica-aberta): Bico aquecido, filamento entrando, camadas subindo, eixos X, Y e Z.
+- **M126 Corte a laser CNC** (`mpm03126-corte-laser-cnc-v1.js`, fabrica-aberta): Feixe focado, chapa sendo cortada, faíscas, cabeçote andando.
+- **M127 Solda MIG** (`mpm03127-solda-mig-v1.js`, fabrica-aberta): Arame avançando, arco, gás de proteção, cordão se formando.
+- **M128 Dobradeira de chapa** (`mpm03128-dobradeira-chapa-v1.js`, fabrica-aberta): Punção descendo na matriz em V, chapa dobrando, batente.
+- **M129 Escavadeira de roda de caçambas** (`mpm03129-escavadeira-roda-cacambas-v1.js`, do-fundo-da-terra): Roda girando, caçambas cortando o talude, esteira levando o material.
+- **M130 Forno rotativo de cimento** (`mpm03130-forno-rotativo-cimento-v1.js`, do-fundo-da-terra): Tubo inclinado girando, chama, matéria-prima virando clínquer.
+- **M131 Mesa concentradora** (`mpm03131-mesa-concentradora-v1.js`, do-fundo-da-terra): Mesa inclinada vibrando, água, minério pesado separando do leve.
+- **M132 Sonda rotativa de petróleo** (`mpm03132-sonda-rotativa-petroleo-v1.js`, do-fundo-da-terra): Torre, mesa rotativa, coluna de perfuração, lama circulando e trazendo cascalho.
+
+### Lote 27 — grana-clara, colheita-3d (8 itens)
+
+- **M133 Moedeiro separador** (`mpm03133-moedeiro-separador-v1.js`, grana-clara): Moedas rolando na rampa e caindo nos furos pelo diâmetro.
+- **M134 Porta giratória com detector** (`mpm03134-porta-giratoria-detector-v1.js`, grana-clara): Bobinas, campo magnético, porta travando com metal.
+- **M135 Time-lock de cofre** (`mpm03135-time-lock-cofre-v1.js`, grana-clara): Relógios mecânicos segurando os ferrolhos até a hora certa.
+- **M136 Caixa registradora mecânica** (`mpm03136-caixa-registradora-mecanica-v1.js`, grana-clara): Teclas, engrenagens somando, gaveta abrindo.
+- **M137 Colhedora de algodão** (`mpm03137-colhedora-algodao-v1.js`, colheita-3d): Fusos girando arrancando a pluma, desfibradores, ar levando ao cesto.
+- **M138 Colhedora de café** (`mpm03138-colhedora-cafe-v1.js`, colheita-3d): Varetas vibrando nos galhos, grãos caindo nas lâminas, esteira.
+- **M139 Trator em corte** (`mpm03139-trator-corte-v1.js`, colheita-3d): Motor, embreagem, câmbio, tomada de força girando e hidráulico de três pontos.
+- **M140 Arado de aiveca** (`mpm03140-arado-aiveca-v1.js`, colheita-3d): Relha cortando, aiveca virando a leiva, sulco aberto.
+
+### Lote 28 — cidade-por-dentro, prato-limpo (8 itens)
+
+- **M141 Caminhão compactador de lixo** (`mpm03141-caminhao-compactador-lixo-v1.js`, cidade-por-dentro): Placa varrendo o lixo para dentro, prensa compactando, caçamba enchendo.
+- **M142 Estação de tratamento de água** (`mpm03142-estacao-tratamento-agua-v1.js`, cidade-por-dentro): Floculador girando, flocos assentando no decantador, filtro e cloro.
+- **M143 Catraca de metrô** (`mpm03143-catraca-metro-v1.js`, cidade-por-dentro): Validador, trava liberando, braços girando.
+- **M144 Poste com fotocélula** (`mpm03144-poste-fotocelula-v1.js`, cidade-por-dentro): Sensor de luz, relé, lâmpada acendendo ao escurecer.
+- **M145 Torrador de café** (`mpm03145-torrador-cafe-v1.js`, prato-limpo): Tambor girando, ar quente, grão mudando de cor, resfriador.
+- **M146 Máquina de sorvete** (`mpm03146-maquina-sorvete-v1.js`, prato-limpo): Cilindro congelador, raspador, ar entrando, sorvete saindo.
+- **M147 Fritadeira contínua** (`mpm03147-fritadeira-continua-v1.js`, prato-limpo): Esteira submersa no óleo, produto dourando, escorredor.
+- **M148 Liofilizador** (`mpm03148-liofilizador-v1.js`, prato-limpo): Câmara de vácuo, gelo virando vapor direto, condensador frio.
+
+### Lote 29 — cronosfera, tropa-pixel (8 itens)
+
+- **M149 Parafuso de Arquimedes** (`mpm03149-parafuso-arquimedes-v1.js`, cronosfera): Hélice girando dentro do tubo inclinado, água subindo em bolsões.
+- **M150 Locomotiva a vapor** (`mpm03150-locomotiva-vapor-v1.js`, cronosfera): Fornalha, caldeira, cilindro, biela girando as rodas.
+- **M151 Máquina de costura antiga** (`mpm03151-maquina-costura-antiga-v1.js`, cronosfera): Pedal, volante, agulha e lançadeira fazendo o ponto.
+- **M152 Calculadora mecânica de engrenagens** (`mpm03152-calculadora-mecanica-engrenagens-v1.js`, cronosfera): Rodas numeradas, vai-um passando de uma roda para a outra.
+- **M153 Roda d'água com noria voxel** (`mpm03153-roda-d-agua-v1.js`, tropa-pixel): Roda girando na correnteza, baldes subindo a água para a calha.
+- **M154 Teleférico voxel** (`mpm03154-teleferico-voxel-v1.js`, tropa-pixel): Cabo, cabines, estação com polia motora.
+- **M155 Roda-gigante voxel** (`mpm03155-roda-gigante-voxel-v1.js`, tropa-pixel): Raios, cabines sempre na horizontal, motor no eixo.
+- **M156 Relógio de engrenagens voxel** (`mpm03156-relogio-engrenagens-voxel-v1.js`, tropa-pixel): Peso descendo, engrenagens, pêndulo e ponteiros.
+
