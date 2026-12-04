@@ -7057,6 +7057,3180 @@
      "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03031-pulverizador-fd0653d375f0.md"
     ]
    }
+  },
+  "mpm03032-perfuratriz-sondagem-v1.js@f22b1cbc5d06fc250626fa3218a3ab0d1f14943afbe206830a4ab5f727fa7ab5": {
+   "bundle_sha256": "7550bbd0ee4a0e0f7db7ccceaa50bba661ef7ae204d99e8c923dac7014b68666",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03032-perfuratriz-sondagem-572d38477d79.md": "572d38477d79f886d60a2eb3872645b63dffd0a58a89ed0950bc6d09f7307fa9"
+   },
+   "topic_terms": [
+    "sondagem",
+    "perfuração",
+    "broca diamantada",
+    "geologia",
+    "mineração"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03032PerfuratrizSondagemV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     2.625,
+     0,
+     0.92
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -1.8250000476837158,
+        0,
+        -0.919999997317791
+       ],
+       "max": [
+        1.8250000476837158,
+        1.2510000030696393,
+        0.919999997317791
+       ]
+      }
+     },
+     {
+      "id": "camadas",
+      "keys": [
+       "partes",
+       "camadas"
+      ],
+      "bounds": {
+       "min": [
+        -1.6640000343322754,
+        0.07880426275000271,
+        -0.7140000004321336
+       ],
+       "max": [
+        1.5740000009536743,
+        1.1712755678274187,
+        0.35392212677001955
+       ]
+      }
+     },
+     {
+      "id": "mastro",
+      "keys": [
+       "partes",
+       "mastro"
+      ],
+      "bounds": {
+       "min": [
+        -1.4331571244418821,
+        1.1850000220537185,
+        -0.49027447091156984
+       ],
+       "max": [
+        -0.050000023841857866,
+        3.6050000038743018,
+        -0.02749999959766864
+       ]
+      }
+     },
+     {
+      "id": "acionamento",
+      "keys": [
+       "partes",
+       "acionamento"
+      ],
+      "bounds": {
+       "min": [
+        -1.3099999994039535,
+        1.7905000025779008,
+        -0.22000000596046448
+       ],
+       "max": [
+        0.06999999046325683,
+        2.380000003129244,
+        0.7485000004023313
+       ]
+      }
+     },
+     {
+      "id": "haste",
+      "keys": [
+       "partes",
+       "haste"
+      ],
+      "bounds": {
+       "min": [
+        -0.31200000137090683,
+        1.4180000019073487,
+        0.2886683306097984
+       ],
+       "max": [
+        -0.06799999862909317,
+        1.9101243588626384,
+        0.5313316693902015
+       ]
+      }
+     },
+     {
+      "id": "barrilete",
+      "keys": [
+       "partes",
+       "barrilete"
+      ],
+      "bounds": {
+       "min": [
+        -0.4505000003501773,
+        0.9380814177840948,
+        0.15000000953674314
+       ],
+       "max": [
+        0.07050000035017728,
+        1.4619185881763697,
+        0.42850000023841855
+       ]
+      }
+     },
+     {
+      "id": "broca",
+      "keys": [
+       "partes",
+       "broca"
+      ],
+      "bounds": {
+       "min": [
+        -0.441499999076128,
+        0.7875000035762787,
+        0.15850000092387198
+       ],
+       "max": [
+        0.061499999076128,
+        0.9714448669999838,
+        0.661499999076128
+       ]
+      }
+     },
+     {
+      "id": "testemunho",
+      "keys": [
+       "partes",
+       "testemunho"
+      ],
+      "bounds": {
+       "min": [
+        -0.30900000274181366,
+        0.7770000036507846,
+        0.34665189325809476
+       ],
+       "max": [
+        -0.07099999725818634,
+        1.07300000230968,
+        0.5840000027418136
+       ]
+      }
+     },
+     {
+      "id": "guincho",
+      "keys": [
+       "partes",
+       "guincho"
+      ],
+      "bounds": {
+       "min": [
+        -0.9200000029802322,
+        2.2000000029802322,
+        -0.02000000037252907
+       ],
+       "max": [
+        -0.04099999606609345,
+        3.608183766007423,
+        0.49250000035017727
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        0.9149999952316283,
+        1.130000002682209,
+        -0.034999992847442624
+       ],
+       "max": [
+        1.4050000047683715,
+        2.3550000077486035,
+        0.49550000035017727
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "camadas",
+     "mastro",
+     "acionamento",
+     "haste",
+     "barrilete",
+     "guincho",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "camadas",
+     "mastro",
+     "acionamento",
+     "haste",
+     "barrilete",
+     "broca",
+     "testemunho",
+     "guincho",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03032-perfuratriz-sondagem-v1.js@f22b1cbc5d06fc250626fa3218a3ab0d1f14943afbe206830a4ab5f727fa7ab5",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03032-perfuratriz-sondagem-572d38477d79.md"
+    ]
+   }
+  },
+  "mpm03033-britador-mandibula-v1.js@f8d4d20017bb7d6aff37645aab89dc86cc704997b32bd04561ae1d85ba0bc55d": {
+   "bundle_sha256": "ce72291758e9111963298838dc7d81c5a624923b63ad0f78fdf61f3d16f476c2",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03033-britador-mandibula-1dea907c067e.md": "1dea907c067ecec102c6e71c562d1d303e5d0cc2e2c5a592d5c8d0c095056f0c"
+   },
+   "topic_terms": [
+    "britador",
+    "brita",
+    "mineração",
+    "britagem",
+    "rocha",
+    "granulometria"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03033BritadorMandibulaV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     2.635,
+     0,
+     1.046
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -1.8350000381469727,
+        0,
+        -1.2135716360632907
+       ],
+       "max": [
+        1.8350000381469727,
+        2.274206398129463,
+        0.8764283585722914
+       ]
+      }
+     },
+     {
+      "id": "moega",
+      "keys": [
+       "partes",
+       "moega"
+      ],
+      "bounds": {
+       "min": [
+        -1.5721390287799117,
+        2.23200011074543,
+        -0.9475716388945112
+       ],
+       "max": [
+        1.082290654177284,
+        3.127499997615814,
+        0.43892836170153526
+       ]
+      }
+     },
+     {
+      "id": "mandibula_fixa",
+      "keys": [
+       "partes",
+       "mandibula_fixa"
+      ],
+      "bounds": {
+       "min": [
+        -1.3989218473434448,
+        0.81199997484684,
+        -0.8315716379706393
+       ],
+       "max": [
+        -0.5050548911094666,
+        2.2679998856782912,
+        0.44342836217837234
+       ]
+      }
+     },
+     {
+      "id": "mandibula_movel",
+      "keys": [
+       "partes",
+       "mandibula_movel"
+      ],
+      "bounds": {
+       "min": [
+        -0.23138455444071704,
+        0.8482613729019353,
+        -0.7715716379706392
+       ],
+       "max": [
+        1.144576581019334,
+        2.4519847311348073,
+        0.46642835946636113
+       ]
+      }
+     },
+     {
+      "id": "excentrico",
+      "keys": [
+       "partes",
+       "excentrico"
+      ],
+      "bounds": {
+       "min": [
+        0.5765157826579705,
+        1.7619403641560807,
+        0.45192836256580254
+       ],
+       "max": [
+        1.1136517545908402,
+        2.2990763360889503,
+        0.6134283603604307
+       ]
+      }
+     },
+     {
+      "id": "volante",
+      "keys": [
+       "partes",
+       "volante"
+      ],
+      "bounds": {
+       "min": [
+        -0.2604529305192471,
+        0.9295470676926134,
+        -1.2935716482822426
+       ],
+       "max": [
+        1.8004529305192472,
+        2.9904529287311075,
+        0.18642837079124364
+       ]
+      }
+     },
+     {
+      "id": "articulacao",
+      "keys": [
+       "partes",
+       "articulacao"
+      ],
+      "bounds": {
+       "min": [
+        -0.13393280332875984,
+        0.4710333803349821,
+        -0.003571649474335692
+       ],
+       "max": [
+        1.1409666178768785,
+        1.173981520115245,
+        0.5694283621783723
+       ]
+      }
+     },
+     {
+      "id": "regulagem",
+      "keys": [
+       "partes",
+       "regulagem"
+      ],
+      "bounds": {
+       "min": [
+        0.9139999940395356,
+        0.43000000655651094,
+        -0.218571645898057
+       ],
+       "max": [
+        1.6150000035762786,
+        1.047999998629093,
+        0.6539283627446165
+       ]
+      }
+     },
+     {
+      "id": "descarga",
+      "keys": [
+       "partes",
+       "descarga"
+      ],
+      "bounds": {
+       "min": [
+        -0.9695000018179416,
+        0.21599212532066092,
+        -0.7657438023451044
+       ],
+       "max": [
+        0.1495000018179417,
+        0.9753749779792917,
+        1.0458606602003027
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        0.878336823802329,
+        2.1781228901045893,
+        -0.11357163740439512
+       ],
+       "max": [
+        1.5839999985694886,
+        2.793999996781349,
+        0.19842836163448005
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "moega",
+     "mandibula_fixa",
+     "mandibula_movel",
+     "excentrico",
+     "articulacao",
+     "descarga",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "moega",
+     "mandibula_fixa",
+     "mandibula_movel",
+     "excentrico",
+     "articulacao",
+     "regulagem",
+     "descarga",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03033-britador-mandibula-v1.js@f8d4d20017bb7d6aff37645aab89dc86cc704997b32bd04561ae1d85ba0bc55d",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03033-britador-mandibula-1dea907c067e.md"
+    ]
+   }
+  },
+  "mpm03034-bomba-petroleo-v1.js@3e058cd92a46a322a27c5331db48f879e8d9f245b87ebe043af01db8f9123bad": {
+   "bundle_sha256": "e467243223f88cc6a5025d1c61589fe78d47d4a54ef57643c70f17bf73d5a683",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03034-bomba-petroleo-12cd4373fdf0.md": "12cd4373fdf0f7e8d4ab06723fac4cf4fe11b17d5ad67ab2d45413447d674ea2"
+   },
+   "topic_terms": [
+    "cavalo de pau",
+    "bomba de petróleo",
+    "poço de petróleo",
+    "bombeio mecânico",
+    "extração de petróleo"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03034BombaPetroleoV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     2.842,
+     0,
+     0.935
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.0424999666213988,
+        0,
+        -0.934999997317791
+       ],
+       "max": [
+        2.042499966621399,
+        1.5715000033825637,
+        0.934999997317791
+       ]
+      }
+     },
+     {
+      "id": "camadas",
+      "keys": [
+       "partes",
+       "camadas"
+      ],
+      "bounds": {
+       "min": [
+        -1.951499991416931,
+        0.2159831255674362,
+        -0.7640000004321337
+       ],
+       "max": [
+        1.9565000009536744,
+        1.484013918042183,
+        0.28092212677001954
+       ]
+      }
+     },
+     {
+      "id": "redutor",
+      "keys": [
+       "partes",
+       "redutor"
+      ],
+      "bounds": {
+       "min": [
+        -1.902499993443489,
+        1.486500002577901,
+        -0.4225000014901162
+       ],
+       "max": [
+        -1.0275000023841858,
+        2.023000003695488,
+        0.40450000040233136
+       ]
+      }
+     },
+     {
+      "id": "contrapeso",
+      "keys": [
+       "partes",
+       "contrapeso"
+      ],
+      "bounds": {
+       "min": [
+        -1.8666163618465899,
+        1.2861027512222827,
+        0.44999999956786635
+       ],
+       "max": [
+        -1.0220284475815422,
+        2.0716966906172156,
+        0.6815000004023314
+       ]
+      }
+     },
+     {
+      "id": "biela",
+      "keys": [
+       "partes",
+       "biela"
+      ],
+      "bounds": {
+       "min": [
+        -1.4210205886144047,
+        1.8332351048599411,
+        0.5134999994933606
+       ],
+       "max": [
+        -1.0061983322451271,
+        3.175750101432509,
+        0.7245000004023314
+       ]
+      }
+     },
+     {
+      "id": "balancim",
+      "keys": [
+       "partes",
+       "balancim"
+      ],
+      "bounds": {
+       "min": [
+        -1.4300002841857762,
+        1.5057759480722677,
+        -0.5749999988079071
+       ],
+       "max": [
+        1.3029375917468318,
+        3.2301325265563205,
+        0.44950000050663946
+       ]
+      }
+     },
+     {
+      "id": "haste",
+      "keys": [
+       "partes",
+       "haste"
+      ],
+      "bounds": {
+       "min": [
+        1.053500006198883,
+        0.4102694903504187,
+        0.32600000143051144
+       ],
+       "max": [
+        1.3315000033378601,
+        2.8232362559704196,
+        0.6039999985694885
+       ]
+      }
+     },
+     {
+      "id": "tubulacao",
+      "keys": [
+       "partes",
+       "tubulacao"
+      ],
+      "bounds": {
+       "min": [
+        0.9495000040531159,
+        0.4000000125169755,
+        0.17699999928474425
+       ],
+       "max": [
+        1.8356996870040894,
+        1.7299999982118608,
+        0.6290000063180923
+       ]
+      }
+     },
+     {
+      "id": "bomba",
+      "keys": [
+       "partes",
+       "bomba"
+      ],
+      "bounds": {
+       "min": [
+        0.9914999997615814,
+        0.2200000043213367,
+        0.21899999499320982
+       ],
+       "max": [
+        1.3935000097751618,
+        0.8163826890587806,
+        0.5922166377305984
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.929499988555908,
+        1.9650000017881393,
+        0.11000000134110452
+       ],
+       "max": [
+        -1.4655000019073485,
+        2.681999996304512,
+        0.3855000003501773
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "camadas",
+     "contrapeso",
+     "biela",
+     "balancim",
+     "haste",
+     "tubulacao",
+     "bomba",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "camadas",
+     "redutor",
+     "contrapeso",
+     "biela",
+     "balancim",
+     "haste",
+     "tubulacao",
+     "bomba",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03034-bomba-petroleo-v1.js@3e058cd92a46a322a27c5331db48f879e8d9f245b87ebe043af01db8f9123bad",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03034-bomba-petroleo-12cd4373fdf0.md"
+    ]
+   }
+  },
+  "mpm03035-celula-flotacao-v1.js@4dce8aa3de9b5c337b49389b9c7ffdc7286c572334c9bb5797c9c09bac7f35bb": {
+   "bundle_sha256": "c75a27293b2a728dbc14438411530c7d614094d2126cfa79af9f915da61ff892",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03035-celula-flotacao-9c2d60389855.md": "9c2d60389855ae53c096fc38f3412167ec07d09a6cbaa36f424d09ddad05c21a"
+   },
+   "topic_terms": [
+    "flotação",
+    "minério",
+    "beneficiamento mineral",
+    "espuma mineral",
+    "polpa"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03035CelulaFlotacaoV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     2.895,
+     0,
+     1.095
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.0950000286102295,
+        0,
+        -1.094999997317791
+       ],
+       "max": [
+        2.0950000286102295,
+        0.6450000077486038,
+        1.094999997317791
+       ]
+      }
+     },
+     {
+      "id": "tanque",
+      "keys": [
+       "partes",
+       "tanque"
+      ],
+      "bounds": {
+       "min": [
+        -1.4400000014901162,
+        0.5140000047683717,
+        -0.9875000004023313
+       ],
+       "max": [
+        1.320000001490116,
+        2.0950000047683712,
+        0.6495000004023314
+       ]
+      }
+     },
+     {
+      "id": "alimentacao",
+      "keys": [
+       "partes",
+       "alimentacao"
+      ],
+      "bounds": {
+       "min": [
+        -1.9451826563852814,
+        2.05010180625661,
+        -0.3840000008046627
+       ],
+       "max": [
+        -1.0288946350042225,
+        2.5652720405111786,
+        0.2840000008046627
+       ]
+      }
+     },
+     {
+      "id": "acionamento",
+      "keys": [
+       "partes",
+       "acionamento"
+      ],
+      "bounds": {
+       "min": [
+        -0.659999988079071,
+        1.9815298150377247,
+        -0.8178386294686675
+       ],
+       "max": [
+        0.489999988079071,
+        3.2100000031292435,
+        0.17000000059604645
+       ]
+      }
+     },
+     {
+      "id": "rotor",
+      "keys": [
+       "partes",
+       "rotor"
+      ],
+      "bounds": {
+       "min": [
+        -0.5100000035762787,
+        1.1350000011324883,
+        -0.24000000357627868
+       ],
+       "max": [
+        0.17000000357627867,
+        2.43000002682209,
+        0.44000000357627866
+       ]
+      }
+     },
+     {
+      "id": "estator",
+      "keys": [
+       "partes",
+       "estator"
+      ],
+      "bounds": {
+       "min": [
+        -1.044889910833891,
+        0.7603990664717557,
+        -0.44182538563658036
+       ],
+       "max": [
+        0.9380004184915307,
+        1.4575000033825636,
+        0.6092536397847756
+       ]
+      }
+     },
+     {
+      "id": "raspador",
+      "keys": [
+       "partes",
+       "raspador"
+      ],
+      "bounds": {
+       "min": [
+        -0.3249999737739563,
+        1.7165000032335516,
+        -0.03349999974668028
+       ],
+       "max": [
+        1.2099999986588954,
+        2.303500002726912,
+        0.5534999997466803
+       ]
+      }
+     },
+     {
+      "id": "concentrado",
+      "keys": [
+       "partes",
+       "concentrado"
+      ],
+      "bounds": {
+       "min": [
+        1.0313331518141489,
+        1.5152130773248782,
+        -0.00450000181794169
+       ],
+       "max": [
+        1.9869421059031926,
+        2.017893108202108,
+        0.7725000004023314
+       ]
+      }
+     },
+     {
+      "id": "rejeito",
+      "keys": [
+       "partes",
+       "rejeito"
+      ],
+      "bounds": {
+       "min": [
+        0.8292551040649414,
+        0.3657395422458649,
+        -0.05651238560676575
+       ],
+       "max": [
+        1.8024567365646362,
+        0.8864544854313134,
+        0.442000005364418
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        0.7061007589243284,
+        2.02457711274646,
+        0.05821158977675968
+       ],
+       "max": [
+        1.5280000054836274,
+        2.9080000084638593,
+        0.42550000035017727
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "tanque",
+     "alimentacao",
+     "acionamento",
+     "rotor",
+     "estator",
+     "raspador",
+     "concentrado",
+     "rejeito",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "tanque",
+     "alimentacao",
+     "acionamento",
+     "rotor",
+     "estator",
+     "raspador",
+     "concentrado",
+     "rejeito",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03035-celula-flotacao-v1.js@4dce8aa3de9b5c337b49389b9c7ffdc7286c572334c9bb5797c9c09bac7f35bb",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03035-celula-flotacao-9c2d60389855.md"
+    ]
+   }
+  },
+  "mpm03036-peneira-vibratoria-v1.js@57de9c13f462cc683d5401752976d7c423ca82ad9699c5c54bbf621d1a62b40a": {
+   "bundle_sha256": "b0f7230b187d2316ef282e4653bf3ffae796d1a1d2029d46666fe607ab36108f",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03036-peneira-vibratoria-e93a21fab1c2.md": "e93a21fab1c2e8b691ad7bd86e83c0428ea8f499728196ee9644393891b368a8"
+   },
+   "topic_terms": [
+    "peneira vibratória",
+    "classificação de brita",
+    "granulometria",
+    "agregados",
+    "mineração",
+    "peneiramento"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03036PeneiraVibratoriaV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.055,
+     0,
+     1.033
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.255000114440918,
+        0,
+        -1.0328924765056422
+       ],
+       "max": [
+        2.255000114440918,
+        1.180000006556511,
+        0.9971075181299396
+       ]
+      }
+     },
+     {
+      "id": "molas",
+      "keys": [
+       "partes",
+       "molas"
+      ],
+      "bounds": {
+       "min": [
+        -1.4189999997615814,
+        0.9460000036507845,
+        -0.8768924789494327
+       ],
+       "max": [
+        1.2089999997615815,
+        1.63500000230968,
+        0.5811075205737302
+       ]
+      }
+     },
+     {
+      "id": "alimentacao",
+      "keys": [
+       "partes",
+       "alimentacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.1604574226462128,
+        2.422837677927616,
+        -0.6348924775785258
+       ],
+       "max": [
+        -1.074862967338511,
+        3.144831113362365,
+        0.43910751920282326
+       ]
+      }
+     },
+     {
+      "id": "bandeja",
+      "keys": [
+       "partes",
+       "bandeja"
+      ],
+      "bounds": {
+       "min": [
+        -1.4799999997019768,
+        1.1947242479895497,
+        -0.7378924778467468
+       ],
+       "max": [
+        1.2999999997019767,
+        2.4023057579709146,
+        0.6076075212144801
+       ]
+      }
+     },
+     {
+      "id": "tela_grossa",
+      "keys": [
+       "partes",
+       "tela_grossa"
+      ],
+      "bounds": {
+       "min": [
+        -1.446500000730157,
+        1.850970001490116,
+        -0.6993924799180082
+       ],
+       "max": [
+        1.2665000007301568,
+        2.334950003710389,
+        0.5536075215423055
+       ]
+      }
+     },
+     {
+      "id": "tela_fina",
+      "keys": [
+       "partes",
+       "tela_fina"
+      ],
+      "bounds": {
+       "min": [
+        -1.4365000000223518,
+        1.250970001490116,
+        -0.6893924792102031
+       ],
+       "max": [
+        1.2565000000223516,
+        1.7249500030025842,
+        0.5436075208345004
+       ]
+      }
+     },
+     {
+      "id": "vibrador",
+      "keys": [
+       "partes",
+       "vibrador"
+      ],
+      "bounds": {
+       "min": [
+        -0.1899999976158142,
+        2.0238639051505456,
+        -0.3328924788898281
+       ],
+       "max": [
+        0.4399999976158142,
+        2.7914223152399065,
+        0.62060752121448
+       ]
+      }
+     },
+     {
+      "id": "descarga_grossa",
+      "keys": [
+       "partes",
+       "descarga_grossa"
+      ],
+      "bounds": {
+       "min": [
+        1.1794733198927032,
+        1.5988139081305133,
+        -0.7403924779957585
+       ],
+       "max": [
+        2.2309258013463986,
+        2.066902195686115,
+        0.3246075196200558
+       ]
+      }
+     },
+     {
+      "id": "descarga_media",
+      "keys": [
+       "partes",
+       "descarga_media"
+      ],
+      "bounds": {
+       "min": [
+        1.1853522808095658,
+        0.9903630992257632,
+        -0.6953924779957584
+       ],
+       "max": [
+        2.2261024638454403,
+        1.4650437326841246,
+        0.3796075196200558
+       ]
+      }
+     },
+     {
+      "id": "descarga_fina",
+      "keys": [
+       "partes",
+       "descarga_fina"
+      ],
+      "bounds": {
+       "min": [
+        -1.1191756970672764,
+        0.3196961154880279,
+        -0.43391924631252043
+       ],
+       "max": [
+        1.8070912634560805,
+        1.11427827883401,
+        1.0328924765056424
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -1.3240000069141389,
+        2.3288763673061537,
+        0.3669377271506008
+       ],
+       "max": [
+        -0.8759999930858613,
+        3.1240000098943708,
+        0.607607521162326
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "alimentacao",
+     "bandeja",
+     "vibrador",
+     "descarga_grossa",
+     "descarga_media",
+     "descarga_fina",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "molas",
+     "alimentacao",
+     "bandeja",
+     "tela_fina",
+     "vibrador",
+     "descarga_grossa",
+     "descarga_media",
+     "descarga_fina",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03036-peneira-vibratoria-v1.js@57de9c13f462cc683d5401752976d7c423ca82ad9699c5c54bbf621d1a62b40a",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03036-peneira-vibratoria-e93a21fab1c2.md"
+    ]
+   }
+  },
+  "mpm03037-prospeccao-sismica-v1.js@90cc51ac69241634040716770ebaa2706f9063e54a78d6f3db4281d1ad45eefd": {
+   "bundle_sha256": "d29370c0c031366b95d372b4b60c226ff0dfe01bfc8c04e68805dda8b10d42f9",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03037-prospeccao-sismica-b41ac228ea7a.md": "b41ac228ea7ae6fd121f8bb50ec0acdb01c3c269867e515c8ec7f38cc816c0a2"
+   },
+   "topic_terms": [
+    "prospecção sísmica",
+    "sísmica de reflexão",
+    "caminhão vibrador",
+    "geofone",
+    "camadas geológicas"
+   ],
+   "descriptor": {
+    "slug": "do-fundo-da-terra",
+    "status": "READY",
+    "namespace": "MPM03037ProspeccaoSismicaV1",
+    "actor_namespace": "K.MPCozyGeologaV1",
+    "gestures": [
+     "explicar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "outdoor",
+    "actor_position": [
+     3.1,
+     0,
+     1.03
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.299999952316284,
+        0,
+        -1.0299999973177911
+       ],
+       "max": [
+        2.299999952316284,
+        1.480000007748604,
+        1.0299999973177911
+       ]
+      }
+     },
+     {
+      "id": "camadas",
+      "keys": [
+       "partes",
+       "camadas"
+      ],
+      "bounds": {
+       "min": [
+        -2.114000082015991,
+        0.1769671767950058,
+        -0.7440000004321337
+       ],
+       "max": [
+        2.114000082015991,
+        1.5213850766420365,
+        0.36771431732177734
+       ]
+      }
+     },
+     {
+      "id": "chassi",
+      "keys": [
+       "partes",
+       "chassi"
+      ],
+      "bounds": {
+       "min": [
+        -2.0200000190734864,
+        1.4990000084638595,
+        -0.6825000004023314
+       ],
+       "max": [
+        -0.05999998092651371,
+        2.119000002682209,
+        0.38250000040233134
+       ]
+      }
+     },
+     {
+      "id": "cabine",
+      "keys": [
+       "partes",
+       "cabine"
+      ],
+      "bounds": {
+       "min": [
+        -2.1325000005066395,
+        2.065999999940395,
+        -0.6548500008642674
+       ],
+       "max": [
+        -1.3459999871253967,
+        2.7165000026673076,
+        0.35485000086426743
+       ]
+      }
+     },
+     {
+      "id": "vibrador",
+      "keys": [
+       "partes",
+       "vibrador"
+      ],
+      "bounds": {
+       "min": [
+        -1.080000001490116,
+        1.9749999964237213,
+        -0.5000000143051148
+       ],
+       "max": [
+        -0.16500000715255736,
+        2.826277735829353,
+        0.3860000004172325
+       ]
+      }
+     },
+     {
+      "id": "placa",
+      "keys": [
+       "partes",
+       "placa"
+      ],
+      "bounds": {
+       "min": [
+        -1.0000000047683715,
+        1.525000003874302,
+        -0.08500001072883606
+       ],
+       "max": [
+        -0.2599999952316284,
+        2.080000002384186,
+        0.45500001072883606
+       ]
+      }
+     },
+     {
+      "id": "geofones",
+      "keys": [
+       "partes",
+       "geofones"
+      ],
+      "bounds": {
+       "min": [
+        0.26399999260902407,
+        1.4225000044703484,
+        -0.13394618034362793
+       ],
+       "max": [
+        1.766210675239563,
+        1.7775000027269126,
+        0.42525497913360594
+       ]
+      }
+     },
+     {
+      "id": "sismograma",
+      "keys": [
+       "partes",
+       "sismograma"
+      ],
+      "bounds": {
+       "min": [
+        0.45000002145767204,
+        1.484151662953947,
+        0.07047394271902702
+       ],
+       "max": [
+        1.8699999785423278,
+        2.7575000125169753,
+        0.468499999858439
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        -0.05100000619888306,
+        2.6185154413363603,
+        0.21428423993759993
+       ],
+       "max": [
+        0.5478321070285419,
+        3.2010000091791153,
+        0.4555000003501773
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "camadas",
+     "chassi",
+     "cabine",
+     "vibrador",
+     "geofones",
+     "sismograma",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "camadas",
+     "chassi",
+     "cabine",
+     "vibrador",
+     "placa",
+     "geofones",
+     "sismograma",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03037-prospeccao-sismica-v1.js@90cc51ac69241634040716770ebaa2706f9063e54a78d6f3db4281d1ad45eefd",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03037-prospeccao-sismica-b41ac228ea7a.md"
+    ]
+   }
+  },
+  "mpm03038-pasteurizador-placas-v1.js@0df317863019171b091dbb18ad4fa3f5026bcf5173e94199e748592b44f879ca": {
+   "bundle_sha256": "93010ba5a74f8f4b9600d870e2edc9b09fbe5b783e40c3485078e412f9f1c7e5",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03038-pasteurizador-placas-9e83cdce7e25.md": "9e83cdce7e25d184e16786bbb81a991d84f03140228bc96f217df77ff48ec531"
+   },
+   "topic_terms": [
+    "pasteurização",
+    "leite pasteurizado",
+    "trocador de placas",
+    "indústria de laticínios",
+    "recuperação de calor",
+    "válvula de desvio"
+   ],
+   "descriptor": {
+    "slug": "prato-limpo",
+    "status": "READY",
+    "namespace": "MPM03038PasteurizadorPlacasV1",
+    "actor_namespace": "K.MPCozyTecnicoAlimentosV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.015,
+     0,
+     0.935
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.2149999141693115,
+        0,
+        -0.934999997317791
+       ],
+       "max": [
+        2.2149999141693115,
+        0.6700000016391278,
+        0.934999997317791
+       ]
+      }
+     },
+     {
+      "id": "alimentacao",
+      "keys": [
+       "partes",
+       "alimentacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.0500030517578125,
+        0.6550000089406968,
+        -0.1647619479894638
+       ],
+       "max": [
+        -1.1908317804336548,
+        1.5197273522615433,
+        0.5780000028014183
+       ]
+      }
+     },
+     {
+      "id": "regenerador",
+      "keys": [
+       "partes",
+       "regenerador"
+      ],
+      "bounds": {
+       "min": [
+        -1.258500000745058,
+        1.0350000005960465,
+        -0.8634999991953373
+       ],
+       "max": [
+        -0.081499999254942,
+        2.405000005364418,
+        0.3883205081373453
+       ]
+      }
+     },
+     {
+      "id": "aquecedor",
+      "keys": [
+       "partes",
+       "aquecedor"
+      ],
+      "bounds": {
+       "min": [
+        0.017999999254941938,
+        1.0350000005960465,
+        -0.8634999991953373
+       ],
+       "max": [
+        1.082000000745058,
+        2.405000005364418,
+        0.3883205081373453
+       ]
+      }
+     },
+     {
+      "id": "retencao",
+      "keys": [
+       "partes",
+       "retencao"
+      ],
+      "bounds": {
+       "min": [
+        -1.6517614126205444,
+        2.039559605717659,
+        -0.5340509291146561
+       ],
+       "max": [
+        1.8249317407608032,
+        3.5579686194658278,
+        0.4600799083709717
+       ]
+      }
+     },
+     {
+      "id": "desvio",
+      "keys": [
+       "partes",
+       "desvio"
+      ],
+      "bounds": {
+       "min": [
+        1.3859474404901266,
+        2.087000003457069,
+        0.3895532914996147
+       ],
+       "max": [
+        2.0540525595098735,
+        2.634052562490105,
+        0.6660000008642674
+       ]
+      }
+     },
+     {
+      "id": "retorno",
+      "keys": [
+       "partes",
+       "retorno"
+      ],
+      "bounds": {
+       "min": [
+        -1.5726542472839355,
+        0.6107414394617081,
+        0.4300000031590462
+       ],
+       "max": [
+        1.7944083213806152,
+        2.0023181468248366,
+        0.5959999968409538
+       ]
+      }
+     },
+     {
+      "id": "saida",
+      "keys": [
+       "partes",
+       "saida"
+      ],
+      "bounds": {
+       "min": [
+        1.7282389402389526,
+        1.66656972438097,
+        0.4159999978542328
+       ],
+       "max": [
+        2.181767225265503,
+        2.3089935809373854,
+        0.6240000021457672
+       ]
+      }
+     },
+     {
+      "id": "termometro",
+      "keys": [
+       "partes",
+       "termometro"
+      ],
+      "bounds": {
+       "min": [
+        1.0850000059604645,
+        2.2299346646680354,
+        0.5449999982118606
+       ],
+       "max": [
+        1.5349999940395356,
+        2.7949999970197674,
+        0.7455000003501773
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "alimentacao",
+     "regenerador",
+     "aquecedor",
+     "retencao",
+     "desvio",
+     "retorno",
+     "saida",
+     "termometro"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "alimentacao",
+     "regenerador",
+     "aquecedor",
+     "retencao",
+     "desvio",
+     "retorno",
+     "termometro"
+    ],
+    "expanded_model_id": "mpm03038-pasteurizador-placas-v1.js@0df317863019171b091dbb18ad4fa3f5026bcf5173e94199e748592b44f879ca",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03038-pasteurizador-placas-9e83cdce7e25.md"
+    ]
+   }
+  },
+  "mpm03039-autoclave-enlatados-v1.js@104cba58aa1d82163c5c2f1a5ddb8c682f2e87c99cfff37008bafd037de08d98": {
+   "bundle_sha256": "52c7c38e35fb4b2381ead6357233a5bca6fe83f649dabe29e8f4099b1c063bd6",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03039-autoclave-enlatados-76135c5a2546.md": "76135c5a254699082a689cc2a259f6b569ea62f7cd9fdf277ec7fa011de0b1a6"
+   },
+   "topic_terms": [
+    "autoclave industrial",
+    "enlatados",
+    "tratamento térmico",
+    "vaso de pressão",
+    "esterilização industrial"
+   ],
+   "descriptor": {
+    "slug": "prato-limpo",
+    "status": "READY",
+    "namespace": "MPM03039AutoclaveEnlatadosV1",
+    "actor_namespace": "K.MPCozyTecnicoAlimentosV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     2.989,
+     0,
+     1.121
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.1505751333731,
+        0,
+        -1.1089999981224539
+       ],
+       "max": [
+        2.1894250192147906,
+        0.8399999970197678,
+        1.1209999965131283
+       ]
+      }
+     },
+     {
+      "id": "vaso",
+      "keys": [
+       "partes",
+       "vaso"
+      ],
+      "bounds": {
+       "min": [
+        -1.1662782494324038,
+        0.7985000024735924,
+        -1.1209999965131283
+       ],
+       "max": [
+        1.5349249442321473,
+        2.616999998688698,
+        0.7129999949038028
+       ]
+      }
+     },
+     {
+      "id": "porta",
+      "keys": [
+       "partes",
+       "porta"
+      ],
+      "bounds": {
+       "min": [
+        -2.18942501921479,
+        0.9442181235551834,
+        -0.8650000022351743
+       ],
+       "max": [
+        -0.9299114959022249,
+        2.475781882405281,
+        0.4819243033154664
+       ]
+      }
+     },
+     {
+      "id": "cesto",
+      "keys": [
+       "partes",
+       "cesto"
+      ],
+      "bounds": {
+       "min": [
+        -1.0400233358618516,
+        1.0100000000596046,
+        -0.6680000026524068
+       ],
+       "max": [
+        0.49197666997940376,
+        1.9105000030025838,
+        0.18099999989569182
+       ]
+      }
+     },
+     {
+      "id": "latas",
+      "keys": [
+       "partes",
+       "latas"
+      ],
+      "bounds": {
+       "min": [
+        -0.868023336279084,
+        1.194875647097826,
+        -0.5872659282386303
+       ],
+       "max": [
+        0.31997667039663624,
+        1.8225000026747584,
+        0.07926592662930484
+       ]
+      }
+     },
+     {
+      "id": "admissao",
+      "keys": [
+       "partes",
+       "admissao"
+      ],
+      "bounds": {
+       "min": [
+        -0.8918014488714523,
+        1.1391649276018143,
+        -0.5331650803983212
+       ],
+       "max": [
+        1.945424946139496,
+        2.938530448079109,
+        0.5520000001192092
+       ]
+      }
+     },
+     {
+      "id": "dreno",
+      "keys": [
+       "partes",
+       "dreno"
+      ],
+      "bounds": {
+       "min": [
+        0.5721378006440812,
+        0.35656972438097,
+        -0.25117803916335113
+       ],
+       "max": [
+        1.6376114767444545,
+        0.9309743076562882,
+        0.6180000026524066
+       ]
+      }
+     },
+     {
+      "id": "manometro",
+      "keys": [
+       "partes",
+       "manometro"
+      ],
+      "bounds": {
+       "min": [
+        -0.7385750571983642,
+        2.553177437942547,
+        0.1550646516936377
+       ],
+       "max": [
+        -0.28257505695994567,
+        3.1680000030994413,
+        0.4314999995455145
+       ]
+      }
+     },
+     {
+      "id": "termometro",
+      "keys": [
+       "partes",
+       "termometro"
+      ],
+      "bounds": {
+       "min": [
+        0.4164249380332642,
+        2.555537031877254,
+        0.1424766720292131
+       ],
+       "max": [
+        0.8624249478084259,
+        3.213000007867813,
+        0.5814999995455146
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "vaso",
+     "porta",
+     "cesto",
+     "admissao",
+     "dreno",
+     "manometro",
+     "termometro"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "vaso",
+     "porta",
+     "cesto",
+     "admissao",
+     "dreno",
+     "manometro",
+     "termometro"
+    ],
+    "expanded_model_id": "mpm03039-autoclave-enlatados-v1.js@104cba58aa1d82163c5c2f1a5ddb8c682f2e87c99cfff37008bafd037de08d98",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03039-autoclave-enlatados-76135c5a2546.md"
+    ]
+   }
+  },
+  "mpm03040-extrusora-alimentos-v1.js@257d1daefb00d5403c5885f4499066bec59f09b9f3e04634a44b9d76e6be87b8": {
+   "bundle_sha256": "b4fa8cb80b0901170b5980bf0e1e9da301b2b00dcbf91944adcbb2f61a43f833",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03040-extrusora-alimentos-cf55b86f1f44.md": "cf55b86f1f447409722ef7ade8cfdf1f2bd5b3ab0dba1270b7c9a1539b4a7247"
+   },
+   "topic_terms": [
+    "extrusão de alimentos",
+    "rosca extrusora",
+    "corte de massa",
+    "alimento expandido",
+    "indústria de alimentos"
+   ],
+   "descriptor": {
+    "slug": "prato-limpo",
+    "status": "READY",
+    "namespace": "MPM03040ExtrusoraAlimentosV1",
+    "actor_namespace": "K.MPCozyTecnicoAlimentosV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.048,
+     0,
+     1.005
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.26189144383289,
+        0,
+        -1.0049999973177908
+       ],
+       "max": [
+        2.248108785048946,
+        1.1535000029206277,
+        1.0049999973177908
+       ]
+      }
+     },
+     {
+      "id": "moega",
+      "keys": [
+       "partes",
+       "moega"
+      ],
+      "bounds": {
+       "min": [
+        -1.5828913278422512,
+        2.111000003516674,
+        -0.6929999997019768
+       ],
+       "max": [
+        -0.3968913556180156,
+        3.18650000244379,
+        0.30700000151991846
+       ]
+      }
+     },
+     {
+      "id": "acionamento",
+      "keys": [
+       "partes",
+       "acionamento"
+      ],
+      "bounds": {
+       "min": [
+        -2.119391330882088,
+        1.3599999898672104,
+        -0.6082470202445984
+       ],
+       "max": [
+        -1.2068913341603436,
+        2.0200000160932543,
+        0.36399999618530277
+       ]
+      }
+     },
+     {
+      "id": "camisa",
+      "keys": [
+       "partes",
+       "camisa"
+      ],
+      "bounds": {
+       "min": [
+        -1.176891338928715,
+        1.238000001132488,
+        -0.24299999713897705
+       ],
+       "max": [
+        1.3031086801447713,
+        2.1420000048279766,
+        0.23150000040233135
+       ]
+      }
+     },
+     {
+      "id": "rosca",
+      "keys": [
+       "partes",
+       "rosca"
+      ],
+      "bounds": {
+       "min": [
+        -1.2758912817082562,
+        1.338633512854576,
+        -0.18993299841880798
+       ],
+       "max": [
+        1.3601086543955647,
+        2.0440000051259997,
+        0.5127224361896515
+       ]
+      }
+     },
+     {
+      "id": "aquecimento",
+      "keys": [
+       "partes",
+       "aquecimento"
+      ],
+      "bounds": {
+       "min": [
+        -1.0518913302860415,
+        1.6900000029802322,
+        -0.30399998664855954
+       ],
+       "max": [
+        1.0381086715020977,
+        2.3373982936143873,
+        0.6239999866485596
+       ]
+      }
+     },
+     {
+      "id": "matriz",
+      "keys": [
+       "partes",
+       "matriz"
+      ],
+      "bounds": {
+       "min": [
+        1.3426638065882766,
+        1.32302141726017,
+        -0.20899998784065246
+       ],
+       "max": [
+        1.4736349503629649,
+        2.0569785887002947,
+        0.5289999878406525
+       ]
+      }
+     },
+     {
+      "id": "faca",
+      "keys": [
+       "partes",
+       "faca"
+      ],
+      "bounds": {
+       "min": [
+        1.3506670628152802,
+        1.5124894402708242,
+        -0.12605352446880771
+       ],
+       "max": [
+        1.5981086715020978,
+        2.205898203220704,
+        0.3962563542295608
+       ]
+      }
+     },
+     {
+      "id": "coletor",
+      "keys": [
+       "partes",
+       "coletor"
+      ],
+      "bounds": {
+       "min": [
+        1.215477290082563,
+        0.8292324308451234,
+        -0.20799999877810477
+       ],
+       "max": [
+        2.244179550094107,
+        1.3233647794216874,
+        0.6879999987781047
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        0.8171086638130987,
+        2.0855335000697077,
+        0.18009800407728305
+       ],
+       "max": [
+        1.3091086774029577,
+        2.9360000097751615,
+        0.5655000003501773
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "moega",
+     "acionamento",
+     "camisa",
+     "rosca",
+     "aquecimento",
+     "faca",
+     "coletor",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "moega",
+     "acionamento",
+     "camisa",
+     "rosca",
+     "aquecimento",
+     "matriz",
+     "coletor",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03040-extrusora-alimentos-v1.js@257d1daefb00d5403c5885f4499066bec59f09b9f3e04634a44b9d76e6be87b8",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03040-extrusora-alimentos-cf55b86f1f44.md"
+    ]
+   }
+  },
+  "mpm03041-forno-tunel-paes-v1.js@1d242f4d103132b4443024f022a2e2bf9369613f13dfdd96528c663c95e5c032": {
+   "bundle_sha256": "78e0dd8ed8adf4f566ed3fe7755ace8f14057a7969447693bf2627e0a0176668",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03041-forno-tunel-paes-6979e8c2255f.md": "6979e8c2255f704690450af66de21b872520800dd1db3e298641cce325e13234"
+   },
+   "topic_terms": [
+    "forno túnel",
+    "panificação industrial",
+    "pão",
+    "cocção",
+    "esteira de alimentos",
+    "douramento"
+   ],
+   "descriptor": {
+    "slug": "prato-limpo",
+    "status": "READY",
+    "namespace": "MPM03041FornoTunelPaesV1",
+    "actor_namespace": "K.MPCozyTecnicoAlimentosV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.2,
+     0,
+     0.99
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.4000000953674316,
+        0,
+        -0.989999997317791
+       ],
+       "max": [
+        2.4000000953674316,
+        1.215999974370003,
+        0.989999997317791
+       ]
+      }
+     },
+     {
+      "id": "alimentacao",
+      "keys": [
+       "partes",
+       "alimentacao"
+      ],
+      "bounds": {
+       "min": [
+        -2.3349999940395354,
+        1.3575000025331974,
+        -0.3209999994933605
+       ],
+       "max": [
+        -1.8850000059604644,
+        1.6785398390889168,
+        0.6009999994933606
+       ]
+      }
+     },
+     {
+      "id": "esteira",
+      "keys": [
+       "partes",
+       "esteira"
+      ],
+      "bounds": {
+       "min": [
+        -2.106543148837639,
+        1.090500003129244,
+        -0.4205000001192093
+       ],
+       "max": [
+        2.1082187205194285,
+        1.4870000039041043,
+        0.7115000004023314
+       ]
+      }
+     },
+     {
+      "id": "zona_expansao",
+      "keys": [
+       "partes",
+       "zona_expansao"
+      ],
+      "bounds": {
+       "min": [
+        -1.5050000047683716,
+        1.397000003606081,
+        -0.6124999983608723
+       ],
+       "max": [
+        -0.5149999952316284,
+        2.5844999995827673,
+        0.6305000004023313
+       ]
+      }
+     },
+     {
+      "id": "zona_coccao",
+      "keys": [
+       "partes",
+       "zona_coccao"
+      ],
+      "bounds": {
+       "min": [
+        -0.4950000047683716,
+        1.397000003606081,
+        -0.6124999983608723
+       ],
+       "max": [
+        0.4950000047683716,
+        2.5844999995827673,
+        0.6305000004023313
+       ]
+      }
+     },
+     {
+      "id": "zona_douramento",
+      "keys": [
+       "partes",
+       "zona_douramento"
+      ],
+      "bounds": {
+       "min": [
+        0.5149999952316284,
+        1.397000003606081,
+        -0.6124999983608723
+       ],
+       "max": [
+        1.5050000047683716,
+        2.5844999995827673,
+        0.6305000004023313
+       ]
+      }
+     },
+     {
+      "id": "exaustao",
+      "keys": [
+       "partes",
+       "exaustao"
+      ],
+      "bounds": {
+       "min": [
+        -1.0983833074569702,
+        2.569995883107185,
+        -0.4329999971389771
+       ],
+       "max": [
+        1.292999997138977,
+        3.253500002503395,
+        -0.12700000286102298
+       ]
+      }
+     },
+     {
+      "id": "acionamento",
+      "keys": [
+       "partes",
+       "acionamento"
+      ],
+      "bounds": {
+       "min": [
+        1.4550000059604644,
+        0.6035000025779009,
+        0.16749999850988384
+       ],
+       "max": [
+        2.0599825382232666,
+        1.4322714120149613,
+        0.7510000008642673
+       ]
+      }
+     },
+     {
+      "id": "descarga",
+      "keys": [
+       "partes",
+       "descarga"
+      ],
+      "bounds": {
+       "min": [
+        1.8579654436476363,
+        1.2484055102407214,
+        -0.3605000011622906
+       ],
+       "max": [
+        2.342034556352364,
+        1.4515944957197433,
+        0.6405000011622906
+       ]
+      }
+     },
+     {
+      "id": "termometros",
+      "keys": [
+       "partes",
+       "termometros"
+      ],
+      "bounds": {
+       "min": [
+        -1.1969799941778183,
+        2.4875572037049927,
+        0.3904092635175943
+       ],
+       "max": [
+        1.1969799941778183,
+        3.0460000073909757,
+        0.7155000003501772
+       ]
+      }
+     },
+     {
+      "id": "paes",
+      "keys": [
+       "partes",
+       "paes"
+      ],
+      "bounds": {
+       "min": [
+        -2.3745600000000002,
+        1.3632800029802323,
+        -0.21964819709357275
+       ],
+       "max": [
+        1.8902462940842069,
+        1.7027600029802323,
+        0.514862702760383
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "alimentacao",
+     "esteira",
+     "zona_expansao",
+     "zona_coccao",
+     "zona_douramento",
+     "exaustao",
+     "acionamento",
+     "termometros",
+     "paes"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "alimentacao",
+     "esteira",
+     "zona_expansao",
+     "zona_coccao",
+     "zona_douramento",
+     "exaustao",
+     "acionamento",
+     "descarga",
+     "termometros",
+     "paes"
+    ],
+    "expanded_model_id": "mpm03041-forno-tunel-paes-v1.js@1d242f4d103132b4443024f022a2e2bf9369613f13dfdd96528c663c95e5c032",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03041-forno-tunel-paes-6979e8c2255f.md"
+    ]
+   }
+  },
+  "mpm03042-desnatadeira-centrifuga-v1.js@c0b8c5d2ff2a0df2be79cc09b7d3ee3ddf0a58ecb51b83994f47ace7535955e6": {
+   "bundle_sha256": "13978f67c03bb69e0e582700d3d565b8e3e6516a09d2eba94523b98e7a3eeb7e",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03042-desnatadeira-centrifuga-f4e50bbdd01f.md": "f4e50bbdd01f41475a6c171691e8a14518bd4bd87cb711ec0facf9c9da863e90"
+   },
+   "topic_terms": [
+    "desnatadeira",
+    "centrífuga de leite",
+    "separação centrífuga",
+    "creme de leite",
+    "leite magro",
+    "discos cônicos"
+   ],
+   "descriptor": {
+    "slug": "prato-limpo",
+    "status": "READY",
+    "namespace": "MPM03042DesnatadeiraCentrifugaV1",
+    "actor_namespace": "K.MPCozyTecnicoAlimentosV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     2.79,
+     0,
+     1.05
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -1.9900000095367432,
+        0,
+        -1.0499999973177911
+       ],
+       "max": [
+        1.9900000095367432,
+        1.1511575456776777,
+        1.0499999973177911
+       ]
+      }
+     },
+     {
+      "id": "alimentacao",
+      "keys": [
+       "partes",
+       "alimentacao"
+      ],
+      "bounds": {
+       "min": [
+        -0.5299999964237213,
+        2.4192153939604757,
+        -0.27775397419929504
+       ],
+       "max": [
+        0.2899999964237213,
+        3.1859807642549276,
+        0.537753974199295
+       ]
+      }
+     },
+     {
+      "id": "tambor",
+      "keys": [
+       "partes",
+       "tambor"
+      ],
+      "bounds": {
+       "min": [
+        -1.0098784880023233,
+        0.9380000039935112,
+        -0.7572799873352051
+       ],
+       "max": [
+        0.7698784880023233,
+        2.4685788413137195,
+        0.8589999723434448
+       ]
+      }
+     },
+     {
+      "id": "discos",
+      "keys": [
+       "partes",
+       "discos"
+      ],
+      "bounds": {
+       "min": [
+        -0.7680000019073486,
+        1.1761435966566203,
+        -0.5180000019073486
+       ],
+       "max": [
+        0.5280000019073486,
+        2.2400000040531154,
+        0.7780000019073486
+       ]
+      }
+     },
+     {
+      "id": "distribuidor",
+      "keys": [
+       "partes",
+       "distribuidor"
+      ],
+      "bounds": {
+       "min": [
+        -0.3089999955892563,
+        0.615000029206276,
+        -0.05899999558925628
+       ],
+       "max": [
+        0.06899999558925629,
+        2.5449999767541884,
+        0.3189999955892563
+       ]
+      }
+     },
+     {
+      "id": "acionamento",
+      "keys": [
+       "partes",
+       "acionamento"
+      ],
+      "bounds": {
+       "min": [
+        -1.6300000059604645,
+        0.337000003606081,
+        -0.27000001311302185
+       ],
+       "max": [
+        0.1080000001192093,
+        1.0900000031292438,
+        0.47950000040233137
+       ]
+      }
+     },
+     {
+      "id": "nata",
+      "keys": [
+       "partes",
+       "nata"
+      ],
+      "bounds": {
+       "min": [
+        -1.6780000007152558,
+        2.090000007748604,
+        0.12179921567440033
+       ],
+       "max": [
+        -0.15942376852035522,
+        2.6953645396232604,
+        0.577353580892086
+       ]
+      }
+     },
+     {
+      "id": "leite_magro",
+      "keys": [
+       "partes",
+       "leite_magro"
+      ],
+      "bounds": {
+       "min": [
+        0.5661166906356812,
+        1.860000007748604,
+        0.08045157790184021
+       ],
+       "max": [
+        1.8380000007152557,
+        2.5053645396232604,
+        0.6473535808920861
+       ]
+      }
+     },
+     {
+      "id": "regulagem",
+      "keys": [
+       "partes",
+       "regulagem"
+      ],
+      "bounds": {
+       "min": [
+        -1.4159999978542328,
+        2.09600000500679,
+        0.2647998070716858
+       ],
+       "max": [
+        -1.0259357690811157,
+        2.6195685893297194,
+        0.5552001929283142
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        0.9410000073909759,
+        0.9206119784241842,
+        0.3749016382383309
+       ],
+       "max": [
+        1.418999992609024,
+        1.9589999955892563,
+        0.6955000003501773
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "alimentacao",
+     "tambor",
+     "discos",
+     "acionamento",
+     "nata",
+     "leite_magro",
+     "regulagem",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "alimentacao",
+     "tambor",
+     "discos",
+     "acionamento",
+     "nata",
+     "leite_magro",
+     "regulagem",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03042-desnatadeira-centrifuga-v1.js@c0b8c5d2ff2a0df2be79cc09b7d3ee3ddf0a58ecb51b83994f47ace7535955e6",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03042-desnatadeira-centrifuga-f4e50bbdd01f.md"
+    ]
+   }
+  },
+  "mpm03043-moinho-trigo-rolos-v1.js@7cb7bf1074f4014096820858273a7afb5c02e8b9e2b3579c6506c876772d07dc": {
+   "bundle_sha256": "fa8f991712cfe2d50d98c25f1f5363266785585a91c14db9c39f98c0a1509c45",
+   "manual_hashes": {
+    "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03043-moinho-trigo-rolos-2d3eac735d74.md": "2d3eac735d7467a9574716709463037769c1d23fce35678677a04e540c3ae2d7"
+   },
+   "topic_terms": [
+    "moinho de trigo",
+    "moagem de trigo",
+    "rolos de moagem",
+    "farinha",
+    "farelo",
+    "peneira plana"
+   ],
+   "descriptor": {
+    "slug": "prato-limpo",
+    "status": "READY",
+    "namespace": "MPM03043MoinhoTrigoRolosV1",
+    "actor_namespace": "K.MPCozyTecnicoAlimentosV1",
+    "gestures": [
+     "explicar",
+     "apontar",
+     "curiosidade",
+     "descoberta"
+    ],
+    "environment_mode": "workshop",
+    "actor_position": [
+     3.06,
+     0,
+     1.184
+    ],
+    "floor_keys": [
+     "_expandedFloor"
+    ],
+    "model_keys": [
+     "g",
+     "grupo",
+     "partes",
+     "pois",
+     "portas",
+     "atualizar",
+     "componente",
+     "pontoInteresse",
+     "descartar",
+     "_expandedFloor",
+     "_expandedStand",
+     "_expandedPresentation"
+    ],
+    "targets": [
+     {
+      "id": "base",
+      "keys": [
+       "partes",
+       "base"
+      ],
+      "bounds": {
+       "min": [
+        -2.259999990463257,
+        0,
+        -1.183790828459577
+       ],
+       "max": [
+        2.259999990463257,
+        2.2185000002384183,
+        1.0762091661760045
+       ]
+      }
+     },
+     {
+      "id": "moega",
+      "keys": [
+       "partes",
+       "moega"
+      ],
+      "bounds": {
+       "min": [
+        -1.684000001847744,
+        2.6828107583522796,
+        -0.7377908315739199
+       ],
+       "max": [
+        -0.315999998152256,
+        3.5040000048279762,
+        0.4817091700205044
+       ]
+      }
+     },
+     {
+      "id": "quebra",
+      "keys": [
+       "partes",
+       "quebra"
+      ],
+      "bounds": {
+       "min": [
+        -1.5990000036954881,
+        2.1600000005960465,
+        -0.7552908328405185
+       ],
+       "max": [
+        -0.380999996304512,
+        2.780000005364418,
+        0.5562091718384461
+       ]
+      }
+     },
+     {
+      "id": "reducao",
+      "keys": [
+       "partes",
+       "reducao"
+      ],
+      "bounds": {
+       "min": [
+        -0.147000003695488,
+        1.4600000005960465,
+        -0.7552908328405185
+       ],
+       "max": [
+        1.027000003695488,
+        2.0800000053644183,
+        0.5562091718384461
+       ]
+      }
+     },
+     {
+      "id": "transferencia",
+      "keys": [
+       "partes",
+       "transferencia"
+      ],
+      "bounds": {
+       "min": [
+        -1.4997897148132324,
+        1.0254411696763404,
+        -0.6877908315739198
+       ],
+       "max": [
+        0.600265557984173,
+        2.3554136782884596,
+        0.4027091692605452
+       ]
+      }
+     },
+     {
+      "id": "transmissao",
+      "keys": [
+       "partes",
+       "transmissao"
+      ],
+      "bounds": {
+       "min": [
+        0.6793866877359075,
+        1.310000002682209,
+        -0.503790833525972
+       ],
+       "max": [
+        1.9300000011920928,
+        2.0004003888368604,
+        0.45522164332027415
+       ]
+      }
+     },
+     {
+      "id": "peneira",
+      "keys": [
+       "partes",
+       "peneira"
+      ],
+      "bounds": {
+       "min": [
+        -1.469499999731779,
+        0.7827423075326619,
+        -0.4142908329001232
+       ],
+       "max": [
+        1.489499999731779,
+        1.2365000035464764,
+        0.7527091692605452
+       ]
+      }
+     },
+     {
+      "id": "saida_farinha",
+      "keys": [
+       "partes",
+       "saida_farinha"
+      ],
+      "bounds": {
+       "min": [
+        -1.2509999994933607,
+        0.3895792499476236,
+        -0.285663178693615
+       ],
+       "max": [
+        1.0509999994933605,
+        1.0422506527278155,
+        1.183790828459577
+       ]
+      }
+     },
+     {
+      "id": "saida_farelo",
+      "keys": [
+       "partes",
+       "saida_farelo"
+      ],
+      "bounds": {
+       "min": [
+        1.3453601025288433,
+        0.9115018708547371,
+        -0.1422908319762512
+       ],
+       "max": [
+        2.1269524987716504,
+        1.336779692581736,
+        0.6347091696926788
+       ]
+      }
+     },
+     {
+      "id": "indicador",
+      "keys": [
+       "partes",
+       "indicador"
+      ],
+      "bounds": {
+       "min": [
+        1.2039999932050705,
+        1.981788337466179,
+        0.18094805144711015
+       ],
+       "max": [
+        1.6960000067949295,
+        2.9660000097751618,
+        0.5317091692083911
+       ]
+      }
+     }
+    ],
+    "detail_targets_sampled": [
+     "base",
+     "moega",
+     "quebra",
+     "reducao",
+     "transferencia",
+     "transmissao",
+     "peneira",
+     "saida_farinha",
+     "saida_farelo",
+     "indicador"
+    ],
+    "wide_targets_sampled": [
+     "base",
+     "moega",
+     "quebra",
+     "reducao",
+     "transferencia",
+     "transmissao",
+     "peneira",
+     "saida_farinha",
+     "saida_farelo",
+     "indicador"
+    ],
+    "expanded_model_id": "mpm03043-moinho-trigo-rolos-v1.js@7cb7bf1074f4014096820858273a7afb5c02e8b9e2b3579c6506c876772d07dc",
+    "manuals": [
+     "/home/lpao/Documents/ChatGPT/Autoshorts/src/autoshorts/assets/acervo-maquinas-v1/manuais/mpm03043-moinho-trigo-rolos-2d3eac735d74.md"
+    ]
+   }
   }
  }
 }
