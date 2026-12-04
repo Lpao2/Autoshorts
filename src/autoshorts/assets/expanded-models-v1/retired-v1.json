@@ -1,27 +1,43 @@
 {
  "version": 1,
  "reviewed": "2026-12-03",
- "reason": "Revisão de estilo: modelos primitivos (caixa ou cilindro liso) e mecanismos antigos de bancada escura saem das escolhas novas; canais sem alternativa boa (voo-por-dentro, canos-e-fluxos, fabrica-aberta, energia-em-giro) ficam como estão até ganharem modelos novos. Ver reports/revisao-modelos-3d-20261203.",
+ "reason": "Revisão de estilo: modelos primitivos (caixa ou cilindro liso) e mecanismos antigos de bancada escura saem das escolhas novas. Em 03/12 à noite os quatro canais críticos (voo-por-dentro, canos-e-fluxos, fabrica-aberta, energia-em-giro) ganharam as máquinas do acervo 3D (acervo-maquinas-v1.json) e os primitivos e mecanismos antigos deles também saíram. Ver reports/revisao-modelos-3d-20261203 e reports/acervo-3d/admissao.md.",
  "models": [
   "mp-conforto-termico-v1.js@547fc52c6783458d57c1b5bef22c9b17d1c6bac58d82dff51a97bb9618312242",
   "mp-m02-articulacoes-v1.js@159923cd3cefa092a1a175f9c905b05987e91248f96c5939791668758ee5b780",
+  "mp-m02-asas-v1.js@ee8d3d91cb30fd72925c3e613ec925ad81e95bf39ef5146eca3ab6afc6607052",
   "mp-m02-aspersao-v1.js@221a08a9fbf5155fdb3e439ff218a0a1bafc6286de8a25770cde9fc6db70e597",
   "mp-m02-bombeamento-rural-v1.js@1d74bbc5fff3788afa2b81783346907b866d49f1e53b0736a9df988989c298b4",
   "mp-m02-cardan-v1.js@0ebe06546f5423356ccd7dc9b2b3b712f6e69f857bf5952309eed69380131d7d",
+  "mp-m02-drenagem-v1.js@ff29aea6b94c2786f92aa178ab0e7f7d201297012ada9cb39a366d82ffa9e841",
   "mp-m02-embreagens-v1.js@baf01cd6a436476c4daea200ade1c7d763393362ee6c55ee81747355032561f0",
+  "mp-m02-filtragem-v1.js@dfbfdbb8e545c300647160f94d7dc8b1df9a866337e66d7b7bd9153bd088feb1",
+  "mp-m02-geradores-v1.js@06a32d870def33d2183642138232dbdc4ef44e05529cfd350b068dea1e5b32a9",
+  "mp-m02-motores-aeronauticos-v1.js@01003ffb2137488488a5f8e58010b35b5342b7cfbb4d5367671cdb0f918c780a",
   "mp-m02-pivo-v1.js@77a9755ae060da84b1e3628cb97ccbf20058b8b8a3c5efeff0b2608a3677654d",
-  "mp-m02-reles-v1.js@0487a6d64504f692e118dceb71c678bc55caf16c24acf8321ca5c4ba174d4edb"
+  "mp-m02-redutores-v1.js@48b675741fb651c8d8cfeca6e2d69ddf21129a1d1b2aa48ff00ce1c135bc2322",
+  "mp-m02-reles-v1.js@0487a6d64504f692e118dceb71c678bc55caf16c24acf8321ca5c4ba174d4edb",
+  "mp-m02-reservatorios-v1.js@d17437e822db5700c69d1ca1e92d1d104e9d2276d45150ff370d93cff2355a50",
+  "mp-m02-transformadores-v1.js@dac5d22a0663b0ef3bd7eceb55ca2c3e4b73c5e2e4bfcfd2ef70fd10809a3261",
+  "mp-m02-trem-pouso-v1.js@4ce9c43ab687426a74e4b45400a2eae426e8f4bb2dd5cd6d309413eed559f94c",
+  "mp-m02-turbinas-hidraulicas-v1.js@dc9f51e3fe3233a5bdf6a8e9ccf7b1166c7213c2fff1ec587f0388b65d241442",
+  "mp-m02-valvulas-v1.js@42ea00dedae6cc7e56d28fef0391f4bcd164424b113846644486cecb080fbf58",
+  "mp-m02-vapor-v1.js@9b136fd66326ca50cd34d561931b44c8b2d7045e956d968ebd523ba5dcb60d36"
  ],
  "native_channels": [
   "biomecanica-em-foco",
   "campo-em-camadas",
+  "canos-e-fluxos",
   "casa-em-corte",
   "cidade-por-dentro",
+  "energia-em-giro",
   "estrutura-viva",
   "eureca-rapida",
+  "fabrica-aberta",
   "fabrica-em-movimento",
   "grana-clara",
   "lente-aberta",
-  "prato-limpo"
+  "prato-limpo",
+  "voo-por-dentro"
  ]
 }

@@ -27,10 +27,15 @@ def test_a_channel_never_loses_every_choice(tmp_path, monkeypatch):
     assert models.retirement(rows("feio"), "canal") == (rows("feio"), True)
 
 
-def test_shipped_review_retires_only_admitted_models_and_spares_the_critical_channels():
+def test_shipped_review_retires_only_admitted_models_and_leaves_every_channel_a_choice():
+    """The critical channels lost their primitives once the 3D collection's machines were admitted (03/12)."""
     value = json.loads(models.RETIRED.read_text())
     cat = models.catalog()["models"]
     assert set(value["models"]) <= set(cat)
-    critical = {"voo-por-dentro", "canos-e-fluxos", "fabrica-aberta", "energia-em-giro"}
-    assert not critical & set(value["native_channels"])
-    assert not critical & {cat[i]["descriptor"]["slug"] for i in value["models"]}
+    by_channel = {}
+    for row in cat.values():
+        by_channel.setdefault(row["descriptor"]["slug"], []).append(row)
+    for slug, offered in by_channel.items():
+        kept, _ = models.retirement(offered, slug)
+        # Two or more choices stay; a channel left with none keeps everything (it never loses every choice).
+        assert len(kept) >= 2 or kept == offered, slug
