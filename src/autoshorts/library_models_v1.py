@@ -387,7 +387,10 @@ def editorial_proof(proof, descriptor, demonstration):
             'camera': demonstration['camera'],
             'visible_change': demonstration['change'],
         }
-    camera = {'detail': 'detalhe', 'wide': 'conjunto'}.get(proof['camera'], proof['camera'])
+    # The prompt names the lists (detail_targets for detalhe, wide_targets for conjunto) and some models answer
+    # with the list name; the target must still belong to that camera's admitted list.
+    camera = {'detail': 'detalhe', 'wide': 'conjunto', 'detail_targets': 'detalhe', 'wide_targets': 'conjunto'}.get(
+        proof['camera'], proof['camera'])
     proof['camera'] = camera
     if descriptor.get('expanded_model_id'):
         targets = camera_targets(descriptor, None).get(camera, ())
