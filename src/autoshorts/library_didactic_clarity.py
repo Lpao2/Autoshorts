@@ -11,6 +11,9 @@ PORTE = (("grande", .5), ("médio", .18))
 
 WRITING = (
     " CLAREZA DIDÁTICA: o público nunca estudou o assunto. "
+    "Propósito: logo no começo (no gancho ou na cena seguinte), diga para que a máquina ou a estrutura serve e "
+    "onde ela aparece na vida de quem assiste, ligando a um objeto ou a uma situação do dia a dia (o carro que "
+    "leva à escola, o pão da padaria, a água da torneira); no fim, volte a essa situação. "
     "Na primeira vez que citar um termo que pouca gente conhece (por exemplo citoplasma, complexo de Golgi, "
     "mitocôndria, êmbolo, contrapeso, manômetro), diga na mesma frase ou na seguinte o que ele é e para que serve, "
     "em palavras simples e de preferência com uma comparação do dia a dia. "
@@ -35,7 +38,8 @@ FREE_CAMERAS = (
 )
 
 REVIEW = (
-    " Antes de devolver o plano, reescreva o que falhar nesta conferência: a fala ensina o que cada parte faz de "
+    " Antes de devolver o plano, reescreva o que falhar nesta conferência: para que a máquina serve e onde ela "
+    "aparece no dia a dia ficam claros no começo e voltam no fim; a fala ensina o que cada parte faz de "
     "verdade, e não só o que a maquete mostra; todo termo pouco conhecido explicado na primeira menção (o que é e "
     "para que serve); nenhuma medida tirada do porte, de coordenadas, de contagens ou de "
     "valores da animação; medidas reais do manual arredondadas numa unidade fácil; nenhuma frase genérica sem "

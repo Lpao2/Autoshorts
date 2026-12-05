@@ -764,7 +764,7 @@ def prepare_plan(slug, out, history, *, commissioned_demo=None, prefer_construct
     creative_review += _clarity.REVIEW
     # The presenter and camera variety rules only where the writer chooses the cameras.
     if not context.get("roteiro_base") and not (demonstration and any(
-            demonstration.get(key) for key in ("steps", "beats", "cold_open", "scene_actions"))):
+            demonstration.get(key) for key in ("steps", "beats", "scene_actions"))):
         system += _clarity.FREE_CAMERAS
         creative_review += _clarity.REVIEW_FREE_CAMERAS
     messages = [

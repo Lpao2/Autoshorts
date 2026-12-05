@@ -64,7 +64,8 @@ WRITING = (
     "fato mais surpreendente do tema (quanto aumenta, quanto gira, quanto esquenta) e uma consequência "
     "absurda e concreta do problema. Depois, de 5 a 6 ciclos (4 só se faltarem peças), cada um em duas cenas seguidas: "
     "(1) \"Mas…\": falta uma peça e algo dá errado na tela; (2) \"Então você coloca…\": a peça "
-    "entra, a fala traz um fato concreto dela (um número, uma medida ou um detalhe do manual) e termina em "
+    "entra, a fala diz o que ela faz no funcionamento da máquina (se ajudar, com um número real do manual, "
+    "arredondado) e termina em "
     "\"Esse é o <nome>\" ou \"Essa é a <nome>\". Cada cena tem de 25 a 45 palavras: o tamanho do vídeo vem "
     "de mais ciclos, nunca de repetir a mesma ideia com outras palavras; nada de frases de enchimento como "
     "\"você espera e nada muda\", \"parece flutuar\" ou palavras soltas como \"mesmo\" e \"ali\" no fim. Invente uma consequência "
@@ -85,6 +86,9 @@ WRITING = (
     "dela e copie roteiro_base.buildLoop para buildLoop. A piada volta a cada falha, sempre concreta e "
     "com outras palavras; nunca repita uma frase inteira. Sem metáforas abstratas como vazio, destino ou alma. Feche com tudo "
     "funcionando junto, um \"é por isso que…\" ligado ao dia a dia e uma pergunta para os comentários. "
+    "Essa cena final explica em palavras simples o mecanismo que responde ao título (o que muda de uma peça "
+    "para a outra e por quê), não só que as peças funcionam juntas. Nunca escreva \"o manual diz\", "
+    "\"o manual usa\" ou \"o manual lista\": diga o fato como fato, ou deixe de fora. "
     "Nunca peça like, inscrição, para seguir o canal ou para comentar antes das duas últimas cenas. "
     "Na fala, chame cada peça pelo nome em português, nunca pelo id técnico (compressor0, mancalEntrada). "
     "A cena final liga de volta ao gancho numa frase curta e convida a seguir, sem frases genéricas. "
@@ -96,8 +100,9 @@ REVIEW = (
     "se repete igual, se a piada é concreta e varia, e se cada falha acontece numa peça que a câmera da cena mostra, se o "
     "conserto vem na cena seguinte e termina com o nome da peça, e se buildLoop aponta as cenas certas. "
     "Tire qualquer pedido de like, inscrição, para seguir o canal ou para comentar que apareça antes "
-    "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto traz um fato "
-    "concreto, se o gancho abre com o fato mais surpreendente e se title e cover não usam jargão que confunda."
+    "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto diz o que a peça "
+    "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho abre com o "
+    "fato mais surpreendente e se title e cover não usam jargão que confunda."
 )
 
 

@@ -176,11 +176,33 @@
  function showGhost(e, amount, time, glow = 0) {
   if (!e.ghost) return;
   e.ghost.group.visible = amount > 0.01;
+  e.ghost.fill.depthTest = e.ghost.edge.depthTest = true;
   BLUE.set(CFG.ghost.color);
   e.ghost.fill.color.copy(BLUE).lerp(GLOW, glow);
   e.ghost.edge.color.copy(BLUE).lerp(GLOW, glow);
   e.ghost.fill.opacity = (CFG.ghost.fill + 0.4 * glow) * amount;
   e.ghost.edge.opacity = CFG.ghost.edge * amount * (0.8 + 0.2 * Math.sin(time * (glow ? 14 : 4.5)));
+ }
+
+ // When the speech names the part ("Esse é o disco dosador"), its outline lights up for a moment: the edges glow,
+ // the fill stays faint, so the viewer sees which piece the name belongs to without covering its colours.
+ const NAMED = {rise: 0.2, hold: 1.0, fade: 0.45, fill: 0.1, edge: 0.95};
+ function namedGlow(e, seg, time) {
+  if (!e.at || !seg || seg.index < e.shot) return 0;
+  const d = time - e.at;
+  if (d < 0 || d > NAMED.rise + NAMED.hold + NAMED.fade) return 0;
+  const k = d < NAMED.rise ? d / NAMED.rise : d < NAMED.rise + NAMED.hold ? 1 : 1 - (d - NAMED.rise - NAMED.hold) / NAMED.fade;
+  return k * k * (3 - 2 * k);
+ }
+ function showNamed(e, k, time) {
+  if (!e.ghost || k <= 0) return;
+  e.ghost.group.visible = true;
+  // The outline sits exactly on the installed part: drawn over it (and over what hides it, like a disc inside a case).
+  e.ghost.fill.depthTest = e.ghost.edge.depthTest = false;
+  e.ghost.fill.color.copy(GLOW);
+  e.ghost.edge.color.copy(GLOW);
+  e.ghost.fill.opacity = Math.max(e.ghost.fill.opacity, NAMED.fill * k);
+  e.ghost.edge.opacity = Math.max(e.ghost.edge.opacity, NAMED.edge * k * (0.85 + 0.15 * Math.sin(time * 6)));
  }
 
  function home(e) {
@@ -469,6 +491,7 @@
     // The native model may reset visibility inside its own update; parts stay out until their shot.
     if (seg.index < e.shot) e.part.visible = false;
     showGhost(e, ghostAmount(e, seg, tc), time, ghostGlow(e, seg, tc));
+    showNamed(e, namedGlow(e, seg, time), time);
    }
    // A rewind passing back through the burst shot shows it taken apart, not rebuilt.
    if (seg === burstSeg && time < burstSeg.end) runBurst(tc, time);
