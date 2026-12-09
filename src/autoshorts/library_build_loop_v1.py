@@ -101,7 +101,9 @@ WRITING = (
     "\"o manual usa\" ou \"o manual lista\": diga o fato como fato, ou deixe de fora. "
     "Nunca peça like, inscrição, para seguir o canal ou para comentar antes das duas últimas cenas. "
     "Na fala, chame cada peça pelo nome em português, nunca pelo id técnico (compressor0, mancalEntrada). "
-    "A cena final liga de volta ao gancho numa frase curta e convida a seguir, sem frases genéricas. "
+    "A cena final liga de volta ao gancho numa frase curta e convida a seguir, sem frases genéricas; ao "
+    "convidar, diga sempre a palavra canal antes do nome (\"Siga o canal Prato Limpo\", nunca \"Siga o Prato "
+    "Limpo\"), porque a voz junta o artigo ao nome. "
     "Se roteiro_base.titulo existir, ele é o title: a mesma pergunta do dia a dia que abre o gancho, sem "
     "precisar do nome da máquina; a cover resume essa pergunta. A piada acontece sempre com a mesma vítima "
     "(roteiro_base.vitima), cada vez pior, e faz sentido com o que a máquina entrega. "
@@ -358,7 +360,8 @@ def skeleton(chain, context):
         ending = (f"a peça {name} fecha a máquina pronta: diga numa frase para que ela serve (proteger as peças, "
                   "segurar, dar acabamento), sem inventar um problema para ela; depois, " + ending)
     shots.append({"id": "fecho", **close, "papel": ending})
-    shots.append({"id": "cta", "camera": "cta", "target": host, "papel": "pergunta para os comentários e convite a seguir"})
+    shots.append({"id": "cta", "camera": "cta", "target": host, "papel": "pergunta para os comentários e convite a seguir, com a palavra canal antes "
+                  "do nome (Siga o canal ...)"})
     base = {"shots": shots, "buildLoop": loop, "piada": chain["piada"]}
     if chain.get("pergunta"):
         base["titulo"] = chain["pergunta"]

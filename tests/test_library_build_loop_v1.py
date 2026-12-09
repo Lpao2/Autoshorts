@@ -369,3 +369,9 @@ def test_rules_ask_for_the_old_way_a_real_first_problem_and_the_hook_question_as
     assert "o primeiro ciclo é o problema do jeito antigo" in bl.CHAIN_SYSTEM
     assert "roteiro_base.titulo" in bl.WRITING and "do jeito antigo" in bl.WRITING
     assert "mesma vítima" in bl.REVIEW and "title é a pergunta do dia a dia" in bl.REVIEW
+
+
+def test_call_to_follow_names_the_channel_with_the_word_canal():
+    assert "Siga o canal Prato Limpo" in bl.WRITING
+    sk = bl.skeleton(bl.parse_chain(chain_json(), MICRO, CAPS), CONTEXT)
+    assert "Siga o canal" in sk["shots"][-1]["papel"]
