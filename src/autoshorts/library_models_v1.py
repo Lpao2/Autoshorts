@@ -223,6 +223,9 @@ def descriptor_for_plan(slug,out,history,native,*,commissioned_demo=None,prefer_
          if commission else '') +
         'ESCOLHA DA PAUTA: comece pelo efeito que a pessoa já reconhece no cotidiano. '
         'Entre as opções do canal, procure uma pergunta que essa pessoa faria sem conhecer o nome da peça. '
+        'Prefira uma pergunta sobre um detalhe de algo do dia a dia que todo mundo já viu e nunca entendeu '
+        '(por que a porta da casinha de cachorro fica no canto, por que o elevador tem um peso que desce), '
+        'cuja resposta a prova mostra; evite perguntas que só pedem o nome ou a definição da máquina. '
         'Use uma pergunta curta e concreta, com uma única dúvida, distinta dos efeitos em recent_titles. '
         'A pergunta e a prova decidem a pauta juntas. Se o modelo não mostrar a resposta, escolha outra pergunta '
         'ou outro modelo disponível. Quando houver opções igualmente interessantes, prefira a prova verificável '

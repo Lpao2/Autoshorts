@@ -392,7 +392,7 @@
   });
   const label = meter.querySelector('.monta-texto');
   let text = CFG.meter.label + ' ' + done + '/' + total, pop = 1;
-  if (failing) text = CFG.meter.failed;
+  if (failing) text = seg.falha.grito || CFG.meter.failed;
   if (done === total) {
    const at = finale ?? 0, d = tc - at;
    text = CFG.meter.done;

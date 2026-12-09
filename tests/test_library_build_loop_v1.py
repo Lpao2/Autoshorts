@@ -272,3 +272,35 @@ def test_base_falls_back_to_the_largest_target_when_none_is_named_base():
     assert bl._base({"targets": alvos}) == "esteira"
     assert bl._base({"targets": alvos + [{"id": "base", "bounds": box([0, 0, 0], [1, .2, 1])}]}) == "base"
     assert bl._base({"targets": []}) is None
+
+
+def test_chain_carries_the_failure_shout_and_the_everyday_comparison():
+    raw = json.loads(chain_json())
+    raw["ciclos"][1]["grito"] = "congelou!"
+    raw["ciclos"][2]["falha"]["grito"] = "isso é uma frase longa demais para a tela"
+    raw["ciclos"][1]["comparacao"] = "como um prato giratório de restaurante"
+    chain = bl.parse_chain(json.dumps(raw), MICRO, CAPS)
+    assert chain["ciclos"][0]["falha"]["grito"] == "CONGELOU!"
+    assert "grito" not in chain["ciclos"][1]["falha"]
+    sk = bl.skeleton(chain, CONTEXT)
+    assert "Comparação: como um prato giratório" in next(s for s in sk["shots"] if s["id"] == "conserto_1")["papel"]
+    assert sk["buildLoop"][0]["falha"]["grito"] == "CONGELOU!"
+
+
+def test_plan_keeps_a_short_shout_and_drops_a_long_one():
+    p = plan(buildLoop=[
+        {"shot_id": "cena_02", "falha": {"tipo": "vaza", "alvo": "copo", "grito": "pinga!"}},
+        {"shot_id": "cena_03", "entra": {"alvo": "vedacao", "tipo": "encaixa", "nome": "vedação"}},
+    ])
+    bl.sanitize(p, DESCRIPTOR, [])
+    bl.validate(p, DESCRIPTOR)
+    assert p["buildLoop"][0]["falha"]["grito"] == "PINGA!"
+    long = plan()
+    long["buildLoop"][0]["falha"]["grito"] = "a vitamina decora a bancada inteira"
+    bl.validate(long, DESCRIPTOR)
+    assert "grito" not in long["buildLoop"][0]["falha"]
+
+
+def test_meter_shows_the_shout_instead_of_the_generic_failure():
+    runtime = (bl.ASSETS / "library-build-loop-v1.js").read_text()
+    assert "text = seg.falha.grito || CFG.meter.failed" in runtime

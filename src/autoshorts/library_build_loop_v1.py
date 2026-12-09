@@ -64,21 +64,26 @@ WRITING = (
     "fato mais surpreendente do tema (quanto aumenta, quanto gira, quanto esquenta) e uma consequência "
     "absurda e concreta do problema. Depois, de 5 a 6 ciclos (4 só se faltarem peças), cada um em duas cenas seguidas: "
     "(1) \"Mas…\": falta uma peça e algo dá errado na tela; (2) \"Então você coloca…\": a peça "
-    "entra, a fala diz o que ela faz no funcionamento da máquina (se ajudar, com um número real do manual, "
-    "arredondado) e termina em "
-    "\"Esse é o <nome>\" ou \"Essa é a <nome>\". Cada cena tem de 25 a 45 palavras: o tamanho do vídeo vem "
+    "entra, a fala diz o que ela faz no funcionamento da máquina, com uma comparação curta do dia a dia "
+    "(como a aba de um boné, como uma garrafa térmica) e, se ajudar, um número real do manual, arredondado, e "
+    "termina em "
+    "\"Esse é o <nome>\" ou \"Essa é a <nome>\". Cada problema nasce do conserto anterior ou de uma situação nova de uso (chuva, inverno, carga "
+    "maior, mais gente), não só da ordem de montagem. Cada cena tem de 25 a 45 palavras: o tamanho do vídeo vem "
     "de mais ciclos, nunca de repetir a mesma ideia com outras palavras; nada de frases de enchimento como "
     "\"você espera e nada muda\", \"parece flutuar\" ou palavras soltas como \"mesmo\" e \"ali\" no fim. Invente uma consequência "
-    "engraçada própria do tema que volte a cada falha. Escreva como quem conta uma história, com "
+    "engraçada própria do tema que volte a cada falha e aconteça com quem usa a máquina (uma pessoa, um "
+    "bicho, a comida), de um jeito que se sente: molha, esfria, queima, suja, faz barulho. Escreva como quem "
+    "conta uma história, com "
     "frases que correm e ligam causa e consequência (\"o motor gira, mas a fruta continua lá, "
     "olhando pra você\"), nunca frases telegráficas de três palavras em sequência. Câmera: na cena "
     "de falha, mostre a peça que falha; na cena de conserto, mostre a peça que entra, ou um conjunto "
     "admitido que a contenha; nunca use como câmera uma peça que ainda não entrou, fora da própria "
     "cena de falha dela. Declare os ciclos em buildLoop: na cena de "
-    "falha, {\"shot_id\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?}}; tipo é um de "
+    "falha, {\"shot_id\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?, \"grito\"?}}; tipo é um de "
     + ", ".join(FAILURES) + "; alvo é a peça visível que sofre a falha e precisa aparecer na câmera "
     "da cena; origem é a peça ausente de onde o líquido escapa (vaza, espirra); nativa é uma das "
-    "falhas_nativas do modelo quando ela descreve exatamente o problema. Na cena de conserto, "
+    "falhas_nativas do modelo quando ela descreve exatamente o problema; grito é a exclamação de uma ou duas "
+    "palavras que aparece na tela durante a falha (PINGA!, CONGELOU!, ROUBA O CALOR). Na cena de conserto, "
     "{\"shot_id\", \"entra\": {\"alvo\", \"tipo\", \"nome\"}}; alvo é a peça que entra, tipo é um de "
     + ", ".join(ENTRANCES) + " e nome é como a fala chama a peça. A peça que entra não pode ser "
     "alvo de câmera nem aparecer na fala como já presente antes do conserto. Se roteiro_base existir, "
@@ -99,6 +104,8 @@ REVIEW = (
     " VOCÊ MONTA: confira se cada conserto resolve exatamente a falha da cena anterior, se nenhuma frase "
     "se repete igual, se a piada é concreta e varia, e se cada falha acontece numa peça que a câmera da cena mostra, se o "
     "conserto vem na cena seguinte e termina com o nome da peça, e se buildLoop aponta as cenas certas. "
+    "Confira também se a falha acontece com quem usa a máquina de um jeito que se sente, se cada problema nasce "
+    "do conserto anterior ou de uma situação nova, e se cada conserto traz uma comparação curta do dia a dia. "
     "Tire qualquer pedido de like, inscrição, para seguir o canal ou para comentar que apareça antes "
     "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto diz o que a peça "
     "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho abre com o "
@@ -127,13 +134,18 @@ EXAMPLE = (
 CHAIN_SYSTEM = (
     "Você planeja um vídeo no formato VOCÊ MONTA: o espectador constrói a máquina e erra. Responda só JSON: "
     "{\"gancho\": \"frase de abertura em segunda pessoa com o número ou fato mais surpreendente do tema\", "
-    "\"piada\": \"consequência concreta e engraçada do tema que volta a cada falha, com variações\", "
+    "\"piada\": \"consequência concreta e engraçada que a falha causa em quem usa a máquina (uma pessoa, um "
+    "bicho, a comida, o carro), de um jeito que se sente (molha, esfria, queima, suja, faz barulho), e que volta "
+    "a cada falha com variações\", "
     "\"ciclos\": [{\"problema\": \"o que dá errado sem a peça, numa frase concreta\", \"peca\": \"id da peça que "
     "resolve\", \"nome\": \"como a fala chama a peça\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?}, "
-    "\"conserto\": \"como a peça resolve exatamente esse problema\", \"fato\": \"um número, medida ou "
+    "\"grito\": \"exclamação de uma ou duas palavras que aparece na tela durante a falha (PINGA!, CONGELOU!)\", "
+    "\"conserto\": \"como a peça resolve exatamente esse problema\", \"comparacao\": \"comparação curta com algo "
+    "do dia a dia que explica o conserto (como a aba de um boné)\", \"fato\": \"um número, medida ou "
     "detalhe concreto dessa peça, do manual\"}], \"fecho\": \"frase é por isso que… que "
     "responde à pergunta do tema\"}. De 5 a 6 ciclos (4 só se faltarem peças), cada um resolvendo um problema físico real que o espectador "
-    "entende, todos ligados à pergunta do tema; o primeiro ciclo é o problema mais básico. Cada peca é um id de "
+    "entende, todos ligados à pergunta do tema; o primeiro ciclo é o problema mais básico e cada problema seguinte nasce do conserto anterior ou de uma "
+    "situação nova de uso (chuva, inverno, carga maior, mais gente), não só da ordem de montagem. Cada peca é um id de "
     "targets, usado uma vez só. falha.tipo é um de tipos_de_falha; falha.alvo é uma peça que já está montada e "
     "visível naquele momento (nunca a peça ausente nem uma que só entra depois); origem é a peça ausente de onde o "
     "líquido ou a sujeira escapa; nativa é uma das falhas_nativas só quando descreve exatamente o problema. Se "
@@ -211,11 +223,15 @@ def parse_chain(content, descriptor, capabilities):
             f.pop("nativa", None)
         if f.get("origem") not in targets:
             f.pop("origem", None)
+        grito = _grito(f.get("grito") or c.get("grito"))
         f = {k: f[k] for k in ("tipo", "alvo", "origem", "nativa") if k in f}
+        if grito:
+            f["grito"] = grito
         used.add(part)
         cycles.append({"problema": str(c.get("problema", ""))[:300], "peca": part,
                        "nome": str(c.get("nome") or part)[:24], "falha": f,
-                       "conserto": str(c.get("conserto", ""))[:300], "fato": str(c.get("fato") or "")[:160]})
+                       "conserto": str(c.get("conserto", ""))[:300], "fato": str(c.get("fato") or "")[:160],
+                       "comparacao": str(c.get("comparacao") or "")[:140]})
     # A failing part must already be installed: not this cycle's part nor a later one.
     later = set()
     for c in reversed(cycles):
@@ -274,6 +290,7 @@ def skeleton(chain, context):
         a, b = f"falha_{n}", f"conserto_{n}"
         shots.append({"id": a, **fail, "papel": "falha: " + c["problema"]})
         fact = f" Fato: {c['fato']}" if c.get("fato") else ""
+        fact += f" Comparação: {c['comparacao']}" if c.get("comparacao") else ""
         shots.append({"id": b, **fix, "papel": f"conserto: {c['conserto']}{fact} Termine com 'Esse é o/Essa é a {c['nome']}'."})
         loop.append({"shot_id": a, "falha": c["falha"]})
         loop.append({"shot_id": b, "entra": {"alvo": c["peca"], "tipo": "encaixa", "nome": c["nome"]}})
@@ -458,6 +475,13 @@ SYNONYMS = {"vazamento": "vaza", "vazar": "vaza", "escorre": "vaza", "espirrar":
             "congelar": "congela", "piscar": "pisca"}
 
 
+def _grito(value):
+    """The failure's on-screen exclamation (PINGA!, CONGELOU!, ROUBA O CALOR): up to three words, or nothing."""
+    words = str(value or "").strip().upper().split()
+    text = " ".join(words)
+    return text if 1 <= len(words) <= 3 and len(text) <= 18 else None
+
+
 def sanitize(plan, descriptor, repairs, out=None):
     """Keep only coherent cycles; a bad cycle never costs the whole episode."""
     if out is not None and (Path(out) / RULES_MARKER).exists():
@@ -476,6 +500,8 @@ def sanitize(plan, descriptor, repairs, out=None):
             repairs.append("drop_build_cycle:shot"); continue
         if isinstance(item.get("falha"), dict) and "entra" not in item:
             f = {k: v for k, v in item["falha"].items() if k in ("tipo", "alvo", "origem", "nativa", "forca")}
+            if _grito(item["falha"].get("grito")):
+                f["grito"] = _grito(item["falha"]["grito"])
             f["tipo"] = SYNONYMS.get(str(f.get("tipo", "")).lower(), str(f.get("tipo", "")).lower())
             if f.get("nativa") not in native:
                 f.pop("nativa", None)
@@ -550,7 +576,9 @@ def validate(plan, descriptor):
                 f.pop("nativa")
             if f.get("forca") is not None and not (isinstance(f["forca"], (int, float)) and 0 < f["forca"] <= 1):
                 raise ValueError("buildLoop forca must be between 0 and 1")
-            if set(f) - {"tipo", "alvo", "origem", "nativa", "forca"}:
+            if f.get("grito") is not None and _grito(f["grito"]) != f["grito"]:
+                f.pop("grito")
+            if set(f) - {"tipo", "alvo", "origem", "nativa", "forca", "grito"}:
                 raise ValueError("buildLoop falha has unknown fields")
         else:
             e = item["entra"]
