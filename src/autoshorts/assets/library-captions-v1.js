@@ -5,7 +5,7 @@
 ;(function () {
  'use strict';
  if (typeof K === 'undefined' || typeof K.mostrarLegenda !== 'function') return;
- const MAX_WORDS = 3, MAX_CHARS = 18;
+ const MAX_WORDS = 3, MAX_CHARS = 14;
  const cache = new WeakMap();
  const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
