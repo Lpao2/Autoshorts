@@ -25,8 +25,9 @@ from autoshorts.ai_openrouter import (
 )
 
 CLIENT_SHA = "d932fb13667738ceb2b4a88f3788ead7427b9a46ed505e673a3e27ade5a43689"
-MODEL = "baidu/ernie-5.5-flash-preview:free"
-FREE_CAPACITY_FALLBACKS = ("inclusionai/ling-3.2-flash:free", "google/gemma-4-31b-it:free")
+MODEL = "nvidia/nemotron-3-ultra-550b-a55b:free"
+FREE_CAPACITY_FALLBACKS = ("nvidia/nemotron-3.5-super-vl:free", "nvidia/nemotron-3.5-lightning:free",
+                           "google/gemma-4-31b-it:free")
 CAMERAS = ("ator", "conjunto", "diferencial", "rodas", "interior", "cta")
 ACTIONS = ("reta", "curva", "corte", "montado")
 GESTURES = ("explicar", "apontar", "curiosidade", "descoberta")
@@ -395,7 +396,7 @@ def generate(
             },
         ]
         fixed = agent_checkpoint(
-            out, "editor", repair_messages, "baidu/ernie-5.5-flash-preview:free"
+            out, "editor", repair_messages, MODEL
         )
         plan, repairs = normalize(fixed["content"])
         validate(plan)
@@ -419,7 +420,7 @@ def generate(
         },
     ]
     reviewed = agent_checkpoint(
-        out, "technical-review", review_messages, "baidu/ernie-5.5-flash-preview:free"
+        out, "technical-review", review_messages, MODEL
     )
     plan, repairs = normalize(reviewed["content"])
     validate(plan)
@@ -606,7 +607,7 @@ def repair_speech_plan(plan, episode, out):
         },
     ]
     response = agent_checkpoint(
-        out, "speech-repair", messages, "baidu/ernie-5.5-flash-preview:free"
+        out, "speech-repair", messages, MODEL
     )
     text = response["content"].strip()
     if text.startswith("```json") and text.endswith("```"):
