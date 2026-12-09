@@ -327,3 +327,20 @@ def test_casing_with_its_own_cycle_does_not_enter_twice():
 def test_planner_asks_for_the_real_problem_each_part_solves():
     assert "PROPÓSITO REAL" in bl.CHAIN_SYSTEM and "não ganha ciclo" in bl.CHAIN_SYSTEM
     assert "nunca invente um problema" in bl.WRITING and "problema inventado" in bl.REVIEW
+
+
+def test_hook_and_ending_carry_what_the_machine_is_for():
+    raw = json.loads(chain_json())
+    raw["maquina"] = "micro-ondas"
+    raw["proposito"] = "esquenta a comida que você leva pro trabalho em dois minutos"
+    raw["gancho"] = "Você já quis saber como a marmita esquenta tão rápido?"
+    sk = bl.skeleton(bl.parse_chain(json.dumps(raw), MICRO, CAPS), CONTEXT)
+    hook = sk["shots"][0]["papel"]
+    assert "(micro-ondas)" in hook and "leva pro trabalho" in hook and hook.endswith("tão rápido?")
+    ending = next(s for s in sk["shots"] if s["id"] == "fecho")["papel"]
+    assert "Volte ao uso do dia a dia: esquenta a comida" in ending
+
+
+def test_writer_hook_presents_the_machine_before_the_first_failure():
+    assert "a máquina apresentada pelo nome" in bl.WRITING and "Nunca comece a montagem" in bl.WRITING
+    assert '"proposito"' in bl.CHAIN_SYSTEM and "para que ela serve antes da primeira falha" in bl.REVIEW

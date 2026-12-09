@@ -60,9 +60,11 @@ LIQUID = re.compile(r"liquido|líquido|agua|água|fluido|oleo|óleo|suco|leite",
 
 WRITING = (
     " FORMATO VOCÊ MONTA (prevalece sobre a estrutura anterior): conte como se o espectador "
-    "estivesse construindo a máquina e errando. Gancho em segunda pessoa que abre com o número ou o "
-    "fato mais surpreendente do tema (quanto aumenta, quanto gira, quanto esquenta) e uma consequência "
-    "absurda e concreta do problema. Depois, de 4 a 6 ciclos (3 se só houver três peças com função real), cada um em duas cenas seguidas: "
+    "estivesse construindo a máquina e errando. Gancho em segunda pessoa com três partes, nesta ordem: "
+    "uma pergunta que liga o tema ao dia a dia de quem assiste (\"Você já quis saber como o leite que você toma "
+    "todo dia é feito?\"); a máquina apresentada pelo nome (\"Uma das etapas passa por esta máquina: a "
+    "desnatadeira.\"); e, numa frase, para que ela serve e por que é usada. Um número surpreendente, se houver, "
+    "vem depois disso. Nunca comece a montagem sem o espectador saber que máquina é e para que serve. Depois, de 4 a 6 ciclos (3 se só houver três peças com função real), cada um em duas cenas seguidas: "
     "(1) \"Mas…\": falta uma peça e algo dá errado na tela; (2) \"Então você coloca…\": a peça "
     "entra, a fala diz o que ela faz no funcionamento da máquina, com uma comparação curta do dia a dia "
     "(como a aba de um boné, como uma garrafa térmica) e, se ajudar, um número real do manual, arredondado, e "
@@ -114,8 +116,9 @@ REVIEW = (
     "carcaça, da caixa ou da tampa. "
     "Tire qualquer pedido de like, inscrição, para seguir o canal ou para comentar que apareça antes "
     "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto diz o que a peça "
-    "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho abre com o "
-    "fato mais surpreendente e se title e cover não usam jargão que confunda."
+    "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho liga o tema "
+    "ao dia a dia, diz o nome da máquina e para que ela serve antes da primeira falha, se o fecho volta a esse uso "
+    "e se title e cover não usam jargão que confunda."
 )
 
 
@@ -124,8 +127,9 @@ SKELETON = "build-chain-skeleton.json"
 
 EXAMPLE = (
     "EXEMPLO DE QUALIDADE (liquidificador; não copie peças, frases nem piada, só o nível): "
-    "gancho: \"Se você tentar fazer vitamina só chacoalhando a fruta dentro de um copo, você não faz vitamina. "
-    "Você faz um copo cheio de fruta inteira e um braço muito cansado.\" | falha: \"Então você coloca um motor "
+    "gancho: \"Você já quis saber como a vitamina do seu café da manhã fica lisinha? Ela passa por esta "
+    "máquina: o liquidificador, que transforma fruta inteira em bebida em poucos segundos. Sem ele, você faz um "
+    "copo cheio de fruta inteira e um braço muito cansado.\" | falha: \"Então você coloca um motor "
     "embaixo do copo e liga. O motor gira, gira, gira, mas a fruta continua lá no fundo, inteirinha, olhando pra "
     "você.\" | conserto: \"Então você prende lâminas afiadas no fundo do copo, ligadas ao eixo do motor. Agora cada "
     "volta do motor vira um corte. Essas são as lâminas.\" | falha: \"Mas o eixo precisa atravessar o fundo do copo "
@@ -139,7 +143,11 @@ EXAMPLE = (
 
 CHAIN_SYSTEM = (
     "Você planeja um vídeo no formato VOCÊ MONTA: o espectador constrói a máquina e erra. Responda só JSON: "
-    "{\"gancho\": \"frase de abertura em segunda pessoa com o número ou fato mais surpreendente do tema\", "
+    "{\"maquina\": \"nome comum da máquina, como o público a chama\", \"proposito\": \"numa frase, para que "
+    "ela serve, por que é usada e onde aparece na vida de quem assiste (o leite que você toma passa por ela)\", "
+    "\"gancho\": \"abertura em segunda pessoa: uma pergunta que liga o tema ao dia a dia, a máquina apresentada "
+    "pelo nome e para que ela serve (Você já quis saber como o leite que você toma todo dia é feito? Uma das "
+    "etapas passa por esta máquina: a desnatadeira, que separa o creme do leite.)\", "
     "\"piada\": \"consequência concreta e engraçada que a falha causa em quem usa a máquina (uma pessoa, um "
     "bicho, a comida, o carro), de um jeito que se sente (molha, esfria, queima, suja, faz barulho), e que volta "
     "a cada falha com variações\", "
@@ -148,7 +156,8 @@ CHAIN_SYSTEM = (
     "\"grito\": \"exclamação de uma ou duas palavras que aparece na tela durante a falha (PINGA!, CONGELOU!)\", "
     "\"conserto\": \"para que a peça serve no funcionamento real e como resolve exatamente esse problema\", \"comparacao\": \"comparação curta com algo "
     "do dia a dia que explica o conserto (como a aba de um boné)\", \"fato\": \"um número, medida ou "
-    "detalhe concreto dessa peça, do manual\"}], \"fecho\": \"frase é por isso que… que "
+    "detalhe concreto dessa peça, do manual\"}], \"fecho\": \"frase é por isso que… que volta ao uso do "
+    "dia a dia e "
     "responde à pergunta do tema\"}. De 4 a 6 ciclos (3 se só houver três peças com função real), cada um resolvendo um problema físico real que o espectador "
     "entende, todos ligados à pergunta do tema; o primeiro ciclo é o problema mais básico e cada problema seguinte nasce do conserto anterior ou de uma "
     "situação nova de uso (chuva, inverno, carga maior, mais gente), não só da ordem de montagem. Cada peca é um id de "
@@ -260,8 +269,10 @@ def parse_chain(content, descriptor, capabilities):
             c["nome"] = spoken(c["peca"])[:24]
         for key in ("problema", "conserto", "fato"):
             c[key] = speak_ids(c[key], ids, names)
-    plain = {k: speak_ids(str(chain.get(k) or ""), ids, names) for k in ("gancho", "piada", "fecho")}
-    return {"gancho": plain["gancho"][:200], "piada": plain["piada"][:200], "ciclos": cycles[:6],
+    plain = {k: speak_ids(str(chain.get(k) or ""), ids, names)
+             for k in ("gancho", "piada", "fecho", "maquina", "proposito")}
+    return {"gancho": plain["gancho"][:300], "piada": plain["piada"][:200], "ciclos": cycles[:6],
+            "maquina": plain["maquina"][:60], "proposito": plain["proposito"][:240],
             "fecho": plain["fecho"][:300], "admitted": {k: sorted(v) for k, v in admitted.items()}}
 
 
@@ -296,7 +307,11 @@ def skeleton(chain, context):
     fallback = {"camera": "conjunto", "target": main}
     host = shells[0] if shells else main
     hook = chain.get("gancho")
-    shots = [{"id": "gancho", "camera": "ator", "target": host, "papel": "gancho" + (": " + hook if hook else "")}]
+    purpose = chain.get("proposito")
+    intro = ("gancho: ligue ao dia a dia, apresente a máquina pelo nome"
+             + (f" ({chain['maquina']})" if chain.get("maquina") else "")
+             + " e diga para que ela serve" + (f" ({purpose})" if purpose else "") + ", antes de qualquer falha")
+    shots = [{"id": "gancho", "camera": "ator", "target": host, "papel": intro + (": " + hook if hook else "")}]
     if len(chain["ciclos"]) == 3:
         shots.append({"id": "cena_resposta", **fallback, "papel": "resposta curta à pergunta"})
     loop = []
@@ -316,6 +331,8 @@ def skeleton(chain, context):
         loop.append({"shot_id": a, "falha": falha})
         loop.append({"shot_id": b, "entra": {"alvo": c["peca"], "tipo": "encaixa", "nome": c["nome"]}})
     ending = "tudo funcionando junto; " + chain["fecho"]
+    if purpose:
+        ending += f" Volte ao uso do dia a dia: {purpose}"
     if lid:
         name = spoken(lid)[:24]
         loop.append({"shot_id": "fecho", "entra": {"alvo": lid, "tipo": "encaixa", "nome": name}})
