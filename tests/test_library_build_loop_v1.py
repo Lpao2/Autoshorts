@@ -344,3 +344,28 @@ def test_hook_and_ending_carry_what_the_machine_is_for():
 def test_writer_hook_presents_the_machine_before_the_first_failure():
     assert "a máquina apresentada pelo nome" in bl.WRITING and "Nunca comece a montagem" in bl.WRITING
     assert '"proposito"' in bl.CHAIN_SYSTEM and "para que ela serve antes da primeira falha" in bl.REVIEW
+
+
+def test_chain_carries_the_question_the_old_way_and_one_victim():
+    raw = json.loads(chain_json())
+    raw["pergunta"] = "Por que a marmita esquenta por dentro?"
+    raw["jeito_antigo"] = "esquentar no fogão leva quinze minutos e queima o fundo"
+    raw["vitima"] = "a sua marmita"
+    sk = bl.skeleton(bl.parse_chain(json.dumps(raw), MICRO, CAPS), CONTEXT)
+    assert sk["titulo"] == "Por que a marmita esquenta por dentro?" and sk["vitima"] == "a sua marmita"
+    assert "jeito antigo (esquentar no fogão" in sk["shots"][0]["papel"]
+    fails = [s["papel"] for s in sk["shots"] if s["id"].startswith("falha_")]
+    assert fails and all("Consequência em a sua marmita" in p for p in fails)
+
+
+def test_skeleton_without_the_new_fields_stays_as_before():
+    sk = bl.skeleton(bl.parse_chain(chain_json(), MICRO, CAPS), CONTEXT)
+    assert "titulo" not in sk and "vitima" not in sk
+    assert not any("Consequência em" in s["papel"] for s in sk["shots"])
+
+
+def test_rules_ask_for_the_old_way_a_real_first_problem_and_the_hook_question_as_title():
+    assert '"jeito_antigo"' in bl.CHAIN_SYSTEM and "só a ausência da peça" in bl.CHAIN_SYSTEM
+    assert "o primeiro ciclo é o problema do jeito antigo" in bl.CHAIN_SYSTEM
+    assert "roteiro_base.titulo" in bl.WRITING and "do jeito antigo" in bl.WRITING
+    assert "mesma vítima" in bl.REVIEW and "title é a pergunta do dia a dia" in bl.REVIEW

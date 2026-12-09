@@ -63,8 +63,8 @@ WRITING = (
     "estivesse construindo a máquina e errando. Gancho em segunda pessoa com três partes, nesta ordem: "
     "uma pergunta que liga o tema ao dia a dia de quem assiste (\"Você já quis saber como o leite que você toma "
     "todo dia é feito?\"); a máquina apresentada pelo nome (\"Uma das etapas passa por esta máquina: a "
-    "desnatadeira.\"); e, numa frase, para que ela serve e por que é usada. Um número surpreendente, se houver, "
-    "vem depois disso. Nunca comece a montagem sem o espectador saber que máquina é e para que serve. Depois, de 4 a 6 ciclos (3 se só houver três peças com função real), cada um em duas cenas seguidas: "
+    "desnatadeira.\"); e, numa frase, para que ela serve e por que não se faz do jeito antigo (à mão, "
+    "esperando horas). Um número surpreendente, se houver (segundos em vez de horas), vem depois disso. Nunca comece a montagem sem o espectador saber que máquina é e para que serve. Depois, de 4 a 6 ciclos (3 se só houver três peças com função real), cada um em duas cenas seguidas: "
     "(1) \"Mas…\": falta uma peça e algo dá errado na tela; (2) \"Então você coloca…\": a peça "
     "entra, a fala diz o que ela faz no funcionamento da máquina, com uma comparação curta do dia a dia "
     "(como a aba de um boné, como uma garrafa térmica) e, se ajudar, um número real do manual, arredondado, e "
@@ -102,6 +102,9 @@ WRITING = (
     "Nunca peça like, inscrição, para seguir o canal ou para comentar antes das duas últimas cenas. "
     "Na fala, chame cada peça pelo nome em português, nunca pelo id técnico (compressor0, mancalEntrada). "
     "A cena final liga de volta ao gancho numa frase curta e convida a seguir, sem frases genéricas. "
+    "Se roteiro_base.titulo existir, ele é o title: a mesma pergunta do dia a dia que abre o gancho, sem "
+    "precisar do nome da máquina; a cover resume essa pergunta. A piada acontece sempre com a mesma vítima "
+    "(roteiro_base.vitima), cada vez pior, e faz sentido com o que a máquina entrega. "
     "title e cover falam do efeito que o público reconhece ou de um número surpreendente, sem jargão que "
     "confunda (o revolver do microscópio parece arma; prefira \"Como o microscópio aumenta 400 vezes?\")."
 )
@@ -114,6 +117,8 @@ REVIEW = (
     "Confira se cada falha é o problema real que a peça resolve na máquina de verdade e se o conserto diz para "
     "que ela serve; reescreva qualquer problema inventado só para a peça entrar e qualquer drama em torno da "
     "carcaça, da caixa ou da tampa. "
+    "Confira se nenhum problema é só a ausência da peça (sem motor, nada gira), se a piada acontece sempre com "
+    "a mesma vítima e faz sentido com o que a máquina entrega, e se o title é a pergunta do dia a dia do gancho. "
     "Tire qualquer pedido de like, inscrição, para seguir o canal ou para comentar que apareça antes "
     "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto diz o que a peça "
     "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho liga o tema "
@@ -148,9 +153,15 @@ CHAIN_SYSTEM = (
     "\"gancho\": \"abertura em segunda pessoa: uma pergunta que liga o tema ao dia a dia, a máquina apresentada "
     "pelo nome e para que ela serve (Você já quis saber como o leite que você toma todo dia é feito? Uma das "
     "etapas passa por esta máquina: a desnatadeira, que separa o creme do leite.)\", "
-    "\"piada\": \"consequência concreta e engraçada que a falha causa em quem usa a máquina (uma pessoa, um "
-    "bicho, a comida, o carro), de um jeito que se sente (molha, esfria, queima, suja, faz barulho), e que volta "
-    "a cada falha com variações\", "
+    "\"pergunta\": \"a pergunta do dia a dia que abre o gancho, curta, que vira o título do vídeo, sem precisar "
+    "do nome da máquina (Pra onde vai a gordura do leite desnatado?)\", "
+    "\"jeito_antigo\": \"como se fazia isso sem a máquina, à mão ou esperando (deixar o leite descansar horas e "
+    "tirar a nata com a colher), e o que a máquina ganha, com um número real se houver (segundos em vez de "
+    "horas)\", \"vitima\": \"quem ou o que sofre todas as falhas, sempre o mesmo (o seu café, o gato da "
+    "cozinha, a sua camisa)\", "
+    "\"piada\": \"consequência concreta e engraçada que a falha causa na vitima, de um jeito que se sente "
+    "(molha, esfria, queima, suja, faz barulho), que volta a cada falha cada vez pior e faz sentido com o que a "
+    "máquina entrega (se ela tira a gordura, a falha deixa gordura onde não devia)\", "
     "\"ciclos\": [{\"problema\": \"o que dá errado sem a peça, numa frase concreta\", \"peca\": \"id da peça que "
     "resolve\", \"nome\": \"como a fala chama a peça\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?}, "
     "\"grito\": \"exclamação de uma ou duas palavras que aparece na tela durante a falha (PINGA!, CONGELOU!)\", "
@@ -159,7 +170,8 @@ CHAIN_SYSTEM = (
     "detalhe concreto dessa peça, do manual\"}], \"fecho\": \"frase é por isso que… que volta ao uso do "
     "dia a dia e "
     "responde à pergunta do tema\"}. De 4 a 6 ciclos (3 se só houver três peças com função real), cada um resolvendo um problema físico real que o espectador "
-    "entende, todos ligados à pergunta do tema; o primeiro ciclo é o problema mais básico e cada problema seguinte nasce do conserto anterior ou de uma "
+    "entende, todos ligados à pergunta do tema; o primeiro ciclo é o problema do jeito antigo, que a máquina existe para resolver (esperar horas, fazer à "
+    "mão, não dar conta da quantidade), e cada problema seguinte nasce do conserto anterior ou de uma "
     "situação nova de uso (chuva, inverno, carga maior, mais gente), não só da ordem de montagem. Cada peca é um id de "
     "targets, usado uma vez só. falha.tipo é um de tipos_de_falha; falha.alvo é uma peça que já está montada e "
     "visível naquele momento (nunca a peça ausente nem uma que só entra depois); origem é a peça ausente de onde o "
@@ -168,7 +180,8 @@ CHAIN_SYSTEM = (
     "fato aconteceria sem ela numa máquina real (o motivo pelo qual ela foi inventada), e o conserto diz para que "
     "ela serve. Teste cada ciclo: se você tirasse essa peça da máquina real, esse problema aconteceria? Se não, ou "
     "se o problema foi inventado só para a peça entrar (fica feio, cai do nada, some), não faça ciclo dessa peça. "
-    "Prefira 4 ciclos verdadeiros a 6 com um inventado. Carcaça, caixa, tampa ou gabinete externo não ganha ciclo "
+    "Nenhum problema é só a ausência da peça (sem motor, nada gira; sem canal, nada sai): diga o que dá "
+    "errado para quem usa. Prefira 4 ciclos verdadeiros a 6 com um inventado. Carcaça, caixa, tampa ou gabinete externo não ganha ciclo "
     "de falha: o motor a encaixa no fecho, fechando a máquina pronta. Só faça ciclo dela quando tiver uma função "
     "própria no mecanismo (segurar pressão, vedar, isolar calor). Não use metáforas abstratas (vazio, destino, "
     "alma); fale de comida, choque, sujeira, barulho, calor, coisas que se veem. "
@@ -270,9 +283,11 @@ def parse_chain(content, descriptor, capabilities):
         for key in ("problema", "conserto", "fato"):
             c[key] = speak_ids(c[key], ids, names)
     plain = {k: speak_ids(str(chain.get(k) or ""), ids, names)
-             for k in ("gancho", "piada", "fecho", "maquina", "proposito")}
+             for k in ("gancho", "piada", "fecho", "maquina", "proposito", "pergunta", "jeito_antigo", "vitima")}
     return {"gancho": plain["gancho"][:300], "piada": plain["piada"][:200], "ciclos": cycles[:6],
             "maquina": plain["maquina"][:60], "proposito": plain["proposito"][:240],
+            "pergunta": plain["pergunta"][:90], "jeito_antigo": plain["jeito_antigo"][:240],
+            "vitima": plain["vitima"][:80],
             "fecho": plain["fecho"][:300], "admitted": {k: sorted(v) for k, v in admitted.items()}}
 
 
@@ -310,7 +325,10 @@ def skeleton(chain, context):
     purpose = chain.get("proposito")
     intro = ("gancho: ligue ao dia a dia, apresente a máquina pelo nome"
              + (f" ({chain['maquina']})" if chain.get("maquina") else "")
-             + " e diga para que ela serve" + (f" ({purpose})" if purpose else "") + ", antes de qualquer falha")
+             + " e diga para que ela serve" + (f" ({purpose})" if purpose else "")
+             + (f" e por que não se faz do jeito antigo ({chain['jeito_antigo']})" if chain.get("jeito_antigo") else "")
+             + ", antes de qualquer falha")
+    victim = chain.get("vitima")
     shots = [{"id": "gancho", "camera": "ator", "target": host, "papel": intro + (": " + hook if hook else "")}]
     if len(chain["ciclos"]) == 3:
         shots.append({"id": "cena_resposta", **fallback, "papel": "resposta curta à pergunta"})
@@ -324,7 +342,8 @@ def skeleton(chain, context):
         fail = _camera_for(falha["alvo"], admitted, sizes, largest, fallback)
         fix = _camera_for(c["peca"], admitted, sizes, largest, fallback)
         a, b = f"falha_{n}", f"conserto_{n}"
-        shots.append({"id": a, **fail, "papel": "falha: " + c["problema"]})
+        hurt = f" Consequência em {victim}, mais forte que a anterior." if victim else ""
+        shots.append({"id": a, **fail, "papel": "falha: " + c["problema"] + hurt})
         fact = f" Fato: {c['fato']}" if c.get("fato") else ""
         fact += f" Comparação: {c['comparacao']}" if c.get("comparacao") else ""
         shots.append({"id": b, **fix, "papel": f"conserto: {c['conserto']}{fact} Termine com 'Esse é o/Essa é a {c['nome']}'."})
@@ -340,7 +359,12 @@ def skeleton(chain, context):
                   "segurar, dar acabamento), sem inventar um problema para ela; depois, " + ending)
     shots.append({"id": "fecho", **close, "papel": ending})
     shots.append({"id": "cta", "camera": "cta", "target": host, "papel": "pergunta para os comentários e convite a seguir"})
-    return {"shots": shots, "buildLoop": loop, "piada": chain["piada"]}
+    base = {"shots": shots, "buildLoop": loop, "piada": chain["piada"]}
+    if chain.get("pergunta"):
+        base["titulo"] = chain["pergunta"]
+    if victim:
+        base["vitima"] = victim
+    return base
 
 
 def save_skeleton(out, value):
