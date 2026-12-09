@@ -107,6 +107,9 @@ WRITING = (
     "Se roteiro_base.titulo existir, ele é o title: a mesma pergunta do dia a dia que abre o gancho, sem "
     "precisar do nome da máquina; a cover resume essa pergunta. A piada acontece sempre com a mesma vítima "
     "(roteiro_base.vitima), cada vez pior, e faz sentido com o que a máquina entrega. "
+    "O vídeo existe para ensinar uma coisa curiosa (roteiro_base.angulo): o gancho promete essa revelação "
+    "sem entregá-la, cada ciclo monta o que é preciso para entendê-la, a cena virada traz uma descoberta nova "
+    "e o fecho entrega a revelação com clareza. Números só do manual; sem número no manual, use uma comparação. "
     "title e cover falam do efeito que o público reconhece ou de um número surpreendente, sem jargão que "
     "confunda (o revolver do microscópio parece arma; prefira \"Como o microscópio aumenta 400 vezes?\")."
 )
@@ -125,7 +128,11 @@ REVIEW = (
     "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto diz o que a peça "
     "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho liga o tema "
     "ao dia a dia, diz o nome da máquina e para que ela serve antes da primeira falha, se o fecho volta a esse uso "
-    "e se title e cover não usam jargão que confunda."
+    "e se title e cover não usam jargão que confunda. "
+    "Por fim, leia como um espectador exigente que rola o feed e dê nota de 0 a 10 a: o gancho prende nos "
+    "dois primeiros segundos; o espectador aprende algo curioso que não sabia; o fecho entrega a revelação "
+    "prometida no gancho; dá vontade de mandar o vídeo para alguém. Se alguma nota ficar abaixo de 8, "
+    "reescreva as cenas responsáveis antes de responder, sem mudar ids, câmeras nem buildLoop."
 )
 
 
@@ -161,6 +168,11 @@ CHAIN_SYSTEM = (
     "tirar a nata com a colher), e o que a máquina ganha, com um número real se houver (segundos em vez de "
     "horas)\", \"vitima\": \"quem ou o que sofre todas as falhas, sempre o mesmo (o seu café, o gato da "
     "cozinha, a sua camisa)\", "
+    "\"angulos\": [de 3 a 5 fatos curiosos e verdadeiros sobre essa máquina, cada um {\"fato\": \"o que "
+    "surpreende e muda como a pessoa enxerga algo do dia a dia\", \"fonte\": \"manual ou física conhecida\"}], "
+    "\"angulo\": \"o fato escolhido entre os angulos pelo teste: alguém mandaria este vídeo para um amigo por "
+    "causa dele? É a revelação que o final entrega\", \"virada\": \"descoberta perto do fim, ligada ao angulo, "
+    "que muda como a pessoa vê a máquina (um erro comum, uma consequência do dia a dia, um detalhe escondido)\", "
     "\"piada\": \"consequência concreta e engraçada que a falha causa na vitima, de um jeito que se sente "
     "(molha, esfria, queima, suja, faz barulho), que volta a cada falha cada vez pior e faz sentido com o que a "
     "máquina entrega (se ela tira a gordura, a falha deixa gordura onde não devia)\", "
@@ -187,6 +199,9 @@ CHAIN_SYSTEM = (
     "de falha: o motor a encaixa no fecho, fechando a máquina pronta. Só faça ciclo dela quando tiver uma função "
     "própria no mecanismo (segurar pressão, vedar, isolar calor). Não use metáforas abstratas (vazio, destino, "
     "alma); fale de comida, choque, sujeira, barulho, calor, coisas que se veem. "
+    "O VÍDEO ENSINA O ANGULO: não é uma lista de peças. Os ciclos montam o que o espectador precisa para "
+    "entender a revelação, e cada conserto acrescenta uma peça desse raciocínio. Números só do manual; nunca "
+    "invente um número. "
 )
 
 
@@ -285,11 +300,12 @@ def parse_chain(content, descriptor, capabilities):
         for key in ("problema", "conserto", "fato"):
             c[key] = speak_ids(c[key], ids, names)
     plain = {k: speak_ids(str(chain.get(k) or ""), ids, names)
-             for k in ("gancho", "piada", "fecho", "maquina", "proposito", "pergunta", "jeito_antigo", "vitima")}
+             for k in ("gancho", "piada", "fecho", "maquina", "proposito", "pergunta", "jeito_antigo", "vitima",
+                       "angulo", "virada")}
     return {"gancho": plain["gancho"][:300], "piada": plain["piada"][:200], "ciclos": cycles[:6],
             "maquina": plain["maquina"][:60], "proposito": plain["proposito"][:240],
             "pergunta": plain["pergunta"][:90], "jeito_antigo": plain["jeito_antigo"][:240],
-            "vitima": plain["vitima"][:80],
+            "vitima": plain["vitima"][:80], "angulo": plain["angulo"][:240], "virada": plain["virada"][:240],
             "fecho": plain["fecho"][:300], "admitted": {k: sorted(v) for k, v in admitted.items()}}
 
 
@@ -330,6 +346,8 @@ def skeleton(chain, context):
              + " e diga para que ela serve" + (f" ({purpose})" if purpose else "")
              + (f" e por que não se faz do jeito antigo ({chain['jeito_antigo']})" if chain.get("jeito_antigo") else "")
              + ", antes de qualquer falha")
+    if chain.get("angulo"):
+        intro += f"; prometa a revelação do final sem entregá-la ({chain['angulo']})"
     victim = chain.get("vitima")
     shots = [{"id": "gancho", "camera": "ator", "target": host, "papel": intro + (": " + hook if hook else "")}]
     if len(chain["ciclos"]) == 3:
@@ -351,7 +369,12 @@ def skeleton(chain, context):
         shots.append({"id": b, **fix, "papel": f"conserto: {c['conserto']}{fact} Termine com 'Esse é o/Essa é a {c['nome']}'."})
         loop.append({"shot_id": a, "falha": falha})
         loop.append({"shot_id": b, "entra": {"alvo": c["peca"], "tipo": "encaixa", "nome": c["nome"]}})
+    if chain.get("virada"):
+        shots.append({"id": "virada", **fallback, "papel": "virada: abra com uma pergunta nova que o espectador "
+                      "ainda não fez e responda nesta cena: " + chain["virada"]})
     ending = "tudo funcionando junto; " + chain["fecho"]
+    if chain.get("angulo"):
+        ending = f"entregue com clareza a revelação prometida no gancho ({chain['angulo']}); " + ending
     if purpose:
         ending += f" Volte ao uso do dia a dia: {purpose}"
     if lid:
@@ -713,7 +736,7 @@ def apply(scene, plan, descriptor):
     scene = scene.replace(ADAPTER, CLOCK)
     runtime = (ASSETS / "library-build-loop-v1.js").read_text().replace(
         "__LIBRARY_BUILD_LOOP__", json.dumps(config, ensure_ascii=True, separators=(",", ":")))
-    return scene + "\n;\n" + runtime
+    return scene + "\n;\n" + runtime + "\n;\n" + (ASSETS / "library-captions-v1.js").read_text()
 
 
 def game_events(script, plan):

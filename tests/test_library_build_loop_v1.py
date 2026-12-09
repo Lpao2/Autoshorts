@@ -375,3 +375,38 @@ def test_call_to_follow_names_the_channel_with_the_word_canal():
     assert "Siga o canal Prato Limpo" in bl.WRITING
     sk = bl.skeleton(bl.parse_chain(chain_json(), MICRO, CAPS), CONTEXT)
     assert "Siga o canal" in sk["shots"][-1]["papel"]
+
+
+def test_chain_angle_is_promised_in_the_hook_turned_and_delivered_in_the_ending():
+    raw = json.loads(chain_json())
+    raw["gancho"] = "Você já quis saber como a marmita esquenta?"
+    raw["angulo"] = "o micro-ondas não esquenta o prato, só a água da comida"
+    raw["virada"] = "por isso o prato vazio sai frio e a borda da lasanha queima"
+    sk = bl.skeleton(bl.parse_chain(json.dumps(raw), MICRO, CAPS), CONTEXT)
+    ids = [s["id"] for s in sk["shots"]]
+    assert ids.index("virada") == ids.index("fecho") - 1
+    hook = sk["shots"][0]["papel"]
+    assert "prometa a revelação do final sem entregá-la (o micro-ondas não esquenta o prato" in hook
+    assert hook.endswith("esquenta?")
+    ending = next(s for s in sk["shots"] if s["id"] == "fecho")["papel"]
+    assert ending.startswith("entregue com clareza a revelação prometida no gancho (o micro-ondas")
+    assert "borda da lasanha" in next(s for s in sk["shots"] if s["id"] == "virada")["papel"]
+
+
+def test_chain_without_an_angle_keeps_the_old_shape():
+    sk = bl.skeleton(bl.parse_chain(chain_json(), MICRO, CAPS), CONTEXT)
+    assert "virada" not in [s["id"] for s in sk["shots"]]
+
+
+def test_planner_and_reviewer_aim_at_a_curious_reveal():
+    assert '"angulos"' in bl.CHAIN_SYSTEM and "mandaria este vídeo para um amigo" in bl.CHAIN_SYSTEM
+    assert "O VÍDEO ENSINA O ANGULO" in bl.CHAIN_SYSTEM and "nunca invente um número" in bl.CHAIN_SYSTEM
+    assert "roteiro_base.angulo" in bl.WRITING
+    assert "abaixo de 8" in bl.REVIEW and "mandar o vídeo para alguém" in bl.REVIEW
+
+
+def test_scene_shows_captions_in_word_groups():
+    plan_value = {"shots": [{"id": "gancho", "camera": "ator", "target": "carcaca"}], bl.FIELD: []}
+    scene = bl.apply("cena", plan_value, DESCRIPTOR)
+    assert scene.rstrip().endswith("})();") and "K.mostrarLegenda = function" in scene
+    assert "MAX_WORDS = 3" in scene
