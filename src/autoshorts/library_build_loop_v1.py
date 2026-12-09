@@ -62,7 +62,7 @@ WRITING = (
     " FORMATO VOCÊ MONTA (prevalece sobre a estrutura anterior): conte como se o espectador "
     "estivesse construindo a máquina e errando. Gancho em segunda pessoa que abre com o número ou o "
     "fato mais surpreendente do tema (quanto aumenta, quanto gira, quanto esquenta) e uma consequência "
-    "absurda e concreta do problema. Depois, de 5 a 6 ciclos (4 só se faltarem peças), cada um em duas cenas seguidas: "
+    "absurda e concreta do problema. Depois, de 4 a 6 ciclos (3 se só houver três peças com função real), cada um em duas cenas seguidas: "
     "(1) \"Mas…\": falta uma peça e algo dá errado na tela; (2) \"Então você coloca…\": a peça "
     "entra, a fala diz o que ela faz no funcionamento da máquina, com uma comparação curta do dia a dia "
     "(como a aba de um boné, como uma garrafa térmica) e, se ajudar, um número real do manual, arredondado, e "
@@ -91,6 +91,9 @@ WRITING = (
     "dela e copie roteiro_base.buildLoop para buildLoop. A piada volta a cada falha, sempre concreta e "
     "com outras palavras; nunca repita uma frase inteira. Sem metáforas abstratas como vazio, destino ou alma. Feche com tudo "
     "funcionando junto, um \"é por isso que…\" ligado ao dia a dia e uma pergunta para os comentários. "
+    "Cada falha é o problema real que aquela peça resolve na máquina de verdade, e o conserto diz para que ela "
+    "serve; nunca invente um problema só para a peça entrar. Se a carcaça, a caixa ou a tampa entrar no fecho, "
+    "diga numa frase para que ela serve (proteger as peças, segurar, dar acabamento), sem transformá-la em problema. "
     "Essa cena final explica em palavras simples o mecanismo que responde ao título (o que muda de uma peça "
     "para a outra e por quê), não só que as peças funcionam juntas. Nunca escreva \"o manual diz\", "
     "\"o manual usa\" ou \"o manual lista\": diga o fato como fato, ou deixe de fora. "
@@ -106,6 +109,9 @@ REVIEW = (
     "conserto vem na cena seguinte e termina com o nome da peça, e se buildLoop aponta as cenas certas. "
     "Confira também se a falha acontece com quem usa a máquina de um jeito que se sente, se cada problema nasce "
     "do conserto anterior ou de uma situação nova, e se cada conserto traz uma comparação curta do dia a dia. "
+    "Confira se cada falha é o problema real que a peça resolve na máquina de verdade e se o conserto diz para "
+    "que ela serve; reescreva qualquer problema inventado só para a peça entrar e qualquer drama em torno da "
+    "carcaça, da caixa ou da tampa. "
     "Tire qualquer pedido de like, inscrição, para seguir o canal ou para comentar que apareça antes "
     "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto diz o que a peça "
     "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho abre com o "
@@ -140,17 +146,22 @@ CHAIN_SYSTEM = (
     "\"ciclos\": [{\"problema\": \"o que dá errado sem a peça, numa frase concreta\", \"peca\": \"id da peça que "
     "resolve\", \"nome\": \"como a fala chama a peça\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?}, "
     "\"grito\": \"exclamação de uma ou duas palavras que aparece na tela durante a falha (PINGA!, CONGELOU!)\", "
-    "\"conserto\": \"como a peça resolve exatamente esse problema\", \"comparacao\": \"comparação curta com algo "
+    "\"conserto\": \"para que a peça serve no funcionamento real e como resolve exatamente esse problema\", \"comparacao\": \"comparação curta com algo "
     "do dia a dia que explica o conserto (como a aba de um boné)\", \"fato\": \"um número, medida ou "
     "detalhe concreto dessa peça, do manual\"}], \"fecho\": \"frase é por isso que… que "
-    "responde à pergunta do tema\"}. De 5 a 6 ciclos (4 só se faltarem peças), cada um resolvendo um problema físico real que o espectador "
+    "responde à pergunta do tema\"}. De 4 a 6 ciclos (3 se só houver três peças com função real), cada um resolvendo um problema físico real que o espectador "
     "entende, todos ligados à pergunta do tema; o primeiro ciclo é o problema mais básico e cada problema seguinte nasce do conserto anterior ou de uma "
     "situação nova de uso (chuva, inverno, carga maior, mais gente), não só da ordem de montagem. Cada peca é um id de "
     "targets, usado uma vez só. falha.tipo é um de tipos_de_falha; falha.alvo é uma peça que já está montada e "
     "visível naquele momento (nunca a peça ausente nem uma que só entra depois); origem é a peça ausente de onde o "
     "líquido ou a sujeira escapa; nativa é uma das falhas_nativas só quando descreve exatamente o problema. Se "
-    "existir uma carcaça, tampa ou gabinete externo entre os targets, o último ciclo é ele: a máquina funciona "
-    "exposta, algo perigoso ou feio acontece, e você fecha tudo. Não use metáforas abstratas (vazio, destino, "
+    "PROPÓSITO REAL: cada ciclo responde por que essa peça existe na máquina de verdade. O problema é o que de "
+    "fato aconteceria sem ela numa máquina real (o motivo pelo qual ela foi inventada), e o conserto diz para que "
+    "ela serve. Teste cada ciclo: se você tirasse essa peça da máquina real, esse problema aconteceria? Se não, ou "
+    "se o problema foi inventado só para a peça entrar (fica feio, cai do nada, some), não faça ciclo dessa peça. "
+    "Prefira 4 ciclos verdadeiros a 6 com um inventado. Carcaça, caixa, tampa ou gabinete externo não ganha ciclo "
+    "de falha: o motor a encaixa no fecho, fechando a máquina pronta. Só faça ciclo dela quando tiver uma função "
+    "própria no mecanismo (segurar pressão, vedar, isolar calor). Não use metáforas abstratas (vazio, destino, "
     "alma); fale de comida, choque, sujeira, barulho, calor, coisas que se veem. "
 )
 
@@ -272,11 +283,16 @@ def skeleton(chain, context):
     whole_ids = list(admitted.get("conjunto", ()))
     shells = [i for i in whole_ids if SHELL.search(i)]
     entering = {c["peca"] for c in chain["ciclos"]}
-    main = next((i for i in whole_ids if i not in entering), whole_ids[0] if whole_ids else None)
+    # A casing with no cycle of its own closes the finished machine in the ending, with no invented failure.
+    lid = (shells[0] if shells and not set(shells) & entering and any(i not in shells for i in whole_ids)
+           else None)
+    main = next((i for i in whole_ids if i not in entering and i != lid), whole_ids[0] if whole_ids else None)
     closing = context.get("closing_view") or {}
     close = ({"camera": closing["camera"], "target": closing["target"]}
              if closing.get("target") in admitted.get(closing.get("camera"), ()) else
              {"camera": "conjunto", "target": shells[0] if shells else main})
+    if lid:
+        close = {"camera": "conjunto", "target": lid}
     fallback = {"camera": "conjunto", "target": main}
     host = shells[0] if shells else main
     hook = chain.get("gancho")
@@ -285,16 +301,27 @@ def skeleton(chain, context):
         shots.append({"id": "cena_resposta", **fallback, "papel": "resposta curta à pergunta"})
     loop = []
     for n, c in enumerate(chain["ciclos"], 1):
-        fail = _camera_for(c["falha"]["alvo"], admitted, sizes, largest, fallback)
+        falha = dict(c["falha"])
+        if lid and falha["alvo"] == lid:
+            falha["alvo"] = main
+        if lid and falha.get("origem") == lid:
+            falha.pop("origem")
+        fail = _camera_for(falha["alvo"], admitted, sizes, largest, fallback)
         fix = _camera_for(c["peca"], admitted, sizes, largest, fallback)
         a, b = f"falha_{n}", f"conserto_{n}"
         shots.append({"id": a, **fail, "papel": "falha: " + c["problema"]})
         fact = f" Fato: {c['fato']}" if c.get("fato") else ""
         fact += f" Comparação: {c['comparacao']}" if c.get("comparacao") else ""
         shots.append({"id": b, **fix, "papel": f"conserto: {c['conserto']}{fact} Termine com 'Esse é o/Essa é a {c['nome']}'."})
-        loop.append({"shot_id": a, "falha": c["falha"]})
+        loop.append({"shot_id": a, "falha": falha})
         loop.append({"shot_id": b, "entra": {"alvo": c["peca"], "tipo": "encaixa", "nome": c["nome"]}})
-    shots.append({"id": "fecho", **close, "papel": "tudo funcionando junto; " + chain["fecho"]})
+    ending = "tudo funcionando junto; " + chain["fecho"]
+    if lid:
+        name = spoken(lid)[:24]
+        loop.append({"shot_id": "fecho", "entra": {"alvo": lid, "tipo": "encaixa", "nome": name}})
+        ending = (f"a peça {name} fecha a máquina pronta: diga numa frase para que ela serve (proteger as peças, "
+                  "segurar, dar acabamento), sem inventar um problema para ela; depois, " + ending)
+    shots.append({"id": "fecho", **close, "papel": ending})
     shots.append({"id": "cta", "camera": "cta", "target": host, "papel": "pergunta para os comentários e convite a seguir"})
     return {"shots": shots, "buildLoop": loop, "piada": chain["piada"]}
 

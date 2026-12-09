@@ -304,3 +304,26 @@ def test_plan_keeps_a_short_shout_and_drops_a_long_one():
 def test_meter_shows_the_shout_instead_of_the_generic_failure():
     runtime = (bl.ASSETS / "library-build-loop-v1.js").read_text()
     assert "text = seg.falha.grito || CFG.meter.failed" in runtime
+
+
+def test_casing_without_a_real_function_closes_the_machine_in_the_ending():
+    raw = json.loads(chain_json())
+    raw["ciclos"] = raw["ciclos"][:4]  # no cycle for the casing
+    chain = bl.parse_chain(json.dumps(raw), MICRO, CAPS)
+    sk = bl.skeleton(chain, CONTEXT)
+    assert sk["buildLoop"][-1] == {"shot_id": "fecho", "entra": {"alvo": "carcaca", "tipo": "encaixa", "nome": "carcaca"}}
+    ending = next(s for s in sk["shots"] if s["id"] == "fecho")
+    assert ending["target"] == "carcaca" and "sem inventar um problema" in ending["papel"]
+    assert all(item.get("falha", {}).get("alvo") != "carcaca" for item in sk["buildLoop"])
+    bl.validate({"title": "t", "cover": "c", "shots": sk["shots"], "buildLoop": sk["buildLoop"]}, MICRO)
+
+
+def test_casing_with_its_own_cycle_does_not_enter_twice():
+    sk = bl.skeleton(bl.parse_chain(chain_json(), MICRO, CAPS), CONTEXT)
+    assert [i["entra"]["alvo"] for i in sk["buildLoop"] if "entra" in i].count("carcaca") == 1
+    assert not any(i["shot_id"] == "fecho" for i in sk["buildLoop"])
+
+
+def test_planner_asks_for_the_real_problem_each_part_solves():
+    assert "PROPÓSITO REAL" in bl.CHAIN_SYSTEM and "não ganha ciclo" in bl.CHAIN_SYSTEM
+    assert "nunca invente um problema" in bl.WRITING and "problema inventado" in bl.REVIEW
