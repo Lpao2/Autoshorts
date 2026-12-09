@@ -1,6 +1,6 @@
 /* Illustrations v1: small 2D sticker cards that show what the narration talks about, in the empty floor
-   band just above the captions (y 1110-1330 of 1080x1920): the captions sit around y 1350-1440, the Shorts
-   buttons on the right edge and the title at the bottom, so the cards stay clear of all three.
+   band just below the captions (y 1475-1665 of 1080x1920): the captions sit around y 1350-1440; the cards
+   keep off the Shorts buttons on the right edge and end above the project's bottom limit (1770).
    - The victim: the everyday thing every failure hits (a cup of coffee) sits on the left from the first
      failure; each failure stains it a bit more and shakes it, and in the ending it comes back clean, with
      a green check.
@@ -39,7 +39,7 @@
   fogo: '#ff7a1a', gelo: '#bfe9ff'};
  const svg = (body, extra = '') => `<svg viewBox="0 0 120 120" width="136" height="136">${body}${extra}</svg>`;
  const css = document.createElement('style');
- css.textContent = '.ilus{position:absolute;top:1110px;width:196px;display:none;z-index:14;text-align:center;'
+ css.textContent = '.ilus{position:absolute;top:1475px;width:196px;display:none;z-index:14;text-align:center;'
   + 'transform-origin:50% 100%}'
   + '.ilus .ilus-card{background:#fff;border:6px solid #111;border-radius:30px;padding:10px 8px 8px;'
   + 'box-shadow:0 10px 0 rgba(0,0,0,.25)}'
@@ -47,7 +47,7 @@
   + 'color:#1b1b1b;text-transform:uppercase;white-space:nowrap;overflow:hidden}'
   + '.ilus .ilus-ok{position:absolute;right:-14px;top:-14px;width:70px;height:70px;border-radius:50%;'
   + 'background:#3ad46b;border:6px solid #111;color:#fff;font:900 44px/58px Montserrat,sans-serif}'
-  + '.ilus-seta{position:absolute;top:1170px;left:465px;width:80px;display:none;z-index:14;'
+  + '.ilus-seta{position:absolute;top:1535px;left:465px;width:80px;display:none;z-index:14;'
   + 'font:900 80px/1 Montserrat,sans-serif;color:#fff;-webkit-text-stroke:12px #111;paint-order:stroke fill;text-align:center}';
  document.head.appendChild(css);
  function card(left, right) {
