@@ -410,3 +410,63 @@ def test_scene_shows_captions_in_word_groups():
     scene = bl.apply("cena", plan_value, DESCRIPTOR)
     assert scene.rstrip().endswith("})();") and "K.mostrarLegenda = function" in scene
     assert "MAX_WORDS = 3" in scene
+
+
+def illustrated_chain():
+    raw = json.loads(chain_json())
+    raw["vitima_icone"], raw["mancha"] = "xicara", "gordura"
+    raw["antes"], raw["agora"] = {"icone": "balde", "texto": "horas"}, {"icone": "cronometro", "texto": "segundos"}
+    raw["produtos"] = [{"icone": "caixa_leite", "texto": "desnatado"}, {"icone": "unicornio", "texto": "x"},
+                       {"icone": "pote_creme", "texto": "creme de leite fresco"}]
+    raw["ciclos"][1]["comparacao_icone"] = "lavadora"
+    raw["ciclos"][2]["comparacao_icone"] = "foguete"
+    return bl.parse_chain(json.dumps(raw), MICRO, CAPS)
+
+
+def test_planner_drawings_reach_the_skeleton_and_unknown_ones_are_left_out():
+    art = bl.skeleton(illustrated_chain(), CONTEXT)["ilustracoes"]
+    assert art["vitima"] == {"icone": "xicara", "texto": "", "mancha": "gordura"}
+    assert art["antes"] == {"icone": "balde", "texto": "HORAS"} and art["agora"]["icone"] == "cronometro"
+    assert art["produtos"] == [{"icone": "caixa_leite", "texto": "DESNATADO"}, {"icone": "pote_creme", "texto": ""}]
+    assert art["comparacoes"] == {"conserto_1": {"icone": "lavadora", "texto": ""}}
+
+
+def test_only_the_skeleton_drawings_survive_and_validate(tmp_path):
+    sk = bl.skeleton(illustrated_chain(), CONTEXT)
+    bl.save_skeleton(tmp_path, sk)
+    written = {"version": 1, "title": "t", "cover": "c", "shots": [dict(id=s["id"], camera=s["camera"], target=s["target"])
+                                                               for s in sk["shots"]],
+               "ilustracoes": {"vitima": {"icone": "foguete"}}}
+    repairs = []
+    bl.sanitize(written, MICRO, repairs, tmp_path)
+    assert "drop_written_illustrations" in repairs and written["ilustracoes"] == sk["ilustracoes"]
+    bl.validate_illustrations(written)
+    assert "ilustracoes" not in bl.base_plan(written) and "buildLoop" not in bl.base_plan(written)
+    written["ilustracoes"]["vitima"]["icone"] = "foguete"
+    with pytest.raises(ValueError):
+        bl.validate_illustrations(written)
+
+
+def test_scene_draws_the_cards_only_when_the_plan_has_them():
+    shots = [{"id": "gancho", "camera": "ator", "target": "carcaca"}]
+    assert "__LIBRARY_ILLUSTRATIONS__" not in bl.apply("cena", {"shots": shots, bl.FIELD: []}, DESCRIPTOR)
+    assert "ICONS = {" not in bl.apply("cena", {"shots": shots, bl.FIELD: []}, DESCRIPTOR)
+    scene = bl.apply("cena", {"shots": shots, bl.FIELD: [], "ilustracoes": {"vitima": {"icone": "xicara", "texto": "",
+                                                                                     "mancha": "agua"}}}, DESCRIPTOR)
+    assert 'const CFG = {"vitima":{"icone":"xicara"' in scene and "__LIBRARY_ILLUSTRATIONS__" not in scene
+
+
+def test_every_listed_drawing_exists_in_the_scene_art():
+    art = (bl.ASSETS / "library-illustrations-v1.js").read_text()
+    for name in bl.ICONS:
+        assert f"\n  {name}: `" in art
+    for stain in bl.STAINS:
+        assert f"{stain}: '#" in art
+
+
+def test_twist_ends_on_a_question_and_sentences_stay_short():
+    raw = json.loads(chain_json())
+    raw["angulo"], raw["virada"] = "a", "b"
+    sk = bl.skeleton(bl.parse_chain(json.dumps(raw), MICRO, CAPS), CONTEXT)
+    assert "terminando com uma pergunta curta" in next(s for s in sk["shots"] if s["id"] == "virada")["papel"]
+    assert "frases de até 15 palavras" in bl.WRITING and "golada, não" in bl.REVIEW

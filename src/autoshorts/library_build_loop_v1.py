@@ -101,6 +101,8 @@ WRITING = (
     "\"o manual usa\" ou \"o manual lista\": diga o fato como fato, ou deixe de fora. "
     "Nunca peça like, inscrição, para seguir o canal ou para comentar antes das duas últimas cenas. "
     "Na fala, chame cada peça pelo nome em português, nunca pelo id técnico (compressor0, mancalEntrada). "
+    "Para a voz respirar, frases de até 15 palavras, uma ideia por frase; a cena virada termina com uma "
+    "pergunta curta que o fecho responde logo na primeira frase (a voz faz uma pausa maior depois de pergunta). "
     "A cena final liga de volta ao gancho numa frase curta e convida a seguir, sem frases genéricas; ao "
     "convidar, diga sempre a palavra canal antes do nome (\"Siga o canal Prato Limpo\", nunca \"Siga o Prato "
     "Limpo\"), porque a voz junta o artigo ao nome. "
@@ -124,6 +126,8 @@ REVIEW = (
     "carcaça, da caixa ou da tampa. "
     "Confira se nenhum problema é só a ausência da peça (sem motor, nada gira), se a piada acontece sempre com "
     "a mesma vítima e faz sentido com o que a máquina entrega, e se o title é a pergunta do dia a dia do gancho. "
+    "Confira palavra por palavra se cada termo existe em português e é o certo no contexto (golada, não "
+    "goleada) e se nenhuma frase passa de 15 palavras. "
     "Tire qualquer pedido de like, inscrição, para seguir o canal ou para comentar que apareça antes "
     "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto diz o que a peça "
     "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho liga o tema "
@@ -138,6 +142,10 @@ REVIEW = (
 
 SHELL = re.compile(r"carcaca|carcaça|tampa|cobertura|gabinete|corpo|caixa|involucro|invólucro|capo|capô", re.I)
 SKELETON = "build-chain-skeleton.json"
+ILLUSTRATIONS = "ilustracoes"
+ICONS = ("xicara", "copo", "caixa_leite", "pote_creme", "garrafa", "balde", "jarra", "panela", "prato", "relogio",
+         "cronometro", "lavadora", "camisa", "lampada", "carro", "casa", "gelo", "fogo", "gota", "bolo")
+STAINS = ("gordura", "agua", "sujeira", "fumaca", "queimado", "fogo", "gelo")
 
 EXAMPLE = (
     "EXEMPLO DE QUALIDADE (liquidificador; não copie peças, frases nem piada, só o nível): "
@@ -173,6 +181,10 @@ CHAIN_SYSTEM = (
     "\"angulo\": \"o fato escolhido entre os angulos pelo teste: alguém mandaria este vídeo para um amigo por "
     "causa dele? É a revelação que o final entrega\", \"virada\": \"descoberta perto do fim, ligada ao angulo, "
     "que muda como a pessoa vê a máquina (um erro comum, uma consequência do dia a dia, um detalhe escondido)\", "
+    "\"vitima_icone\": \"o desenho da vitima, um de icones\", \"mancha\": \"o que a falha deixa na vitima, um de "
+    "manchas\", \"antes\": {\"icone\": \"o jeito antigo, um de icones\", \"texto\": \"até 10 letras (HORAS)\"}, "
+    "\"agora\": {\"icone\": \"o jeito da máquina, um de icones\", \"texto\": \"até 10 letras (SEGUNDOS)\"}, "
+    "\"produtos\": [até 2 {\"icone\", \"texto\"}: o que sai da máquina e chega à vida de quem assiste], "
     "\"piada\": \"consequência concreta e engraçada que a falha causa na vitima, de um jeito que se sente "
     "(molha, esfria, queima, suja, faz barulho), que volta a cada falha cada vez pior e faz sentido com o que a "
     "máquina entrega (se ela tira a gordura, a falha deixa gordura onde não devia)\", "
@@ -180,7 +192,8 @@ CHAIN_SYSTEM = (
     "resolve\", \"nome\": \"como a fala chama a peça\", \"falha\": {\"tipo\", \"alvo\", \"origem\"?, \"nativa\"?}, "
     "\"grito\": \"exclamação de uma ou duas palavras que aparece na tela durante a falha (PINGA!, CONGELOU!)\", "
     "\"conserto\": \"para que a peça serve no funcionamento real e como resolve exatamente esse problema\", \"comparacao\": \"comparação curta com algo "
-    "do dia a dia que explica o conserto (como a aba de um boné)\", \"fato\": \"um número, medida ou "
+    "do dia a dia que explica o conserto (como a aba de um boné)\", \"comparacao_icone\": \"o objeto da "
+    "comparação, um de icones, ou omita se nenhum servir\", \"fato\": \"um número, medida ou "
     "detalhe concreto dessa peça, do manual\"}], \"fecho\": \"frase é por isso que… que volta ao uso do "
     "dia a dia e "
     "responde à pergunta do tema\"}. De 4 a 6 ciclos (3 se só houver três peças com função real), cada um resolvendo um problema físico real que o espectador "
@@ -202,6 +215,8 @@ CHAIN_SYSTEM = (
     "O VÍDEO ENSINA O ANGULO: não é uma lista de peças. Os ciclos montam o que o espectador precisa para "
     "entender a revelação, e cada conserto acrescenta uma peça desse raciocínio. Números só do manual; nunca "
     "invente um número. "
+    "DESENHOS: icones são " + ", ".join(ICONS) + "; manchas são " + ", ".join(STAINS) + ". Use só nomes "
+    "dessas listas; se nenhum desenho servir, omita o campo. "
 )
 
 
@@ -281,7 +296,8 @@ def parse_chain(content, descriptor, capabilities):
         cycles.append({"problema": str(c.get("problema", ""))[:300], "peca": part,
                        "nome": str(c.get("nome") or part)[:24], "falha": f,
                        "conserto": str(c.get("conserto", ""))[:300], "fato": str(c.get("fato") or "")[:160],
-                       "comparacao": str(c.get("comparacao") or "")[:140]})
+                       "comparacao": str(c.get("comparacao") or "")[:140],
+                       "comparacao_icone": c.get("comparacao_icone") if c.get("comparacao_icone") in ICONS else None})
     # A failing part must already be installed: not this cycle's part nor a later one.
     later = set()
     for c in reversed(cycles):
@@ -306,7 +322,31 @@ def parse_chain(content, descriptor, capabilities):
             "maquina": plain["maquina"][:60], "proposito": plain["proposito"][:240],
             "pergunta": plain["pergunta"][:90], "jeito_antigo": plain["jeito_antigo"][:240],
             "vitima": plain["vitima"][:80], "angulo": plain["angulo"][:240], "virada": plain["virada"][:240],
-            "fecho": plain["fecho"][:300], "admitted": {k: sorted(v) for k, v in admitted.items()}}
+            "fecho": plain["fecho"][:300], "admitted": {k: sorted(v) for k, v in admitted.items()},
+            ILLUSTRATIONS: _illustrations(chain)}
+
+
+def _card(value):
+    if not isinstance(value, dict) or value.get("icone") not in ICONS:
+        return None
+    text = " ".join(str(value.get("texto") or "").split()).upper()
+    return {"icone": value["icone"], "texto": text if len(text) <= 10 else ""}
+
+
+def _illustrations(chain):
+    """The 2D cards the planner picked from the fixed drawings; anything outside the lists is left out."""
+    value = {}
+    if chain.get("vitima_icone") in ICONS:
+        value["vitima"] = {"icone": chain["vitima_icone"], "texto": "",
+                           "mancha": chain.get("mancha") if chain.get("mancha") in STAINS else "sujeira"}
+    before, now = _card(chain.get("antes")), _card(chain.get("agora"))
+    if before and now:
+        value["antes"], value["agora"] = before, now
+    listed = chain.get("produtos") if isinstance(chain.get("produtos"), list) else []
+    products = [p for p in map(_card, listed) if p][:2]
+    if products:
+        value["produtos"] = products
+    return value
 
 
 def _camera_for(part, admitted, sizes, largest, fallback):
@@ -371,7 +411,8 @@ def skeleton(chain, context):
         loop.append({"shot_id": b, "entra": {"alvo": c["peca"], "tipo": "encaixa", "nome": c["nome"]}})
     if chain.get("virada"):
         shots.append({"id": "virada", **fallback, "papel": "virada: abra com uma pergunta nova que o espectador "
-                      "ainda não fez e responda nesta cena: " + chain["virada"]})
+                      "ainda não fez e responda nesta cena, terminando com uma pergunta curta que o fecho "
+                      "responde: " + chain["virada"]})
     ending = "tudo funcionando junto; " + chain["fecho"]
     if chain.get("angulo"):
         ending = f"entregue com clareza a revelação prometida no gancho ({chain['angulo']}); " + ending
@@ -390,6 +431,13 @@ def skeleton(chain, context):
         base["titulo"] = chain["pergunta"]
     if victim:
         base["vitima"] = victim
+    art = dict(chain.get(ILLUSTRATIONS) or {})
+    compare = {f"conserto_{n}": {"icone": c["comparacao_icone"], "texto": ""}
+               for n, c in enumerate(chain["ciclos"], 1) if c.get("comparacao_icone")}
+    if compare:
+        art["comparacoes"] = compare
+    if art:
+        base[ILLUSTRATIONS] = art
     return base
 
 
@@ -412,6 +460,8 @@ def enforce_skeleton(plan, out, repairs):
             shot["camera"], shot["target"] = frame["camera"], frame["target"]
             repairs.append("build_skeleton_camera:" + shot["id"])
     plan[FIELD] = json.loads(json.dumps(sk["buildLoop"]))
+    if sk.get(ILLUSTRATIONS):
+        plan[ILLUSTRATIONS] = json.loads(json.dumps(sk[ILLUSTRATIONS]))
 
 
 def xray_shots(plan, version=1):
@@ -560,7 +610,9 @@ def native_failures(descriptor):
 
 
 def base_plan(plan):
-    return {k: v for k, v in plan.items() if k != FIELD} if FIELD in plan else plan
+    if FIELD not in plan and ILLUSTRATIONS not in plan:
+        return plan
+    return {k: v for k, v in plan.items() if k not in (FIELD, ILLUSTRATIONS)}
 
 
 SYNONYMS = {"vazamento": "vaza", "vazar": "vaza", "escorre": "vaza", "espirrar": "espirra", "respingo": "espirra",
@@ -581,6 +633,8 @@ def sanitize(plan, descriptor, repairs, out=None):
     if out is not None and (Path(out) / RULES_MARKER).exists():
         scrub_calls(plan, repairs)
         scrub_ids(plan, descriptor, repairs)
+    if plan.pop(ILLUSTRATIONS, None) is not None:
+        repairs.append("drop_written_illustrations")
     enforce_skeleton(plan, out, repairs)
     if FIELD not in plan:
         return
@@ -643,7 +697,38 @@ def sanitize(plan, descriptor, repairs, out=None):
         repairs.append("drop_build_loop")
 
 
+def validate_illustrations(plan):
+    if ILLUSTRATIONS not in plan:
+        return
+    art, ids = plan[ILLUSTRATIONS], {s["id"] for s in plan["shots"]}
+
+    def card(value, stain=False):
+        keys = {"icone", "texto", "mancha"} if stain else {"icone", "texto"}
+        if (not isinstance(value, dict) or set(value) - keys or value.get("icone") not in ICONS
+                or not isinstance(value.get("texto", ""), str) or len(value.get("texto", "")) > 10
+                or (stain and value.get("mancha") not in STAINS)):
+            raise ValueError("Illustration card must use a known drawing")
+
+    if not isinstance(art, dict) or set(art) - {"vitima", "antes", "agora", "produtos", "comparacoes"}:
+        raise ValueError("Illustrations have unknown fields")
+    if "vitima" in art:
+        card(art["vitima"], stain=True)
+    for key in ("antes", "agora"):
+        if key in art:
+            card(art[key])
+    if not isinstance(art.get("produtos", []), list) or len(art.get("produtos", [])) > 2:
+        raise ValueError("At most two products")
+    for value in art.get("produtos", []):
+        card(value)
+    compare = art.get("comparacoes", {})
+    if not isinstance(compare, dict) or set(compare) - ids:
+        raise ValueError("Comparisons must name existing shots")
+    for value in compare.values():
+        card(value)
+
+
 def validate(plan, descriptor):
+    validate_illustrations(plan)
     if FIELD not in plan:
         return
     cycles = plan[FIELD]
@@ -736,7 +821,11 @@ def apply(scene, plan, descriptor):
     scene = scene.replace(ADAPTER, CLOCK)
     runtime = (ASSETS / "library-build-loop-v1.js").read_text().replace(
         "__LIBRARY_BUILD_LOOP__", json.dumps(config, ensure_ascii=True, separators=(",", ":")))
-    return scene + "\n;\n" + runtime + "\n;\n" + (ASSETS / "library-captions-v1.js").read_text()
+    scene = scene + "\n;\n" + runtime + "\n;\n" + (ASSETS / "library-captions-v1.js").read_text()
+    if plan.get(ILLUSTRATIONS):
+        scene += "\n;\n" + (ASSETS / "library-illustrations-v1.js").read_text().replace(
+            "__LIBRARY_ILLUSTRATIONS__", json.dumps(plan[ILLUSTRATIONS], ensure_ascii=True, separators=(",", ":")))
+    return scene
 
 
 def game_events(script, plan):
