@@ -597,3 +597,12 @@ def test_illustrator_runs_after_review_and_falls_back_quietly(tmp_path, monkeypa
     monkeypatch.setattr(prod, "agent_checkpoint", broken)
     bl.illustrate(plan, tmp_path, repairs)
     assert repairs == ["illustrator_fallback"] and plan["ilustracoes"]["vitima"]["icone"] == "xicara"
+
+
+def test_comparison_after_pense_or_parece_also_counts():
+    plan = {"shots": [{"id": "conserto_2", "text": "Então você coloca o tubo. Pense no tubo de uma seringa."},
+                      {"id": "conserto_3", "text": "A matriz dá forma. Parece um saco de papel."}]}
+    art = bl.illustrated(plan, {"comparacoes": {"conserto_2": "seringa", "conserto_3": "papel"}})
+    assert art["comparacoes"] == {"conserto_2": {"icone": "seringa", "texto": ""},
+                                  "conserto_3": {"icone": "papel", "texto": ""}}
+    assert len(bl.ICONS) >= 470 and "turbofan" in bl.ICONS

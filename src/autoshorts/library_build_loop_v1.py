@@ -802,9 +802,13 @@ def named_in(text):
     return sorted(first, key=lambda icon: (first[icon], icon))
 
 
+COMPARING = ("como", "pense", "imagine", "feito", "igual", "parece", "lembra")
+
+
 def _after_como(text):
+    """The words of the comparison: after the last "como", "pense", "imagine", "feito", "igual", "parece", "lembra"."""
     words = str(text or "").split()
-    starts = [i for i, w in enumerate(words) if _plain_words(w) == ["como"]]
+    starts = [i for i, w in enumerate(words) if _plain_words(w) and _plain_words(w)[0] in COMPARING]
     return " ".join(words[starts[-1] + 1:]) if starts else ""
 
 
