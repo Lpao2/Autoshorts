@@ -680,3 +680,10 @@ def test_native_machine_without_camera_lists_still_gets_a_target_in_every_shot()
     ids = {t["id"] for t in MICRO["targets"]}
     assert all(s["target"] in ids for s in sk["shots"])
     assert {s["target"] for s in sk["shots"] if s["camera"] in ("conjunto", "ator", "cta")} == {"carcaca"}
+
+
+def test_camera_moves_written_inside_a_shot_are_dropped():
+    plan = {"shots": [{"id": "gancho", "text": "t", "direction": {"expandedEffects": []}}, {"id": "cta", "text": "t"}]}
+    repairs = []
+    bl.sanitize(plan, DESCRIPTOR, repairs)
+    assert "direction" not in plan["shots"][0] and repairs == ["drop_shot_direction:gancho"]

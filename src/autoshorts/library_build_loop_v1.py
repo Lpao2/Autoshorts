@@ -710,6 +710,10 @@ def sanitize(plan, descriptor, repairs, out=None):
         scrub_ids(plan, descriptor, repairs)
     if plan.pop(ILLUSTRATIONS, None) is not None:
         repairs.append("drop_written_illustrations")
+    # Optional camera moves belong to the plan's expandedEffects list; written inside a shot they fail its contract.
+    for shot in plan.get("shots", []):
+        if isinstance(shot, dict) and shot.pop("direction", None) is not None:
+            repairs.append("drop_shot_direction:" + str(shot.get("id")))
     enforce_skeleton(plan, out, repairs)
     if out is not None and (Path(out) / "review-response.json").exists() and spoken_words(plan) > WORD_CAP:
         condense(plan, out, repairs)
