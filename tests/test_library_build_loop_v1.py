@@ -671,3 +671,12 @@ def test_condense_runs_after_review_only_when_too_long_and_falls_back_quietly(tm
     before = [s["text"] for s in plan["shots"]]
     bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
     assert "condense_fallback" in repairs and [s["text"] for s in plan["shots"]] == before
+
+
+def test_native_machine_without_camera_lists_still_gets_a_target_in_every_shot():
+    chain = bl.parse_chain(chain_json(), MICRO, None)
+    assert chain is not None
+    sk = bl.skeleton(chain, CONTEXT)
+    ids = {t["id"] for t in MICRO["targets"]}
+    assert all(s["target"] in ids for s in sk["shots"])
+    assert {s["target"] for s in sk["shots"] if s["camera"] in ("conjunto", "ator", "cta")} == {"carcaca"}

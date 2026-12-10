@@ -340,7 +340,10 @@ def parse_chain(content, descriptor, capabilities):
         return None
     targets = {t["id"] for t in descriptor["targets"]}
     native = set(native_failures(descriptor))
-    admitted = {k: set(v) for k, v in (capabilities or {}).items()}
+    # A native machine (no library model) has no per-camera lists: every part gets a close shot, and the
+    # whole-machine shots frame its first part (the base or body the native manual lists first).
+    admitted = ({k: set(v) for k, v in capabilities.items()} if capabilities else
+                {"conjunto": {descriptor["targets"][0]["id"]}, "detalhe": set(targets)})
     cycles, used = [], set()
     for c in chain["ciclos"]:
         if not isinstance(c, dict) or not isinstance(c.get("falha"), dict):
