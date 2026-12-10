@@ -91,7 +91,8 @@
     // The part lands when the ⏸ after the rewind lets go; without the Máquina's events, a rewind's length later.
     const pause = (K.eventosJogo || []).find(e => e.tipo === 'pausa' && e.ini >= f.inicio - 0.05 && e.ini < end);
     const at = pause ? pause.fim : f.inicio + (CFG.rewind || 0.8) + M.fixDelay;
-    out.push({kind: 'conserto', start: at, end: at + M.fixHold});
+    // The warm flash belongs to its own shot: never into the next failure.
+    if (at < end) out.push({kind: 'conserto', start: at, end: Math.min(end, at + M.fixHold)});
    } else if (plano === 'fecho') out.push({kind: 'fecho', start: f.inicio, end});
   });
   return out;
@@ -140,21 +141,31 @@
   // The scene clock runs backwards in a rewind; the mood follows the narration's real time.
   showMood(K.t ?? t, cover);
   if (cover) return result;
-  const V = K.direcaoVisualV1, camera = K.camera;
-  if (crane && V && tc >= crane.start && tc < crane.end) {
-   // Blend from the wide set into the pose the earlier layers chose for this very frame.
-   V.transition(camera, crane.from, current(camera), (tc - crane.start) / (crane.end - crane.start));
-  } else if (tour && V && tc >= tour.start && tc < tour.end) {
-   const settled = current(camera), C = CFG.tour, p = (tc - tour.start) / (tour.end - tour.start);
-   const s = Math.min(1, p / (1 - C.settle));
-   // Glide to each part and ease in on it, so every stop holds a beat.
-   const n = tour.turns.length - 1, k = s * n, i = Math.min(n - 1, Math.floor(k)), u = smooth(k - i);
-   camera.position.copy(tour.path.getPoint((i + u) / n));
-   camera.quaternion.copy(tour.turns[i]).slerp(tour.turns[i + 1], u);
-   camera.fov = C.fov;
-   camera.updateProjectionMatrix();
-   camera.updateMatrixWorld(true);
-   if (p > 1 - C.settle) V.transition(camera, current(camera), settled, (p - (1 - C.settle)) / C.settle);
+  const V = K.direcaoVisualV1, camera = K.camera, real = K.t ?? t;
+  if (!V) return result;
+  const base = current(camera);
+  try {
+   // A rewind can carry the scene clock back into these windows: they also need the narration's real time.
+   if (crane && tc >= crane.start && tc < crane.end && real < crane.end + 0.5) {
+    // Blend from the wide set into the pose the earlier layers chose for this very frame.
+    V.transition(camera, crane.from, base, (tc - crane.start) / (crane.end - crane.start));
+   } else if (tour && tc >= tour.start && tc < tour.end && real >= tour.start - 0.5) {
+    // Ease out of the build loop's framing, glide past the parts, ease back into it.
+    const C = CFG.tour, p = (tc - tour.start) / (tour.end - tour.start), enter = C.settle * 0.6;
+    const s = clamp((p - enter) / (1 - enter - C.settle));
+    const n = tour.turns.length - 1, k = s * n, i = Math.min(n - 1, Math.floor(k)), u = smooth(k - i);
+    const pose = {position: tour.path.getPoint((i + u) / n).toArray(),
+     quaternion: tour.turns[i].clone().slerp(tour.turns[i + 1], u).normalize().toArray(),
+     fov: C.fov, near: base.near, far: base.far};
+    if (p < enter) V.transition(camera, base, pose, p / enter);
+    else if (p > 1 - C.settle) V.transition(camera, pose, base, (p - (1 - C.settle)) / C.settle);
+    else V.transition(camera, pose, pose, 1);
+   }
+  } catch (e) {
+   // A pose the camera director refuses must not stop the render: keep the earlier layers' framing.
+   camera.position.fromArray(base.position); camera.quaternion.fromArray(base.quaternion);
+   camera.fov = base.fov; camera.near = base.near; camera.far = base.far;
+   camera.updateProjectionMatrix(); camera.updateMatrixWorld(true);
   }
   return result;
  };
