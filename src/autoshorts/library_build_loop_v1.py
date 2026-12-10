@@ -171,6 +171,14 @@ def _plain_words(text):
     return [_singular(w) for w in text.replace("_", " ").split()]
 
 
+def _bare(word):
+    """A word as the narration timeline matches it: lowercase, no accents, letters and digits only."""
+    import unicodedata
+
+    text = unicodedata.normalize("NFD", str(word or "").lower())
+    return "".join(c for c in text if c.isalnum() and not unicodedata.combining(c))
+
+
 def _singular(word):
     if len(word) > 3 and word.endswith(("oes", "aes")):
         return word[:-3] + "ao"
@@ -1109,6 +1117,16 @@ def apply(scene, plan, descriptor):
         used = sorted({c["icone"] for c in cards if c})
         stain = (art.get("vitima") or {}).get("mancha")
         pack = lambda value: json.dumps(value, ensure_ascii=True, separators=(",", ":"))
+        if art.get("vitima"):
+            # The victim card shows only while the speech talks about it: the failures and the ending that name it.
+            named = [s["id"] for s in plan["shots"] if (str(s["id"]).startswith("falha_") or s["id"] == "fecho")
+                     and art["vitima"]["icone"] in named_in(s.get("text", ""))]
+            # ...and the card pops up when the voice says the word (its spoken forms, accents stripped).
+            firsts = {label[0] for label, icon in LABELS if icon == art["vitima"]["icone"]}
+            spoken_forms = sorted({_bare(w) for s in plan["shots"] if s["id"] in named
+                                   for w in str(s.get("text", "")).split()
+                                   if _plain_words(w) and _plain_words(w)[0] in firsts} - {""})
+            art = {**art, "vitima": {**art["vitima"], "cenas": named, "palavras": spoken_forms}}
         scene += "\n;\n" + (ASSETS / "library-illustrations-v1.js").read_text().replace(
             "__LIBRARY_ILLUSTRATIONS__", pack(art)).replace(
             "__LIBRARY_ICON_ART__", pack({k: ICON_ART["icons"][k] for k in used})).replace(

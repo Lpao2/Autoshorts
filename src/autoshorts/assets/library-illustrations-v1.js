@@ -7,7 +7,8 @@
    - Before and now: during the hook, the old way (a bucket, hours) next to the machine's way (seconds).
    - Comparisons: when a fix says "como o cesto da lavadora", the washer card pops up on the right.
    - Products: in the ending, what comes out of the machine (skim milk, cream).
-   Timing follows the narration (K.tl): each phrase is one shot, by its "plano". */
+   Timing follows the narration (K.tl): each phrase is one shot, by its "plano". Each card stays at most HOLD
+   seconds: a card that lingers past what the speech is saying gets in the way. */
 ;(function () {
  'use strict';
  const CFG = __LIBRARY_ILLUSTRATIONS__;
@@ -84,9 +85,12 @@
  function hideAll() { Object.values(slots).forEach(hide); if (arrow) arrow.style.display = 'none'; }
  const part = (f, a, b) => f.inicio + a * (f.fim - f.inicio);
  function wordTime(f, words, fallback) {
-  for (const w of f.palavras || []) if (words.includes(String(w.texto).toLowerCase())) return w.inicio;
+  for (const w of f.palavras || []) if (words.includes(bare(w.texto))) return w.inicio;
   return part(f, fallback);
  }
+ const HOLD = 3.8;
+ const bare = (s) => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+ const COMPARING = ['como', 'pense', 'imagine', 'feito', 'igual', 'parece', 'lembra'];
 
  const frame = CENA.cena;
  CENA.cena = function (tc, t, cover) {
@@ -98,12 +102,15 @@
   if (cover || i < 0) { hideAll(); return result; }
   const f = frases[i], shot = f.plano;
   const fails = frases.map((x, n) => ({x, n})).filter(({x}) => String(x.plano).startsWith('falha_'));
-  // Victim: from the first failure until the call to follow; one stain per failure, clean in the ending.
+  // Victim: only in the failures whose speech names it (and in the ending, clean); one stain per failure.
   const v = CFG.vitima;
-  if (v && fails.length && i >= fails[0].n && shot !== 'cta') {
+  const named = v && (v.cenas ? v.cenas.includes(shot) : String(shot).startsWith('falha_'));
+  const VW = (v && v.palavras) || [];
+  const from = wordTime(f, VW, 0.55) - 0.5;
+  if (named && fails.length && i >= fails[0].n && time >= from && time < from + HOLD) {
    const ending = shot === 'fecho';
    let level = 0, last = null;
-   for (const {x} of fails) { const at = part(x, 0.55); if (time >= at) { level++; last = at; } }
+   for (const {x} of fails) { const at = wordTime(x, VW, 0.55); if (time >= at) { level++; last = at; } }
    level = ending ? 0 : Math.min(level, 4);
    const pop = show(slots.victim, v.icone + ':' + level + ':' + ending,
     svg(ICONS[v.icone], stains(level, v.mancha)) + (ending ? '<div class="ilus-ok">✓</div>' : ''), v.texto, time);
@@ -112,7 +119,7 @@
    slots.victim.el.style.transform = `translateX(${shake.toFixed(1)}px) rotate(${tilt}deg) scale(${pop.toFixed(3)})`;
   } else hide(slots.victim);
   // Before and now, in the hook.
-  if (shot === 'gancho' && CFG.antes && CFG.agora && time >= part(f, 0.4)) {
+  if (shot === 'gancho' && CFG.antes && CFG.agora && time >= part(f, 0.4) && time < part(f, 0.4) + HOLD) {
    const a = show(slots.before, 'antes', svg(ICONS[CFG.antes.icone]), CFG.antes.texto, time);
    slots.before.el.style.transform = `scale(${a.toFixed(3)})`;
    if (time >= part(f, 0.55)) {
@@ -123,7 +130,8 @@
   } else { hide(slots.before); hide(slots.now); arrow.style.display = 'none'; }
   // Comparison of the fix, from the word "como" on.
   const cmp = CFG.comparacoes?.[shot];
-  if (cmp && time >= wordTime(f, ['como'], 0.4)) {
+  const said = cmp ? wordTime(f, COMPARING, 0.4) : 0;
+  if (cmp && time >= said && time < said + HOLD) {
    const p = show(slots.right, 'cmp:' + shot, svg(ICONS[cmp.icone]), cmp.texto, time);
    slots.right.el.style.transform = `scale(${p.toFixed(3)})`;
   } else hide(slots.right);
@@ -131,7 +139,7 @@
   const prods = shot === 'fecho' ? (CFG.produtos || []) : [];
   [slots.prodA, slots.prodB].forEach((slot, n) => {
    const item = prods[n];
-   if (!item || time < part(f, 0.3 + 0.12 * n)) { hide(slot); return; }
+   if (!item || time < part(f, 0.3 + 0.12 * n) || time >= part(f, 0.3) + HOLD) { hide(slot); return; }
    const p = show(slot, 'prod:' + n, svg(ICONS[item.icone]), item.texto, time);
    slot.el.style.transform = `scale(${p.toFixed(3)})`;
   });

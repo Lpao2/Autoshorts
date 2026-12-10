@@ -687,3 +687,19 @@ def test_camera_moves_written_inside_a_shot_are_dropped():
     repairs = []
     bl.sanitize(plan, DESCRIPTOR, repairs)
     assert "direction" not in plan["shots"][0] and repairs == ["drop_shot_direction:gancho"]
+
+
+
+def test_victim_card_lists_only_the_shots_whose_speech_names_it():
+    shots = [{"id": "gancho", "text": "Como o pão fica pronto?"},
+             {"id": "falha_1", "text": "A água vaza e o seu pão molha."},
+             {"id": "conserto_1", "text": "Então você encaixa o cano."},
+             {"id": "falha_2", "text": "O motor para e nada acontece."},
+             {"id": "fecho", "text": "E o seu pão sai perfeito."}]
+    plan = {"shots": shots, bl.FIELD: [], "ilustracoes": {"vitima": {"icone": "pao", "texto": "", "mancha": "agua"}}}
+    scene = bl.apply("cena", plan, DESCRIPTOR)
+    assert '"cenas":["falha_1","fecho"]' in scene
+    assert "cenas" not in plan["ilustracoes"]["vitima"]  # the plan itself never changes
+    assert "\"palavras\":[\"pao\"]" in scene
+    js = (bl.ASSETS / "library-illustrations-v1.js").read_text()
+    assert "const HOLD = 3.8" in js and "COMPARING" in js
