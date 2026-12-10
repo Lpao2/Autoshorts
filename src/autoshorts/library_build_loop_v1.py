@@ -715,6 +715,38 @@ def _grito(value):
 FIXED_ACTIONS = ("default", "resultado", "demonstracao_a", "demonstracao_b")
 
 
+def restore_cold_open(plan, descriptor, out, repairs):
+    """A verified demonstration that opens the video owns the first shot's camera and target."""
+    from .library_demonstration import read
+
+    try:
+        demo = read(out, descriptor)
+    except Exception:  # a changed checkpoint is the validator's to report
+        return
+    shots = plan.get("shots") if isinstance(plan.get("shots"), list) else []
+    if descriptor.get("expanded_model_id"):
+        from .library_models_v1 import camera_targets
+
+        try:
+            admitted = camera_targets(descriptor, demo)
+        except Exception:
+            admitted = {}
+        # A library model admits some parts only in a close or only in a wide shot: keep the part, swap the camera.
+        other = {"detalhe": "conjunto", "conjunto": "detalhe"}
+        for shot in shots:
+            if not isinstance(shot, dict) or shot.get("camera") not in other:
+                continue
+            here, there = admitted.get(shot["camera"], ()), admitted.get(other[shot["camera"]], ())
+            if shot.get("target") not in here and shot.get("target") in there:
+                shot["camera"] = other[shot["camera"]]
+                repairs.append(f"admitted_camera:{shot.get('id')}:{shot['camera']}")
+    if not demo or not demo.get("cold_open") or not shots or not isinstance(shots[0], dict):
+        return
+    if (shots[0].get("camera"), shots[0].get("target")) != (demo["camera"], demo["target"]):
+        shots[0]["camera"], shots[0]["target"] = demo["camera"], demo["target"]
+        repairs.append("restore_cold_open:" + str(shots[0].get("id")))
+
+
 def sanitize(plan, descriptor, repairs, out=None):
     """Keep only coherent cycles; a bad cycle never costs the whole episode."""
     if out is not None and (Path(out) / RULES_MARKER).exists():
@@ -722,6 +754,7 @@ def sanitize(plan, descriptor, repairs, out=None):
         scrub_ids(plan, descriptor, repairs)
     if plan.pop(ILLUSTRATIONS, None) is not None:
         repairs.append("drop_written_illustrations")
+    restore_cold_open(plan, descriptor, out, repairs)
     # Optional camera moves belong to the plan's expandedEffects list; written inside a shot they fail its contract.
     for shot in plan.get("shots", []):
         if isinstance(shot, dict) and shot.pop("direction", None) is not None:

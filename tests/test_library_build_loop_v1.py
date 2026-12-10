@@ -713,3 +713,34 @@ def test_misspelt_fixed_action_is_corrected_and_others_are_left_alone():
     bl.sanitize(plan, DESCRIPTOR, repairs)
     assert [s["action"] for s in plan["shots"]] == ["demonstracao_a", "encaixe_tampa", "default"]
     assert repairs == ["fix_action_spelling:a:demostracao_a"]
+
+
+def test_cold_open_demonstration_owns_the_first_shot(monkeypatch, tmp_path):
+    from autoshorts import library_demonstration as demo
+
+    monkeypatch.setattr(demo, "read", lambda out, descriptor: {"cold_open": True, "camera": "detalhe", "target": "copo"})
+    plan = {"shots": [{"id": "gancho", "text": "t", "camera": "ator", "target": "carcaca"}, {"id": "cta", "text": "t"}]}
+    repairs = []
+    bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
+    assert (plan["shots"][0]["camera"], plan["shots"][0]["target"]) == ("detalhe", "copo")
+    assert repairs == ["restore_cold_open:gancho"]
+    monkeypatch.setattr(demo, "read", lambda out, descriptor: {"cold_open": False, "camera": "detalhe", "target": "copo"})
+    plan["shots"][0]["camera"], repairs = "ator", []
+    bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
+    assert plan["shots"][0]["camera"] == "ator" and repairs == []
+
+
+def test_part_admitted_only_in_the_other_camera_swaps_the_camera(monkeypatch, tmp_path):
+    from autoshorts import library_demonstration as demo
+    from autoshorts import library_models_v1 as models
+
+    monkeypatch.setattr(demo, "read", lambda out, descriptor: None)
+    monkeypatch.setattr(models, "camera_targets", lambda d, s: {"detalhe": ["copo"], "conjunto": ["carcaca", "vidro"]})
+    plan = {"shots": [{"id": "a", "text": "t", "camera": "detalhe", "target": "vidro"},
+                      {"id": "b", "text": "t", "camera": "detalhe", "target": "copo"},
+                      {"id": "c", "text": "t", "camera": "conjunto", "target": "copo"},
+                      {"id": "d", "text": "t", "camera": "detalhe", "target": "nada"}]}
+    repairs = []
+    bl.sanitize(plan, {**DESCRIPTOR, "expanded_model_id": "m@1"}, repairs, tmp_path)
+    assert [s["camera"] for s in plan["shots"]] == ["conjunto", "detalhe", "detalhe", "detalhe"]
+    assert repairs == ["admitted_camera:a:conjunto", "admitted_camera:c:detalhe"]
