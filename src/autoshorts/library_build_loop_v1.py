@@ -530,16 +530,27 @@ def save_skeleton(out, value):
 
 
 def enforce_skeleton(plan, out, repairs):
-    """If the writer kept the skeleton's shot ids, its cycles are authoritative."""
+    """If the writer kept the skeleton's shot ids, its cycles are authoritative.
+
+    Extra shots the writer or the reviewer added (a closing return to a part) keep the skeleton for the
+    others, as long as every skeleton shot is still there, in order."""
     path = Path(out) / SKELETON if out is not None else None
     if path is None or not path.is_file():
         return
     sk = json.loads(path.read_text())
     ids = [s.get("id") for s in plan.get("shots", [])]
-    if ids != [s["id"] for s in sk["shots"]]:
+    wanted = [s["id"] for s in sk["shots"]]
+    if [i for i in ids if i in wanted] != wanted or len(set(ids)) != len(ids):
         repairs.append("build_skeleton_ids_changed")
         return
-    for shot, frame in zip(plan["shots"], sk["shots"]):
+    extra = [str(i) for i in ids if i not in wanted]
+    if extra:
+        repairs.append("build_skeleton_extra_shots:" + ",".join(extra))
+    frames = {s["id"]: s for s in sk["shots"]}
+    for shot in plan["shots"]:
+        frame = frames.get(shot.get("id"))
+        if frame is None:
+            continue
         if (shot.get("camera"), shot.get("target")) != (frame["camera"], frame["target"]):
             shot["camera"], shot["target"] = frame["camera"], frame["target"]
             repairs.append("build_skeleton_camera:" + shot["id"])

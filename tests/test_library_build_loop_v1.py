@@ -744,3 +744,22 @@ def test_part_admitted_only_in_the_other_camera_swaps_the_camera(monkeypatch, tm
     bl.sanitize(plan, {**DESCRIPTOR, "expanded_model_id": "m@1"}, repairs, tmp_path)
     assert [s["camera"] for s in plan["shots"]] == ["conjunto", "detalhe", "detalhe", "detalhe"]
     assert repairs == ["admitted_camera:a:conjunto", "admitted_camera:c:detalhe"]
+
+
+def test_skeleton_survives_an_added_shot_but_not_a_missing_or_reordered_one(tmp_path):
+    bl.save_skeleton(tmp_path, {"shots": [{"id": "gancho", "camera": "ator", "target": "carcaca"},
+                                          {"id": "falha_1", "camera": "detalhe", "target": "copo"},
+                                          {"id": "cta", "camera": "cta", "target": "carcaca"}],
+                                "buildLoop": [{"shot_id": "falha_1", "falha": {"tipo": "vaza", "alvo": "copo"}}],
+                                "ilustracoes": {"vitima": {"icone": "camisa", "texto": "", "mancha": "molhado"}}})
+    shot = lambda i, camera="conjunto", target="carcaca": {"id": i, "camera": camera, "target": target}
+    plan, repairs = {"shots": [shot("gancho"), shot("falha_1"), shot("retorno", "detalhe", "laminas"), shot("cta")]}, []
+    bl.enforce_skeleton(plan, tmp_path, repairs)
+    assert [(s["camera"], s["target"]) for s in plan["shots"]] == [
+        ("ator", "carcaca"), ("detalhe", "copo"), ("detalhe", "laminas"), ("cta", "carcaca")]
+    assert plan[bl.FIELD][0]["shot_id"] == "falha_1" and plan["ilustracoes"]["vitima"]["icone"] == "camisa"
+    assert "build_skeleton_extra_shots:retorno" in repairs
+    for ids in (["gancho", "cta"], ["falha_1", "gancho", "cta"], ["gancho", "falha_1", "falha_1", "cta"]):
+        plan, repairs = {"shots": [shot(i) for i in ids]}, []
+        bl.enforce_skeleton(plan, tmp_path, repairs)
+        assert repairs == ["build_skeleton_ids_changed"] and bl.FIELD not in plan
