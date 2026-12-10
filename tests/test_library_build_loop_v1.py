@@ -613,3 +613,61 @@ def test_drawings_for_what_real_scripts_compare_with():
     assert bl.icon_for("x", "como uma broca que leva serragem") == "broca"
     assert bl.icon_for("x", "como o bico de um saco de confeitar") == "saco_de_confeitar"
     assert bl.icon_for("x", "a bandeja de amostras") == "bandeja"
+
+
+
+def _long_plan():
+    filler = " ".join(["a peça gira devagar e empurra o ar para fora da caixa de novo"] * 4)
+    shots = [{"id": "gancho", "text": "Por que o ventilador não para de girar quando você desliga?", "events": []}]
+    for n in range(1, 11):
+        shots.append({"id": f"cena_{n}", "text": f"Então o motor liga. {filler}.",
+                      "events": [{"word": "motor", "label": "MOTOR"}]})
+    shots.append({"id": "cta", "text": "Segue para ver a próxima máquina por dentro.", "events": []})
+    return {"shots": shots}
+
+
+def test_editor_keeps_only_valid_shorter_middle_scenes():
+    plan = _long_plan()
+    assert bl.spoken_words(plan) > bl.WORD_CAP
+    edits = bl.condensed(plan, {
+        "cena_1": "Então o motor liga e a peça empurra o ar para fora da caixa.",  # ok
+        "cena_2": "Então a peça empurra o ar para fora da caixa sem parar nunca.",  # lost the event word
+        "cena_3": "O motor e o motor giram e empurram o ar para fora da caixa.",  # event word twice
+        "cena_4": "Motor curto.",  # too short
+        "gancho": "Por que gira?", "cta": "Segue.", "nada": "texto qualquer com mais de quarenta letras aqui"})
+    assert edits == {"cena_1": "Então o motor liga e a peça empurra o ar para fora da caixa."}
+    assert bl.condensed(plan, ["cena_1"]) == {}
+    scenes = json.loads(bl.editor_messages(plan)[1]["content"])["cenas"]
+    assert [s["id"] for s in scenes] == [f"cena_{n}" for n in range(1, 11)] and scenes[0]["manter"] == ["motor"]
+
+
+def test_condense_runs_after_review_only_when_too_long_and_falls_back_quietly(tmp_path, monkeypatch):
+    from autoshorts import library_production as prod
+
+    short = "Então o motor liga e a peça empurra o ar para fora da caixa."
+    calls = []
+
+    def answer(out, role, messages, model):
+        calls.append(role)
+        assert role == bl.EDITOR
+        return {"content": "```json\n" + json.dumps({f"cena_{n}": short for n in range(1, 11)}) + "\n```"}
+
+    monkeypatch.setattr(prod, "agent_checkpoint", answer)
+    plan, repairs = _long_plan(), []
+    bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
+    assert calls == []  # no review yet: the writer's draft is never condensed
+    (tmp_path / "review-response.json").write_text("{}")
+    bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
+    assert calls == [bl.EDITOR] and "condense:10" in repairs and bl.spoken_words(plan) < bl.WORD_CAP
+    assert plan["shots"][0]["text"].startswith("Por que") and plan["shots"][-1]["text"].startswith("Segue")
+    bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
+    assert calls == [bl.EDITOR]  # under the cap: no second call
+
+    def broken(*args):
+        raise RuntimeError("Agent checkpoint needs inspection: condense")
+
+    monkeypatch.setattr(prod, "agent_checkpoint", broken)
+    plan, repairs = _long_plan(), []
+    before = [s["text"] for s in plan["shots"]]
+    bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
+    assert "condense_fallback" in repairs and [s["text"] for s in plan["shots"]] == before

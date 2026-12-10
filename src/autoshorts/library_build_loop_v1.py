@@ -708,6 +708,8 @@ def sanitize(plan, descriptor, repairs, out=None):
     if plan.pop(ILLUSTRATIONS, None) is not None:
         repairs.append("drop_written_illustrations")
     enforce_skeleton(plan, out, repairs)
+    if out is not None and (Path(out) / "review-response.json").exists() and spoken_words(plan) > WORD_CAP:
+        condense(plan, out, repairs)
     if out is not None and (Path(out) / "review-response.json").exists() and plan.get(ILLUSTRATIONS):
         illustrate(plan, out, repairs)
     if FIELD not in plan:
@@ -854,6 +856,82 @@ def illustrated(plan, answer):
     if products:
         art["produtos"] = products[:2]
     return art
+
+
+EDITOR = "condense"
+WORD_CAP = 480  # the long format's ceiling (library_runtime_policy.LONG_LENGTH)
+EDITOR_SYSTEM = (
+    "Você é o editor de um vídeo curto narrado. A fala passou do limite e o vídeo será recusado. Enxugue as "
+    "cenas listadas até o total ficar entre 440 e 460 palavras: tire repetições, adjetivos e frases que repetem "
+    "o que a cena anterior já disse. Não mude o sentido, os nomes das peças, as comparações nem as perguntas. "
+    "Em cada cena, as palavras de \"manter\" precisam continuar aparecendo exatamente uma vez e na mesma ordem. "
+    "Cada fala continua uma frase completa com pelo menos 8 palavras. Responda só JSON no formato "
+    "{\"id da cena\": \"fala nova\"}, com as cenas que você mudou."
+)
+
+
+def spoken_words(plan):
+    return sum(len(str(s.get("text", "")).split()) for s in plan.get("shots", []) if isinstance(s, dict))
+
+
+def editor_messages(plan):
+    total = spoken_words(plan)
+    scenes = [{"id": s.get("id"), "fala": s.get("text", ""), "palavras": len(str(s.get("text", "")).split()),
+               "manter": [e.get("word") for e in s.get("events", []) if isinstance(e, dict)]}
+              for s in plan.get("shots", [])[1:-1]]
+    return [{"role": "system", "content": EDITOR_SYSTEM},
+            {"role": "user", "content": json.dumps({"total_de_palavras": total, "limite": WORD_CAP,
+                                                    "cortar_cerca_de": max(total - 450, 1), "cenas": scenes},
+                                                   ensure_ascii=False)}]
+
+
+def _keeps_events(text, events):
+    last = -1
+    for event in events:
+        hits = list(re.finditer(r"\b" + re.escape(str(event.get("word", ""))) + r"\b", text, re.I))
+        if len(hits) != 1 or hits[0].start() <= last:
+            return False
+        last = hits[0].start()
+    return True
+
+
+def condensed(plan, answer):
+    """The scenes the editor shortened, keeping only edits that stay valid; the hook and the CTA never change."""
+    shots = plan.get("shots", [])
+    middle = {s.get("id"): s for s in shots[1:-1] if isinstance(s, dict)}
+    edits = {}
+    if not isinstance(answer, dict):
+        return edits
+    for shot_id, text in answer.items():
+        shot = middle.get(shot_id)
+        if shot is None or not isinstance(text, str):
+            continue
+        text = " ".join(text.split())
+        old = str(shot.get("text", ""))
+        if (40 <= len(text) <= 500 and len(text.split()) < len(old.split())
+                and _keeps_events(text, [e for e in shot.get("events", []) if isinstance(e, dict)])):
+            edits[shot_id] = text
+    return edits
+
+
+def condense(plan, out, repairs):
+    """Cut a too-long speech back under the long format's ceiling; on any failure leave the speech as it was."""
+    from .library_operations import FREE_MODEL
+    from .library_production import agent_checkpoint
+
+    try:
+        response = agent_checkpoint(out, EDITOR, editor_messages(plan), FREE_MODEL)
+        text = response["content"].strip()
+        if text.startswith("```"):
+            text = text.split("\n", 1)[1].rsplit("```", 1)[0]
+        edits = condensed(plan, json.loads(text))
+    except Exception:  # never cost the episode more than the length check already would
+        repairs.append("condense_fallback")
+        return
+    for shot in plan.get("shots", []):
+        if isinstance(shot, dict) and shot.get("id") in edits:
+            shot["text"] = edits[shot["id"]]
+    repairs.append(f"condense:{len(edits)}")
 
 
 def illustrate(plan, out, repairs):
