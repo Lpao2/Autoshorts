@@ -52,6 +52,16 @@ TUNING = {
     },
     "meter": {"label": "MONTAGEM", "failed": "FALHOU ✗", "done": "FUNCIONANDO ✓"},
 }
+# A bigger stage: the hook cranes down from the whole set onto the machine, the closing shot tours the
+# installed parts in order, and the light follows the story (red on a failure, a warm flash on the fix).
+STAGING = {
+    "opening": {"seconds": 2.2, "direction": [0.3, 1.0, 1], "rect": [0.3, 0.36, 0.7, 0.52], "fov": 42,
+                "maxDistance": 400},
+    "tour": {"delay": 0.4, "seconds": 7, "share": 0.7, "min": 3, "settle": 0.2, "direction": [0.42, 0.3, 1],
+             "lean": 0.35, "context": 0.03, "rect": [0.1, 0.18, 0.9, 0.58], "fov": 38},
+    "mood": {"failDelay": 0.6, "ramp": 0.9, "fail": 0.75, "fixDelay": 0.45, "fixHold": 1.3, "fix": 0.8,
+             "close": 0.45},
+}
 ADAPTER = "update(t){model.atualizar(t);}"
 CLOCK = ("update(t){const c=window.AutoShortsModelClockV1;"
          "model.atualizar(c?c.time(t):t,c?c.controls():undefined);}")
@@ -825,6 +835,10 @@ def apply(scene, plan, descriptor):
     if plan.get(ILLUSTRATIONS):
         scene += "\n;\n" + (ASSETS / "library-illustrations-v1.js").read_text().replace(
             "__LIBRARY_ILLUSTRATIONS__", json.dumps(plan[ILLUSTRATIONS], ensure_ascii=True, separators=(",", ":")))
+    staging = {"parts": [item["entra"]["alvo"] for item in plan.get(FIELD, []) if item.get("entra")],
+               "rewind": TUNING["rewind"], **STAGING}
+    scene += "\n;\n" + (ASSETS / "library-staging-v1.js").read_text().replace(
+        "__LIBRARY_STAGING__", json.dumps(staging, ensure_ascii=True, separators=(",", ":")))
     return scene
 
 

@@ -470,3 +470,15 @@ def test_twist_ends_on_a_question_and_sentences_stay_short():
     sk = bl.skeleton(bl.parse_chain(json.dumps(raw), MICRO, CAPS), CONTEXT)
     assert "terminando com uma pergunta curta" in next(s for s in sk["shots"] if s["id"] == "virada")["papel"]
     assert "frases de até 15 palavras" in bl.WRITING and "golada, não" in bl.REVIEW
+
+
+def test_scene_stages_the_installed_parts_in_order():
+    shots = [{"id": "gancho", "camera": "ator", "target": "carcaca"},
+             {"id": "conserto_1", "camera": "detalhe", "target": "tampa"},
+             {"id": "conserto_2", "camera": "detalhe", "target": "eixo"}]
+    loop = [{"shot_id": "conserto_1", "entra": {"alvo": "tampa", "tipo": "encaixa"}},
+            {"shot_id": "conserto_2", "entra": {"alvo": "eixo", "tipo": "cai"}}]
+    scene = bl.apply("cena", {"shots": shots, bl.FIELD: loop}, DESCRIPTOR)
+    assert "__LIBRARY_STAGING__" not in scene
+    assert 'const CFG = {"parts":["tampa","eixo"],"rewind":' in scene
+    assert scene.index("Captions v1") < scene.index("Staging v1")
