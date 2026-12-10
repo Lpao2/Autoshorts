@@ -606,3 +606,10 @@ def test_comparison_after_pense_or_parece_also_counts():
     assert art["comparacoes"] == {"conserto_2": {"icone": "seringa", "texto": ""},
                                   "conserto_3": {"icone": "papel", "texto": ""}}
     assert len(bl.ICONS) >= 470 and "turbofan" in bl.ICONS
+
+
+def test_drawings_for_what_real_scripts_compare_with():
+    assert len(bl.ICONS) >= 560
+    assert bl.icon_for("x", "como uma broca que leva serragem") == "broca"
+    assert bl.icon_for("x", "como o bico de um saco de confeitar") == "saco_de_confeitar"
+    assert bl.icon_for("x", "a bandeja de amostras") == "bandeja"
