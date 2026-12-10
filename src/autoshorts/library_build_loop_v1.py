@@ -929,12 +929,16 @@ def illustrated(plan, answer):
 
 
 EDITOR = "condense"
-WORD_CAP = 480  # the long format's ceiling (library_runtime_policy.LONG_LENGTH)
+WORD_CAP = 600  # the long format's ceiling (library_runtime_policy.LONG_LENGTH)
+EDITOR_TARGET = 560  # aimed below the ceiling: the free model cuts less than it is asked to
+EDITOR_PASSES = 3
 EDITOR_SYSTEM = (
     "Você é o editor de um vídeo curto narrado. A fala passou do limite e o vídeo será recusado. Enxugue as "
-    "cenas listadas até o total ficar entre 440 e 460 palavras: tire repetições, adjetivos e frases que repetem "
+    "cenas listadas até o total ficar abaixo do limite: tire repetições, adjetivos e frases que repetem "
     "o que a cena anterior já disse. Não mude o sentido, os nomes das peças, as comparações nem as perguntas. "
     "Em cada cena, as palavras de \"manter\" precisam continuar aparecendo exatamente uma vez e na mesma ordem. "
+    "Cada cena tem um \"maximo\" de palavras: a fala nova não pode passar dele. Corte de verdade: tire frases "
+    "inteiras que repetem a ideia, não só uma palavra aqui e ali. "
     "Cada fala continua uma frase completa com pelo menos 8 palavras. Responda só JSON no formato "
     "{\"id da cena\": \"fala nova\"}, com as cenas que você mudou."
 )
@@ -946,12 +950,14 @@ def spoken_words(plan):
 
 def editor_messages(plan):
     total = spoken_words(plan)
+    ratio = EDITOR_TARGET / max(total, 1)
     scenes = [{"id": s.get("id"), "fala": s.get("text", ""), "palavras": len(str(s.get("text", "")).split()),
+               "maximo": max(8, int(len(str(s.get("text", "")).split()) * ratio)),
                "manter": [e.get("word") for e in s.get("events", []) if isinstance(e, dict)]}
               for s in plan.get("shots", [])[1:-1]]
     return [{"role": "system", "content": EDITOR_SYSTEM},
             {"role": "user", "content": json.dumps({"total_de_palavras": total, "limite": WORD_CAP,
-                                                    "cortar_cerca_de": max(total - 450, 1), "cenas": scenes},
+                                                    "cortar_cerca_de": max(total - EDITOR_TARGET, 1), "cenas": scenes},
                                                    ensure_ascii=False)}]
 
 
@@ -989,19 +995,22 @@ def condense(plan, out, repairs):
     from .library_operations import FREE_MODEL
     from .library_production import agent_checkpoint
 
-    try:
-        response = agent_checkpoint(out, EDITOR, editor_messages(plan), FREE_MODEL)
-        text = response["content"].strip()
-        if text.startswith("```"):
-            text = text.split("\n", 1)[1].rsplit("```", 1)[0]
-        edits = condensed(plan, json.loads(text))
-    except Exception:  # never cost the episode more than the length check already would
-        repairs.append("condense_fallback")
-        return
-    for shot in plan.get("shots", []):
-        if isinstance(shot, dict) and shot.get("id") in edits:
-            shot["text"] = edits[shot["id"]]
-    repairs.append(f"condense:{len(edits)}")
+    for n in range(1, EDITOR_PASSES + 1):
+        if n > 1 and spoken_words(plan) <= WORD_CAP:
+            return
+        try:
+            response = agent_checkpoint(out, EDITOR if n == 1 else f"{EDITOR}-{n}", editor_messages(plan), FREE_MODEL)
+            text = response["content"].strip()
+            if text.startswith("```"):
+                text = text.split("\n", 1)[1].rsplit("```", 1)[0]
+            edits = condensed(plan, json.loads(text))
+        except Exception:  # never cost the episode more than the length check already would
+            repairs.append("condense_fallback")
+            return
+        for shot in plan.get("shots", []):
+            if isinstance(shot, dict) and shot.get("id") in edits:
+                shot["text"] = edits[shot["id"]]
+        repairs.append(f"condense:{len(edits)}" if n == 1 else f"condense-{n}:{len(edits)}")
 
 
 def illustrate(plan, out, repairs):

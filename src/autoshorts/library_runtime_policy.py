@@ -23,9 +23,9 @@ EXTENDED_LENGTH = EpisodeLength((90, 120), (6, 14), (250, 305))
 BRIEF_LENGTH = EpisodeLength((45, 65), (4, 6), (115, 160))
 MEDIUM_LENGTH = EpisodeLength((65, 90), (5, 8), (170, 225))
 # Natural-speech seconds; run_native divides by the delivery tempo, so at 1.2x the
-# finished episode lands between 100 and 160 seconds (aim: 2:05-2:15). The floor is
-# lower than the aim because the accepted word range starts at 360 words.
-LONG_LENGTH = EpisodeLength((120, 192), (10, 16), (360, 480))
+# finished episode lands between 100 and 180 seconds (the Shorts limit; aim: 2:30-3:00).
+# The user prefers a well-explained episode to a forced short one: up to 600 words.
+LONG_LENGTH = EpisodeLength((120, 216), (10, 16), (360, 600))
 
 
 def episode_length(demonstration, editorial_format=None, *, writing_version=0):

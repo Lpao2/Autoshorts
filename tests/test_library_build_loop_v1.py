@@ -617,7 +617,7 @@ def test_drawings_for_what_real_scripts_compare_with():
 
 
 def _long_plan():
-    filler = " ".join(["a peça gira devagar e empurra o ar para fora da caixa de novo"] * 4)
+    filler = " ".join(["a peça gira devagar e empurra o ar para fora da caixa de novo"] * 6)
     shots = [{"id": "gancho", "text": "Por que o ventilador não para de girar quando você desliga?", "events": []}]
     for n in range(1, 11):
         shots.append({"id": f"cena_{n}", "text": f"Então o motor liga. {filler}.",
@@ -763,3 +763,23 @@ def test_skeleton_survives_an_added_shot_but_not_a_missing_or_reordered_one(tmp_
         plan, repairs = {"shots": [shot(i) for i in ids]}, []
         bl.enforce_skeleton(plan, tmp_path, repairs)
         assert repairs == ["build_skeleton_ids_changed"] and bl.FIELD not in plan
+
+
+def test_editor_gives_each_scene_a_maximum_and_passes_again_while_too_long(tmp_path, monkeypatch):
+    from autoshorts import library_production as prod
+
+    scenes = json.loads(bl.editor_messages(_long_plan())[1]["content"])["cenas"]
+    assert all(8 <= s["maximo"] < s["palavras"] for s in scenes)
+    roles = []
+
+    def timid(out, role, messages, model):  # cuts one word per scene, like the free model did
+        roles.append(role)
+        cenas = json.loads(messages[1]["content"])["cenas"]
+        return {"content": json.dumps({s["id"]: " ".join(s["fala"].split()[:-1]) for s in cenas})}
+
+    monkeypatch.setattr(prod, "agent_checkpoint", timid)
+    (tmp_path / "review-response.json").write_text("{}")
+    plan, repairs = _long_plan(), []
+    bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
+    assert roles == ["condense", "condense-2", "condense-3"]
+    assert [r for r in repairs if r.startswith("condense")] == ["condense:10", "condense-2:10", "condense-3:10"]
