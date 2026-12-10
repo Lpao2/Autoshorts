@@ -703,3 +703,13 @@ def test_victim_card_lists_only_the_shots_whose_speech_names_it():
     assert "\"palavras\":[\"pao\"]" in scene
     js = (bl.ASSETS / "library-illustrations-v1.js").read_text()
     assert "const HOLD = 3.8" in js and "COMPARING" in js
+
+
+def test_misspelt_fixed_action_is_corrected_and_others_are_left_alone():
+    plan = {"shots": [{"id": "a", "text": "t", "action": "demostracao_a"},
+                      {"id": "b", "text": "t", "action": "encaixe_tampa"},
+                      {"id": "c", "text": "t", "action": "default"}]}
+    repairs = []
+    bl.sanitize(plan, DESCRIPTOR, repairs)
+    assert [s["action"] for s in plan["shots"]] == ["demonstracao_a", "encaixe_tampa", "default"]
+    assert repairs == ["fix_action_spelling:a:demostracao_a"]

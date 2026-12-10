@@ -14,6 +14,7 @@ Failures use the model's own failure states when it declares them (passed to the
 as falhas_nativas) and generic visuals otherwise. The compiled native adapter also gets
 a looping clock, so the model keeps running past its own demo length.
 """
+import difflib
 import json
 import os
 import re
@@ -711,6 +712,9 @@ def _grito(value):
     return text if 1 <= len(words) <= 3 and len(text) <= 18 else None
 
 
+FIXED_ACTIONS = ("default", "resultado", "demonstracao_a", "demonstracao_b")
+
+
 def sanitize(plan, descriptor, repairs, out=None):
     """Keep only coherent cycles; a bad cycle never costs the whole episode."""
     if out is not None and (Path(out) / RULES_MARKER).exists():
@@ -722,6 +726,13 @@ def sanitize(plan, descriptor, repairs, out=None):
     for shot in plan.get("shots", []):
         if isinstance(shot, dict) and shot.pop("direction", None) is not None:
             repairs.append("drop_shot_direction:" + str(shot.get("id")))
+        # A misspelt fixed action ("demostracao_a") is the free model's typo, not a new capability.
+        action = shot.get("action") if isinstance(shot, dict) else None
+        if isinstance(action, str) and action not in FIXED_ACTIONS:
+            close = difflib.get_close_matches(action, FIXED_ACTIONS, n=1, cutoff=0.88)
+            if close:
+                shot["action"] = close[0]
+                repairs.append(f"fix_action_spelling:{shot.get('id')}:{action}")
     enforce_skeleton(plan, out, repairs)
     if out is not None and (Path(out) / "review-response.json").exists() and spoken_words(plan) > WORD_CAP:
         condense(plan, out, repairs)
