@@ -156,9 +156,57 @@ REVIEW = (
 SHELL = re.compile(r"carcaca|carcaça|tampa|cobertura|gabinete|corpo|caixa|involucro|invólucro|capo|capô", re.I)
 SKELETON = "build-chain-skeleton.json"
 ILLUSTRATIONS = "ilustracoes"
-ICONS = ("xicara", "copo", "caixa_leite", "pote_creme", "garrafa", "balde", "jarra", "panela", "prato", "relogio",
-         "cronometro", "lavadora", "camisa", "lampada", "carro", "casa", "gelo", "fogo", "gota", "bolo")
-STAINS = ("gordura", "agua", "sujeira", "fumaca", "queimado", "fogo", "gelo")
+# The 2D drawings and their Portuguese names: the planner names the object in words and the code picks the
+# drawing whose names the story itself uses; see icon_for.
+ICON_ART = json.loads((ASSETS / "library-illustration-art-v1.json").read_text())
+ICONS = tuple(ICON_ART["icons"])
+STAINS = ("gordura", "agua", "sujeira", "fumaca", "queimado", "fogo", "gelo") + tuple(ICON_ART["stains"])
+
+
+def _plain_words(text):
+    import unicodedata
+
+    text = unicodedata.normalize("NFD", str(text or "").lower())
+    text = "".join(c if c.isalnum() else " " for c in text if not unicodedata.combining(c))
+    return [_singular(w) for w in text.replace("_", " ").split()]
+
+
+def _singular(word):
+    if len(word) > 3 and word.endswith(("oes", "aes")):
+        return word[:-3] + "ao"
+    if len(word) > 4 and word.endswith("is"):
+        return word[:-2] + "l"
+    if len(word) > 3 and word.endswith("s"):
+        return word[:-1]
+    return word
+
+
+LABELS = sorted({(tuple(_plain_words(name)), icon) for icon, names in ICON_ART["labels"].items() for name in names
+                 if len("".join(_plain_words(name))) >= 3}, key=lambda item: (-len(item[0]), item[1]))
+
+
+def _said(text):
+    """The drawing for the first object a text names (the longest name wins at the same place)."""
+    words, best = _plain_words(text), None
+    for label, icon in LABELS:
+        n = len(label)
+        for start in range(len(words) - n + 1):
+            if tuple(words[start:start + n]) == label:
+                if best is None or start < best[0]:
+                    best = (start, icon)
+                break
+    return best[1] if best else None
+
+
+def icon_for(choice, story=None):
+    """The drawing for what the planner chose, or for what the story says when there is a story text.
+
+    The story is the truth: its first named object is the drawing ("o pão do seu café" is the bread, not the
+    cup the word café would also fit), and a story that names nothing drawable gets no card. Without a story
+    text, the planner's choice, by key or by name."""
+    if str(story or "").strip():
+        return _said(story)
+    return choice if choice in ICONS else _said(choice)
 
 EXAMPLE = (
     "EXEMPLO DE QUALIDADE (liquidificador; não copie peças, frases nem piada, só o nível): "
@@ -187,16 +235,17 @@ CHAIN_SYSTEM = (
     "do nome da máquina (Pra onde vai a gordura do leite desnatado?)\", "
     "\"jeito_antigo\": \"como se fazia isso sem a máquina, à mão ou esperando (deixar o leite descansar horas e "
     "tirar a nata com a colher), e o que a máquina ganha, com um número real se houver (segundos em vez de "
-    "horas)\", \"vitima\": \"quem ou o que sofre todas as falhas, sempre o mesmo (o seu café, o gato da "
-    "cozinha, a sua camisa)\", "
+    "horas)\", \"vitima\": \"o objeto que sofre todas as falhas, sempre o mesmo: algo que quem usa ESTA "
+    "máquina tem nas mãos ou por perto quando ela falha (numa porta de banco, a sua bolsa ou o seu celular; num "
+    "liquidificador, a sua camisa), nunca um objeto sem relação com a máquina\", "
     "\"angulos\": [de 3 a 5 fatos curiosos e verdadeiros sobre essa máquina, cada um {\"fato\": \"o que "
     "surpreende e muda como a pessoa enxerga algo do dia a dia\", \"fonte\": \"manual ou física conhecida\"}], "
     "\"angulo\": \"o fato escolhido entre os angulos pelo teste: alguém mandaria este vídeo para um amigo por "
     "causa dele? É a revelação que o final entrega\", \"virada\": \"descoberta perto do fim, ligada ao angulo, "
     "que muda como a pessoa vê a máquina (um erro comum, uma consequência do dia a dia, um detalhe escondido)\", "
-    "\"vitima_icone\": \"o desenho da vitima, um de icones\", \"mancha\": \"o que a falha deixa na vitima, um de "
-    "manchas\", \"antes\": {\"icone\": \"o jeito antigo, um de icones\", \"texto\": \"até 10 letras (HORAS)\"}, "
-    "\"agora\": {\"icone\": \"o jeito da máquina, um de icones\", \"texto\": \"até 10 letras (SEGUNDOS)\"}, "
+    "\"vitima_icone\": \"o desenho da vitima, o objeto em até três palavras\", \"mancha\": \"o que a falha deixa na vitima, um de "
+    "manchas\", \"antes\": {\"icone\": \"o jeito antigo, o objeto em até três palavras\", \"texto\": \"até 10 letras (HORAS)\"}, "
+    "\"agora\": {\"icone\": \"o jeito da máquina, o objeto em até três palavras\", \"texto\": \"até 10 letras (SEGUNDOS)\"}, "
     "\"produtos\": [até 2 {\"icone\", \"texto\"}: o que sai da máquina e chega à vida de quem assiste], "
     "\"piada\": \"consequência concreta e engraçada que a falha causa na vitima, de um jeito que se sente "
     "(molha, esfria, queima, suja, faz barulho), que volta a cada falha cada vez pior e faz sentido com o que a "
@@ -206,7 +255,7 @@ CHAIN_SYSTEM = (
     "\"grito\": \"exclamação de uma ou duas palavras que aparece na tela durante a falha (PINGA!, CONGELOU!)\", "
     "\"conserto\": \"para que a peça serve no funcionamento real e como resolve exatamente esse problema\", \"comparacao\": \"comparação curta com algo "
     "do dia a dia que explica o conserto (como a aba de um boné)\", \"comparacao_icone\": \"o objeto da "
-    "comparação, um de icones, ou omita se nenhum servir\", \"fato\": \"um número, medida ou "
+    "comparação, o objeto em até três palavras, ou omita se nenhum servir\", \"fato\": \"um número, medida ou "
     "detalhe concreto dessa peça, do manual\"}], \"fecho\": \"frase é por isso que… que volta ao uso do "
     "dia a dia e "
     "responde à pergunta do tema\"}. De 4 a 6 ciclos (3 se só houver três peças com função real), cada um resolvendo um problema físico real que o espectador "
@@ -228,8 +277,10 @@ CHAIN_SYSTEM = (
     "O VÍDEO ENSINA O ANGULO: não é uma lista de peças. Os ciclos montam o que o espectador precisa para "
     "entender a revelação, e cada conserto acrescenta uma peça desse raciocínio. Números só do manual; nunca "
     "invente um número. "
-    "DESENHOS: icones são " + ", ".join(ICONS) + "; manchas são " + ", ".join(STAINS) + ". Use só nomes "
-    "dessas listas; se nenhum desenho servir, omita o campo. "
+    "DESENHOS: em vitima_icone, antes.icone, agora.icone, produtos[].icone e comparacao_icone escreva o objeto "
+    "concreto em uma a três palavras, como a fala o chama (pão, xícara de café, caixa de leite); o vídeo escolhe o "
+    "desenho por esse nome e não mostra o cartão se não houver desenho certo. A vitima é um objeto que se vê "
+    "(o pão, a camisa), não uma pessoa. manchas são " + ", ".join(STAINS) + ". "
     "PALAVRAS DIFÍCEIS: construcao.palavras_que_a_voz_erra lista palavras que a voz do narrador já pronunciou errado; troque cada uma por uma palavra comum de mesmo sentido; se for o nome de uma peça, mantenha o nome, mas diga-o numa frase curta só dele (Essa é a palheta.), sem outra palavra difícil perto. Escreva números e unidades por extenso (dois metros, não 2 m), no máximo um número por frase. "
 )
 
@@ -311,7 +362,7 @@ def parse_chain(content, descriptor, capabilities):
                        "nome": str(c.get("nome") or part)[:24], "falha": f,
                        "conserto": str(c.get("conserto", ""))[:300], "fato": str(c.get("fato") or "")[:160],
                        "comparacao": str(c.get("comparacao") or "")[:140],
-                       "comparacao_icone": c.get("comparacao_icone") if c.get("comparacao_icone") in ICONS else None})
+                       "comparacao_icone": icon_for(c.get("comparacao_icone"), c.get("comparacao"))})
     # A failing part must already be installed: not this cycle's part nor a later one.
     later = set()
     for c in reversed(cycles):
@@ -341,17 +392,24 @@ def parse_chain(content, descriptor, capabilities):
 
 
 def _card(value):
-    if not isinstance(value, dict) or value.get("icone") not in ICONS:
+    """A card with the drawing the planner named or, failing that, the one its own label names."""
+    if not isinstance(value, dict):
         return None
-    text = " ".join(str(value.get("texto") or "").split()).upper()
-    return {"icone": value["icone"], "texto": text if len(text) <= 10 else ""}
+    raw = " ".join(str(value.get("texto") or "").split())
+    # A label that names an object wins over a different drawing ("pão" under a plate); a state ("HORAS") does not.
+    icon = _said(raw) or icon_for(value.get("icone"))
+    if not icon:
+        return None
+    text = raw.upper()
+    return {"icone": icon, "texto": text if len(text) <= 10 else ""}
 
 
 def _illustrations(chain):
     """The 2D cards the planner picked from the fixed drawings; anything outside the lists is left out."""
     value = {}
-    if chain.get("vitima_icone") in ICONS:
-        value["vitima"] = {"icone": chain["vitima_icone"], "texto": "",
+    victim = icon_for(chain.get("vitima_icone"), chain.get("vitima") or chain.get("vitima_icone"))
+    if victim:
+        value["vitima"] = {"icone": victim, "texto": "",
                            "mancha": chain.get("mancha") if chain.get("mancha") in STAINS else "sujeira"}
     before, now = _card(chain.get("antes")), _card(chain.get("agora"))
     if before and now:
@@ -650,6 +708,8 @@ def sanitize(plan, descriptor, repairs, out=None):
     if plan.pop(ILLUSTRATIONS, None) is not None:
         repairs.append("drop_written_illustrations")
     enforce_skeleton(plan, out, repairs)
+    if out is not None and (Path(out) / "review-response.json").exists() and plan.get(ILLUSTRATIONS):
+        illustrate(plan, out, repairs)
     if FIELD not in plan:
         return
     cycles = plan[FIELD] if isinstance(plan[FIELD], list) else []
@@ -709,6 +769,108 @@ def sanitize(plan, descriptor, repairs, out=None):
     else:
         plan.pop(FIELD, None)
         repairs.append("drop_build_loop")
+
+
+ILLUSTRATOR = "illustrator"
+# Drawings for "before" and "now" that stand for time or effort without the speech naming them.
+CONCEPTS = ("relogio", "cronometro", "ampulheta", "mao", "pessoa", "calendario")
+ILLUSTRATOR_SYSTEM = (
+    "Você é o ilustrador de um vídeo curto vertical. Embaixo da legenda aparecem pequenos cartões com desenhos "
+    "que ajudam a entender a fala. Escolha os cartões SOMENTE entre os desenhos listados em desenhos_citados "
+    "de cada cena: são coisas que a fala daquela cena cita. Um cartão só entra se deixar mais claro o que está "
+    "sendo dito naquele momento; um cartão que não ajuda atrapalha, então, na dúvida, omita. Responda só JSON "
+    "com os campos que tiverem desenho certo: \"vitima\": {\"icone\", \"mancha\"}, o objeto do dia a dia que "
+    "sofre a cada falha, citado em pelo menos duas cenas falha_, e mancha é o que a falha deixa nele (uma das "
+    "manchas); \"antes\" e \"agora\": {\"icone\", \"texto\" de até 10 letras}, o jeito antigo e o jeito da máquina, "
+    "citados no gancho ou na primeira cena (" + ", ".join(CONCEPTS) + " também valem), os dois ou nenhum; "
+    "\"comparacoes\": {\"id da cena conserto_N\": \"icone\"}, o objeto da comparação (como ...) daquela cena; "
+    "\"produtos\": até 2 {\"icone\", \"texto\"}, o que a máquina entrega a quem assiste, citado no fecho ou na "
+    "virada. Use os nomes exatamente como em desenhos_citados."
+)
+
+
+def named_in(text):
+    """Every drawing a text names, in order of first mention."""
+    words, first = _plain_words(text), {}
+    for label, icon in LABELS:
+        n = len(label)
+        for start in range(len(words) - n + 1):
+            if tuple(words[start:start + n]) == label:
+                if icon not in first or start < first[icon]:
+                    first[icon] = start
+                break
+    return sorted(first, key=lambda icon: (first[icon], icon))
+
+
+def _after_como(text):
+    words = str(text or "").split()
+    starts = [i for i, w in enumerate(words) if _plain_words(w) == ["como"]]
+    return " ".join(words[starts[-1] + 1:]) if starts else ""
+
+
+def illustrator_messages(plan):
+    scenes = [{"id": s.get("id"), "fala": s.get("text", ""), "desenhos_citados": named_in(s.get("text", ""))}
+              for s in plan.get("shots", [])]
+    return [{"role": "system", "content": ILLUSTRATOR_SYSTEM},
+            {"role": "user", "content": json.dumps({"cenas": scenes, "manchas": list(STAINS)}, ensure_ascii=False)}]
+
+
+def illustrated(plan, answer):
+    """The illustrator's cards, keeping only drawings the speech of that very scene names."""
+    cited = {s.get("id"): set(named_in(s.get("text", ""))) for s in plan.get("shots", [])}
+    # A comparison card shows the object the comparison names, not the part explained before "como".
+    compared = {s.get("id"): set(named_in(_after_como(s.get("text", "")))) for s in plan.get("shots", [])}
+    ids = [s.get("id") for s in plan.get("shots", [])]
+    pick = lambda value: value.get("icone") if isinstance(value, dict) else value
+    label = lambda value: " ".join(str((value or {}).get("texto") or "").split()).upper() if isinstance(value, dict) else ""
+    art = {}
+    if not isinstance(answer, dict):
+        return art
+    victim = answer.get("vitima")
+    failures = [i for i in ids if str(i).startswith("falha_")]
+    if pick(victim) in ICONS and sum(pick(victim) in cited[i] for i in failures) >= 2:
+        stain = victim.get("mancha") if isinstance(victim, dict) else None
+        art["vitima"] = {"icone": pick(victim), "texto": "", "mancha": stain if stain in STAINS else "sujeira"}
+    opening = set().union(*(cited[i] for i in ids[:2])) | set(CONCEPTS) if ids else set(CONCEPTS)
+    before, now = answer.get("antes"), answer.get("agora")
+    if pick(before) in opening and pick(now) in opening and pick(before) in ICONS and pick(now) in ICONS:
+        art["antes"] = {"icone": pick(before), "texto": label(before) if len(label(before)) <= 10 else ""}
+        art["agora"] = {"icone": pick(now), "texto": label(now) if len(label(now)) <= 10 else ""}
+    compare = answer.get("comparacoes") if isinstance(answer.get("comparacoes"), dict) else {}
+    kept = {shot: pick(value) for shot, value in compare.items()
+            if str(shot).startswith("conserto_") and shot in compared and pick(value) in compared[shot]}
+    if kept:
+        art["comparacoes"] = {shot: {"icone": icon, "texto": ""} for shot, icon in kept.items()}
+    ending = cited.get("fecho", set()) | cited.get("virada", set())
+    listed = answer.get("produtos") if isinstance(answer.get("produtos"), list) else []
+    products = []
+    for value in listed:
+        if pick(value) in ending and pick(value) in ICONS and pick(value) not in [p["icone"] for p in products]:
+            products.append({"icone": pick(value), "texto": label(value) if len(label(value)) <= 10 else ""})
+    if products:
+        art["produtos"] = products[:2]
+    return art
+
+
+def illustrate(plan, out, repairs):
+    """Let the illustrator pick the cards from the final speech; on any failure keep the planner's, checked."""
+    from .library_operations import FREE_MODEL
+    from .library_production import agent_checkpoint
+
+    try:
+        response = agent_checkpoint(out, ILLUSTRATOR, illustrator_messages(plan), FREE_MODEL)
+        text = response["content"].strip()
+        if text.startswith("```"):
+            text = text.split("\n", 1)[1].rsplit("```", 1)[0]
+        art = illustrated(plan, json.loads(text))
+    except Exception:  # the cards are a nicety: never cost the episode
+        repairs.append("illustrator_fallback")
+        return
+    if art:
+        plan[ILLUSTRATIONS] = art
+    else:
+        plan.pop(ILLUSTRATIONS, None)
+    repairs.append("illustrator")
 
 
 def validate_illustrations(plan):
@@ -852,8 +1014,16 @@ def apply(scene, plan, descriptor):
         "__LIBRARY_BUILD_LOOP__", json.dumps(config, ensure_ascii=True, separators=(",", ":")))
     scene = scene + "\n;\n" + runtime + "\n;\n" + (ASSETS / "library-captions-v1.js").read_text()
     if plan.get(ILLUSTRATIONS):
+        art = plan[ILLUSTRATIONS]
+        cards = [art.get("vitima"), art.get("antes"), art.get("agora"), *art.get("produtos", []),
+                 *art.get("comparacoes", {}).values()]
+        used = sorted({c["icone"] for c in cards if c})
+        stain = (art.get("vitima") or {}).get("mancha")
+        pack = lambda value: json.dumps(value, ensure_ascii=True, separators=(",", ":"))
         scene += "\n;\n" + (ASSETS / "library-illustrations-v1.js").read_text().replace(
-            "__LIBRARY_ILLUSTRATIONS__", json.dumps(plan[ILLUSTRATIONS], ensure_ascii=True, separators=(",", ":")))
+            "__LIBRARY_ILLUSTRATIONS__", pack(art)).replace(
+            "__LIBRARY_ICON_ART__", pack({k: ICON_ART["icons"][k] for k in used})).replace(
+            "__LIBRARY_STAIN_ART__", pack({stain: ICON_ART["stains"][stain]} if stain in ICON_ART["stains"] else {}))
     staging = {"parts": [item["entra"]["alvo"] for item in plan.get(FIELD, []) if item.get("entra")],
                "rewind": TUNING["rewind"], **STAGING}
     scene += "\n;\n" + (ASSETS / "library-staging-v1.js").read_text().replace(

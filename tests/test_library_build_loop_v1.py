@@ -419,7 +419,7 @@ def illustrated_chain():
     raw["produtos"] = [{"icone": "caixa_leite", "texto": "desnatado"}, {"icone": "unicornio", "texto": "x"},
                        {"icone": "pote_creme", "texto": "creme de leite fresco"}]
     raw["ciclos"][1]["comparacao_icone"] = "lavadora"
-    raw["ciclos"][2]["comparacao_icone"] = "foguete"
+    raw["ciclos"][2]["comparacao_icone"] = "disco_voador"
     return bl.parse_chain(json.dumps(raw), MICRO, CAPS)
 
 
@@ -436,13 +436,13 @@ def test_only_the_skeleton_drawings_survive_and_validate(tmp_path):
     bl.save_skeleton(tmp_path, sk)
     written = {"version": 1, "title": "t", "cover": "c", "shots": [dict(id=s["id"], camera=s["camera"], target=s["target"])
                                                                for s in sk["shots"]],
-               "ilustracoes": {"vitima": {"icone": "foguete"}}}
+               "ilustracoes": {"vitima": {"icone": "disco_voador"}}}
     repairs = []
     bl.sanitize(written, MICRO, repairs, tmp_path)
     assert "drop_written_illustrations" in repairs and written["ilustracoes"] == sk["ilustracoes"]
     bl.validate_illustrations(written)
     assert "ilustracoes" not in bl.base_plan(written) and "buildLoop" not in bl.base_plan(written)
-    written["ilustracoes"]["vitima"]["icone"] = "foguete"
+    written["ilustracoes"]["vitima"]["icone"] = "disco_voador"
     with pytest.raises(ValueError):
         bl.validate_illustrations(written)
 
@@ -457,11 +457,12 @@ def test_scene_draws_the_cards_only_when_the_plan_has_them():
 
 
 def test_every_listed_drawing_exists_in_the_scene_art():
-    art = (bl.ASSETS / "library-illustrations-v1.js").read_text()
+    art, js = bl.ICON_ART, (bl.ASSETS / "library-illustrations-v1.js").read_text()
+    assert len(bl.ICONS) >= 130 and set(art["labels"]) == set(bl.ICONS)
     for name in bl.ICONS:
-        assert f"\n  {name}: `" in art
+        assert "<" in art["icons"][name]
     for stain in bl.STAINS:
-        assert f"{stain}: '#" in art
+        assert stain in art["stains"] or f"{stain}: '#" in js
 
 
 def test_twist_ends_on_a_question_and_sentences_stay_short():
@@ -520,3 +521,79 @@ def test_planner_writer_and_reviewer_get_the_hard_words(monkeypatch):
     for prompt in (bl.CHAIN_SYSTEM, bl.WRITING, bl.REVIEW):
         assert "palavras_que_a_voz_erra" in prompt
     assert "por extenso" in bl.WRITING
+
+
+def test_the_drawing_is_what_the_story_names():
+    assert bl.icon_for("prato", "o pão do seu café da manhã") == "pao"
+    assert bl.icon_for("pão") == "pao" and bl.icon_for("xícara de café") == "xicara"
+    assert bl.icon_for("os pães quentinhos") == "pao"
+    assert bl.icon_for("xicara", "a sua xícara de café") == "xicara"
+    assert bl.icon_for("prato", "um sentimento abstrato qualquer") is None
+    assert bl.icon_for("lavadora", "") == "lavadora"
+    assert bl.icon_for("xicara", "o pão do seu café da manhã") == "pao"
+    assert bl.icon_for("queijo", "o pão com queijo") == "pao"
+
+
+def test_victim_card_follows_the_victim_and_unknown_drawings_are_dropped():
+    raw = json.loads(chain_json())
+    raw["vitima"], raw["vitima_icone"], raw["mancha"] = "o pão do seu café da manhã", "prato", "mofo"
+    raw["produtos"] = [{"icone": "pão francês", "texto": "pão"}, {"icone": "disco_voador", "texto": "ovni"}]
+    art = bl.skeleton(bl.parse_chain(json.dumps(raw), MICRO, CAPS), CONTEXT)["ilustracoes"]
+    assert art["vitima"] == {"icone": "pao", "texto": "", "mancha": "mofo"}
+    assert art["produtos"] == [{"icone": "pao", "texto": "PÃO"}]
+
+
+def test_scene_carries_only_the_drawings_it_uses():
+    shots = [{"id": "gancho", "camera": "ator", "target": "carcaca"}]
+    plan = {"shots": shots, bl.FIELD: [], "ilustracoes": {"vitima": {"icone": "pao", "texto": "", "mancha": "mofo"}}}
+    scene = bl.apply("cena", plan, DESCRIPTOR)
+    assert "__LIBRARY_ICON_ART__" not in scene and "__LIBRARY_STAIN_ART__" not in scene
+    assert 'const ICONS = {"pao":' in scene and '"bicicleta"' not in scene
+    assert 'const OVERLAY = {"mofo":' in scene
+
+
+def _bank_plan():
+    texts = {
+        "gancho": "Você já teve a porta giratória travando no seu celular? Antes levava horas.",
+        "falha_1": "A porta trava e o seu celular cai no chão.",
+        "conserto_1": "Então você coloca as folhas. Como pás de ventilador separando o ar.",
+        "falha_2": "A fila trava e o seu celular racha a tela.",
+        "conserto_2": "Então você encaixa o eixo. Como eixo de carrossel.",
+        "fecho": "Por isso a porta prende quem carrega metal, como chave e celular.",
+    }
+    return {"shots": [{"id": k, "text": v} for k, v in texts.items()], "ilustracoes": {"vitima": {
+        "icone": "xicara", "texto": "", "mancha": "agua"}}}
+
+
+def test_illustrator_only_keeps_drawings_the_scene_names():
+    plan = _bank_plan()
+    art = bl.illustrated(plan, {
+        "vitima": {"icone": "celular", "mancha": "rachado"},
+        "antes": {"icone": "relogio", "texto": "horas"}, "agora": {"icone": "cronometro", "texto": "segundos"},
+        "comparacoes": {"conserto_1": "ventilador", "conserto_2": "carro"},
+        "produtos": [{"icone": "casa", "texto": "casa"}, {"icone": "celular", "texto": "celular"}]})
+    assert art["vitima"] == {"icone": "celular", "texto": "", "mancha": "rachado"}
+    assert art["antes"]["texto"] == "HORAS" and art["agora"]["icone"] == "cronometro"
+    assert art["comparacoes"] == {"conserto_1": {"icone": "ventilador", "texto": ""}}
+    assert art["produtos"] == [{"icone": "celular", "texto": "CELULAR"}]
+    assert bl.illustrated(plan, {"vitima": {"icone": "xicara"}}) == {}
+
+
+def test_illustrator_runs_after_review_and_falls_back_quietly(tmp_path, monkeypatch):
+    from autoshorts import library_production as prod
+
+    (tmp_path / "review-response.json").write_text("{}")
+    plan, repairs = _bank_plan(), []
+    monkeypatch.setattr(prod, "agent_checkpoint", lambda out, role, messages, model: {
+        "content": '```json\n{"vitima": {"icone": "celular", "mancha": "rachado"}}\n```'})
+    bl.illustrate(plan, tmp_path, repairs)
+    assert plan["ilustracoes"] == {"vitima": {"icone": "celular", "texto": "", "mancha": "rachado"}}
+    assert "celular" in bl.illustrator_messages(plan)[1]["content"]
+
+    def broken(*args):
+        raise RuntimeError("Agent checkpoint needs inspection: illustrator")
+
+    plan, repairs = _bank_plan(), []
+    monkeypatch.setattr(prod, "agent_checkpoint", broken)
+    bl.illustrate(plan, tmp_path, repairs)
+    assert repairs == ["illustrator_fallback"] and plan["ilustracoes"]["vitima"]["icone"] == "xicara"
