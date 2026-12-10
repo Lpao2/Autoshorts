@@ -482,3 +482,41 @@ def test_scene_stages_the_installed_parts_in_order():
     assert "__LIBRARY_STAGING__" not in scene
     assert 'const CFG = {"parts":["tampa","eixo"],"rewind":' in scene
     assert scene.index("Captions v1") < scene.index("Staging v1")
+
+
+def _speech_record(folder, name, expected, missing, passed=False, sha=None):
+    import json as _json
+    tests = folder / name / "testes"
+    tests.mkdir(parents=True, exist_ok=True)
+    (tests / f"asr-medium-v7-{sha or name}.json").write_text(_json.dumps(
+        {"sha256": sha or name, "passed": passed, "expected": expected, "content_check": {"missing": missing}}))
+    report = tests / "qa-narracao.json"
+    phrases = _json.loads(report.read_text())["frases"] if report.exists() else []
+    phrases.append({"expected": expected})
+    report.write_text(_json.dumps({"frases": phrases}))
+
+
+def test_hard_words_are_the_ones_the_larger_recognizer_also_missed(tmp_path):
+    from autoshorts.speech_hard_words import found, learn
+
+    _speech_record(tmp_path, "a", "Na chegada, a palheta empurra a peça: é a ejeção.", ["palheta", "ejecao", "a"])
+    _speech_record(tmp_path, "b", "Essa é a palheta.", ["palheta"])
+    _speech_record(tmp_path, "c", "Então você encaixa o eixo.", ["encaixa"])
+    for n in range(10):
+        _speech_record(tmp_path, f"ok{n}", "Então você encaixa a tampa.", [], passed=True)
+    _speech_record(tmp_path, "d", "O bulbo gira.", ["bulbo"], passed=True)
+    _speech_record(tmp_path, "e", "Essa é a palheta.", ["palheta"], sha="b")  # same audio, counted once
+    words = learn(tmp_path)
+    assert words[:2] == ["ejeção", "palheta"] or set(words) == {"ejeção", "palheta"}
+    assert "encaixa" not in words and "bulbo" not in words and "a" not in words
+    assert found("Essa é a Palheta, veja.", words) == ["palheta"]
+
+
+def test_planner_writer_and_reviewer_get_the_hard_words(monkeypatch):
+    monkeypatch.setattr(bl, "hard_words", lambda: ["palheta"])
+    assert bl.context(DESCRIPTOR)["palavras_que_a_voz_erra"] == ["palheta"]
+    monkeypatch.setattr(bl, "hard_words", lambda: [])
+    assert "palavras_que_a_voz_erra" not in bl.context(DESCRIPTOR)
+    for prompt in (bl.CHAIN_SYSTEM, bl.WRITING, bl.REVIEW):
+        assert "palavras_que_a_voz_erra" in prompt
+    assert "por extenso" in bl.WRITING

@@ -123,7 +123,8 @@ WRITING = (
     "sem entregá-la, cada ciclo monta o que é preciso para entendê-la, a cena virada traz uma descoberta nova "
     "e o fecho entrega a revelação com clareza. Números só do manual; sem número no manual, use uma comparação. "
     "title e cover falam do efeito que o público reconhece ou de um número surpreendente, sem jargão que "
-    "confunda (o revolver do microscópio parece arma; prefira \"Como o microscópio aumenta 400 vezes?\")."
+    "confunda (o revolver do microscópio parece arma; prefira \"Como o microscópio aumenta 400 vezes?\"). "
+    "PALAVRAS DIFÍCEIS: construcao.palavras_que_a_voz_erra lista palavras que a voz do narrador já pronunciou errado; troque cada uma por uma palavra comum de mesmo sentido; se for o nome de uma peça, mantenha o nome, mas diga-o numa frase curta só dele (Essa é a palheta.), sem outra palavra difícil perto. Escreva números e unidades por extenso (dois metros, não 2 m), no máximo um número por frase. "
 )
 REVIEW = (
     " VOCÊ MONTA: confira se cada conserto resolve exatamente a falha da cena anterior, se nenhuma frase "
@@ -146,7 +147,9 @@ REVIEW = (
     "Por fim, leia como um espectador exigente que rola o feed e dê nota de 0 a 10 a: o gancho prende nos "
     "dois primeiros segundos; o espectador aprende algo curioso que não sabia; o fecho entrega a revelação "
     "prometida no gancho; dá vontade de mandar o vídeo para alguém. Se alguma nota ficar abaixo de 8, "
-    "reescreva as cenas responsáveis antes de responder, sem mudar ids, câmeras nem buildLoop."
+    "reescreva as cenas responsáveis antes de responder, sem mudar ids, câmeras nem buildLoop. "
+    "Confira se alguma fala usa uma palavra de construcao.palavras_que_a_voz_erra ou um número com algarismo "
+    "ou unidade abreviada e reescreva essas frases como manda a regra das palavras difíceis."
 )
 
 
@@ -227,6 +230,7 @@ CHAIN_SYSTEM = (
     "invente um número. "
     "DESENHOS: icones são " + ", ".join(ICONS) + "; manchas são " + ", ".join(STAINS) + ". Use só nomes "
     "dessas listas; se nenhum desenho servir, omita o campo. "
+    "PALAVRAS DIFÍCEIS: construcao.palavras_que_a_voz_erra lista palavras que a voz do narrador já pronunciou errado; troque cada uma por uma palavra comum de mesmo sentido; se for o nome de uma peça, mantenha o nome, mas diga-o numa frase curta só dele (Essa é a palheta.), sem outra palavra difícil perto. Escreva números e unidades por extenso (dois metros, não 2 m), no máximo um número por frase. "
 )
 
 
@@ -787,8 +791,23 @@ def validate(plan, descriptor):
 
 
 def context(descriptor):
-    return {"falhas_nativas": native_failures(descriptor), "tipos_de_falha": list(FAILURES),
-            "tipos_de_entrada": list(ENTRANCES)}
+    value = {"falhas_nativas": native_failures(descriptor), "tipos_de_falha": list(FAILURES),
+             "tipos_de_entrada": list(ENTRANCES)}
+    hard = hard_words()
+    if hard:
+        value["palavras_que_a_voz_erra"] = hard
+    return value
+
+
+def hard_words():
+    """Words the narrator really mispronounced in earlier episodes (see speech_hard_words)."""
+    from .library_operations import MACHINE
+    from .speech_hard_words import learn
+
+    try:
+        return learn(Path(MACHINE) / "videos")
+    except Exception:  # a hint for the writer: never cost the episode
+        return []
 
 
 def _role(descriptor, pattern):
