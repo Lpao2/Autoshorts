@@ -7,6 +7,8 @@
    - Before and now: during the hook, the old way (a bucket, hours) next to the machine's way (seconds).
    - Comparisons: when a fix says "como o cesto da lavadora", the washer card pops up on the right.
    - Products: in the ending, what comes out of the machine (skim milk, cream).
+   - Application: where the machine works for real (the bus a fuel cell moves), on the left, in the hook and
+     the ending, when the voice names it.
    Timing follows the narration (K.tl): each phrase is one shot, by its "plano". Each card stays at most HOLD
    seconds: a card that lingers past what the speech is saying gets in the way. */
 ;(function () {
@@ -45,6 +47,7 @@
  function ensure() {
   if (slots.victim) return;
   slots.victim = card(56, null);
+  slots.app = card(56, null);
   slots.right = card(null, 150);
   slots.before = card(258, null);
   slots.now = card(566, null);
@@ -118,6 +121,13 @@
    const tilt = ending ? 0 : level >= 4 ? -6 : 0;
    slots.victim.el.style.transform = `translateX(${shake.toFixed(1)}px) rotate(${tilt}deg) scale(${pop.toFixed(3)})`;
   } else hide(slots.victim);
+  // Application, in the hook and in the ending (there only when the victim card is not on the left).
+  const app = CFG.aplicacao;
+  const said_app = app && (app.cenas || []).includes(shot) ? wordTime(f, app.palavras || [], 0.3) - 0.3 : null;
+  if (said_app != null && slots.victim.key === null && time >= said_app && time < said_app + HOLD) {
+   const p = show(slots.app, 'app:' + shot, svg(ICONS[app.icone]), app.texto, time);
+   slots.app.el.style.transform = `scale(${p.toFixed(3)})`;
+  } else hide(slots.app);
   // Before and now, in the hook.
   if (shot === 'gancho' && CFG.antes && CFG.agora && time >= part(f, 0.4) && time < part(f, 0.4) + HOLD) {
    const a = show(slots.before, 'antes', svg(ICONS[CFG.antes.icone]), CFG.antes.texto, time);

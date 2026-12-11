@@ -783,3 +783,40 @@ def test_editor_gives_each_scene_a_maximum_and_passes_again_while_too_long(tmp_p
     bl.sanitize(plan, DESCRIPTOR, repairs, tmp_path)
     assert roles == ["condense", "condense-2", "condense-3"]
     assert [r for r in repairs if r.startswith("condense")] == ["condense:10", "condense-2:10", "condense-3:10"]
+
+
+
+def test_application_reaches_hook_ending_writer_and_card():
+    raw = json.loads(chain_json())
+    raw["aplicacao"] = {"onde": "umas quatrocentas dessas, empilhadas, movem um ônibus", "icone": "ônibus"}
+    raw["vitima"] = "o ônibus"
+    chain = bl.parse_chain(json.dumps(raw), MICRO, CAPS)
+    assert chain["aplicacao"].startswith("umas quatrocentas")
+    assert chain[bl.ILLUSTRATIONS]["aplicacao"] == {"icone": "onibus", "texto": ""}
+    sk = bl.skeleton(chain, CONTEXT)
+    assert "mostre onde ela trabalha de verdade (umas quatrocentas" in sk["shots"][0]["papel"]
+    ending = next(s for s in sk["shots"] if s["id"] == "fecho")["papel"]
+    assert "uso real" in ending and "movem um ônibus" in ending
+    assert sk["aplicacao"].endswith("um ônibus") and sk[bl.ILLUSTRATIONS]["aplicacao"]["icone"] == "onibus"
+    assert "roteiro_base.aplicacao" in bl.WRITING and "roteiro_base.aplicacao" in bl.REVIEW
+    assert "o seu celular" not in bl.CHAIN_SYSTEM and "\"aplicacao\"" in bl.CHAIN_SYSTEM
+
+
+def test_chain_without_application_is_unchanged():
+    chain = bl.parse_chain(chain_json(), MICRO, CAPS)
+    assert chain["aplicacao"] == "" and "aplicacao" not in chain[bl.ILLUSTRATIONS]
+    sk = bl.skeleton(chain, CONTEXT)
+    assert "aplicacao" not in sk and "trabalha de verdade" not in sk["shots"][0]["papel"]
+
+
+def test_application_card_shows_where_the_voice_names_it():
+    shots = [{"id": "gancho", "text": "Já viu um ônibus soltar só água?"},
+             {"id": "falha_1", "text": "O ônibus engasga no ponto."},
+             {"id": "fecho", "text": "É isso que move o seu ônibus."},
+             {"id": "cta", "text": "Siga o canal."}]
+    plan = {"shots": shots, bl.FIELD: [], "ilustracoes": {"aplicacao": {"icone": "onibus", "texto": ""}}}
+    bl.validate_illustrations(plan)
+    scene = bl.apply("cena", plan, DESCRIPTOR)
+    assert '"aplicacao":{"icone":"onibus","texto":"","cenas":["gancho","fecho"],"palavras":["onibus"]}' in scene
+    assert "cenas" not in plan["ilustracoes"]["aplicacao"]
+    assert "slots.app" in (bl.ASSETS / "library-illustrations-v1.js").read_text()

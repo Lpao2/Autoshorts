@@ -120,6 +120,9 @@ WRITING = (
     "Se roteiro_base.titulo existir, ele é o title: a mesma pergunta do dia a dia que abre o gancho, sem "
     "precisar do nome da máquina; a cover resume essa pergunta. A piada acontece sempre com a mesma vítima "
     "(roteiro_base.vitima), cada vez pior, e faz sentido com o que a máquina entrega. "
+    "Se roteiro_base.aplicacao existir, é o uso real da máquina, algo que o espectador consegue imaginar: o "
+    "gancho diz onde ela trabalha de verdade antes das peças, e o fecho termina nesse uso, com a escala "
+    "(é isso que move o ônibus). "
     "O vídeo existe para ensinar uma coisa curiosa (roteiro_base.angulo): o gancho promete essa revelação "
     "sem entregá-la, cada ciclo monta o que é preciso para entendê-la, a cena virada traz uma descoberta nova "
     "e o fecho entrega a revelação com clareza. Números só do manual; sem número no manual, use uma comparação. "
@@ -144,6 +147,7 @@ REVIEW = (
     "das duas últimas cenas. Corte frases de enchimento e repetições; confira se cada conserto diz o que a peça "
     "faz, sem \"o manual diz\", se o final explica o mecanismo que responde ao título, se o gancho liga o tema "
     "ao dia a dia, diz o nome da máquina e para que ela serve antes da primeira falha, se o fecho volta a esse uso "
+    "(roteiro_base.aplicacao: uma coisa concreta que a máquina move ou alimenta, nunca só uma lista vaga) "
     "e se title e cover não usam jargão que confunda. "
     "Por fim, leia como um espectador exigente que rola o feed e dê nota de 0 a 10 a: o gancho prende nos "
     "dois primeiros segundos; o espectador aprende algo curioso que não sabia; o fecho entrega a revelação "
@@ -245,8 +249,13 @@ CHAIN_SYSTEM = (
     "\"jeito_antigo\": \"como se fazia isso sem a máquina, à mão ou esperando (deixar o leite descansar horas e "
     "tirar a nata com a colher), e o que a máquina ganha, com um número real se houver (segundos em vez de "
     "horas)\", \"vitima\": \"o objeto que sofre todas as falhas, sempre o mesmo: algo que quem usa ESTA "
-    "máquina tem nas mãos ou por perto quando ela falha (numa porta de banco, a sua bolsa ou o seu celular; num "
-    "liquidificador, a sua camisa), nunca um objeto sem relação com a máquina\", "
+    "máquina tem nas mãos ou por perto quando ela falha (numa porta de banco, a sua bolsa; num liquidificador, a sua "
+    "camisa); quando a máquina move ou alimenta outra coisa (uma célula, bateria, motor, turbina ou gerador), "
+    "a vitima é essa coisa, a mesma de aplicacao (o ônibus que engasga e para no ponto), nunca um objeto sem "
+    "relação com a máquina\", "
+    "\"aplicacao\": {\"onde\": \"a coisa concreta do dia a dia que esta máquina move, alimenta ou produz, que o "
+    "espectador consegue imaginar, com a escala se houver (umas quatrocentas dessas células, empilhadas, movem um "
+    "ônibus; uma dessas resfria a sua geladeira)\", \"icone\": \"essa coisa em até três palavras (ônibus)\"}, "
     "\"angulos\": [de 3 a 5 fatos curiosos e verdadeiros sobre essa máquina, cada um {\"fato\": \"o que "
     "surpreende e muda como a pessoa enxerga algo do dia a dia\", \"fonte\": \"manual ou física conhecida\"}], "
     "\"angulo\": \"o fato escolhido entre os angulos pelo teste: alguém mandaria este vídeo para um amigo por "
@@ -395,11 +404,15 @@ def parse_chain(content, descriptor, capabilities):
     plain = {k: speak_ids(str(chain.get(k) or ""), ids, names)
              for k in ("gancho", "piada", "fecho", "maquina", "proposito", "pergunta", "jeito_antigo", "vitima",
                        "angulo", "virada")}
+    use = chain.get("aplicacao")
+    use = use.get("onde") if isinstance(use, dict) else use
+    plain["aplicacao"] = speak_ids(" ".join(str(use or "").split()), ids, names) if isinstance(use, str) else ""
     return {"gancho": plain["gancho"][:300], "piada": plain["piada"][:200], "ciclos": cycles[:6],
             "maquina": plain["maquina"][:60], "proposito": plain["proposito"][:240],
             "pergunta": plain["pergunta"][:90], "jeito_antigo": plain["jeito_antigo"][:240],
             "vitima": plain["vitima"][:80], "angulo": plain["angulo"][:240], "virada": plain["virada"][:240],
-            "fecho": plain["fecho"][:300], "admitted": {k: sorted(v) for k, v in admitted.items()},
+            "fecho": plain["fecho"][:300], "aplicacao": plain["aplicacao"][:200],
+            "admitted": {k: sorted(v) for k, v in admitted.items()},
             ILLUSTRATIONS: _illustrations(chain)}
 
 
@@ -426,6 +439,10 @@ def _illustrations(chain):
     before, now = _card(chain.get("antes")), _card(chain.get("agora"))
     if before and now:
         value["antes"], value["agora"] = before, now
+    use = chain.get("aplicacao") if isinstance(chain.get("aplicacao"), dict) else {}
+    used_in = icon_for(use.get("icone"), use.get("onde") or use.get("icone")) if use else None
+    if used_in:
+        value["aplicacao"] = {"icone": used_in, "texto": ""}
     listed = chain.get("produtos") if isinstance(chain.get("produtos"), list) else []
     products = [p for p in map(_card, listed) if p][:2]
     if products:
@@ -469,6 +486,7 @@ def skeleton(chain, context):
              + (f" ({chain['maquina']})" if chain.get("maquina") else "")
              + " e diga para que ela serve" + (f" ({purpose})" if purpose else "")
              + (f" e por que não se faz do jeito antigo ({chain['jeito_antigo']})" if chain.get("jeito_antigo") else "")
+             + (f"; mostre onde ela trabalha de verdade ({chain['aplicacao']})" if chain.get("aplicacao") else "")
              + ", antes de qualquer falha")
     if chain.get("angulo"):
         intro += f"; prometa a revelação do final sem entregá-la ({chain['angulo']})"
@@ -502,6 +520,8 @@ def skeleton(chain, context):
         ending = f"entregue com clareza a revelação prometida no gancho ({chain['angulo']}); " + ending
     if purpose:
         ending += f" Volte ao uso do dia a dia: {purpose}"
+    if chain.get("aplicacao"):
+        ending += f" Termine com a máquina pronta no uso real, uma coisa que se imagina: {chain['aplicacao']}"
     if lid:
         name = spoken(lid)[:24]
         loop.append({"shot_id": "fecho", "entra": {"alvo": lid, "tipo": "encaixa", "nome": name}})
@@ -515,6 +535,8 @@ def skeleton(chain, context):
         base["titulo"] = chain["pergunta"]
     if victim:
         base["vitima"] = victim
+    if chain.get("aplicacao"):
+        base["aplicacao"] = chain["aplicacao"]
     art = dict(chain.get(ILLUSTRATIONS) or {})
     compare = {f"conserto_{n}": {"icone": c["comparacao_icone"], "texto": ""}
                for n, c in enumerate(chain["ciclos"], 1) if c.get("comparacao_icone")}
@@ -1046,11 +1068,11 @@ def validate_illustrations(plan):
                 or (stain and value.get("mancha") not in STAINS)):
             raise ValueError("Illustration card must use a known drawing")
 
-    if not isinstance(art, dict) or set(art) - {"vitima", "antes", "agora", "produtos", "comparacoes"}:
+    if not isinstance(art, dict) or set(art) - {"vitima", "antes", "agora", "produtos", "comparacoes", "aplicacao"}:
         raise ValueError("Illustrations have unknown fields")
     if "vitima" in art:
         card(art["vitima"], stain=True)
-    for key in ("antes", "agora"):
+    for key in ("antes", "agora", "aplicacao"):
         if key in art:
             card(art[key])
     if not isinstance(art.get("produtos", []), list) or len(art.get("produtos", [])) > 2:
@@ -1176,7 +1198,7 @@ def apply(scene, plan, descriptor):
     scene = scene + "\n;\n" + runtime + "\n;\n" + (ASSETS / "library-captions-v1.js").read_text()
     if plan.get(ILLUSTRATIONS):
         art = plan[ILLUSTRATIONS]
-        cards = [art.get("vitima"), art.get("antes"), art.get("agora"), *art.get("produtos", []),
+        cards = [art.get("vitima"), art.get("antes"), art.get("agora"), art.get("aplicacao"), *art.get("produtos", []),
                  *art.get("comparacoes", {}).values()]
         used = sorted({c["icone"] for c in cards if c})
         stain = (art.get("vitima") or {}).get("mancha")
@@ -1191,6 +1213,15 @@ def apply(scene, plan, descriptor):
                                    for w in str(s.get("text", "")).split()
                                    if _plain_words(w) and _plain_words(w)[0] in firsts} - {""})
             art = {**art, "vitima": {**art["vitima"], "cenas": named, "palavras": spoken_forms}}
+        if art.get("aplicacao"):
+            # Where the machine works for real: in the hook and the ending, when the voice names it.
+            named = [s["id"] for s in plan["shots"] if s["id"] in ("gancho", "fecho")
+                     and art["aplicacao"]["icone"] in named_in(s.get("text", ""))]
+            firsts = {label[0] for label, icon in LABELS if icon == art["aplicacao"]["icone"]}
+            spoken_forms = sorted({_bare(w) for s in plan["shots"] if s["id"] in named
+                                   for w in str(s.get("text", "")).split()
+                                   if _plain_words(w) and _plain_words(w)[0] in firsts} - {""})
+            art = {**art, "aplicacao": {**art["aplicacao"], "cenas": named, "palavras": spoken_forms}}
         scene += "\n;\n" + (ASSETS / "library-illustrations-v1.js").read_text().replace(
             "__LIBRARY_ILLUSTRATIONS__", pack(art)).replace(
             "__LIBRARY_ICON_ART__", pack({k: ICON_ART["icons"][k] for k in used})).replace(
