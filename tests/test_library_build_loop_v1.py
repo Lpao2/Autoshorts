@@ -311,7 +311,7 @@ def test_casing_without_a_real_function_closes_the_machine_in_the_ending():
     raw["ciclos"] = raw["ciclos"][:4]  # no cycle for the casing
     chain = bl.parse_chain(json.dumps(raw), MICRO, CAPS)
     sk = bl.skeleton(chain, CONTEXT)
-    assert sk["buildLoop"][-1] == {"shot_id": "fecho", "entra": {"alvo": "carcaca", "tipo": "encaixa", "nome": "carcaca"}}
+    assert sk["buildLoop"][-1] == {"shot_id": "fecho", "entra": {"alvo": "carcaca", "tipo": "encaixa", "nome": "carcaça"}}
     ending = next(s for s in sk["shots"] if s["id"] == "fecho")
     assert ending["target"] == "carcaca" and "sem inventar um problema" in ending["papel"]
     assert all(item.get("falha", {}).get("alvo") != "carcaca" for item in sk["buildLoop"])
@@ -820,3 +820,34 @@ def test_application_card_shows_where_the_voice_names_it():
     assert '"aplicacao":{"icone":"onibus","texto":"","cenas":["gancho","fecho"],"palavras":["onibus"]}' in scene
     assert "cenas" not in plan["ilustracoes"]["aplicacao"]
     assert "slots.app" in (bl.ASSETS / "library-illustrations-v1.js").read_text()
+
+
+
+def test_speech_digits_become_words_and_events_still_match():
+    p = {"title": "Por que 88% sai?", "shots": [
+        {"id": "gancho", "text": "São 14 conchas e 88% de rendimento a 1.500 rpm.",
+         "events": [{"word": "88%", "label": "RENDIMENTO"}]},
+        {"id": "fecho", "text": "A carcaca protege as 2 pás.", "events": [{"word": "carcaca", "label": "X"}]},
+        {"id": "cta", "text": "Siga o canal Colheita 3D."}]}
+    repairs = []
+    bl.speak_numbers(p, repairs)
+    assert p["shots"][0]["text"] == ("São catorze conchas e oitenta e oito por cento de rendimento a mil e "
+                                     "quinhentas rotações por minuto.")
+    assert p["shots"][0]["events"][0]["word"] == "oitenta e oito por cento"
+    assert p["shots"][1]["text"] == "A carcaça protege as duas pás." and p["shots"][1]["events"][0]["word"] == "carcaça"
+    assert p["shots"][2]["text"] == "Siga o canal Colheita 3D." and p["title"] == "Por que 88% sai?"
+    assert repairs == ["speak_numbers:gancho,fecho"]
+    bl.speak_numbers(p, repairs)
+    assert repairs == ["speak_numbers:gancho,fecho"]  # already in words: nothing more to do
+
+
+def test_part_names_from_ids_get_their_accents():
+    assert bl.spoken("carcaca") == "carcaça" and bl.spoken("valvulaEntrada") == "válvula entrada"
+    assert bl.spoken("compressor0") == "compressor"
+
+
+def test_event_number_agrees_like_the_speech():
+    p = {"shots": [{"id": "gancho", "text": "Você liga a 2900 rpm.", "events": [{"word": "2900", "label": "RPM"}]}]}
+    bl.speak_numbers(p, [])
+    assert p["shots"][0]["events"][0]["word"] == "duas mil e novecentas"
+    assert p["shots"][0]["events"][0]["word"] in p["shots"][0]["text"]

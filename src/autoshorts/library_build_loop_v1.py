@@ -303,12 +303,58 @@ CHAIN_SYSTEM = (
 )
 
 
+# Model ids are written without accents; said aloud or shown on screen they need them (CARCACA -> CARCAÇA).
+ACCENTED = {
+    "carcaca": "carcaça", "capo": "capô", "involucro": "invólucro", "valvula": "válvula", "valvulas": "válvulas",
+    "helice": "hélice", "helices": "hélices", "pistao": "pistão", "pistoes": "pistões", "embolo": "êmbolo",
+    "camara": "câmara", "termometro": "termômetro", "manometro": "manômetro", "botao": "botão",
+    "cartao": "cartão", "oleo": "óleo", "agua": "água", "ima": "ímã", "cambio": "câmbio", "agulhao": "agulhão",
+    "eletrodo": "eletrodo", "anodo": "ânodo", "catodo": "cátodo", "tubulacao": "tubulação",
+    "conexao": "conexão", "ignicao": "ignição", "camera": "câmera", "lampada": "lâmpada", "bau": "baú",
+    "funil": "funil", "pa": "pá", "pas": "pás", "fusivel": "fusível", "nucleo": "núcleo", "cilindro": "cilindro",
+    "turbina": "turbina", "radiador": "radiador", "pneumatico": "pneumático", "hidraulico": "hidráulico",
+    "eletrico": "elétrico", "eletrica": "elétrica", "termica": "térmica", "termico": "térmico",
+    "magnetico": "magnético", "mecanico": "mecânico", "ceramica": "cerâmica", "plastico": "plástico",
+    "metalico": "metálico", "vidro": "vidro", "pressao": "pressão", "rotacao": "rotação",
+    "transmissao": "transmissão", "exaustao": "exaustão", "combustao": "combustão", "cabeca": "cabeça",
+    "pecas": "peças", "peca": "peça", "agulha": "agulha", "bobina": "bobina", "mola": "mola",
+}
+
+
+def accented(words):
+    return " ".join(ACCENTED.get(w, w) for w in words.split(" "))
+
+
 def spoken(part_id):
-    """How a model id is said aloud: mancalEntrada -> mancal entrada, compressor0 -> compressor."""
+    """How a model id is said aloud: mancalEntrada -> mancal entrada, compressor0 -> compressor, carcaca -> carcaça."""
     words = re.sub(r"([a-zà-ú])([A-Z])", r"\1 \2", str(part_id)).replace("_", " ").replace("-", " ")
     words = re.sub(r"\d+", " ", words)
     words = [w for w in words.split() if not (len(w) == 1 and w.isupper())]
-    return " ".join(words).lower() or str(part_id)
+    return accented(" ".join(words).lower()) or str(part_id)
+
+
+def speak_numbers(plan, repairs):
+    """Digits the free model left in the speech, said in words; a part id without its accent gets it back."""
+    from .library_spoken_numbers_v1 import por_extenso
+
+    bare = re.compile(r"\b(" + "|".join(k for k, v in ACCENTED.items() if k != v) + r")\b")
+    changed = []
+    for shot in plan.get("shots", []):
+        if not isinstance(shot, dict) or not isinstance(shot.get("text"), str):
+            continue
+        text = bare.sub(lambda m: ACCENTED[m.group(1)], por_extenso(shot["text"]))
+        if text != shot["text"]:
+            shot["text"] = text
+            changed.append(str(shot.get("id")))
+        for event in shot.get("events", []) if isinstance(shot.get("events"), list) else []:
+            if isinstance(event, dict) and isinstance(event.get("word"), str):
+                # The same number agrees with the noun that follows it in the speech (duas mil rotações).
+                word = event["word"]
+                options = [por_extenso(word), por_extenso(word + " peças").rsplit(" peças", 1)[0]]
+                said = next((o for o in options if o.lower() in text.lower()), options[0])
+                event["word"] = bare.sub(lambda m: ACCENTED[m.group(1)], said)
+    if changed:
+        repairs.append("speak_numbers:" + ",".join(changed))
 
 
 def technical_ids(descriptor):
@@ -799,6 +845,7 @@ def sanitize(plan, descriptor, repairs, out=None):
             if close:
                 shot["action"] = close[0]
                 repairs.append(f"fix_action_spelling:{shot.get('id')}:{action}")
+    speak_numbers(plan, repairs)
     enforce_skeleton(plan, out, repairs)
     if out is not None and (Path(out) / "review-response.json").exists() and spoken_words(plan) > WORD_CAP:
         condense(plan, out, repairs)
