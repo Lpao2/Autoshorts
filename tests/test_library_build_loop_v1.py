@@ -864,3 +864,9 @@ def test_close_backdrop_runs_last_with_the_shot_cameras():
     assert config["intensidade"] == 1 and config["desfoque"] == 0.8
     assert [s["camera"] for s in config["shots"]] == ["ator", "conjunto", "conjunto", "cta"]
     assert scene.endswith(tail)  # the last module: after staging, the framing and the scenery kits
+
+
+def test_long_phrases_keep_the_actor_gesture_in_the_rig_range():
+    # The cinematic executor is hash-pinned; the build-loop runtime clamps the gesture around each cozy actor.
+    js = (bl.ASSETS / "library-build-loop-v1.js").read_text()
+    assert "Math.min(12, Math.max(0.35, cfg.duracao))" in js and "/^MPCozy\\w*V\\d+$/" in js

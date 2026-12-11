@@ -17,6 +17,23 @@
  'use strict';
  const T = window.THREE;
  const CFG = __LIBRARY_BUILD_LOOP__;
+ // Long-format phrases can last past 24 s, and the cinematic runtime gestures for half a phrase; the cozy rigs
+ // refuse gestures over 12 s (Motor Aberto, 11/12). The cinematic executor is hash-pinned, so the gesture length
+ // is kept in the rig's range here, around each actor it creates.
+ try {
+  for (const name of Object.keys(K)) {
+   const ns = K[name];
+   if (!/^MPCozy\w*V\d+$/.test(name) || !ns || typeof ns.criar !== 'function') continue;
+   const make = ns.criar;
+   K[name] = Object.freeze({...ns, criar(...args) {
+    const actor = make.apply(ns, args);
+    const act = actor && actor.atuar;
+    if (typeof act === 'function') actor.atuar = (gesture, time, cfg) => act(gesture, time,
+     cfg && Number.isFinite(cfg.duracao) ? {...cfg, duracao: Math.min(12, Math.max(0.35, cfg.duracao))} : cfg);
+    return actor;
+   }});
+  }
+ } catch (error) { /* keep the original rigs */ }
  const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
  const clamp = x => Math.max(0, Math.min(1, x));
  let segments = [], api = null, leak = null, splash = null, title = null, entrances = [], hook = null, burstSeg = null, burstAt = null, burstEnd = null, layout = null;
