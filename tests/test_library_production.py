@@ -316,3 +316,11 @@ def test_resumed_job_rejects_a_different_channel(tmp_path):
         generate(
             tmp_path, Path("/unused"), Path("/unused"), "other-channel", "diferencial"
         )
+
+
+def test_actor_gesture_stays_in_the_rig_range_for_long_phrases():
+    # Long-format phrases can run past 24 s; the cozy rig refuses gestures over 12 s (Motor Aberto, 11/12).
+    from autoshorts import library_production as prod
+
+    source = prod.ASSET.read_text()
+    assert "cycle=Math.min(12,Math.max(.35,half))" in source
