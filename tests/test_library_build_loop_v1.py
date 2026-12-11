@@ -851,3 +851,16 @@ def test_event_number_agrees_like_the_speech():
     bl.speak_numbers(p, [])
     assert p["shots"][0]["events"][0]["word"] == "duas mil e novecentas"
     assert p["shots"][0]["events"][0]["word"] in p["shots"][0]["text"]
+
+
+def test_close_backdrop_runs_last_with_the_shot_cameras():
+    p = plan()
+    scene = bl.apply("x={update(t){model.atualizar(t);}}", p, DESCRIPTOR)
+    module = (bl.ASSETS / "library-close-backdrop-v1.js").read_text()
+    head = module.split("__LIBRARY_CLOSE_BACKDROP__", 1)[0]
+    assert scene.count(head) == 1 and "__LIBRARY_CLOSE_BACKDROP__" not in scene
+    tail = scene.split(head, 1)[1]
+    config = json.loads(tail.split(";", 1)[0])
+    assert config["intensidade"] == 1 and config["desfoque"] == 0.8
+    assert [s["camera"] for s in config["shots"]] == ["ator", "conjunto", "conjunto", "cta"]
+    assert scene.endswith(tail)  # the last module: after staging, the framing and the scenery kits

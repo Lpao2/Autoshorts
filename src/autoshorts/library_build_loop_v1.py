@@ -1223,6 +1223,9 @@ def _base(descriptor):
     return max(targets, key=extent)["id"] if targets else None
 
 
+CLOSE_BACKDROP = {"intensidade": 1, "desfoque": 0.8}
+
+
 def apply(scene, plan, descriptor):
     """Attach the runtime and the looping model clock; returns the scene."""
     by_shot = {item["shot_id"]: item for item in plan.get(FIELD, [])}
@@ -1277,6 +1280,11 @@ def apply(scene, plan, descriptor):
                "rewind": TUNING["rewind"], **STAGING}
     scene += "\n;\n" + (ASSETS / "library-staging-v1.js").read_text().replace(
         "__LIBRARY_STAGING__", json.dumps(staging, ensure_ascii=True, separators=(",", ":")))
+    # Close shots: the scenery behind the part goes soft and light in its own colour, so the part stands out.
+    backdrop = {**CLOSE_BACKDROP, "shots": [{"id": s["id"], "camera": s.get("camera"), "target": s.get("target")}
+                                            for s in plan["shots"]]}
+    scene += "\n;\n" + (ASSETS / "library-close-backdrop-v1.js").read_text().replace(
+        "__LIBRARY_CLOSE_BACKDROP__", json.dumps(backdrop, ensure_ascii=True, allow_nan=False, separators=(",", ":")), 1)
     return scene
 
 
