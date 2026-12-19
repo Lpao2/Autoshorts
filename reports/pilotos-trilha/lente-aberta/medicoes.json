@@ -1,0 +1,10 @@
+{
+ "original_mix_final_lufs": -15.2,
+ "A_recriado_lufs": -15.2,
+ "B_lufs": -15.2,
+ "voz_lufs": -26.8,
+ "musica_A_abaixo_da_voz_db": 12.4,
+ "musica_B_abaixo_da_voz_db": 11.0,
+ "ganho_B": 0.14,
+ "duck_B": "0.05:2"
+}
