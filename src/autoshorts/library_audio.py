@@ -67,3 +67,54 @@ def with_action_sounds(source):
         "          && !rule.exclude?.test(evidence) && (!rule.context || rule.context.test(context)));",
         1,
     )
+
+
+# Trilha composta por episódio (piloto aprovado pelo usuário em 19/12: preferiu a
+# versão B). Liga só com o arquivo abaixo; sem ele, a trilha fixa continua.
+EPISODE_MUSIC_SWITCH = Path.home() / ".config/autoshorts/trilha-episodio.on"
+EPISODE_MUSIC_GAIN = 0.15  # com o abaixamento do render.js fica ~11 dB abaixo da voz
+
+
+def compose_episode_music(script, episode, machine, *, switch=None):
+    """Compose this episode's soundtrack from its timeline; None keeps the fixed track.
+
+    Writes motor/sons/ep_<sha12>.ogg (content-addressed, so a rerun reuses it),
+    points script["trilha"] at it and returns the admission that verify_music_mix
+    will hold the native mix to.
+    """
+    import hashlib
+    import subprocess
+    import tempfile
+
+    switch = EPISODE_MUSIC_SWITCH if switch is None else Path(switch)
+    if not switch.exists():
+        return None
+    try:
+        from .episode_score import VERSION, compose, write_wav
+
+        timeline = json.loads((Path(episode) / "timeline.json").read_text())
+        seed = str(script.get("arroba") or Path(episode).name)
+        audio, meta = compose(timeline, seed)
+        sounds = Path(machine) / "motor/sons"
+        with tempfile.TemporaryDirectory() as tmp:
+            wav = Path(tmp) / "score.wav"
+            write_wav(wav, audio)
+            name = "ep_" + hashlib.sha256(wav.read_bytes()).hexdigest()[:12]
+            target = sounds / (name + ".ogg")
+            if not target.is_file():
+                part = sounds / ("." + name + ".part.ogg")
+                subprocess.run(["ffmpeg", "-hide_banner", "-nostdin", "-y", "-v", "error", "-i", str(wav),
+                                "-c:a", "libvorbis", "-q:a", "6", str(part)], check=True, timeout=300)
+                part.replace(target)
+        script["trilha"] = {"arquivo": name, "ganho": EPISODE_MUSIC_GAIN}
+        return {
+            "path": f"motor/sons/{name}.ogg",
+            "sha256": sha(target.read_bytes()),
+            "origin": "episode_score",
+            "score_version": VERSION,
+            "bpm": meta["bpm"],
+            "key_offset": meta["key_offset"],
+        }
+    except Exception as error:  # noqa: BLE001 - a música nunca bloqueia o episódio
+        print(f"Trilha do episódio indisponível, mantendo a fixa: {error}", flush=True)
+        return None

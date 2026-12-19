@@ -33,6 +33,7 @@ from autoshorts import library_presentation as _presentation
 from autoshorts import library_cover as _cover
 from autoshorts import library_scene_composition_v1 as _scene_comp
 from autoshorts import library_scene_kits_v1 as _kits
+from autoshorts import library_workshop_v1 as _workshop
 from autoshorts import library_cozy_motion_v1 as _cozy
 from autoshorts import library_cozy_mouth_v1 as _mouth
 from autoshorts.library_branding import resolve as brand_for
@@ -1022,8 +1023,15 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
     if xray_version in (1, _xray.VERSION):
         xray_plan = _build_loop.xray_shots(plan, xray_version) if build_loop_version else plan["shots"]
         scene = _xray.apply(scene, xray_plan, xray_version)
+    # Two settings: the build happens in a workshop, the machine works in its real place (pilot 19/12).
+    workshop = None
+    if build_loop_version == _build_loop.VERSION and (
+        previous.get("workshop") if previous is not None else _workshop.enabled()
+    ):
+        workshop = _workshop.plan_layer(plan, descriptor, scene_kit, previous)
     if build_loop_version == _build_loop.VERSION:
-        scene = _build_loop.apply(scene, plan, descriptor)
+        scene = _build_loop.apply(scene, plan, descriptor, backdrop=_workshop.BACKDROP if workshop else None)
+        scene = _workshop.apply(scene, workshop)
     effect_gain = {0: 0.12, 1: 0.40, 2: 0.45}[scene_effects]
     script = {
         "titulo": plan["title"],
@@ -1118,6 +1126,8 @@ def build_native_episode(plan, slug, episode, *, ai=None, reference_episode=None
         build["xray_version"] = xray_version
     if build_loop_version:
         build["build_loop_version"] = build_loop_version
+    if workshop:
+        build["workshop"] = workshop
     if cover_portrait:
         build["cover_delivery_version"] = 1
         build["cover_portrait_version"] = cover_portrait

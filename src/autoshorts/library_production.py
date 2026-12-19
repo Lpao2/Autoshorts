@@ -934,6 +934,17 @@ def run_native(episode, machine):
     ).hexdigest()
     write_json(build_path, build)
     execute("review", base + ["--revisar", "--sem-painel"])
+    if build.get("soundtrack_admission"):
+        # Com a linha do tempo pronta, compõe a trilha do episódio (desligada sem o interruptor).
+        from autoshorts.library_audio import compose_episode_music
+
+        composed_script = json.loads(script_path.read_text())
+        composed = compose_episode_music(composed_script, episode, machine)
+        if composed:
+            write_json(script_path, composed_script)
+            build["script"] = composed_script
+            build["soundtrack_admission"] = composed
+            write_json(build_path, build)
     review = (episode / "testes/revisao.txt").read_text()
     timeline = json.loads((episode / "timeline.json").read_text())
     # Review-only timelines do not carry renderer metadata; the native render
